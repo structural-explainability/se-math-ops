@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://structural-explainability.github.io/se-math-ops/schemas/submission.schema.json",
+  "title": "Math Ops investigation submission",
+  "description": "Metadata for one submission (investigations/submissions/INV-NNNN/SUB-.../submission.toml). Preserved as merged; never edited. Status: draft 0.1.0. Declarations follow the practice of terramind-org/frontier.",
+  "type": "object",
+  "required": ["id", "investigation", "investigation_version", "submitted", "mode", "people", "models", "tools", "conditions", "inputs", "claims", "declarations", "license"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^SUB-[0-9]{8}T[0-9]{6}Z-[A-Za-z0-9-]+$" },
+    "investigation": { "type": "string", "pattern": "^INV-[0-9]{4}$" },
+    "investigation_version": { "type": "integer", "minimum": 1 },
+    "submitted": { "type": "string", "format": "date-time" },
+    "mode": { "enum": ["human_only", "ai_only", "human_ai"] },
+    "people": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "role"],
+        "properties": {
+          "name": { "type": "string" },
+          "github": { "type": "string" },
+          "orcid": { "type": "string" },
+          "role": { "type": "string" }
+        }
+      }
+    },
+    "models": {
+      "type": "array",
+      "description": "Every AI model used, as model:provider:role (e.g. claude-opus-5-5:anthropic:investigator).",
+      "items": { "type": "string", "pattern": "^[^:]+:[^:]+:[^:]+$" }
+    },
+    "tools": {
+      "type": "array",
+      "description": "Non-AI tools that did real work, as name:role.",
+      "items": { "type": "string", "pattern": "^[^:]+:[^:]+$" }
+    },
+    "conditions": {
+      "type": "object",
+      "required": ["context_supplied", "primed", "prior_findings_seen"],
+      "properties": {
+        "context_supplied": { "type": "string", "description": "Exactly what the investigator was given." },
+        "primed": { "type": "boolean" },
+        "prior_findings_seen": { "type": "boolean" },
+        "configuration": { "type": "string", "description": "Model settings, prompts file, temperature, etc." },
+        "transcript": { "type": "string", "description": "Relative path to a transcript in output/, if any." }
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["corpus_id", "version_id", "sha256"],
+        "properties": {
+          "corpus_id": { "type": "string" },
+          "version_id": { "type": "string" },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "statement", "evidence"],
+        "properties": {
+          "id": { "type": "string" },
+          "type": { "enum": ["observation", "interpretation", "proposal", "negative-result"] },
+          "statement": { "type": "string" },
+          "evidence": {
+            "type": "array",
+            "description": "Pointers into source evidence: corpus labels, files and lines, or output files.",
+            "items": { "type": "string" }
+          },
+          "confidence": { "type": "string" }
+        }
+      }
+    },
+    "declarations": {
+      "type": "object",
+      "required": ["rights", "disclosure_complete"],
+      "description": "Set by the human contributor only, never by an agent.",
+      "properties": {
+        "rights": { "type": "boolean", "description": "The contributor may submit this work under the stated license." },
+        "disclosure_complete": { "type": "boolean", "description": "People, models and tools listed are complete." }
+      }
+    },
+    "license": { "type": "string" }
+  }
+}

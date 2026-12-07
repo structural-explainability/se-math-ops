@@ -1,0 +1,33 @@
+# Observatory
+
+Interactive visualization is a primary research instrument.
+Every mark should lead back to the evidence behind it.
+
+## Views
+
+| View | Purpose | Status |
+| --- | --- | --- |
+| [Metamath inventory](explore/metamath/index.md) | Sections, attribution timeline, citation within proofs, proof sizes, hypothesis counts | **Implemented** (actual data) |
+| Dependency graph | Navigate proof references around a statement | Proposed (data exists in `statements.jsonl`) |
+| Provenance network | Contributors, antecedents and statements | Proposed |
+| Semantic landscape | Embedding neighborhoods of statements and comments | Proposed |
+| Structural landscape | Candidate mechanisms and their occurrences | Proposed |
+| Composition network | Potentially compatible combinations | Proposed |
+
+## Design Rules
+
+- Built from acquired, hashed data. No invented demonstration data.
+- Self-contained pages: no external scripts or trackers.
+- Each statement links to its source rendering.
+- Each chart has a table view or a linked table.
+- Source categories (keywords, typecodes, section headers) are shown
+  as the source's own, not as a classification.
+- Absence in a view is never presented as absence in mathematics.
+
+## Rebuild
+
+```shell
+uv run se-math-ops corpus acquire metamath-set-mm
+uv run se-math-ops metamath inventory
+uv run se-math-ops observatory build
+```

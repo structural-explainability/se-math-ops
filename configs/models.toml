@@ -1,0 +1,17 @@
+# ============================================================
+# configs/models.toml
+# ============================================================
+# Updated: 2026-12-07
+#
+# STATUS: PROPOSED. Nothing reads this file yet.
+# WHAT: Investigator model adapters (human and AI).
+# REQ: Entries stay declarative; adapters are replaceable.
+# REQ: No entry may trigger paid computation without explicit authorization.
+
+config_version = "0.0.0"
+
+# Record identifiers as model:provider:role. Default budget is zero.
+# Paid APIs require explicit, per-run authorization.
+
+[budget]
+max_paid_calls = 0

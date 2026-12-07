@@ -1,0 +1,130 @@
+# ============================================================
+# configs/corpora.toml (Versioned Corpus Registry)
+# ============================================================
+# Updated: 2026-12-07
+#
+# WHAT: Declares mathematical corpora the instrument can acquire.
+# WHY: Every acquisition is pinned to an exact upstream version so that
+#      inventories, investigations and results are reproducible and
+#      attributable to identified source bytes.
+#
+# REQ: Each corpus MUST declare its license, upstream, pinned revision
+#      and the files to acquire.
+# REQ: status = "implemented" only when an adapter exists and is tested.
+# REQ: A new upstream version is a new [[corpus.version]] entry; existing
+#      entries are not edited after acquisition manifests reference them.
+# OBS: Acquired bytes go to corpus/raw/<corpus-id>/<version-id>/ (not tracked).
+# OBS: Acquisition manifests go to corpus/manifests/ (tracked).
+#
+# Fields per file:
+#   path              upstream path, also the local file name
+#   url               exact download URL (pinned to the revision)
+#   bytes             expected size in bytes, when known
+#   git_blob_sha1     upstream Git blob id, when known (independent check)
+#   role              source | license | documentation
+
+registry_version = "0.1.0"
+
+# ------------------------------------------------------------
+# Metamath: set.mm (Metamath Proof Explorer)
+# ------------------------------------------------------------
+
+[[corpus]]
+id = "metamath-set-mm"
+title = "Metamath Proof Explorer (set.mm)"
+status = "implemented"
+representation = "formal proofs, fine-grained deductions (Metamath language)"
+adapter = "metamath"
+homepage = "https://us.metamath.org/mpeuni/mmset.html"
+upstream = "https://github.com/metamath/set.mm"
+license = "CC0-1.0"
+license_evidence = "LICENSE file at the pinned revision (CC0 1.0 Universal). GitHub's license detector reports NOASSERTION; the file text is CC0 1.0."
+redistribution = "permitted (public domain dedication)"
+attribution_note = "Individual statements carry contributor credits in their comments, e.g. '(Contributed by NM, 5-Aug-1993.)'. These are preserved as source-local attribution."
+citation = "Norman Megill and David A. Wheeler, Metamath: A Computer Language for Mathematical Proofs, Lulu Press, 2019. ISBN 978-0-359-70223-7."
+citation_verified = false # TODO: verify against publisher record; add to se-bibliography-math-ops.
+
+[[corpus.version]]
+id = "2026-12-07-22572c1d"
+revision = "22572c1dcbf0cdafb706813109f3791d853c9309"
+revision_date = "2026-12-07T09:59:01Z"
+branch = "develop"
+selected_on = "2026-12-07"
+selection_reason = "Tip of the upstream default branch when the corpus was first registered."
+
+[[corpus.version.file]]
+path = "set.mm"
+url = "https://raw.githubusercontent.com/metamath/set.mm/22572c1dcbf0cdafb706813109f3791d853c9309/set.mm"
+bytes = 52294133
+git_blob_sha1 = "0a41bde8966a2b85b30eb17b0e04bd27185d3c70"
+role = "source"
+
+[[corpus.version.file]]
+path = "LICENSE"
+url = "https://raw.githubusercontent.com/metamath/set.mm/22572c1dcbf0cdafb706813109f3791d853c9309/LICENSE"
+bytes = 7238
+git_blob_sha1 = "72d05a4dd1d16f55a26915f0df234eb5151afc0a"
+role = "license"
+
+[[corpus.version.file]]
+path = "README.md"
+url = "https://raw.githubusercontent.com/metamath/set.mm/22572c1dcbf0cdafb706813109f3791d853c9309/README.md"
+bytes = 5850
+git_blob_sha1 = "2e7bc07bd143cfcb7a878cade3973a424bc0f5e9"
+role = "documentation"
+
+# ------------------------------------------------------------
+# Planned corpora (no adapter yet; metadata to be verified)
+# ------------------------------------------------------------
+# REQ: Planned entries declare no versions until licensing, version and
+#      acquisition method have been verified.
+
+[[corpus]]
+id = "naturalproofs"
+title = "NaturalProofs"
+status = "planned"
+representation = "natural-language mathematical statements and proofs"
+upstream = "https://github.com/wellecks/naturalproofs"
+license = "to-verify"
+license_evidence = "Not yet verified. Component sources (ProofWiki, Stacks, textbooks) carry their own licenses."
+redistribution = "to-verify"
+
+[[corpus]]
+id = "mathlib"
+title = "Mathlib (Lean 4)"
+status = "planned"
+representation = "formal mathematical library (Lean 4)"
+upstream = "https://github.com/leanprover-community/mathlib4"
+license = "Apache-2.0"
+license_evidence = "To verify against the LICENSE file at the pinned revision."
+redistribution = "to-verify"
+
+[[corpus]]
+id = "leandojo"
+title = "LeanDojo benchmark"
+status = "planned"
+representation = "formal proofs with extracted premises and dependencies"
+upstream = "https://github.com/lean-dojo/LeanDojo"
+license = "to-verify"
+license_evidence = "Not yet verified."
+redistribution = "to-verify"
+
+[[corpus]]
+id = "mizar-mml"
+title = "Mizar Mathematical Library"
+status = "planned"
+representation = "formal mathematical knowledge (Mizar)"
+upstream = "https://mizar.uwb.edu.pl/library/"
+license = "to-verify"
+license_evidence = "Not yet verified (MML has historically used a dual GPL / CC BY-SA arrangement)."
+redistribution = "to-verify"
+
+[[corpus]]
+id = "afp"
+title = "Archive of Formal Proofs"
+status = "planned"
+representation = "Isabelle mathematical developments"
+upstream = "https://www.isa-afp.org/"
+license = "to-verify"
+license_evidence = "Not yet verified (entries are individually licensed, commonly BSD or LGPL)."
+redistribution = "to-verify"

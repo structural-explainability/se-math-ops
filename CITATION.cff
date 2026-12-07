@@ -1,0 +1,49 @@
+# ============================================================
+# CITATION.cff (How to cite this project)
+# ============================================================
+# USAGE: See https://citation-file-format.github.io/ for details.
+# check with:
+# uvx cffconvert --validate
+
+cff-version: "1.2.0"
+type: software
+message: "If you use this work, please cite it using the metadata in this file (CITATION.cff)."
+
+title: "Structural Explainability: Mathematical Operations"
+version: "0.1.0"
+
+authors:
+  - family-names: Case
+    given-names: Denise M.
+    orcid: "https://orcid.org/0000-0001-6165-7389"
+    affiliation: "Northwest Missouri State University, School of Computer Science and Information Systems, Maryville, MO, USA"
+
+repository-code: "https://github.com/structural-explainability/se-math-ops"
+url: "https://structural-explainability.github.io/se-math-ops/"
+license: MIT
+
+abstract: >
+  Open research instrument for exploring the structural and
+  compositional organization of mathematical knowledge.
+  The project acquires and preserves public mathematical corpora,
+  exposes their structure through inventories and interactive
+  visualization, and supports human and AI investigators in
+  proposing, comparing and evaluating candidate mathematical
+  mechanisms. Source evidence, contributor attribution and
+  investigator interpretation are kept distinct throughout
+  decomposition and recomposition. Mathematical corpora remain
+  subject to their own licenses, and individual mathematical
+  contributions should be attributed to their original authors.
+
+keywords:
+  - structural-explainability
+  - mathematical-knowledge
+  - mathematical-mechanisms
+  - proof-structure
+  - metamath
+  - formal-proofs
+  - knowledge-graphs
+  - scholarly-attribution
+  - provenance
+  - visualization
+  - reproducibility

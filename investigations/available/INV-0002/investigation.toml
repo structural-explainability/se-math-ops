@@ -1,0 +1,32 @@
+# Investigation brief metadata (schemas/investigation.schema.json)
+
+id = "INV-0002"
+version = 1
+title = "Resolve Metamath contributor identifiers with evidence"
+kind = "attribution"
+status = "open"
+created = "2026-12-07"
+question = "Which persons do the abbreviated contributor identifiers in set.mm credits (for example NM, AV, BJ, RP, SN) refer to, according to evidence in the pinned corpus itself?"
+counts_as_finding = true
+brief = "BRIEF.md"
+license_of_submissions = "CC-BY-4.0"
+
+[[inputs]]
+corpus_id = "metamath-set-mm"
+version_id = "2026-12-07-22572c1d"
+file = "set.mm"
+sha256 = "fd6d00168ded9a389b3945f55c697783fdf5d2694735578efa22997df0ce9ea3"
+
+[conditions]
+context = "This brief, the pinned corpus files, and the published inventory."
+primed = false
+paid_services = false
+network = "Not required after acquisition. Declare any external source consulted."
+
+[deliverable]
+files = ["output/identifiers.toml", "output/notes.md"]
+claims = "One claim per identifier: identifier, proposed person name, evidence (file and line numbers, quoted text under 15 words), confidence (stated / inferred / unresolved)."
+
+[review]
+method = "human"
+description = "A reviewer checks each cited line in the pinned corpus. Unsupported mappings are marked unsupported, not corrected in place."

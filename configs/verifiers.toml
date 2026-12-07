@@ -1,0 +1,24 @@
+# ============================================================
+# configs/verifiers.toml
+# ============================================================
+# Updated: 2026-12-07
+#
+# STATUS: PROPOSED. Nothing reads this file yet.
+# WHAT: Established proof checkers used to verify formal corpora.
+# REQ: Entries stay declarative; adapters are replaceable.
+# REQ: No entry may trigger paid computation without explicit authorization.
+
+config_version = "0.0.0"
+
+# Candidates to evaluate (not installed, not run):
+[[verifier]]
+id = "metamath-knife"
+corpus = "metamath-set-mm"
+upstream = "https://github.com/metamath/metamath-knife"
+status = "proposed"
+
+[[verifier]]
+id = "metamath-exe"
+corpus = "metamath-set-mm"
+upstream = "https://github.com/metamath/metamath-exe"
+status = "proposed"

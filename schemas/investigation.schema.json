@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://structural-explainability.github.io/se-math-ops/schemas/investigation.schema.json",
+  "title": "Math Ops investigation brief",
+  "description": "Metadata for an independently executable investigation (investigations/available/INV-NNNN/investigation.toml). Status: draft 0.1.0.",
+  "type": "object",
+  "required": ["id", "version", "title", "kind", "status", "created", "question", "counts_as_finding", "brief", "license_of_submissions", "inputs", "conditions", "deliverable", "review"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^INV-[0-9]{4}$" },
+    "version": { "type": "integer", "minimum": 1, "description": "Incremented whenever the brief changes." },
+    "title": { "type": "string", "minLength": 1 },
+    "kind": { "enum": ["practice", "attribution", "exploration", "correspondence", "composition", "verification", "literature"] },
+    "status": { "enum": ["open", "paused", "closed"] },
+    "created": { "type": "string", "format": "date" },
+    "question": { "type": "string", "minLength": 1 },
+    "counts_as_finding": { "type": "boolean", "description": "False for practice investigations." },
+    "brief": { "type": "string", "description": "Relative path to the complete brief." },
+    "license_of_submissions": { "type": "string" },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["corpus_id", "version_id", "file", "sha256"],
+        "properties": {
+          "corpus_id": { "type": "string" },
+          "version_id": { "type": "string" },
+          "file": { "type": "string" },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+        }
+      }
+    },
+    "conditions": {
+      "type": "object",
+      "required": ["context", "primed", "paid_services"],
+      "properties": {
+        "context": { "type": "string", "description": "Exactly what an investigator may be given." },
+        "primed": { "type": "boolean", "description": "Whether prior findings or framings are supplied." },
+        "paid_services": { "type": "boolean" },
+        "network": { "type": "string" }
+      }
+    },
+    "deliverable": {
+      "type": "object",
+      "required": ["files", "claims"],
+      "properties": {
+        "files": { "type": "array", "items": { "type": "string" } },
+        "claims": { "type": "string" }
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": ["method", "description"],
+      "properties": {
+        "method": { "enum": ["human", "machine-check", "ai-opinion"] },
+        "description": { "type": "string" }
+      }
+    }
+  }
+}

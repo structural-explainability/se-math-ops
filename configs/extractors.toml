@@ -1,0 +1,14 @@
+# ============================================================
+# configs/extractors.toml
+# ============================================================
+# Updated: 2026-12-07
+#
+# STATUS: PROPOSED. Nothing reads this file yet.
+# WHAT: Candidate mechanism extractors over normalized evidence.
+# REQ: Entries stay declarative; adapters are replaceable.
+# REQ: No entry may trigger paid computation without explicit authorization.
+
+config_version = "0.0.0"
+
+# No extractor is defined. Multiple competing extractors over the same
+# evidence are expected; none is privileged.

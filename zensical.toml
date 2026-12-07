@@ -1,0 +1,86 @@
+# ============================================================
+# zensical.toml (ALL-PY-SRC-REPOS)
+# ============================================================
+# Updated: 2026-12-07
+#
+# REQ: Python src/ repositories SHOULD provide documentation configuration.
+# NEED: plugins.mkdocstrings for src/ api generation.
+# pyproject.toml docs needs zensical and mkdocstrings[python].
+# WHY: Centralizes project documentation configuration.
+
+[project]
+site_name = "Math Ops" # CUSTOM: Set the name that appears in the browser tab.
+site_url = "https://structural-explainability.github.io/se-math-ops/"
+repo_url = "https://github.com/structural-explainability/se-math-ops"
+repo_name = "se-math-ops"
+site_description = "Explore the structural and compositional organization of mathematical knowledge."
+docs_dir = "docs" # source directory for documentation markdown files
+site_dir = "site" # output directory for generated site (ignored by Git; not in repo)
+edit_uri = "edit/main/docs/" # "Edit this page" links (GitHub)
+
+# CUSTOM: Explicit navigation keeps the public entry point stable.
+nav = [
+    { "Home" = "index.md" },
+    { "Research" = [
+        { "Research Questions" = "en/research-questions.md" },
+        { "Methodology" = "en/methodology.md" },
+        { "Prior Work" = "en/prior-work.md" },
+        { "Limitations" = "en/limitations.md" },
+        { "Glossary" = "en/glossary.md" },
+    ] },
+    { "Observatory" = [
+        { "Overview" = "en/observatory.md" },
+        { "Metamath Inventory" = "en/explore/metamath/index.md" },
+    ] },
+    { "Investigations" = [
+        { "Overview" = "en/investigations.md" },
+        { "Available" = "en/investigations/available.md" },
+        { "Exploratory Records" = "en/investigations/exploratory.md" },
+        { "Contribute" = "en/contribute.md" },
+    ] },
+    { "Instrument" = [
+        { "Architecture" = "en/architecture.md" },
+        { "Corpora" = "en/corpus.md" },
+        { "Status" = "en/status.md" },
+        { "Roadmap" = "en/roadmap.md" },
+    ] },
+]
+
+[project.extra]
+# WHY: Social links provide easy access to project repositories and profiles.
+social = [
+    {icon = "fontawesome/brands/github", link = "https://github.com/structural-explainability/se-math-ops" },
+]
+
+[project.markdown_extensions]
+admonition = {} # WHY: Allows shaded blocks for status notices.
+md_in_html = {} # WHY: Allow Markdown inside HTML blocks when the opening tag includes `markdown`.
+pymdownx.superfences = {} # WHY: Fenced code blocks with syntax highlighting.
+tables = {} # WHY: Status and inventory tables.
+
+# ------------------------------------------------------------
+# Plugins
+# ------------------------------------------------------------
+
+[project.plugins.mkdocstrings.handlers.python]
+paths = ["src"] # WHY: Points MkDocstrings to the source code directory.
+
+[project.plugins.mkdocstrings.handlers.python.options]
+docstring_style = "google"
+show_source = true
+show_root_heading = true
+show_root_toc_entry = true
+show_signature_annotations = true
+separate_signature = true
+show_submodules = true
+
+[project.theme]
+language = "en"
+features = [
+    "navigation.tracking",
+    "navigation.path",
+    "navigation.indexes",
+    "navigation.sections",
+    "toc.follow",
+    "navigation.top",
+]

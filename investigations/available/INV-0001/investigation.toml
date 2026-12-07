@@ -1,0 +1,32 @@
+# Investigation brief metadata (schemas/investigation.schema.json)
+
+id = "INV-0001"
+version = 1
+title = "Reproduce the Metamath inventory"
+kind = "practice"
+status = "open"
+created = "2026-12-07"
+question = "Can an independent investigator reproduce the acquisition and structural inventory of the pinned Metamath corpus, byte for byte and count for count?"
+counts_as_finding = false
+brief = "BRIEF.md"
+license_of_submissions = "CC-BY-4.0"
+
+[[inputs]]
+corpus_id = "metamath-set-mm"
+version_id = "2026-12-07-22572c1d"
+file = "set.mm"
+sha256 = "fd6d00168ded9a389b3945f55c697783fdf5d2694735578efa22997df0ce9ea3"
+
+[conditions]
+context = "This brief and the repository only."
+primed = false
+paid_services = false
+network = "One download of about 52 MB from raw.githubusercontent.com."
+
+[deliverable]
+files = ["output/commands.txt", "output/console.txt", "output/validation.json", "output/environment.txt"]
+claims = "Report whether each published count and hash matched; describe any difference."
+
+[review]
+method = "machine-check"
+description = "Compare submitted counts and hashes with the published inventory."

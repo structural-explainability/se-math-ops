@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://structural-explainability.github.io/se-math-ops/schemas/review.schema.json",
+  "title": "Math Ops submission review",
+  "description": "One review of one submission (investigations/reviews/INV-NNNN/SUB-.../REV-....toml). Added, never edited. AI reviews are opinions and never change verification status. Status: draft 0.1.0.",
+  "type": "object",
+  "required": ["id", "submission", "reviewed", "method", "reviewer", "judgments"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^REV-[0-9]{8}T[0-9]{6}Z-[A-Za-z0-9-]+$" },
+    "submission": { "type": "string", "pattern": "^SUB-" },
+    "reviewed": { "type": "string", "format": "date-time" },
+    "method": { "enum": ["human", "machine-check", "ai-opinion"] },
+    "reviewer": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string" },
+        "github": { "type": "string" },
+        "models": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "checker": {
+      "type": "object",
+      "description": "Required in spirit for machine-check: the tool and version that ran.",
+      "properties": {
+        "name": { "type": "string" },
+        "version": { "type": "string" },
+        "command": { "type": "string" }
+      }
+    },
+    "judgments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["claim", "judgment", "evidence"],
+        "properties": {
+          "claim": { "type": "string" },
+          "judgment": { "enum": ["supported", "unsupported", "counterexample", "not-assessable"] },
+          "evidence": { "type": "array", "items": { "type": "string" } },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "supersedes": { "type": "string", "description": "A review id this one corrects." }
+  }
+}

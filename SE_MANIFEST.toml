@@ -1,0 +1,69 @@
+# ============================================================
+# SE_MANIFEST.toml (Repository Declaration)
+# ============================================================
+
+schema = "se-manifest-schema"
+schema_version = "0.6.1"
+schema_url = "https://raw.githubusercontent.com/structural-explainability/se-manifest-schema/main/manifest-schema.toml"
+
+[meta]
+framework = "Structural Explainability"
+framework_url = "https://github.com/structural-explainability"
+purpose = "Declares this repository's role in the Structural Explainability ecosystem."
+
+[repository]
+organization = "structural-explainability"
+name = "se-math-ops"
+class = "pilot"
+kind = "math-ops"
+status = "active"
+since = "2026"
+summary = "Open research instrument for exploring the structural and compositional organization of mathematical knowledge while preserving scholarly attribution."
+
+[layer]
+space = "research"
+role = "research-instrument"
+
+[depends]
+required = []
+optional = [
+    { repository = "structural-explainability/se-bibliography-math-ops", kind = "documentation", version = ">=0.1.0", reason = "Independently maintained bibliography of prior scholarship; referenced, not duplicated." },
+]
+
+[provides]
+artifacts = [
+    "README.md",
+    "configs/corpora.toml",
+    "corpus/manifests/",
+    "schemas/",
+    "investigations/",
+]
+
+[scope]
+includes = [
+    "acquisition and preservation of public mathematical corpora",
+    "corpus inventory, normalization and structural validation",
+    "candidate mechanism discovery, decomposition and composition",
+    "structural correspondence across representations and domains",
+    "interactive visualization of mathematical knowledge",
+    "contributor attribution and source provenance through transformation",
+    "independently executable investigations for human and AI investigators",
+    "exploratory investigations preceding prospectively registered experiments",
+    "scientific record preservation and experimental reproducibility",
+]
+
+excludes = [
+    "canonical taxonomies or finalized classifications of mathematical mechanisms",
+    "claims that structural similarity establishes historical derivation",
+    "claims of originality without literature review",
+    "treating investigator agreement as mathematical correctness",
+    "duplication of the independently maintained bibliography",
+    "paid computation or large automated workloads without explicit authorization",
+]
+
+[citation]
+cff = "CITATION.cff"
+preferred = "CITATION.cff"
+
+[traceability]
+identifier_map = "none"

@@ -1,0 +1,14 @@
+# ============================================================
+# configs/embeddings.toml
+# ============================================================
+# Updated: 2026-12-07
+#
+# STATUS: PROPOSED. Nothing reads this file yet.
+# WHAT: Embedding adapters for semantic landscapes (local models preferred).
+# REQ: Entries stay declarative; adapters are replaceable.
+# REQ: No entry may trigger paid computation without explicit authorization.
+
+config_version = "0.0.0"
+
+# No embedding model is selected. Record model id, revision, dimension,
+# input field and corpus hash for every embedding run.

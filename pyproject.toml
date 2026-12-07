@@ -1,0 +1,192 @@
+# ============================================================
+# pyproject.toml
+# ============================================================
+# Updated 2026-12-07 following the SE pilot pyproject conventions.
+# See: https://packaging.python.org/en/latest/guides/writing-pyproject-toml/
+# Validate:
+# uvx --with packaging validate-pyproject pyproject.toml
+
+# ============================================================
+# === BUILD SYSTEM ===
+# ============================================================
+# REQ: A build system MUST be declared for package discovery and publishing.
+# REQ: All importable code MUST live under src/.
+# WHY src/ layout: Prevents accidental imports from the repo root and ensures
+# consistent behavior across IDEs, tests, CI, and PyPI.
+
+[build-system]
+requires = ["hatch-vcs", "hatchling"]
+build-backend = "hatchling.build"
+
+# ============================================================
+# === PROJECT ===
+# ============================================================
+
+[project]
+
+# === 1. PROJECT IDENTITY ===
+name = "se-math-ops"
+dynamic = ["version"]
+description = "Research instrument for exploring the structural and compositional organization of mathematical knowledge with preserved attribution."
+readme = "README.md"
+
+# === 2. PROJECT ATTRIBUTION ===
+requires-python = ">=3.15"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Denise Case" }]
+
+# === 3. PROJECT DISCOVERY ===
+keywords = [
+    "mathematical-knowledge",
+    "metamath",
+    "formal-proofs",
+    "knowledge-graphs",
+    "provenance",
+    "attribution",
+    "structural-explainability",
+]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: English",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Intended Audience :: Science/Research",
+    "Typing :: Typed",
+]
+
+# === 4. PROJECT RUNTIME ===
+# REQ: Keep runtime dependencies minimal.
+# OBS: Implemented capabilities use only the Python standard library.
+# WHY: Analytical dependencies (DuckDB, Parquet, NetworkX, UMAP, Plotly) are
+#      deferred until a capability requires them and their Python 3.15
+#      compatibility is verified. See docs/en/architecture.md.
+dependencies = []
+
+# === 5. PROJECT URLS ===
+urls.Changelog = "https://github.com/structural-explainability/se-math-ops/blob/main/CHANGELOG.md"
+urls.Documentation = "https://structural-explainability.github.io/se-math-ops/"
+urls.Homepage = "https://github.com/structural-explainability/se-math-ops"
+urls.Issues = "https://github.com/structural-explainability/se-math-ops/issues"
+urls.Repository = "https://github.com/structural-explainability/se-math-ops"
+
+# === 6. PROJECT SCRIPTS ===
+[project.scripts]
+se-math-ops = "se_math_ops.cli:main"
+
+# ============================================================
+# === DEPENDENCY GROUPS ===
+# ============================================================
+
+[dependency-groups]
+dev = [
+    "pytest",     # WHY: Test framework for unit and integration tests.
+    "pytest-cov", # WHY: Test coverage reporting.
+    "ruff",       # WHY: Fast linting and formatting for Python code.
+    "ty",         # WHY: Type checking for static analysis and type safety.
+]
+docs = [
+    "mkdocstrings[python]", # WHY: Auto-generate API docs from docstrings.
+    "zensical",
+]
+
+# ============================================================
+# === TOOLS ===
+# ============================================================
+
+# === TOOL: HATCH BUILD TOOL ===
+
+[tool.hatch]
+# WHY: Version is derived from git tags at build time.
+version.source = "vcs"
+# Used when no git tags are present. Keep in sync with CITATION.cff.
+version.fallback-version = "0.1.0"
+# WHY: Allow hatch-vcs to find the Git root from isolated build contexts.
+version.search_parent_directories = true
+version.tag-pattern = "^(?:v)?(?P<version>\\d+\\.\\d+\\.\\d+)$"
+
+# WHY: Writes computed version into src/*/_version.py at build time.
+build.hooks.vcs.version-file = "src/se_math_ops/_version.py"
+build.targets.wheel.packages = ["src/se_math_ops"]
+build.targets.sdist.include = [
+    "src/se_math_ops",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "LICENSE",
+    "pyproject.toml",
+    "README.md",
+]
+
+# === TOOL: UV ===
+
+[tool.uv]
+# WHY: Install all dependency groups defined by this repository by default.
+default-groups = "all"
+
+# === TOOL: PYTEST ===
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# WHY: Network tests are opt-in; default runs never touch the network.
+markers = ["network: requires network access (deselected by default)"]
+addopts = "-m 'not network'"
+
+# === TOOL: RUFF ===
+
+[tool.ruff]
+exclude = [
+    ".eggs",
+    "*.egg-info",
+    ".ruff_cache",
+    ".venv",
+    "__pycache__",
+    "build",
+    "dist",
+    "site",
+]
+line-length = 88 # WHY: PEP 8 standard, wrap when possible.
+preview = false # WHY: Stable features only.
+unsafe-fixes = false # WHY: Avoid potentially unsafe automatic fixes.
+
+[tool.ruff.format]
+indent-style = "space"
+line-ending = "auto"
+quote-style = "preserve"
+
+[tool.ruff.lint]
+select = [
+    "E",   # Basic syntax and structural correctness
+    "F",   # Undefined names and unused imports
+    "W",   # Warnings that catch easy issues early
+    "I",   # Deterministic import ordering
+    "UP",  # Modern Python constructs
+    "B",   # Common bug patterns
+    "PTH", # Prefer pathlib patterns
+    "C4",  # Comprehension correctness and clarity
+    "SIM", # Simplify obvious complexity
+    "RET", # Return practices
+    "D",   # Docstring standards (see convention below)
+    "S",   # Security checks (with deliberate exceptions)
+]
+ignore = [
+    "E501", # line length handled by formatter
+    "D203", # conflicts with D211
+    "D213", # conflicts with D212
+    "S101", # allow assert
+]
+
+[tool.ruff.lint.isort]
+force-sort-within-sections = true
+
+[tool.ruff.lint.per-file-ignores]
+"src/**/__init__.py" = ["F401"]
+"src/**/_version.py" = ["ALL"]
+"tests/**/*.py" = ["D", "B018", "B011", "S101"]
+# WHY: Metamath keyword comparisons (token == "$(") are not passwords.
+"src/se_math_ops/normalization/metamath.py" = ["S105"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"

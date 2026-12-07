@@ -18,7 +18,8 @@ explore possibilities.
 ## Research Questions
 
 - What recurring mechanisms can be discovered within mathematical arguments and constructions?
-- How can mechanisms be characterized, decomposed, and compared across different representations and mathematical domains?
+- How can mechanisms be characterized, decomposed, and compared
+  across different representations and mathematical domains?
 - What properties, relationships, and guarantees survive transformation and recomposition?
 - Can systematic exploration of mathematical mechanism space reveal useful connections and constructions?
 - How can attribution be preserved?
