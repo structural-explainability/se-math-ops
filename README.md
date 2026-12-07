@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/se-math-ops.svg)](https://pypi.org/project/se-math-ops/)
 [![Python](https://img.shields.io/pypi/pyversions/se-math-ops.svg)](https://pypi.org/project/se-math-ops/)
-[![Docs](https://img.shields.io/badge/docs-Zensical-526CFE.svg)](https://structural-explainability.github.io/se-math-ops/)
+[![Docs](https://img.shields.io/badge/docs-Zensical-526CFE.svg)](https://structural-explainability.github.io/se-math-ops/en/)
 [![CI](https://github.com/structural-explainability/se-math-ops/actions/workflows/ci-python-zensical.yml/badge.svg)](https://github.com/structural-explainability/se-math-ops/actions/workflows/ci-python-zensical.yml)
 [![License](https://img.shields.io/github/license/structural-explainability/se-math-ops.svg)](https://github.com/structural-explainability/se-math-ops/blob/main/LICENSE)
 [![Release](https://img.shields.io/github/v/release/structural-explainability/se-math-ops.svg)](https://github.com/structural-explainability/se-math-ops/releases/latest)
@@ -94,6 +94,26 @@ Goals include the development of methodologies, implementations, and supporting 
 Active development.
 
 The project is developing its research instruments, methodologies, and collaborative infrastructure.
+
+## Citation
+
+See [CITATION.cff](CITATION.cff) for citation information.
+
+## License
+
+See [LICENSE](LICENSE) for software licensing information.
+
+Acquired mathematical corpora and scholarly materials retain
+their respective licenses and attribution requirements.
+
+## AI Use
+
+See [AI_USE.md](AI_USE.md) for information about
+the use of artificial intelligence in this project.
+
+---
+
+Now, more than ever, *we stand on the shoulders of giants.*
 
 ---
 
