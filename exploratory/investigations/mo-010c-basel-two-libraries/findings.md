@@ -446,6 +446,43 @@ same statement, a designated label that is not meant for use, and a
 special case. In #46 the two libraries state the theorem differently, and
 the reach follows the statement.
 
+## 10. The same search in Mathlib
+
+Script `variants_mathlib.py`, evidence `runs/variants-mathlib-v1/evidence.json`.
+
+The Mathlib records hold reference sets, not statements, so only the
+cross-reference test of section 9 applies. It looks for a docstring that
+names a listed declaration in a sentence with a relating word.
+
+It finds 11 forms of 8 of the 94 listed declarations. Seven lie above the
+listed declaration, which they are derived from, so reaching them reaches
+it too. For #11 there are three:
+
+- `Nat.infinite_setOfPred_prime`: "A version of
+  `Nat.exists_infinite_primes` using the `Set.Infinite` predicate."
+- `Nat.not_bddAbove_setOfPred_prime`: "A version of
+  `Nat.exists_infinite_primes` using the `BddAbove` predicate."
+- `Nat.exists_infinite_pseudoprimes`: "This form is similar to
+  `Nat.exists_infinite_primes`."
+
+Of the three independent forms, two are related results: a version of the
+FTC allowing countably many exceptional points
+(`MeasureTheory.integral_eq_of_hasDerivAt_off_countable_of_le`, "See also
+… for a version that only assumes right differentiability"), and
+Ptolemy's inequality (`EuclideanGeometry.mul_dist_le_mul_dist_add_mul_dist`:
+"If `ABCD` is a convex cyclic polygon, then this inequality becomes an
+equality"). The third is a false match: `NormalizedGCDMonoid`'s "`gcd`
+and `lcm` form a bounded lattice" names `gcd`, a suffix of
+`EuclideanDomain.gcd` (listed for #69), next to the word "form". The three
+reaches it adds (#48, #67 and #72 to #69) are therefore not counted as
+findings. No other reach is added.
+
+Reading: in these records, Mathlib's other forms of a listed fact are
+mostly derived from it, while set.mm's are mostly independent (14 of 29:
+alternate, choice-free and obsolete proofs among them). The Mathlib test
+is the weaker of the two, since it has no restatement check, so forms
+that state the fact differently without saying so are not found.
+
 ## Summary
 
 | Question                                           | Result                                                           |
@@ -457,7 +494,7 @@ the reach follows the statement.
 | Where Leibniz's routes part                        | below the log series: mean value theorem (set.mm), FTC (Mathlib) |
 | Steps the sources name                             | the top of an argument; rarely below it                          |
 | Listed theorems used at a proof's boundary         | 10 in set.mm, 5 in Mathlib (of 257 and 245 reached)              |
-| Listed facts reached only under other labels       | 3 in set.mm; one of them also reached in Mathlib                 |
+| Listed facts reached only under other labels       | 3 in set.mm, one shared with Mathlib; none found in Mathlib      |
 | Listed reach, all 69 theorems                      | 252 set.mm, 219 Mathlib, 104 in both                             |
 
 The two libraries' own theorem lists give the correspondence that R-5

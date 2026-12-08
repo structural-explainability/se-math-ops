@@ -31,7 +31,8 @@ differ:
   into the rest of the library;
 - for e is transcendental (#67), the steps each source names, as for #26;
 - other set.mm labels for the designated listed facts (restatements and
-  relating citations), and the reach they add.
+  relating citations), and the reach they add; the same search in Mathlib
+  docstrings.
 
 Scope:
 
