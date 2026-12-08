@@ -39,21 +39,17 @@ Corpus inventories:
 
 ## Research Questions
 
-- Do recurring mechanisms appear within mathematical arguments and constructions,
-  and how can they be recognized?
-- How can mechanisms be characterized, decomposed, and compared
-  across different representations and mathematical domains?
-- What properties, relationships, and guarantees survive transformation and recomposition?
-- Can systematic exploration of mathematical mechanism space reveal useful connections and constructions?
-- How can attribution be preserved?
+- When the same theorem is proved in two libraries, what stays the same
+  and what changes?
+  ([Basel in two libraries](https://structural-explainability.github.io/se-math-ops/en/explore/basel/))
+- Whose work does a proof stand on, and can that credit survive
+  every transformation?
+  ([Shoulders over time](https://structural-explainability.github.io/se-math-ops/en/explore/basel/views.html))
+- Do recurring mechanisms appear across mathematical arguments,
+  and can they be recognized without presuming a taxonomy?
 
-The investigation does not presume a canonical taxonomy, unique decomposition,
-or finite set of fundamental mathematical operations.
-
-See [Research Questions](https://structural-explainability.github.io/se-math-ops/en/research-questions/).
-
-In this work, a **mechanism** is a candidate abstraction proposed by an investigator
-([Glossary](https://structural-explainability.github.io/se-math-ops/en/glossary/)).
+More questions, our stance, and what counts as progress:
+[Research Questions](https://structural-explainability.github.io/se-math-ops/en/research-questions/).
 
 ## Approach
 
