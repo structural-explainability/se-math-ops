@@ -1,0 +1,151 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "row_dimension": "year",
+  "column_dimension": "prefix:topic",
+  "counts": {
+    "1852": {
+      "topic:historical-mathematics": 1,
+      "topic:prime-distribution": 1
+    },
+    "1859": {
+      "topic:historical-mathematics": 1,
+      "topic:riemann-hypothesis": 1
+    },
+    "1945": {
+      "topic:composition": 1,
+      "topic:mathematical-abstraction": 1
+    },
+    "1946": {
+      "topic:cross-domain-transfer": 1,
+      "topic:historical-mathematics": 1
+    },
+    "1948": {
+      "topic:function-fields": 1,
+      "topic:riemann-hypothesis": 1
+    },
+    "1969": {
+      "topic:function-fields": 1,
+      "topic:historical-mathematics": 1,
+      "topic:multiplicity": 1
+    },
+    "1988": {
+      "topic:cross-domain-transfer": 1,
+      "topic:decomposition": 1,
+      "topic:induction": 1
+    },
+    "1994": {
+      "topic:mathematical-practice": 1,
+      "topic:proof-strategies": 1
+    },
+    "1995": {
+      "topic:cross-domain-transfer": 1,
+      "topic:mathematical-abstraction": 1
+    },
+    "1999": {
+      "topic:concept-formation": 1,
+      "topic:decomposition": 1,
+      "topic:knowledge-representation": 1,
+      "topic:recomposition": 1,
+      "topic:theory-formation": 1
+    },
+    "2002": {
+      "topic:concept-formation": 1,
+      "topic:recomposition": 1,
+      "topic:theory-formation": 1
+    },
+    "2006": {
+      "topic:component-level-representation": 1,
+      "topic:decomposition": 1,
+      "topic:formal-library-comparison": 1,
+      "topic:formal-mathematics": 1,
+      "topic:mathematical-knowledge-management": 1
+    },
+    "2010": {
+      "topic:citation-relationships": 1,
+      "topic:component-level-citation": 1,
+      "topic:provenance": 2,
+      "topic:scholarly-knowledge-representation": 2
+    },
+    "2012": {
+      "topic:dependency-analysis": 1,
+      "topic:formal-mathematics": 1
+    },
+    "2013": {
+      "topic:attribution": 1,
+      "topic:mathematical-abstraction": 1,
+      "topic:mathematical-knowledge-management": 1,
+      "topic:modularity": 1,
+      "topic:provenance": 1,
+      "topic:versioning": 1
+    },
+    "2014": {
+      "topic:argumentation": 1,
+      "topic:component-level-citation": 1,
+      "topic:evidence": 1,
+      "topic:scholarly-knowledge-representation": 1
+    },
+    "2015": {
+      "topic:formal-mathematics": 1
+    },
+    "2016": {
+      "topic:component-level-representation": 1,
+      "topic:document-structure": 1,
+      "topic:information-visualization": 1,
+      "topic:literature-exploration": 1,
+      "topic:scholarly-knowledge-representation": 1
+    },
+    "2017": {
+      "topic:annotation": 1,
+      "topic:component-level-citation": 1,
+      "topic:provenance": 1
+    },
+    "2019": {
+      "topic:attribution": 1,
+      "topic:component-level-citation": 1,
+      "topic:formal-mathematics": 1,
+      "topic:scholarly-knowledge-representation": 1
+    },
+    "2020": {
+      "topic:component-level-representation": 1,
+      "topic:formal-mathematics": 1,
+      "topic:knowledge-graphs": 1,
+      "topic:mathematical-knowledge-management": 1,
+      "topic:scholarly-knowledge-representation": 1
+    },
+    "2021": {
+      "topic:formal-mathematics": 1,
+      "topic:knowledge-integration": 1,
+      "topic:mathematical-knowledge-management": 1,
+      "topic:mathematical-practice": 1
+    },
+    "2023": {
+      "topic:component-level-representation": 1,
+      "topic:dependency-analysis": 1,
+      "topic:knowledge-graphs": 1,
+      "topic:mathematical-knowledge-management": 1,
+      "topic:premise-selection": 1
+    },
+    "2026": {
+      "topic:component-level-representation": 2,
+      "topic:conjecture-generation": 1,
+      "topic:decomposition": 5,
+      "topic:historical-mathematics": 1,
+      "topic:knowledge-compression": 1,
+      "topic:knowledge-graphs": 1,
+      "topic:knowledge-reuse": 1,
+      "topic:mathematical-exposition": 1,
+      "topic:mathematical-knowledge-management": 1,
+      "topic:mathematical-reasoning": 1,
+      "topic:proof-compression": 1,
+      "topic:recomposition": 1,
+      "topic:research-infrastructure": 1,
+      "topic:riemann-hypothesis": 7,
+      "topic:scholarly-knowledge-representation": 1,
+      "topic:theory-exploration": 1
+    }
+  }
+}

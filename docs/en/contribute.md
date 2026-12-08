@@ -5,12 +5,12 @@ and verified findings are all part of the record.
 
 ## Ways to Contribute
 
-| Contribution | Where |
-| --- | --- |
-| Run an investigation | [Available Investigations](investigations/available.md) |
-| Suggest a reference | [Bibliography contributions](https://github.com/structural-explainability/se-bibliography-math-ops/blob/main/CONTRIBUTING.md) |
-| Improve the instrument | Pull request with tests |
-| Report a problem | [GitHub Issues](https://github.com/structural-explainability/se-math-ops/issues) |
+| Contribution           | Where                                                                                                                      |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Run an investigation   | [Available Investigations](investigations/available.md)                                                                    |
+| Suggest a reference    | [Bibliography contributions](https://github.com/structural-explainability/se-math-ops/tree/main/bibliography#contributing) |
+| Improve the instrument | Pull request with tests                                                                                                    |
+| Report a problem       | [GitHub Issues](https://github.com/structural-explainability/se-math-ops/issues)                                           |
 
 ## Using an AI Agent
 

@@ -1,0 +1,60 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "row_dimension": "prefix:method",
+  "column_dimension": "prefix:topic",
+  "counts": {
+    "method:ai-assisted-discovery": {
+      "topic:decomposition": 1,
+      "topic:dependency-analysis": 1,
+      "topic:historical-mathematics": 1,
+      "topic:knowledge-compression": 1,
+      "topic:knowledge-reuse": 1,
+      "topic:mathematical-knowledge-management": 1,
+      "topic:mathematical-reasoning": 1,
+      "topic:premise-selection": 1,
+      "topic:recomposition": 1,
+      "topic:research-infrastructure": 1,
+      "topic:riemann-hypothesis": 2
+    },
+    "method:analogical-reasoning": {
+      "topic:cross-domain-transfer": 2,
+      "topic:mathematical-abstraction": 1,
+      "topic:mathematical-practice": 1,
+      "topic:proof-strategies": 1
+    },
+    "method:automated-discovery": {
+      "topic:concept-formation": 2,
+      "topic:conjecture-generation": 1,
+      "topic:recomposition": 2,
+      "topic:theory-exploration": 1,
+      "topic:theory-formation": 2
+    },
+    "method:automated-theorem-proving": {
+      "topic:decomposition": 2,
+      "topic:induction": 1,
+      "topic:knowledge-representation": 1
+    },
+    "method:formal-verification": {
+      "topic:formal-mathematics": 3,
+      "topic:mathematical-knowledge-management": 1,
+      "topic:mathematical-reasoning": 1,
+      "topic:proof-compression": 1,
+      "topic:riemann-hypothesis": 1
+    },
+    "method:proof-planning": {
+      "topic:cross-domain-transfer": 2,
+      "topic:decomposition": 2,
+      "topic:induction": 1,
+      "topic:knowledge-representation": 1,
+      "topic:mathematical-abstraction": 1
+    },
+    "method:visual-analytics": {
+      "topic:information-visualization": 1,
+      "topic:literature-exploration": 1
+    }
+  }
+}

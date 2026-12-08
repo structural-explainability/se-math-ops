@@ -1,8 +1,8 @@
 # Prior Work
 
 This page orients readers to prior work and reuse opportunities.
-The curated, citable record lives in the independent
-[Mathematical Operations Bibliography](https://structural-explainability.github.io/se-bibliography-math-ops/).
+The curated, citable record is the project's
+[Bibliography](bibliography/index.md).
 This page does not duplicate it.
 Details below should be verified against the bibliography before publication.
 

@@ -47,7 +47,7 @@ license_evidence = "LICENSE file at the pinned revision (CC0 1.0 Universal). Git
 redistribution = "permitted (public domain dedication)"
 attribution_note = "Individual statements carry contributor credits in their comments, e.g. '(Contributed by NM, 5-Aug-1993.)'. These are preserved as source-local attribution."
 citation = "Norman Megill and David A. Wheeler, Metamath: A Computer Language for Mathematical Proofs, Lulu Press, 2019. ISBN 978-0-359-70223-7."
-citation_verified = false # TODO: verify against publisher record; add to se-bibliography-math-ops.
+citation_verified = true # Verified against publisher record; see bibliography/references-curated.bib.
 
 [[corpus.version]]
 id = "2026-12-07-22572c1d"
@@ -107,7 +107,7 @@ license_evidence = "LICENSE file at the pinned revision (Apache License 2.0); fi
 redistribution = "permitted under Apache-2.0 with notices retained"
 attribution_note = "Each file header names copyright holders, years and authors ('Authors: ...'). Module documentation cites works in docs/references.bib. docs/100.yaml and docs/1000.yaml record who formalized well-known theorems. These are preserved as source-local attribution."
 citation = "The mathlib Community. The Lean Mathematical Library. In Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020), 367-381. doi:10.1145/3372885.3373824."
-citation_verified = false # TODO: verify against publisher record; add to se-bibliography-math-ops.
+citation_verified = true # Verified against publisher record; see bibliography/references-curated.bib.
 
 [[corpus.version]]
 id = "2026-12-07-6ab08a03"

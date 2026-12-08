@@ -1,0 +1,16 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "counts": {
+    "type:survey": 4,
+    "type:exposition": 3,
+    "type:dataset-paper": 2,
+    "type:standard": 2,
+    "type:announcement": 1,
+    "type:software": 1,
+    "type:web-resource": 1
+  }
+}

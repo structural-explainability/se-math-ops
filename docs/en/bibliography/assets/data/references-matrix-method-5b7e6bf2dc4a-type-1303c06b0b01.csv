@@ -1,0 +1,7 @@
+row,column,records
+method:ai-assisted-discovery,type:announcement,1
+method:ai-assisted-discovery,type:dataset-paper,1
+method:ai-assisted-discovery,type:survey,2
+method:automated-discovery,type:survey,1
+method:formal-verification,type:software,1
+method:formal-verification,type:survey,1

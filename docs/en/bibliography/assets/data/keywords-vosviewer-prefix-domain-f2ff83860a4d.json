@@ -1,0 +1,75 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "domain:algebraic-geometry",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 2,
+        "label": "domain:category-theory",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 3,
+        "label": "domain:combinatorics",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 4,
+        "label": "domain:complex-analysis",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 5,
+        "label": "domain:geometry",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 6,
+        "label": "domain:number-theory",
+        "weights": {
+          "Documents": 10
+        }
+      }
+    ],
+    "links": [
+      {
+        "source_id": 3,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 6,
+        "target_id": 1,
+        "strength": 2
+      },
+      {
+        "source_id": 6,
+        "target_id": 3,
+        "strength": 1
+      },
+      {
+        "source_id": 6,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 6,
+        "target_id": 5,
+        "strength": 1
+      }
+    ]
+  }
+}

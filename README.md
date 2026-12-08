@@ -110,10 +110,10 @@ with your own agent, or see [Contribute](https://structural-explainability.githu
 
 ## Related Resources
 
-| Resource                                                                                                      | Description                                                                                      |
-| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| [Structural Explainability](https://github.com/structural-explainability)                                     | Broader research program investigating structure, identity, correspondence, and transformation.  |
-| [Mathematical Operations Bibliography](https://structural-explainability.github.io/se-bibliography-math-ops/) | Curated scholarship supporting mathematical exploration, abstraction, representation, and reuse. |
+| Resource                                                                                 | Description                                                                                      |
+| ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| [Structural Explainability](https://github.com/structural-explainability)                | Broader research program investigating structure, identity, correspondence, and transformation.  |
+| [Bibliography](https://structural-explainability.github.io/se-math-ops/en/bibliography/) | Curated scholarship supporting mathematical exploration, abstraction, representation, and reuse. |
 
 ## Status
 

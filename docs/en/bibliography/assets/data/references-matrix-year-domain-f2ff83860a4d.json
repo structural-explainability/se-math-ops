@@ -1,0 +1,37 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "row_dimension": "year",
+  "column_dimension": "prefix:domain",
+  "counts": {
+    "1852": {
+      "domain:number-theory": 1
+    },
+    "1859": {
+      "domain:complex-analysis": 1,
+      "domain:number-theory": 1
+    },
+    "1945": {
+      "domain:category-theory": 1
+    },
+    "1946": {
+      "domain:combinatorics": 1,
+      "domain:geometry": 1,
+      "domain:number-theory": 1
+    },
+    "1948": {
+      "domain:algebraic-geometry": 1,
+      "domain:number-theory": 1
+    },
+    "1969": {
+      "domain:algebraic-geometry": 1,
+      "domain:number-theory": 1
+    },
+    "2026": {
+      "domain:number-theory": 5
+    }
+  }
+}

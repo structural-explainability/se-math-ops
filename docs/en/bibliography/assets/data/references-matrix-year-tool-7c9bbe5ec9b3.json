@@ -1,0 +1,60 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "row_dimension": "year",
+  "column_dimension": "prefix:tool",
+  "counts": {
+    "2006": {
+      "tool:coq": 1,
+      "tool:metamath": 1,
+      "tool:mizar": 1,
+      "tool:omdoc": 1
+    },
+    "2010": {
+      "tool:cito": 1,
+      "tool:nanopublications": 1
+    },
+    "2012": {
+      "tool:coq": 1,
+      "tool:mizar": 1
+    },
+    "2013": {
+      "tool:mmt": 1,
+      "tool:prov-o": 1
+    },
+    "2014": {
+      "tool:micropublications": 1
+    },
+    "2015": {
+      "tool:lean": 1
+    },
+    "2016": {
+      "tool:doco": 1,
+      "tool:survis": 1
+    },
+    "2019": {
+      "tool:metamath": 1,
+      "tool:nanopublications": 1
+    },
+    "2020": {
+      "tool:lean": 1,
+      "tool:mathlib": 1,
+      "tool:orkg": 1
+    },
+    "2021": {
+      "tool:lean": 1
+    },
+    "2023": {
+      "tool:lean": 1,
+      "tool:mathlib": 1,
+      "tool:mizar": 1
+    },
+    "2026": {
+      "tool:lean": 5,
+      "tool:mathlib": 1
+    }
+  }
+}

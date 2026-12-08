@@ -1,0 +1,36 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "row_dimension": "section",
+  "column_dimension": "prefix:method",
+  "counts": {
+    "=== AI-Assisted Mathematics and Knowledge Reuse ===": {
+      "method:ai-assisted-discovery": 3,
+      "method:formal-verification": 1
+    },
+    "=== Automated Mathematical Discovery and Theory Formation ===": {
+      "method:automated-discovery": 3
+    },
+    "=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===": {
+      "method:ai-assisted-discovery": 2,
+      "method:formal-verification": 1
+    },
+    "=== Comparing Formal Libraries and Their Dependencies ===": {
+      "method:ai-assisted-discovery": 1
+    },
+    "=== Formal Mathematics and Proof Infrastructure ===": {
+      "method:formal-verification": 3
+    },
+    "=== Literature Exploration and Visualization ===": {
+      "method:visual-analytics": 1
+    },
+    "=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===": {
+      "method:analogical-reasoning": 3,
+      "method:automated-theorem-proving": 2,
+      "method:proof-planning": 4
+    }
+  }
+}

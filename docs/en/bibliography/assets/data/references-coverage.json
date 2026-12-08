@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "prefixes": {
+    "domain": {
+      "labels": 6,
+      "records": 11,
+      "single_record_labels": 4,
+      "single_record_label_list": [
+        "domain:category-theory",
+        "domain:combinatorics",
+        "domain:complex-analysis",
+        "domain:geometry"
+      ]
+    },
+    "method": {
+      "labels": 7,
+      "records": 19,
+      "single_record_labels": 1,
+      "single_record_label_list": [
+        "method:visual-analytics"
+      ]
+    },
+    "tool": {
+      "labels": 14,
+      "records": 24,
+      "single_record_labels": 8,
+      "single_record_label_list": [
+        "tool:cito",
+        "tool:doco",
+        "tool:micropublications",
+        "tool:mmt",
+        "tool:omdoc",
+        "tool:orkg",
+        "tool:prov-o",
+        "tool:survis"
+      ]
+    },
+    "topic": {
+      "labels": 45,
+      "records": 46,
+      "single_record_labels": 25,
+      "single_record_label_list": [
+        "topic:annotation",
+        "topic:argumentation",
+        "topic:citation-relationships",
+        "topic:composition",
+        "topic:conjecture-generation",
+        "topic:document-structure",
+        "topic:evidence",
+        "topic:induction",
+        "topic:information-visualization",
+        "topic:knowledge-compression",
+        "topic:knowledge-integration",
+        "topic:knowledge-representation",
+        "topic:knowledge-reuse",
+        "topic:literature-exploration",
+        "topic:mathematical-exposition",
+        "topic:mathematical-reasoning",
+        "topic:modularity",
+        "topic:multiplicity",
+        "topic:premise-selection",
+        "topic:prime-distribution",
+        "topic:proof-compression",
+        "topic:proof-strategies",
+        "topic:research-infrastructure",
+        "topic:theory-exploration",
+        "topic:versioning"
+      ]
+    },
+    "type": {
+      "labels": 7,
+      "records": 14,
+      "single_record_labels": 3,
+      "single_record_label_list": [
+        "type:announcement",
+        "type:software",
+        "type:web-resource"
+      ]
+    }
+  },
+  "prefix_pairs": {
+    "domain × method": {
+      "possible_pairs": 42,
+      "observed_pairs": 1,
+      "unobserved_pairs": 41,
+      "observed_share": 0.024
+    },
+    "domain × tool": {
+      "possible_pairs": 84,
+      "observed_pairs": 1,
+      "unobserved_pairs": 83,
+      "observed_share": 0.012
+    },
+    "domain × topic": {
+      "possible_pairs": 270,
+      "observed_pairs": 21,
+      "unobserved_pairs": 249,
+      "observed_share": 0.078
+    },
+    "domain × type": {
+      "possible_pairs": 42,
+      "observed_pairs": 2,
+      "unobserved_pairs": 40,
+      "observed_share": 0.048
+    },
+    "method × tool": {
+      "possible_pairs": 98,
+      "observed_pairs": 5,
+      "unobserved_pairs": 93,
+      "observed_share": 0.051
+    },
+    "method × topic": {
+      "possible_pairs": 315,
+      "observed_pairs": 35,
+      "unobserved_pairs": 280,
+      "observed_share": 0.111
+    },
+    "method × type": {
+      "possible_pairs": 49,
+      "observed_pairs": 6,
+      "unobserved_pairs": 43,
+      "observed_share": 0.122
+    },
+    "tool × topic": {
+      "possible_pairs": 630,
+      "observed_pairs": 53,
+      "unobserved_pairs": 577,
+      "observed_share": 0.084
+    },
+    "tool × type": {
+      "possible_pairs": 98,
+      "observed_pairs": 7,
+      "unobserved_pairs": 91,
+      "observed_share": 0.071
+    },
+    "topic × type": {
+      "possible_pairs": 315,
+      "observed_pairs": 26,
+      "unobserved_pairs": 289,
+      "observed_share": 0.083
+    }
+  },
+  "sections": {
+    "=== Mathematical Foundations and Abstraction ===": {
+      "records": 6,
+      "domain": 6,
+      "method": 0,
+      "tool": 0,
+      "topic": 8,
+      "type": 0
+    },
+    "=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===": {
+      "records": 5,
+      "domain": 0,
+      "method": 3,
+      "tool": 0,
+      "topic": 7,
+      "type": 0
+    },
+    "=== Automated Mathematical Discovery and Theory Formation ===": {
+      "records": 3,
+      "domain": 0,
+      "method": 1,
+      "tool": 0,
+      "topic": 5,
+      "type": 1
+    },
+    "=== Mathematical Knowledge Organization and Representation ===": {
+      "records": 4,
+      "domain": 0,
+      "method": 0,
+      "tool": 3,
+      "topic": 8,
+      "type": 1
+    },
+    "=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===": {
+      "records": 9,
+      "domain": 0,
+      "method": 0,
+      "tool": 6,
+      "topic": 12,
+      "type": 2
+    },
+    "=== Formal Mathematics and Proof Infrastructure ===": {
+      "records": 5,
+      "domain": 0,
+      "method": 1,
+      "tool": 3,
+      "topic": 2,
+      "type": 0
+    },
+    "=== Comparing Formal Libraries and Their Dependencies ===": {
+      "records": 4,
+      "domain": 0,
+      "method": 1,
+      "tool": 5,
+      "topic": 4,
+      "type": 2
+    },
+    "=== AI-Assisted Mathematics and Knowledge Reuse ===": {
+      "records": 3,
+      "domain": 0,
+      "method": 2,
+      "tool": 1,
+      "topic": 5,
+      "type": 1
+    },
+    "=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===": {
+      "records": 7,
+      "domain": 1,
+      "method": 2,
+      "tool": 1,
+      "topic": 7,
+      "type": 3
+    },
+    "=== Literature Exploration and Visualization ===": {
+      "records": 1,
+      "domain": 0,
+      "method": 1,
+      "tool": 1,
+      "topic": 2,
+      "type": 0
+    }
+  },
+  "metadata": {
+    "missing_doi": [
+      "alpoge2026remark",
+      "askianakis2026recombining",
+      "brosse2026landscape",
+      "chebyshev1852memoire",
+      "colton1999concept",
+      "he2026compression",
+      "holtz2026humans",
+      "lebo2013provo",
+      "megill2019metamath",
+      "melis1994mathematicians",
+      "melis1995analogy",
+      "metamath-set-mm",
+      "owen1988analogies",
+      "raiyan2026reasoning",
+      "ramirezMolina2026mapping",
+      "rhroadmap2026",
+      "riemann1859primzahlen",
+      "rubinstein2026outline",
+      "rubinstein2026zeta",
+      "sanderson2017annotation",
+      "sernau2026grhlean",
+      "weil1948courbes",
+      "wiedijk100theorems",
+      "yang2023leandojo"
+    ],
+    "missing_url": [
+      "metamath-set-mm",
+      "weil1948courbes"
+    ],
+    "missing_doi_and_url": [
+      "metamath-set-mm",
+      "weil1948courbes"
+    ],
+    "missing_annotation": [
+      "metamath-set-mm"
+    ],
+    "missing_keywords": [
+      "metamath-set-mm"
+    ],
+    "missing_year": [
+      "metamath-set-mm",
+      "wiedijk100theorems"
+    ]
+  }
+}

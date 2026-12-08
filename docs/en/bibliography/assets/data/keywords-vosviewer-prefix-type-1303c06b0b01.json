@@ -1,0 +1,56 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "type:announcement",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 2,
+        "label": "type:dataset-paper",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 3,
+        "label": "type:exposition",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 4,
+        "label": "type:software",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 5,
+        "label": "type:standard",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 6,
+        "label": "type:survey",
+        "weights": {
+          "Documents": 4
+        }
+      },
+      {
+        "id": 7,
+        "label": "type:web-resource",
+        "weights": {
+          "Documents": 1
+        }
+      }
+    ],
+    "links": []
+  }
+}

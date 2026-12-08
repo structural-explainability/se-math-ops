@@ -103,7 +103,7 @@ docs = [
 # WHY: Version is derived from git tags at build time.
 version.source = "vcs"
 # Used when no git tags are present. Keep in sync with CITATION.cff.
-version.fallback-version = "0.1.0"
+version.fallback-version = "0.2.0"
 # WHY: Allow hatch-vcs to find the Git root from isolated build contexts.
 version.search_parent_directories = true
 version.tag-pattern = "^(?:v)?(?P<version>\\d+\\.\\d+\\.\\d+)$"
@@ -126,67 +126,5 @@ build.targets.sdist.include = [
 # WHY: Install all dependency groups defined by this repository by default.
 default-groups = "all"
 
-# === TOOL: PYTEST ===
-
-[tool.pytest.ini_options]
-testpaths = ["tests"]
-# WHY: Network tests are opt-in; default runs never touch the network.
-markers = ["network: requires network access (deselected by default)"]
-addopts = "-m 'not network'"
-
-# === TOOL: RUFF ===
-
-[tool.ruff]
-exclude = [
-    ".eggs",
-    "*.egg-info",
-    ".ruff_cache",
-    ".venv",
-    "__pycache__",
-    "build",
-    "dist",
-    "site",
-]
-line-length = 88 # WHY: PEP 8 standard, wrap when possible.
-preview = false # WHY: Stable features only.
-unsafe-fixes = false # WHY: Avoid potentially unsafe automatic fixes.
-
-[tool.ruff.format]
-indent-style = "space"
-line-ending = "auto"
-quote-style = "preserve"
-
-[tool.ruff.lint]
-select = [
-    "E",   # Basic syntax and structural correctness
-    "F",   # Undefined names and unused imports
-    "W",   # Warnings that catch easy issues early
-    "I",   # Deterministic import ordering
-    "UP",  # Modern Python constructs
-    "B",   # Common bug patterns
-    "PTH", # Prefer pathlib patterns
-    "C4",  # Comprehension correctness and clarity
-    "SIM", # Simplify obvious complexity
-    "RET", # Return practices
-    "D",   # Docstring standards (see convention below)
-    "S",   # Security checks (with deliberate exceptions)
-]
-ignore = [
-    "E501", # line length handled by formatter
-    "D203", # conflicts with D211
-    "D213", # conflicts with D212
-    "S101", # allow assert
-]
-
-[tool.ruff.lint.isort]
-force-sort-within-sections = true
-
-[tool.ruff.lint.per-file-ignores]
-"src/**/__init__.py" = ["F401"]
-"src/**/_version.py" = ["ALL"]
-"tests/**/*.py" = ["D", "B018", "B011", "S101"]
-# WHY: Metamath keyword comparisons (token == "$(") are not passwords.
-"src/se_math_ops/normalization/metamath.py" = ["S105"]
-
-[tool.ruff.lint.pydocstyle]
-convention = "google"
+# === TOOL: PYTEST AND RUFF ===
+# WHY: Configured in .pytest.toml and .ruff.toml.

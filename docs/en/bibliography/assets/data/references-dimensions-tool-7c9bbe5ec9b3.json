@@ -1,0 +1,23 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "counts": {
+    "tool:lean": 9,
+    "tool:mathlib": 3,
+    "tool:mizar": 3,
+    "tool:coq": 2,
+    "tool:metamath": 2,
+    "tool:nanopublications": 2,
+    "tool:cito": 1,
+    "tool:doco": 1,
+    "tool:micropublications": 1,
+    "tool:mmt": 1,
+    "tool:omdoc": 1,
+    "tool:orkg": 1,
+    "tool:prov-o": 1,
+    "tool:survis": 1
+  }
+}

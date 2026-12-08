@@ -1,0 +1,1014 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "records": [
+    {
+      "key": "chebyshev1852memoire",
+      "kind": "article",
+      "title": "Mémoire sur les nombres premiers",
+      "year": 1852,
+      "authors": [
+        "Tchebichef, Pafnuty Lvovich"
+      ],
+      "keywords": [
+        "domain:number-theory",
+        "topic:prime-distribution",
+        "topic:historical-mathematics"
+      ],
+      "section": "=== Mathematical Foundations and Abstraction ===",
+      "url": "https://www.numdam.org/item/JMPA_1852_1_17__366_0/",
+      "doi": "",
+      "annotation": "Historical starting point for arithmetic estimates of prime distribution.",
+      "editors": []
+    },
+    {
+      "key": "riemann1859primzahlen",
+      "kind": "article",
+      "title": "Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse",
+      "year": 1859,
+      "authors": [
+        "Riemann, Bernhard"
+      ],
+      "keywords": [
+        "domain:number-theory",
+        "domain:complex-analysis",
+        "topic:riemann-hypothesis",
+        "topic:historical-mathematics"
+      ],
+      "section": "=== Mathematical Foundations and Abstraction ===",
+      "url": "https://www.claymath.org/collections/riemanns-1859-manuscript/",
+      "doi": "",
+      "annotation": "Original paper introducing the Riemann hypothesis.",
+      "editors": []
+    },
+    {
+      "key": "eilenberg1945natural",
+      "kind": "article",
+      "title": "General Theory of Natural Equivalences",
+      "year": 1945,
+      "authors": [
+        "Eilenberg, Samuel",
+        "Mac Lane, Saunders"
+      ],
+      "keywords": [
+        "domain:category-theory",
+        "topic:mathematical-abstraction",
+        "topic:composition"
+      ],
+      "section": "=== Mathematical Foundations and Abstraction ===",
+      "url": "https://doi.org/10.1090/S0002-9947-1945-0013131-6",
+      "doi": "10.1090/S0002-9947-1945-0013131-6",
+      "annotation": "Foundational vocabulary for categories, functors and natural transformations.",
+      "editors": []
+    },
+    {
+      "key": "behrend1946progression",
+      "kind": "article",
+      "title": "On Sets of Integers Which Contain No Three Terms in Arithmetical Progression",
+      "year": 1946,
+      "authors": [
+        "Behrend, F. A."
+      ],
+      "keywords": [
+        "domain:number-theory",
+        "domain:combinatorics",
+        "domain:geometry",
+        "topic:historical-mathematics",
+        "topic:cross-domain-transfer"
+      ],
+      "section": "=== Mathematical Foundations and Abstraction ===",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1078964/",
+      "doi": "10.1073/pnas.32.12.331",
+      "annotation": "Geometric construction of progression-free sets; historical comparison for the RH case study.",
+      "editors": []
+    },
+    {
+      "key": "weil1948courbes",
+      "kind": "book",
+      "title": "Sur les courbes algébriques et les variétés qui s'en déduisent",
+      "year": 1948,
+      "authors": [
+        "Weil, André"
+      ],
+      "keywords": [
+        "domain:algebraic-geometry",
+        "domain:number-theory",
+        "topic:function-fields",
+        "topic:riemann-hypothesis"
+      ],
+      "section": "=== Mathematical Foundations and Abstraction ===",
+      "url": "",
+      "doi": "",
+      "annotation": "Historical foundation for the function-field analogues discussed in the RH case study.",
+      "editors": []
+    },
+    {
+      "key": "stepanov1969hyperelliptic",
+      "kind": "article",
+      "title": "On the Number of Points of a Hyperelliptic Curve over a Finite Prime Field",
+      "year": 1969,
+      "authors": [
+        "Stepanov, S. A."
+      ],
+      "keywords": [
+        "domain:number-theory",
+        "domain:algebraic-geometry",
+        "topic:multiplicity",
+        "topic:function-fields",
+        "topic:historical-mathematics"
+      ],
+      "section": "=== Mathematical Foundations and Abstraction ===",
+      "url": "https://www.mathnet.ru/eng/im2197",
+      "doi": "10.1070/IM1969v003n05ABEH000834",
+      "annotation": "Historical source for Stepanov's method of bounding points on curves.",
+      "editors": []
+    },
+    {
+      "key": "owen1988analogies",
+      "kind": "phdthesis",
+      "title": "Finding and Using Analogies to Guide Mathematical Proof",
+      "year": 1988,
+      "authors": [
+        "Owen, Stephen Griffith"
+      ],
+      "keywords": [
+        "method:analogical-reasoning",
+        "method:proof-planning",
+        "topic:cross-domain-transfer"
+      ],
+      "section": "=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",
+      "url": "https://era.ed.ac.uk/items/bdc57374-d397-46fc-9efc-7fb64f358cb2",
+      "doi": "",
+      "annotation": "Early framework for matching analogies, constructing plans and guiding theorem proving.",
+      "editors": []
+    },
+    {
+      "key": "bundy1988explicit",
+      "kind": "inproceedings",
+      "title": "The Use of Explicit Plans to Guide Inductive Proofs",
+      "year": 1988,
+      "authors": [
+        "Bundy, Alan"
+      ],
+      "keywords": [
+        "method:proof-planning",
+        "method:automated-theorem-proving",
+        "topic:induction",
+        "topic:decomposition"
+      ],
+      "section": "=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",
+      "url": "https://era.ed.ac.uk/items/4d3b7545-d8c0-427f-8c15-90516cbb4eb9",
+      "doi": "10.1007/BFB0012826",
+      "annotation": "Early explicit proof-plan approach.",
+      "editors": []
+    },
+    {
+      "key": "melis1994mathematicians",
+      "kind": "inproceedings",
+      "title": "How Mathematicians Prove Theorems",
+      "year": 1994,
+      "authors": [
+        "Melis, Erica"
+      ],
+      "keywords": [
+        "method:analogical-reasoning",
+        "topic:mathematical-practice",
+        "topic:proof-strategies"
+      ],
+      "section": "=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",
+      "url": "https://escholarship.org/uc/item/5px02852",
+      "doi": "",
+      "annotation": "Examines human mathematical reasoning to inform automated theorem proving.",
+      "editors": []
+    },
+    {
+      "key": "melis1995analogy",
+      "kind": "inproceedings",
+      "title": "A Model of Analogy-Driven Proof-Plan Construction",
+      "year": 1995,
+      "authors": [
+        "Melis, Erica"
+      ],
+      "keywords": [
+        "method:analogical-reasoning",
+        "method:proof-planning",
+        "topic:cross-domain-transfer",
+        "topic:mathematical-abstraction"
+      ],
+      "section": "=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",
+      "url": "https://ijcai.org/proceedings/1995/24",
+      "doi": "",
+      "annotation": "Directly relevant to transferring mathematical proof methods between problems.",
+      "editors": []
+    },
+    {
+      "key": "melis1999knowledge",
+      "kind": "article",
+      "title": "Knowledge-Based Proof Planning",
+      "year": 1999,
+      "authors": [
+        "Melis, Erica",
+        "Siekmann, Jörg"
+      ],
+      "keywords": [
+        "method:proof-planning",
+        "method:automated-theorem-proving",
+        "topic:knowledge-representation",
+        "topic:decomposition"
+      ],
+      "section": "=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",
+      "url": "https://siekmann.dfki.de/wp-content/uploads/2016/08/Knowledge-based-proof-planning.pdf",
+      "doi": "10.1016/S0004-3702(99)00076-4",
+      "annotation": "Hierarchical methods, control knowledge and proof planning.",
+      "editors": []
+    },
+    {
+      "key": "colton1999concept",
+      "kind": "inproceedings",
+      "title": "Automatic Concept Formation in Pure Mathematics",
+      "year": 1999,
+      "authors": [
+        "Colton, Simon",
+        "Bundy, Alan",
+        "Walsh, Toby"
+      ],
+      "keywords": [
+        "method:automated-discovery",
+        "topic:concept-formation",
+        "topic:theory-formation",
+        "topic:recomposition"
+      ],
+      "section": "=== Automated Mathematical Discovery and Theory Formation ===",
+      "url": "https://ijcai.org/proceedings/1999/112",
+      "doi": "",
+      "annotation": "Relevant to constructing mathematical concepts from existing knowledge.",
+      "editors": []
+    },
+    {
+      "key": "colton2002theory",
+      "kind": "book",
+      "title": "Automated Theory Formation in Pure Mathematics",
+      "year": 2002,
+      "authors": [
+        "Colton, Simon"
+      ],
+      "keywords": [
+        "method:automated-discovery",
+        "topic:theory-formation",
+        "topic:concept-formation",
+        "topic:recomposition"
+      ],
+      "section": "=== Automated Mathematical Discovery and Theory Formation ===",
+      "url": "https://doi.org/10.1007/978-1-4471-0147-5",
+      "doi": "10.1007/978-1-4471-0147-5",
+      "annotation": "Book-length treatment of automated mathematical theory formation.",
+      "editors": []
+    },
+    {
+      "key": "zhang2026conjecturing",
+      "kind": "article",
+      "title": "Automated Conjecturing and Theorem Finding: A Survey",
+      "year": 2026,
+      "authors": [
+        "Zhang, Jian",
+        "Tan, Si-Cheng"
+      ],
+      "keywords": [
+        "type:survey",
+        "method:automated-discovery",
+        "topic:conjecture-generation",
+        "topic:theory-exploration"
+      ],
+      "section": "=== Automated Mathematical Discovery and Theory Formation ===",
+      "url": "https://jcst.ict.ac.cn/article/doi/10.1007/s11390-026-6040-0",
+      "doi": "10.1007/s11390-026-6040-0",
+      "annotation": "Survey of approaches to conjecture generation and theorem finding.",
+      "editors": []
+    },
+    {
+      "key": "kohlhase2006omdoc",
+      "kind": "book",
+      "title": "OMDoc – An Open Markup Format for Mathematical Documents [Version 1.2]",
+      "year": 2006,
+      "authors": [
+        "Kohlhase, Michael"
+      ],
+      "keywords": [
+        "topic:mathematical-knowledge-management",
+        "topic:component-level-representation",
+        "topic:decomposition",
+        "tool:omdoc"
+      ],
+      "section": "=== Mathematical Knowledge Organization and Representation ===",
+      "url": "https://doi.org/10.1007/11826095",
+      "doi": "10.1007/11826095",
+      "annotation": "Mathematical document representation at object, statement and theory levels.",
+      "editors": []
+    },
+    {
+      "key": "rabe2013scalable",
+      "kind": "article",
+      "title": "A Scalable Module System",
+      "year": 2013,
+      "authors": [
+        "Rabe, Florian",
+        "Kohlhase, Michael"
+      ],
+      "keywords": [
+        "topic:mathematical-knowledge-management",
+        "topic:modularity",
+        "topic:mathematical-abstraction",
+        "tool:mmt"
+      ],
+      "section": "=== Mathematical Knowledge Organization and Representation ===",
+      "url": "https://doi.org/10.1016/j.ic.2013.06.001",
+      "doi": "10.1016/j.ic.2013.06.001",
+      "annotation": "Foundational MMT paper; previously referred to descriptively as a web-scalable module system for mathematical theories.",
+      "editors": []
+    },
+    {
+      "key": "carette2021bigmath",
+      "kind": "article",
+      "title": "Big Math and the One-Brain Barrier: The Tetrapod Model of Mathematical Knowledge",
+      "year": 2021,
+      "authors": [
+        "Carette, Jacques",
+        "Farmer, William M.",
+        "Kohlhase, Michael",
+        "Rabe, Florian"
+      ],
+      "keywords": [
+        "topic:mathematical-knowledge-management",
+        "topic:mathematical-practice",
+        "topic:knowledge-integration"
+      ],
+      "section": "=== Mathematical Knowledge Organization and Representation ===",
+      "url": "https://doi.org/10.1007/s00283-020-10006-0",
+      "doi": "10.1007/s00283-020-10006-0",
+      "annotation": "Addresses the coordination of large bodies of mathematical knowledge.",
+      "editors": []
+    },
+    {
+      "key": "tomaszuk2023mmlkg",
+      "kind": "article",
+      "title": "MMLKG: Knowledge Graph for Mathematical Definitions, Statements and Proofs",
+      "year": 2023,
+      "authors": [
+        "Tomaszuk, Dominik",
+        "Szeremeta, Łukasz",
+        "Korniłowicz, Artur"
+      ],
+      "keywords": [
+        "type:dataset-paper",
+        "topic:mathematical-knowledge-management",
+        "topic:knowledge-graphs",
+        "topic:component-level-representation",
+        "tool:mizar"
+      ],
+      "section": "=== Mathematical Knowledge Organization and Representation ===",
+      "url": "https://www.nature.com/articles/s41597-023-02681-3",
+      "doi": "10.1038/s41597-023-02681-3",
+      "annotation": "Mathematical knowledge graph based on the Mizar Mathematical Library.",
+      "editors": []
+    },
+    {
+      "key": "groth2010nanopublication",
+      "kind": "article",
+      "title": "The Anatomy of a Nanopublication",
+      "year": 2010,
+      "authors": [
+        "Groth, Paul",
+        "Gibson, Andrew",
+        "Velterop, Jan"
+      ],
+      "keywords": [
+        "topic:scholarly-knowledge-representation",
+        "topic:component-level-citation",
+        "topic:provenance",
+        "tool:nanopublications"
+      ],
+      "section": "=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",
+      "url": "https://doi.org/10.3233/ISU-2010-0613",
+      "doi": "10.3233/ISU-2010-0613",
+      "annotation": "Foundational model for individually attributable scientific assertions.",
+      "editors": []
+    },
+    {
+      "key": "shotton2010cito",
+      "kind": "article",
+      "title": "CiTO, the Citation Typing Ontology",
+      "year": 2010,
+      "authors": [
+        "Shotton, David"
+      ],
+      "keywords": [
+        "topic:scholarly-knowledge-representation",
+        "topic:citation-relationships",
+        "topic:provenance",
+        "tool:cito"
+      ],
+      "section": "=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2903725/",
+      "doi": "10.1186/2041-1480-1-S1-S6",
+      "annotation": "Vocabulary for the nature and purpose of citations.",
+      "editors": []
+    },
+    {
+      "key": "lebo2013provo",
+      "kind": "techreport",
+      "title": "PROV-O: The PROV Ontology",
+      "year": 2013,
+      "authors": [],
+      "keywords": [
+        "type:standard",
+        "topic:provenance",
+        "topic:attribution",
+        "topic:versioning",
+        "tool:prov-o"
+      ],
+      "section": "=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",
+      "url": "https://www.w3.org/TR/prov-o/",
+      "doi": "",
+      "annotation": "Established vocabulary for derivation, revision and attribution.",
+      "editors": [
+        "Lebo, Timothy",
+        "Sahoo, Satya",
+        "McGuinness, Deborah"
+      ]
+    },
+    {
+      "key": "clark2014micropublications",
+      "kind": "article",
+      "title": "Micropublications: A Semantic Model for Claims, Evidence, Arguments and Annotations in Biomedical Communications",
+      "year": 2014,
+      "authors": [
+        "Clark, Tim",
+        "Ciccarese, Paolo N.",
+        "Goble, Carole A."
+      ],
+      "keywords": [
+        "topic:scholarly-knowledge-representation",
+        "topic:argumentation",
+        "topic:component-level-citation",
+        "topic:evidence",
+        "tool:micropublications"
+      ],
+      "section": "=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4530550/",
+      "doi": "10.1186/2041-1480-5-28",
+      "annotation": "Models claims and their supporting evidence and arguments.",
+      "editors": []
+    },
+    {
+      "key": "constantin2016doco",
+      "kind": "article",
+      "title": "The Document Components Ontology (DoCO)",
+      "year": 2016,
+      "authors": [
+        "Constantin, Alexandru",
+        "Peroni, Silvio",
+        "Pettifer, Steve",
+        "Shotton, David",
+        "Vitali, Fabio"
+      ],
+      "keywords": [
+        "topic:scholarly-knowledge-representation",
+        "topic:document-structure",
+        "topic:component-level-representation",
+        "tool:doco"
+      ],
+      "section": "=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",
+      "url": "https://doi.org/10.3233/SW-150177",
+      "doi": "10.3233/SW-150177",
+      "annotation": "Vocabulary for structural and rhetorical document components.",
+      "editors": []
+    },
+    {
+      "key": "sanderson2017annotation",
+      "kind": "techreport",
+      "title": "Web Annotation Data Model",
+      "year": 2017,
+      "authors": [],
+      "keywords": [
+        "type:standard",
+        "topic:annotation",
+        "topic:component-level-citation",
+        "topic:provenance"
+      ],
+      "section": "=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",
+      "url": "https://www.w3.org/TR/annotation-model/",
+      "doi": "",
+      "annotation": "Standard for anchoring annotations to specific resources and portions of resources.",
+      "editors": [
+        "Sanderson, Robert",
+        "Ciccarese, Paolo",
+        "Young, Benjamin"
+      ]
+    },
+    {
+      "key": "fabris2019nanocitation",
+      "kind": "inproceedings",
+      "title": "A Framework for Citing Nanopublications",
+      "year": 2019,
+      "authors": [
+        "Fabris, Erika",
+        "Kuhn, Tobias",
+        "Silvello, Gianmaria"
+      ],
+      "keywords": [
+        "topic:component-level-citation",
+        "topic:attribution",
+        "topic:scholarly-knowledge-representation",
+        "tool:nanopublications"
+      ],
+      "section": "=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",
+      "url": "https://www.dei.unipd.it/~silvello/papers/2019_TPDL2019_FKS.pdf",
+      "doi": "10.1007/978-3-030-30760-8_6",
+      "annotation": "Framework for citing individual nanopublications in human- and machine-readable forms.",
+      "editors": []
+    },
+    {
+      "key": "auer2020access",
+      "kind": "article",
+      "title": "Improving Access to Scientific Literature with Knowledge Graphs",
+      "year": 2020,
+      "authors": [
+        "Auer, Sören",
+        "Oelen, Allard",
+        "Haris, Muhammad",
+        "Stocker, Markus",
+        "D'Souza, Jennifer",
+        "Farfar, Kheir Eddine",
+        "Vogt, Lars",
+        "Prinz, Manuel",
+        "Wiens, Vitalis",
+        "Jaradeh, Mohamad Yaser"
+      ],
+      "keywords": [
+        "topic:scholarly-knowledge-representation",
+        "topic:knowledge-graphs",
+        "topic:component-level-representation",
+        "tool:orkg"
+      ],
+      "section": "=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",
+      "url": "https://doi.org/10.1515/bfp-2020-2042",
+      "doi": "10.1515/bfp-2020-2042",
+      "annotation": "Relevant to structured comparison and reuse of scholarly contributions.",
+      "editors": []
+    },
+    {
+      "key": "ramirezMolina2026mapping",
+      "kind": "article",
+      "title": "Mapping Scholarly Knowledge: A Systematic Review of Knowledge Graphs for Academic Papers",
+      "year": 2026,
+      "authors": [
+        "Ramírez Molina, Abel Andrés",
+        "Li, Shenglin",
+        "Gong, Jiaqi"
+      ],
+      "keywords": [
+        "type:survey",
+        "topic:scholarly-knowledge-representation",
+        "topic:knowledge-graphs",
+        "topic:component-level-representation"
+      ],
+      "section": "=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0306457326002335",
+      "doi": "",
+      "annotation": "Distinguishes inter-paper and intra-paper knowledge graphs. Complete issue and DOI metadata require follow-up.",
+      "editors": []
+    },
+    {
+      "key": "demoura2015lean",
+      "kind": "inproceedings",
+      "title": "The Lean Theorem Prover (System Description)",
+      "year": 2015,
+      "authors": [
+        "de Moura, Leonardo",
+        "Kong, Soonho",
+        "Avigad, Jeremy",
+        "van Doorn, Floris",
+        "von Raumer, Jakob"
+      ],
+      "keywords": [
+        "method:formal-verification",
+        "topic:formal-mathematics",
+        "tool:lean"
+      ],
+      "section": "=== Formal Mathematics and Proof Infrastructure ===",
+      "url": "https://www.microsoft.com/en-us/research/publication/the-lean-theorem-prover-system-description/",
+      "doi": "10.1007/978-3-319-21401-6_26",
+      "annotation": "Original Lean system paper.",
+      "editors": []
+    },
+    {
+      "key": "mathlib2020library",
+      "kind": "inproceedings",
+      "title": "The Lean Mathematical Library",
+      "year": 2020,
+      "authors": [
+        "The mathlib Community"
+      ],
+      "keywords": [
+        "method:formal-verification",
+        "topic:mathematical-knowledge-management",
+        "topic:formal-mathematics",
+        "tool:mathlib",
+        "tool:lean"
+      ],
+      "section": "=== Formal Mathematics and Proof Infrastructure ===",
+      "url": "https://doi.org/10.1145/3372885.3373824",
+      "doi": "10.1145/3372885.3373824",
+      "annotation": "Canonical paper describing the shared formal mathematical library.",
+      "editors": []
+    },
+    {
+      "key": "demoura2021lean4",
+      "kind": "inproceedings",
+      "title": "The Lean 4 Theorem Prover and Programming Language",
+      "year": 2021,
+      "authors": [
+        "de Moura, Leonardo",
+        "Ullrich, Sebastian"
+      ],
+      "keywords": [
+        "method:formal-verification",
+        "topic:formal-mathematics",
+        "tool:lean"
+      ],
+      "section": "=== Formal Mathematics and Proof Infrastructure ===",
+      "url": "https://doi.org/10.1007/978-3-030-79876-5_37",
+      "doi": "10.1007/978-3-030-79876-5_37",
+      "annotation": "System and programming language foundations for contemporary Lean workflows.",
+      "editors": []
+    },
+    {
+      "key": "megill2019metamath",
+      "kind": "book",
+      "title": "Metamath: A Computer Language for Mathematical Proofs",
+      "year": 2019,
+      "authors": [
+        "Megill, Norman",
+        "Wheeler, David A."
+      ],
+      "keywords": [
+        "topic:formal-mathematics",
+        "tool:metamath"
+      ],
+      "section": "=== Formal Mathematics and Proof Infrastructure ===",
+      "url": "https://us.metamath.org/downloads/metamath.pdf",
+      "doi": "",
+      "annotation": "Reference for the Metamath language and the set.mm database; public domain. Some citations give the subtitle as A Computer Language for Pure Mathematics.",
+      "editors": []
+    },
+    {
+      "key": "metamath-set-mm",
+      "kind": "misc",
+      "title": "Metamath Proof Explorer (set.mm)",
+      "year": null,
+      "authors": [
+        "Megill, Norman D.",
+        "Metamath Contributors"
+      ],
+      "keywords": [],
+      "section": "=== Formal Mathematics and Proof Infrastructure ===",
+      "url": "",
+      "doi": "",
+      "annotation": "",
+      "editors": []
+    },
+    {
+      "key": "wiedijk2006seventeen",
+      "kind": "book",
+      "title": "The Seventeen Provers of the World",
+      "year": 2006,
+      "authors": [],
+      "keywords": [
+        "topic:formal-library-comparison",
+        "topic:formal-mathematics",
+        "tool:metamath",
+        "tool:mizar",
+        "tool:coq"
+      ],
+      "section": "=== Comparing Formal Libraries and Their Dependencies ===",
+      "url": "https://doi.org/10.1007/11542384",
+      "doi": "10.1007/11542384",
+      "annotation": "Seventeen proof systems, Metamath among them, presented side by side on a common example.",
+      "editors": [
+        "Wiedijk, Freek"
+      ]
+    },
+    {
+      "key": "wiedijk100theorems",
+      "kind": "misc",
+      "title": "Formalizing 100 Theorems",
+      "year": null,
+      "authors": [
+        "Wiedijk, Freek"
+      ],
+      "keywords": [
+        "type:web-resource",
+        "topic:formal-library-comparison",
+        "topic:formal-mathematics"
+      ],
+      "section": "=== Comparing Formal Libraries and Their Dependencies ===",
+      "url": "https://www.cs.ru.nl/~freek/100/",
+      "doi": "",
+      "annotation": "Tracks which of 100 well-known theorems each proof system has formalized. set.mm comments and Mathlib's docs/100.yaml number their formalizations by this list, which gives MO-010C its matched theorems.",
+      "editors": []
+    },
+    {
+      "key": "alama2012dependencies",
+      "kind": "inproceedings",
+      "title": "Dependencies in Formal Mathematics: Applications and Extraction for Coq and Mizar",
+      "year": 2012,
+      "authors": [
+        "Alama, Jesse",
+        "Mamane, Lionel",
+        "Urban, Josef"
+      ],
+      "keywords": [
+        "topic:dependency-analysis",
+        "topic:formal-mathematics",
+        "tool:coq",
+        "tool:mizar"
+      ],
+      "section": "=== Comparing Formal Libraries and Their Dependencies ===",
+      "url": "https://doi.org/10.1007/978-3-642-31374-5_1",
+      "doi": "10.1007/978-3-642-31374-5_1",
+      "annotation": "Extracting fine-grained dependencies from large formal libraries, and their uses.",
+      "editors": []
+    },
+    {
+      "key": "yang2023leandojo",
+      "kind": "inproceedings",
+      "title": "LeanDojo: Theorem Proving with Retrieval-Augmented Language Models",
+      "year": 2023,
+      "authors": [
+        "Yang, Kaiyu",
+        "Swope, Aidan M.",
+        "Gu, Alex",
+        "Chalamala, Rahul",
+        "Song, Peiyang",
+        "Yu, Shixing",
+        "Godil, Saad",
+        "Prenger, Ryan",
+        "Anandkumar, Anima"
+      ],
+      "keywords": [
+        "type:dataset-paper",
+        "method:ai-assisted-discovery",
+        "topic:dependency-analysis",
+        "topic:premise-selection",
+        "tool:lean",
+        "tool:mathlib"
+      ],
+      "section": "=== Comparing Formal Libraries and Their Dependencies ===",
+      "url": "https://arxiv.org/abs/2306.15626",
+      "doi": "",
+      "annotation": "Extracts theorems, proofs and the premises they use from Mathlib; a large-scale dependency extraction for Lean.",
+      "editors": []
+    },
+    {
+      "key": "raiyan2026reasoning",
+      "kind": "misc",
+      "title": "Artificial Intelligence for Mathematical Reasoning: An Integrated Survey of Language Models, Neuro-symbolic Systems, and Verified Discovery",
+      "year": 2026,
+      "authors": [
+        "Raiyan, Syed Rifat",
+        "Kabir, Mohsinul",
+        "Mahmud, Hasan",
+        "Hasan, Md Kamrul"
+      ],
+      "keywords": [
+        "type:survey",
+        "method:ai-assisted-discovery",
+        "method:formal-verification",
+        "topic:mathematical-reasoning"
+      ],
+      "section": "=== AI-Assisted Mathematics and Knowledge Reuse ===",
+      "url": "https://arxiv.org/abs/2606.08728",
+      "doi": "",
+      "annotation": "Author list as displayed in the retrieved arXiv record; check the chosen version before citing.",
+      "editors": []
+    },
+    {
+      "key": "brosse2026landscape",
+      "kind": "misc",
+      "title": "Mathematics with AI: A Landscape in Five Layers",
+      "year": 2026,
+      "authors": [
+        "Brosse, Nicolas",
+        "Li, Jia",
+        "Lyu, Yuwei"
+      ],
+      "keywords": [
+        "type:survey",
+        "method:ai-assisted-discovery",
+        "topic:mathematical-knowledge-management",
+        "topic:research-infrastructure"
+      ],
+      "section": "=== AI-Assisted Mathematics and Knowledge Reuse ===",
+      "url": "https://human-ai-mathematics.github.io/landscape/survey.html",
+      "doi": "",
+      "annotation": "Survey of the contemporary landscape of mathematical research tools and resources.",
+      "editors": []
+    },
+    {
+      "key": "he2026compression",
+      "kind": "misc",
+      "title": "Knowledge Compression and Reuse in AI and Human Contributions to Mathematics",
+      "year": 2026,
+      "authors": [
+        "He, Yunkun",
+        "Jiang, Hankun",
+        "Jiang, Junliu",
+        "Zhang, Xiaoyang",
+        "Kirkley, Alec"
+      ],
+      "keywords": [
+        "method:ai-assisted-discovery",
+        "topic:knowledge-compression",
+        "topic:knowledge-reuse",
+        "tool:mathlib"
+      ],
+      "section": "=== AI-Assisted Mathematics and Knowledge Reuse ===",
+      "url": "https://arxiv.org/abs/2612.04372",
+      "doi": "",
+      "annotation": "Empirical comparison of mathematical knowledge compression and reuse.",
+      "editors": []
+    },
+    {
+      "key": "alpoge2026remark",
+      "kind": "misc",
+      "title": "Remark on the Riemann Hypothesis",
+      "year": 2026,
+      "authors": [
+        "Alpöge, Levent"
+      ],
+      "keywords": [
+        "type:announcement",
+        "domain:number-theory",
+        "topic:riemann-hypothesis",
+        "method:ai-assisted-discovery",
+        "tool:lean"
+      ],
+      "section": "=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===",
+      "url": "https://alpo.ge/remark.pdf",
+      "doi": "",
+      "annotation": "Announcement of the Lean development; descriptive title for the short remark.",
+      "editors": []
+    },
+    {
+      "key": "rubinstein2026zeta",
+      "kind": "misc",
+      "title": "The Alpöge–Claude Proof of the Riemann Hypothesis Explained for the Riemann Zeta Function",
+      "year": 2026,
+      "authors": [
+        "Rubinstein, Michael"
+      ],
+      "keywords": [
+        "type:exposition",
+        "domain:number-theory",
+        "topic:riemann-hypothesis",
+        "topic:decomposition",
+        "tool:lean"
+      ],
+      "section": "=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===",
+      "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper_v2.pdf",
+      "doi": "",
+      "annotation": "Longer guide to the original development; explicitly retains unproved inputs.",
+      "editors": []
+    },
+    {
+      "key": "sernau2026grhlean",
+      "kind": "misc",
+      "title": "grh-lean: Shortened Lean Development of RH and GRH",
+      "year": 2026,
+      "authors": [
+        "Sernau, Luke"
+      ],
+      "keywords": [
+        "type:software",
+        "topic:riemann-hypothesis",
+        "topic:proof-compression",
+        "method:formal-verification",
+        "tool:lean"
+      ],
+      "section": "=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===",
+      "url": "https://github.com/lsernau/grh-lean",
+      "doi": "",
+      "annotation": "Descriptive title; repository attribution to maintainer, not an exhaustive contributor list.",
+      "editors": []
+    },
+    {
+      "key": "rubinstein2026outline",
+      "kind": "misc",
+      "title": "An Outline of the Shortened Proof of the Riemann Hypothesis",
+      "year": 2026,
+      "authors": [
+        "Rubinstein, Michael"
+      ],
+      "keywords": [
+        "type:exposition",
+        "domain:number-theory",
+        "topic:riemann-hypothesis",
+        "topic:decomposition",
+        "tool:lean"
+      ],
+      "section": "=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===",
+      "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf",
+      "doi": "",
+      "annotation": "Study guide to the shortened development; central theorems rely on the formal proof.",
+      "editors": []
+    },
+    {
+      "key": "rhroadmap2026",
+      "kind": "misc",
+      "title": "A Roadmap to the Alpöge–Claude Lean Proof of the Riemann Hypothesis",
+      "year": 2026,
+      "authors": [
+        "RH Lean Roadmap Project"
+      ],
+      "keywords": [
+        "type:exposition",
+        "topic:riemann-hypothesis",
+        "topic:component-level-representation",
+        "topic:decomposition",
+        "tool:lean"
+      ],
+      "section": "=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===",
+      "url": "https://rh-lean-roadmap.github.io/rh-lean-roadmap/",
+      "doi": "",
+      "annotation": "Project-level reference; use the credited authors and exact artifact version when citing a specific paper or book. Text written and cross-checked by AI models under human editorial rules.",
+      "editors": []
+    },
+    {
+      "key": "askianakis2026recombining",
+      "kind": "misc",
+      "title": "Recombining Earlier Mathematics in an AI-Assisted Proof: The Alpöge–Claude Lean Proof of the Riemann Hypothesis",
+      "year": 2026,
+      "authors": [
+        "Askianakis, Leonidas"
+      ],
+      "keywords": [
+        "domain:number-theory",
+        "method:ai-assisted-discovery",
+        "topic:historical-mathematics",
+        "topic:decomposition",
+        "topic:recomposition",
+        "topic:riemann-hypothesis"
+      ],
+      "section": "=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===",
+      "url": "https://arxiv.org/abs/2612.00887v1",
+      "doi": "",
+      "annotation": "Seed inventory for Math Ops; consult Appendix B and the ancillary datasets for source-local operation identifiers.",
+      "editors": []
+    },
+    {
+      "key": "holtz2026humans",
+      "kind": "misc",
+      "title": "The Riemann Hypothesis for Humans",
+      "year": 2026,
+      "authors": [
+        "Holtz, Olga"
+      ],
+      "keywords": [
+        "domain:number-theory",
+        "topic:riemann-hypothesis",
+        "topic:decomposition",
+        "topic:mathematical-exposition"
+      ],
+      "section": "=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===",
+      "url": "https://arxiv.org/abs/2612.03144v1",
+      "doi": "",
+      "annotation": "Human-readable reduction; does not derive the remaining arithmetic bound.",
+      "editors": []
+    },
+    {
+      "key": "beck2016survis",
+      "kind": "article",
+      "title": "Visual Analysis and Dissemination of Scientific Literature Collections with SurVis",
+      "year": 2016,
+      "authors": [
+        "Beck, Fabian",
+        "Koch, Sebastian",
+        "Weiskopf, Daniel"
+      ],
+      "keywords": [
+        "method:visual-analytics",
+        "topic:literature-exploration",
+        "topic:information-visualization",
+        "tool:survis"
+      ],
+      "section": "=== Literature Exploration and Visualization ===",
+      "url": "https://doi.org/10.1109/TVCG.2015.2467757",
+      "doi": "10.1109/TVCG.2015.2467757",
+      "annotation": "Interactive visual exploration of curated literature collections using BibTeX.",
+      "editors": []
+    }
+  ]
+}

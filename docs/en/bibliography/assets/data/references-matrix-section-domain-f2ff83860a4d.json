@@ -1,0 +1,22 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "row_dimension": "section",
+  "column_dimension": "prefix:domain",
+  "counts": {
+    "=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===": {
+      "domain:number-theory": 5
+    },
+    "=== Mathematical Foundations and Abstraction ===": {
+      "domain:algebraic-geometry": 2,
+      "domain:category-theory": 1,
+      "domain:combinatorics": 1,
+      "domain:complex-analysis": 1,
+      "domain:geometry": 1,
+      "domain:number-theory": 5
+    }
+  }
+}

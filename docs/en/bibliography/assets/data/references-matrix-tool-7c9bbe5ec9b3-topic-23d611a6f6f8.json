@@ -1,0 +1,92 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "row_dimension": "prefix:tool",
+  "column_dimension": "prefix:topic",
+  "counts": {
+    "tool:cito": {
+      "topic:citation-relationships": 1,
+      "topic:provenance": 1,
+      "topic:scholarly-knowledge-representation": 1
+    },
+    "tool:coq": {
+      "topic:dependency-analysis": 1,
+      "topic:formal-library-comparison": 1,
+      "topic:formal-mathematics": 2
+    },
+    "tool:doco": {
+      "topic:component-level-representation": 1,
+      "topic:document-structure": 1,
+      "topic:scholarly-knowledge-representation": 1
+    },
+    "tool:lean": {
+      "topic:component-level-representation": 1,
+      "topic:decomposition": 3,
+      "topic:dependency-analysis": 1,
+      "topic:formal-mathematics": 3,
+      "topic:mathematical-knowledge-management": 1,
+      "topic:premise-selection": 1,
+      "topic:proof-compression": 1,
+      "topic:riemann-hypothesis": 5
+    },
+    "tool:mathlib": {
+      "topic:dependency-analysis": 1,
+      "topic:formal-mathematics": 1,
+      "topic:knowledge-compression": 1,
+      "topic:knowledge-reuse": 1,
+      "topic:mathematical-knowledge-management": 1,
+      "topic:premise-selection": 1
+    },
+    "tool:metamath": {
+      "topic:formal-library-comparison": 1,
+      "topic:formal-mathematics": 2
+    },
+    "tool:micropublications": {
+      "topic:argumentation": 1,
+      "topic:component-level-citation": 1,
+      "topic:evidence": 1,
+      "topic:scholarly-knowledge-representation": 1
+    },
+    "tool:mizar": {
+      "topic:component-level-representation": 1,
+      "topic:dependency-analysis": 1,
+      "topic:formal-library-comparison": 1,
+      "topic:formal-mathematics": 2,
+      "topic:knowledge-graphs": 1,
+      "topic:mathematical-knowledge-management": 1
+    },
+    "tool:mmt": {
+      "topic:mathematical-abstraction": 1,
+      "topic:mathematical-knowledge-management": 1,
+      "topic:modularity": 1
+    },
+    "tool:nanopublications": {
+      "topic:attribution": 1,
+      "topic:component-level-citation": 2,
+      "topic:provenance": 1,
+      "topic:scholarly-knowledge-representation": 2
+    },
+    "tool:omdoc": {
+      "topic:component-level-representation": 1,
+      "topic:decomposition": 1,
+      "topic:mathematical-knowledge-management": 1
+    },
+    "tool:orkg": {
+      "topic:component-level-representation": 1,
+      "topic:knowledge-graphs": 1,
+      "topic:scholarly-knowledge-representation": 1
+    },
+    "tool:prov-o": {
+      "topic:attribution": 1,
+      "topic:provenance": 1,
+      "topic:versioning": 1
+    },
+    "tool:survis": {
+      "topic:information-visualization": 1,
+      "topic:literature-exploration": 1
+    }
+  }
+}

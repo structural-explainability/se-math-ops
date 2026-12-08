@@ -1,0 +1,77 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "row_dimension": "prefix:topic",
+  "column_dimension": "prefix:type",
+  "counts": {
+    "topic:annotation": {
+      "type:standard": 1
+    },
+    "topic:attribution": {
+      "type:standard": 1
+    },
+    "topic:component-level-citation": {
+      "type:standard": 1
+    },
+    "topic:component-level-representation": {
+      "type:dataset-paper": 1,
+      "type:exposition": 1,
+      "type:survey": 1
+    },
+    "topic:conjecture-generation": {
+      "type:survey": 1
+    },
+    "topic:decomposition": {
+      "type:exposition": 3
+    },
+    "topic:dependency-analysis": {
+      "type:dataset-paper": 1
+    },
+    "topic:formal-library-comparison": {
+      "type:web-resource": 1
+    },
+    "topic:formal-mathematics": {
+      "type:web-resource": 1
+    },
+    "topic:knowledge-graphs": {
+      "type:dataset-paper": 1,
+      "type:survey": 1
+    },
+    "topic:mathematical-knowledge-management": {
+      "type:dataset-paper": 1,
+      "type:survey": 1
+    },
+    "topic:mathematical-reasoning": {
+      "type:survey": 1
+    },
+    "topic:premise-selection": {
+      "type:dataset-paper": 1
+    },
+    "topic:proof-compression": {
+      "type:software": 1
+    },
+    "topic:provenance": {
+      "type:standard": 2
+    },
+    "topic:research-infrastructure": {
+      "type:survey": 1
+    },
+    "topic:riemann-hypothesis": {
+      "type:announcement": 1,
+      "type:exposition": 3,
+      "type:software": 1
+    },
+    "topic:scholarly-knowledge-representation": {
+      "type:survey": 1
+    },
+    "topic:theory-exploration": {
+      "type:survey": 1
+    },
+    "topic:versioning": {
+      "type:standard": 1
+    }
+  }
+}

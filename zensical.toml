@@ -25,6 +25,7 @@ nav = [
         { "Research Questions" = "en/research-questions.md" },
         { "Methodology" = "en/methodology.md" },
         { "Prior Work" = "en/prior-work.md" },
+        { "Bibliography" = "en/bibliography/index.md" },
         { "Limitations" = "en/limitations.md" },
         { "Glossary" = "en/glossary.md" },
     ] },

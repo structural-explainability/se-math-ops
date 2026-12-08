@@ -1,0 +1,51 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "row_dimension": "year",
+  "column_dimension": "prefix:method",
+  "counts": {
+    "1988": {
+      "method:analogical-reasoning": 1,
+      "method:automated-theorem-proving": 1,
+      "method:proof-planning": 2
+    },
+    "1994": {
+      "method:analogical-reasoning": 1
+    },
+    "1995": {
+      "method:analogical-reasoning": 1,
+      "method:proof-planning": 1
+    },
+    "1999": {
+      "method:automated-discovery": 1,
+      "method:automated-theorem-proving": 1,
+      "method:proof-planning": 1
+    },
+    "2002": {
+      "method:automated-discovery": 1
+    },
+    "2015": {
+      "method:formal-verification": 1
+    },
+    "2016": {
+      "method:visual-analytics": 1
+    },
+    "2020": {
+      "method:formal-verification": 1
+    },
+    "2021": {
+      "method:formal-verification": 1
+    },
+    "2023": {
+      "method:ai-assisted-discovery": 1
+    },
+    "2026": {
+      "method:ai-assisted-discovery": 5,
+      "method:automated-discovery": 1,
+      "method:formal-verification": 2
+    }
+  }
+}

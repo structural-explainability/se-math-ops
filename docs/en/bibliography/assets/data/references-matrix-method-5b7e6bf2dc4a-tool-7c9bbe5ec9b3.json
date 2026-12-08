@@ -1,0 +1,22 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "row_dimension": "prefix:method",
+  "column_dimension": "prefix:tool",
+  "counts": {
+    "method:ai-assisted-discovery": {
+      "tool:lean": 2,
+      "tool:mathlib": 2
+    },
+    "method:formal-verification": {
+      "tool:lean": 4,
+      "tool:mathlib": 1
+    },
+    "method:visual-analytics": {
+      "tool:survis": 1
+    }
+  }
+}

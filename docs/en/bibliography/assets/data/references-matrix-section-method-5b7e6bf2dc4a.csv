@@ -1,0 +1,12 @@
+row,column,records
+=== AI-Assisted Mathematics and Knowledge Reuse ===,method:ai-assisted-discovery,3
+=== AI-Assisted Mathematics and Knowledge Reuse ===,method:formal-verification,1
+=== Automated Mathematical Discovery and Theory Formation ===,method:automated-discovery,3
+=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===,method:ai-assisted-discovery,2
+=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===,method:formal-verification,1
+=== Comparing Formal Libraries and Their Dependencies ===,method:ai-assisted-discovery,1
+=== Formal Mathematics and Proof Infrastructure ===,method:formal-verification,3
+=== Literature Exploration and Visualization ===,method:visual-analytics,1
+"=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",method:analogical-reasoning,3
+"=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",method:automated-theorem-proving,2
+"=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",method:proof-planning,4

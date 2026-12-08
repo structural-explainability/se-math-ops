@@ -1,0 +1,14 @@
+// ============================================================
+// .vscode/extensions.json (MATH-OPS)
+// ============================================================
+// Updated: 2026-12-08
+//
+// Do not check for TODOs in the following directories
+{
+  "todo-tree.filtering.excludeGlobs": [
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/build/**",
+    "exploratory/**/runs/**"
+  ]
+}

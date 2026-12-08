@@ -1,0 +1,26 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "commit": null
+  },
+  "row_dimension": "year",
+  "column_dimension": "prefix:type",
+  "counts": {
+    "2013": {
+      "type:standard": 1
+    },
+    "2017": {
+      "type:standard": 1
+    },
+    "2023": {
+      "type:dataset-paper": 2
+    },
+    "2026": {
+      "type:announcement": 1,
+      "type:exposition": 3,
+      "type:software": 1,
+      "type:survey": 4
+    }
+  }
+}

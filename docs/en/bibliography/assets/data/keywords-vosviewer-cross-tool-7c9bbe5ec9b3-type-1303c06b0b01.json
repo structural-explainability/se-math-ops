@@ -1,0 +1,190 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "tool:cito",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 2,
+        "label": "tool:coq",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 3,
+        "label": "tool:doco",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 4,
+        "label": "tool:lean",
+        "weights": {
+          "Documents": 9
+        }
+      },
+      {
+        "id": 5,
+        "label": "tool:mathlib",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 6,
+        "label": "tool:metamath",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 7,
+        "label": "tool:micropublications",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 8,
+        "label": "tool:mizar",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 9,
+        "label": "tool:mmt",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 10,
+        "label": "tool:nanopublications",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 11,
+        "label": "tool:omdoc",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 12,
+        "label": "tool:orkg",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 13,
+        "label": "tool:prov-o",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 14,
+        "label": "tool:survis",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 15,
+        "label": "type:announcement",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 16,
+        "label": "type:dataset-paper",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 17,
+        "label": "type:exposition",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 18,
+        "label": "type:software",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 19,
+        "label": "type:standard",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 20,
+        "label": "type:survey",
+        "weights": {
+          "Documents": 4
+        }
+      },
+      {
+        "id": 21,
+        "label": "type:web-resource",
+        "weights": {
+          "Documents": 1
+        }
+      }
+    ],
+    "links": [
+      {
+        "source_id": 4,
+        "target_id": 15,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 17,
+        "strength": 3
+      },
+      {
+        "source_id": 4,
+        "target_id": 18,
+        "strength": 1
+      },
+      {
+        "source_id": 8,
+        "target_id": 16,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 19,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 5,
+        "strength": 1
+      }
+    ]
+  }
+}

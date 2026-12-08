@@ -1,0 +1,6 @@
+row,column,records
+method:ai-assisted-discovery,tool:lean,2
+method:ai-assisted-discovery,tool:mathlib,2
+method:formal-verification,tool:lean,4
+method:formal-verification,tool:mathlib,1
+method:visual-analytics,tool:survis,1

@@ -1,0 +1,120 @@
+# ============================================================
+# .ruff.toml (ALL-PY-SRC-REPOS)
+# ============================================================
+# Updated: 2026-10-11
+#
+# WHAT: A TOML configuration file for Ruff, a Python linter and formatter.
+#       Linting identifies potential errors and code quality issues.
+#       Formatting applies consistent code layout.
+#
+# WHEN: Use in Python projects with a src/ package.
+#       Ruff reads this file automatically when checking or formatting code.
+#
+# WHY: Maintain consistent Python code quality, formatting,
+#      import organization, and documentation standards.
+#
+# HOW: Open a terminal in the repository root and run:
+#
+#      uv run ruff check .
+#      uv run ruff format --check .
+#
+# TOOLS: Ruff checks Python code and formats source files.
+#        VS Code can display Ruff diagnostics while editing.
+#
+# SKILLS: Python, static analysis, linting, formatting,
+#         import organization, docstrings, and code quality.
+#
+# REQ: Use Ruff's default lint rules with additional docstring checks.
+#
+# OBS: Ruff reports violations of enabled rules.
+# OBS: Per-file exceptions accommodate different kinds of Python files.
+#
+# CUSTOM: Adjust rules and exceptions for project requirements.
+# ============================================================
+
+
+# === PROTECTED RECORDS (se-math-ops) ===
+
+# WHY: Corpus snapshots, freezes and recorded runs are evidence. Their
+#      bytes are hashed, so neither check nor format may touch them.
+extend-exclude = [
+    ".cache/",
+    "corpus/",
+    "exploratory/**/runs/",
+    "freezes/",
+    "interpretations/",
+    "lean/",
+    "refs/",
+    "registrations/",
+    "results/",
+]
+
+[format]
+# WHY: Investigation scripts are hashed into each run's evidence.json
+#      (code_sha256). Formatting them changes the hash without changing
+#      results, so the replay reports hash-only drift. Lint them, but
+#      never reformat them.
+exclude = ["exploratory/investigations/**", "investigations/**"]
+# WHY: Keep existing quote choices; changing them rewrites files for no gain.
+quote-style = "preserve"
+
+
+# === PYTHON LINTING ===
+
+[lint]
+# WHY: Extend Ruff's default rules with documentation requirements.
+extend-select = [
+    "D", # WHY: Require Python docstrings.
+    # CUSTOM (se-math-ops): the stricter set this repository already used.
+    # WHY: Existing noqa markers name these rules; dropping a rule would
+    #      flag them as unused and push edits into hashed scripts.
+    "E", "F", "W", "I", "UP", "B", "PTH", "C4", "SIM", "RET", "S",
+]
+# CUSTOM (se-math-ops):
+ignore = [
+    "E501", # WHY: Line length is handled by the formatter.
+    "D203", # WHY: Conflicts with D211.
+    "D213", # WHY: Conflicts with D212.
+    "S101", # WHY: Allow assert.
+]
+
+
+# === IMPORT ORGANIZATION ===
+
+[lint.isort]
+# WHY: Sort plain imports and from-imports together within each section.
+force-sort-within-sections = true
+
+
+# === FILE-SPECIFIC EXCEPTIONS ===
+
+[lint.per-file-ignores]
+# WHY: Package initialization files may intentionally re-export imports.
+"src/**/__init__.py" = ["F401"]
+
+# WHY: Generated version modules should not be linted.
+"src/**/_version.py" = ["ALL"]
+
+# WHY: Tests do not require the same documentation rules as source modules.
+"tests/**/*.py" = ["D", "B018", "B011", "S101"]
+
+# CUSTOM (se-math-ops): Metamath keyword comparisons (token == "$(") are
+#                       not passwords.
+"src/se_math_ops/normalization/metamath.py" = ["S105"]
+
+# CUSTOM (se-math-ops): Recorded runs hash these files (code_sha256), so a
+#                       style-only fix would change recorded evidence.
+#                       Ruff's default rules (RUF, FURB) are not applied to them.
+"exploratory/**/*.py" = ["RUF", "FURB"]
+"src/se_math_ops/exploration/cross_corpus.py" = ["FURB167"]
+
+# WHY: Marimo notebooks may contain cell-scoped variables and bare returns
+#      that are appropriate for reactive notebook execution.
+"notebooks/**/*.py" = ["D", "PLR1711", "RUF059"]
+
+
+# === DOCSTRING CONVENTIONS ===
+
+[lint.pydocstyle]
+# WHY: Use Google-style docstrings for Python documentation.
+convention = "google"

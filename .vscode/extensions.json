@@ -1,7 +1,7 @@
 // ============================================================
-// .vscode/extensions.json (ALL-PY-SRC-REPOS)
+// .vscode/extensions.json (ALL-PY-SRC-REPOS + TODO TREE)
 // ============================================================
-// Updated: 2026-10-11
+// Updated: 2026-12-08
 //
 // WHAT: A configuration file recommending Visual Studio Code extensions.
 //       VS Code extensions add capabilities such as formatting, debugging,
@@ -52,6 +52,7 @@
     // ============================================================
     "editorconfig.editorconfig", // Respects .editorconfig settings (indentation, line endings)
     "github.vscode-github-actions", // Syntax highlighting for .github/workflows/*.yml
+    "Gruntfuggly.todo-tree", // Scan and organize TODO/FIXME comments in a sidebar tree
     // ============================================================
     // === PYTHON DEVELOPMENT ===
     // ============================================================

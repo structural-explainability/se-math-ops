@@ -1,0 +1,547 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "method:ai-assisted-discovery",
+        "weights": {
+          "Documents": 6
+        }
+      },
+      {
+        "id": 2,
+        "label": "method:analogical-reasoning",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 3,
+        "label": "method:automated-discovery",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 4,
+        "label": "method:automated-theorem-proving",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 5,
+        "label": "method:formal-verification",
+        "weights": {
+          "Documents": 5
+        }
+      },
+      {
+        "id": 6,
+        "label": "method:proof-planning",
+        "weights": {
+          "Documents": 4
+        }
+      },
+      {
+        "id": 7,
+        "label": "method:visual-analytics",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 8,
+        "label": "topic:annotation",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 9,
+        "label": "topic:argumentation",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 10,
+        "label": "topic:attribution",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 11,
+        "label": "topic:citation-relationships",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 12,
+        "label": "topic:component-level-citation",
+        "weights": {
+          "Documents": 4
+        }
+      },
+      {
+        "id": 13,
+        "label": "topic:component-level-representation",
+        "weights": {
+          "Documents": 6
+        }
+      },
+      {
+        "id": 14,
+        "label": "topic:composition",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 15,
+        "label": "topic:concept-formation",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 16,
+        "label": "topic:conjecture-generation",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 17,
+        "label": "topic:cross-domain-transfer",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 18,
+        "label": "topic:decomposition",
+        "weights": {
+          "Documents": 8
+        }
+      },
+      {
+        "id": 19,
+        "label": "topic:dependency-analysis",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 20,
+        "label": "topic:document-structure",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 21,
+        "label": "topic:evidence",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 22,
+        "label": "topic:formal-library-comparison",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 23,
+        "label": "topic:formal-mathematics",
+        "weights": {
+          "Documents": 7
+        }
+      },
+      {
+        "id": 24,
+        "label": "topic:function-fields",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 25,
+        "label": "topic:historical-mathematics",
+        "weights": {
+          "Documents": 5
+        }
+      },
+      {
+        "id": 26,
+        "label": "topic:induction",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 27,
+        "label": "topic:information-visualization",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 28,
+        "label": "topic:knowledge-compression",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 29,
+        "label": "topic:knowledge-graphs",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 30,
+        "label": "topic:knowledge-integration",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 31,
+        "label": "topic:knowledge-representation",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 32,
+        "label": "topic:knowledge-reuse",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 33,
+        "label": "topic:literature-exploration",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 34,
+        "label": "topic:mathematical-abstraction",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 35,
+        "label": "topic:mathematical-exposition",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 36,
+        "label": "topic:mathematical-knowledge-management",
+        "weights": {
+          "Documents": 6
+        }
+      },
+      {
+        "id": 37,
+        "label": "topic:mathematical-practice",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 38,
+        "label": "topic:mathematical-reasoning",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 39,
+        "label": "topic:modularity",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 40,
+        "label": "topic:multiplicity",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 41,
+        "label": "topic:premise-selection",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 42,
+        "label": "topic:prime-distribution",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 43,
+        "label": "topic:proof-compression",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 44,
+        "label": "topic:proof-strategies",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 45,
+        "label": "topic:provenance",
+        "weights": {
+          "Documents": 4
+        }
+      },
+      {
+        "id": 46,
+        "label": "topic:recomposition",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 47,
+        "label": "topic:research-infrastructure",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 48,
+        "label": "topic:riemann-hypothesis",
+        "weights": {
+          "Documents": 9
+        }
+      },
+      {
+        "id": 49,
+        "label": "topic:scholarly-knowledge-representation",
+        "weights": {
+          "Documents": 7
+        }
+      },
+      {
+        "id": 50,
+        "label": "topic:theory-exploration",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 51,
+        "label": "topic:theory-formation",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 52,
+        "label": "topic:versioning",
+        "weights": {
+          "Documents": 1
+        }
+      }
+    ],
+    "links": [
+      {
+        "source_id": 1,
+        "target_id": 28,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 32,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 38,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 41,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 47,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 37,
+        "strength": 1
+      },
+      {
+        "source_id": 2,
+        "target_id": 44,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 15,
+        "strength": 2
+      },
+      {
+        "source_id": 3,
+        "target_id": 16,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 46,
+        "strength": 2
+      },
+      {
+        "source_id": 3,
+        "target_id": 50,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 51,
+        "strength": 2
+      },
+      {
+        "source_id": 4,
+        "target_id": 18,
+        "strength": 2
+      },
+      {
+        "source_id": 4,
+        "target_id": 26,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 31,
+        "strength": 1
+      },
+      {
+        "source_id": 5,
+        "target_id": 23,
+        "strength": 3
+      },
+      {
+        "source_id": 5,
+        "target_id": 38,
+        "strength": 1
+      },
+      {
+        "source_id": 5,
+        "target_id": 43,
+        "strength": 1
+      },
+      {
+        "source_id": 6,
+        "target_id": 18,
+        "strength": 2
+      },
+      {
+        "source_id": 6,
+        "target_id": 26,
+        "strength": 1
+      },
+      {
+        "source_id": 6,
+        "target_id": 31,
+        "strength": 1
+      },
+      {
+        "source_id": 7,
+        "target_id": 27,
+        "strength": 1
+      },
+      {
+        "source_id": 7,
+        "target_id": 33,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 2,
+        "strength": 2
+      },
+      {
+        "source_id": 17,
+        "target_id": 6,
+        "strength": 2
+      },
+      {
+        "source_id": 18,
+        "target_id": 1,
+        "strength": 1
+      },
+      {
+        "source_id": 19,
+        "target_id": 1,
+        "strength": 1
+      },
+      {
+        "source_id": 25,
+        "target_id": 1,
+        "strength": 1
+      },
+      {
+        "source_id": 34,
+        "target_id": 2,
+        "strength": 1
+      },
+      {
+        "source_id": 34,
+        "target_id": 6,
+        "strength": 1
+      },
+      {
+        "source_id": 36,
+        "target_id": 1,
+        "strength": 1
+      },
+      {
+        "source_id": 36,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 46,
+        "target_id": 1,
+        "strength": 1
+      },
+      {
+        "source_id": 48,
+        "target_id": 1,
+        "strength": 2
+      },
+      {
+        "source_id": 48,
+        "target_id": 5,
+        "strength": 1
+      }
+    ]
+  }
+}
