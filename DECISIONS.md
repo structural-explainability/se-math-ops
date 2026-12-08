@@ -277,7 +277,8 @@ keyword. It does not run Lean.
 ## D-016. Mathlib verification tiers
 
 **Status:** Approved direction (2026-12-07). Tiers A and B ran on
-2026-12-07 (run `20261207T214500Z`); tiers C and D are prepared.
+2026-12-07 (run `20261207T214500Z`), and dependency extraction on the same
+artifacts (run `20261208T002203Z`); tiers C and D are prepared.
 
 **Decision:**
 

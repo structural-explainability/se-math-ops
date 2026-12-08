@@ -15,7 +15,7 @@ TEMPLATE = r'''<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Math Ops · Mechanism studies</title>
 <style>
-:root{--ink:#173447;--blue:#126b93;--muted:#536b78;--line:#c8d9e0;--warm:#b85e22}*{box-sizing:border-box}
+:root{--ink:#173447;--blue:#126b93;--muted:#536b78;--line:#c8d9e0;--warm:#b85e22}*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:#f3f7f8;color:var(--ink);font:15px system-ui,sans-serif}header{padding:24px 4vw;background:#173447;color:white}h1{margin:5px 0;font-size:29px}h2{font-size:21px}h3{font-size:17px}main{padding:20px 3vw;max-width:1600px;margin:auto}
 section,article{background:white;border:1px solid var(--line);border-radius:9px;padding:18px;margin-bottom:18px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.muted{color:var(--muted);font-size:13px}.notice{border-left:4px solid var(--warm);padding-left:12px}
 button,input,select{padding:8px;font:inherit;border:1px solid #9eb6c2;border-radius:5px;background:white;color:var(--ink);max-width:100%}button{cursor:pointer;margin:2px}button:hover{background:#e5f1f6}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d88e3c}
@@ -36,7 +36,7 @@ function node(tag,text){const n=document.createElement(tag);if(text!==undefined)
 function button(text,fn){const b=node('button',text);b.onclick=fn;return b}
 function link(label,line){const a=node('a',label);a.href=`https://github.com/metamath/set.mm/blob/${encodeURIComponent(D.source.revision)}/set.mm#L${line}`;a.target='_blank';a.rel='noopener';return a}
 function table(host,headers,rows){host.replaceChildren();const t=node('table'),h=node('tr');for(const s of headers)h.append(node('th',s));t.append(h);for(const cells of rows){const r=node('tr');for(const v of cells){const c=node('td');if(v instanceof Node)c.append(v);else c.textContent=String(v);r.append(c)}t.append(r)}host.append(t)}
-function evidence(side,label){const c=cards[label],host=el(side);host.replaceChildren();if(!c){host.append(node('p','Card outside this selected evidence set.'));return}
+function evidence(side,label){txt('criterion','Cards show independent source records. Select a listed comparison to recompute the text-identity criteria.');const c=cards[label],host=el(side);host.replaceChildren();if(!c){host.append(node('p','Card outside this selected evidence set.'));return}
 host.append(node('h2',label),node('p',`${c.kind} · ${c.section.join(' / ')}`));const math=node('div',c.typecode+' '+c.math);math.className='math';host.append(math,node('h3','Essential hypotheses'));
 if(!c.hypotheses.length)host.append(node('p','No recorded essential hypotheses.'));
 for(const h of c.hypotheses){const p=node('div',h.typecode+' '+h.math);p.className='math';host.append(link(h.label,h.line),p)}

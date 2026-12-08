@@ -1,0 +1,47 @@
+{
+ "schema": "se-math-ops/mo-010a-deprecations/0.1.0",
+ "semantics": "Source text of @[deprecated] attributes and alias lines; namespaces resolved by the source scanner. Alias check reads references of the elaborated declarations.",
+ "input_sha256": {
+  "declarations.jsonl": "e6852f50da0565c9e8bbdeb8ea7399bb7d4ee7bfb79201f6c832c5d5653e30f0",
+  "modules.jsonl": "83edbc28ae6e6a2c3b0b40412074bcb1c88c1794721fd49f51985793457bbb43",
+  "dependencies.jsonl": "1264f3e0bb82f2e851e1d8ccac04c67ada9dccf141e95490fde3a65ad7301a88"
+ },
+ "code_sha256": {
+  "deprecations.py": "fd6e0b80333d03b8a2b72440778060b7ea07b18db28176ec42be9e6520895ed1"
+ },
+ "summary": {
+  "deprecated_declarations": 6407,
+  "by_kind": {
+   "alias": 4793,
+   "theorem": 1047,
+   "lemma": 265,
+   "def": 168,
+   "instance": 64,
+   "abbrev": 55,
+   "class": 9,
+   "structure": 3,
+   "inductive": 2,
+   "irreducible_def": 1
+  },
+  "with_since_date": 6407,
+  "by_year": {
+   "2025": 1,
+   "2026": 6406
+  },
+  "replacement_named": {
+   "alias": 4781,
+   "attribute": 1050,
+   "none": 576
+  },
+  "with_message": 590,
+  "aliases_without_resolved_name": 32,
+  "alias_check": {
+   "aliases_with_replacement": 4761,
+   "found_in_dependencies": 4761,
+   "found_as_private": 8,
+   "refers_to_replacement": 4761
+  }
+ },
+ "rows_file": "deprecations.jsonl",
+ "rows_sha256": "f6414d4dde412c704f6481f03d7d2226a5e0f49f476de788c060bed05ca80f4e"
+}

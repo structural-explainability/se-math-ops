@@ -1,0 +1,1283 @@
+{
+ "schema": "se-math-ops/mo-009d-controls/0.2.0",
+ "semantics": "As snapshot-v1, plus mandatory $d pairs from disjoint.jsonl. Distinct proof reference-table labels; comments quoted verbatim.",
+ "input_sha256": {
+  "statements.jsonl": "f936dd392f2727829fe99b80db5afb32486c344869a2fa3c2fd8dc1c2c8b01f7",
+  "disjoint.jsonl": "bc5b3806d68d2f8cc8033bd10ed836c0460e398f6227459c76c56e2c9bd335a2"
+ },
+ "code_sha256": {
+  "controls.py": "b16c626b63b166c02ff15b80875499b66f3e193ee3c7e8006b49a4edfd0b8c76",
+  "controls_disjoint.py": "27773d5a4fa878b5db1e45c43db3453ee579780471eda899d3d465fca9d305c2"
+ },
+ "summary": {
+  "identical_including_disjoint": {
+   "construction": [
+    24,
+    24
+   ],
+   "redundancy": [
+    18,
+    22
+   ]
+  },
+  "roles": {
+   "construction": {
+    "derivation": 24,
+    "derivation-through-weakening": 0,
+    "restatement": 0
+   },
+   "redundancy": {
+    "derivation": 14,
+    "derivation-through-weakening": 1,
+    "restatement": 7
+   }
+  },
+  "redundancy_disjoint_relation": {
+   "same": 18,
+   "weaker": 2,
+   "stronger": 2,
+   "incomparable": 0
+  },
+  "assertions_with_disjoint_pairs": 17809
+ },
+ "pairs": [
+  {
+   "axiom": "ax-10",
+   "theorem": "hbn1",
+   "kind": "redundancy",
+   "source": "ax-10",
+   "quote": "Axiom of Quantified Negation. Axiom C5-2 of [Monk2] p. 113. This axiom scheme is logically redundant (see ~ ax10w ) but is used as an auxiliary axiom scheme to achieve scheme completeness. It means that ` x ` is not free",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 1,
+   "role": "restatement",
+   "witness_path": [
+    "hbn1",
+    "ax-10"
+   ]
+  },
+  {
+   "axiom": "ax-12",
+   "theorem": "ax12",
+   "kind": "redundancy",
+   "source": "ax-12",
+   "quote": "ts of this axiom that (unlike this axiom) have distinct variable restrictions. This axiom scheme is logically redundant (see ~ ax12w ) but is used as an auxiliary axiom scheme to achieve scheme completeness. (Contributed",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [
+    "ax-11d"
+   ],
+   "weakenings_reached": [],
+   "reachable": 263,
+   "role": "restatement",
+   "witness_path": [
+    "ax12",
+    "axc11r",
+    "ax-12"
+   ]
+  },
+  {
+   "axiom": "ax-13",
+   "theorem": "ax13",
+   "kind": "redundancy",
+   "source": "ax-13",
+   "quote": "ference either ~ ax13v (preferred) or ~ ax13 (if the stronger form is needed). This axiom scheme is logically redundant (see ~ ax13w ) but is used as an auxiliary axiom scheme to achieve scheme completeness (i.e. so that",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [
+    "ax13v",
+    "ax13w"
+   ],
+   "weakenings_reached": [
+    "ax13v"
+   ],
+   "reachable": 258,
+   "role": "derivation-through-weakening",
+   "witness_path": [
+    "ax13",
+    "ax13lem1",
+    "ax13v",
+    "ax-13"
+   ]
+  },
+  {
+   "axiom": "ax-13",
+   "theorem": "ax13v",
+   "kind": "redundancy",
+   "source": "ax-13",
+   "quote": "ference either ~ ax13v (preferred) or ~ ax13 (if the stronger form is needed). This axiom scheme is logically redundant (see ~ ax13w ) but is used as an auxiliary axiom scheme to achieve scheme completeness (i.e. so that",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [
+    [
+     "x",
+     "z"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "identical_including_disjoint": false,
+   "disjoint_relation": "weaker",
+   "weakenings_of_axiom": [
+    "ax13v",
+    "ax13w"
+   ],
+   "weakenings_reached": [],
+   "reachable": 1,
+   "role": "restatement",
+   "witness_path": [
+    "ax13v",
+    "ax-13"
+   ]
+  },
+  {
+   "axiom": "ax-13",
+   "theorem": "ax13w",
+   "kind": "redundancy",
+   "source": "ax-13",
+   "quote": "ference either ~ ax13v (preferred) or ~ ax13 (if the stronger form is needed). This axiom scheme is logically redundant (see ~ ax13w ) but is used as an auxiliary axiom scheme to achieve scheme completeness (i.e. so that",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [
+    [
+     "x",
+     "y"
+    ],
+    [
+     "x",
+     "z"
+    ]
+   ],
+   "identical_including_disjoint": false,
+   "disjoint_relation": "weaker",
+   "weakenings_of_axiom": [
+    "ax13v",
+    "ax13w"
+   ],
+   "weakenings_reached": [],
+   "reachable": 11,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-1cn",
+   "theorem": "ax1cn",
+   "kind": "construction",
+   "source": "ax-1cn",
+   "quote": "1 is a complex number. Axiom 2 of 22 for real and complex numbers, justified by Theorem ~ ax1cn . (Contributed by NM, 1-Mar-1995.)",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3162,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-1ne0",
+   "theorem": "ax1ne0",
+   "kind": "construction",
+   "source": "ax-1ne0",
+   "quote": "1 and 0 are distinct. Axiom 13 of 22 for real and complex numbers, justified by Theorem ~ ax1ne0 . (Contributed by NM, 29-Jan-1995.)",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3254,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-1rid",
+   "theorem": "ax1rid",
+   "kind": "construction",
+   "source": "ax-1rid",
+   "quote": "` 1 ` is an identity element for real multiplication. Axiom 14 of 22 for real and complex numbers, justified by Theorem ~ ax1rid . Weakened from the original axiom in the form of statement in ~ mulrid , based on ideas by",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3315,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-5",
+   "theorem": "ax5ALT",
+   "kind": "redundancy",
+   "source": "ax5ALT",
+   "quote": "can include the following note, which applies only to the obsolete axiomatization.) This axiom is _logically_ redundant in the (logically complete) predicate calculus axiom system consisting of ~ ax-gen , ~ ax-c4 , ~ ax-",
+   "axiom_disjoint": [
+    [
+     "ph",
+     "x"
+    ]
+   ],
+   "theorem_disjoint": [
+    [
+     "ph",
+     "x"
+    ]
+   ],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 1,
+   "role": "restatement",
+   "witness_path": [
+    "ax5ALT",
+    "ax-5"
+   ]
+  },
+  {
+   "axiom": "ax-addass",
+   "theorem": "axaddass",
+   "kind": "construction",
+   "source": "ax-addass",
+   "quote": "Addition of complex numbers is associative. Axiom 9 of 22 for real and complex numbers, justified by Theorem ~ axaddass . Proofs should normally use ~ addass instead. (New usage is discouraged.) (Contributed by NM, 22-No",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3265,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-addcl",
+   "theorem": "axaddcl",
+   "kind": "construction",
+   "source": "ax-addcl",
+   "quote": "Closure law for addition of complex numbers. Axiom 4 of 22 for real and complex numbers, justified by Theorem ~ axaddcl . Proofs should normally use ~ addcl instead, which asserts the same thing but follows our naming co",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3257,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-addf",
+   "theorem": "axaddf",
+   "kind": "construction",
+   "source": "ax-addf",
+   "quote": "` , from which this axiom (with the defined operation in place of ` + ` ) follows as a theorem. This axiom is justified by Theorem ~ axaddf . (New usage is discouraged.) (Contributed by NM, 19-Oct-2004.)",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3256,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-addrcl",
+   "theorem": "axaddrcl",
+   "kind": "construction",
+   "source": "ax-addrcl",
+   "quote": "Closure law for addition in the real subfield of complex numbers. Axiom 6 of 23 for real and complex numbers, justified by Theorem ~ axaddrcl . Proofs should normally use ~ readdcl instead. (New usage is discouraged.) (C",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3276,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-c11n",
+   "theorem": "axc11n",
+   "kind": "redundancy",
+   "source": "ax-c11n",
+   "quote": "m ~ axc11 . Conversely, this axiom is proved from ~ ax-c11 as Theorem ~ axc11nfromc11 . This axiom was proved redundant in July 2015. See Theorem ~ axc11n . This axiom is obsolete and should no longer be used. It is prov",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [
+    "ax-10d",
+    "bj-axc11nv"
+   ],
+   "weakenings_reached": [],
+   "reachable": 289,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-c11n",
+   "theorem": "axc11nfromc11",
+   "kind": "redundancy",
+   "source": "ax-c11n",
+   "quote": "m ~ axc11 . Conversely, this axiom is proved from ~ ax-c11 as Theorem ~ axc11nfromc11 . This axiom was proved redundant in July 2015. See Theorem ~ axc11n . This axiom is obsolete and should no longer be used. It is prov",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [
+    "ax-10d",
+    "bj-axc11nv"
+   ],
+   "weakenings_reached": [],
+   "reachable": 181,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-c14",
+   "theorem": "axc14",
+   "kind": "redundancy",
+   "source": "ax-c14",
+   "quote": " in our predicate calculus with equality. Axiom scheme C14' in [Megill] p. 448 (p. 16 of the preprint). It is redundant if we include ~ ax-5 ; see Theorem ~ axc14 . Alternately, ~ ax-5 becomes unnecessary in principle wi",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 448,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-c16",
+   "theorem": "axc16",
+   "kind": "redundancy",
+   "source": "ax-c16",
+   "quote": "theory (see ~ dtru ), but nonetheless it is technically necessary as you can see from its uses. This axiom is redundant if we include ~ ax-5 ; see Theorem ~ axc16 . Alternately, ~ ax-5 becomes logically redundant in the ",
+   "axiom_disjoint": [
+    [
+     "x",
+     "y"
+    ]
+   ],
+   "theorem_disjoint": [
+    [
+     "x",
+     "y"
+    ]
+   ],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 216,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-c16",
+   "theorem": "axc16b",
+   "kind": "redundancy",
+   "source": "axc16b",
+   "quote": "This theorem shows that Axiom ~ ax-c16 is redundant in the presence of Theorem ~ dtruALT2 , which states simply that at least two things exist. This justifies the remark at ~ mmzfcnd.html#twoness (which links to this the",
+   "axiom_disjoint": [
+    [
+     "x",
+     "y"
+    ]
+   ],
+   "theorem_disjoint": [
+    [
+     "x",
+     "y"
+    ]
+   ],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 297,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-cnex",
+   "theorem": "axcnex",
+   "kind": "redundancy",
+   "source": "ax-cnex",
+   "quote": "The complex numbers form a set. This axiom is redundant - see ~ cnexALT - but we provide this axiom because the justification theorem ~ axcnex does not use ~ ax-rep even though the redundancy proof does. Proofs should no",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3195,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-cnex",
+   "theorem": "cnex",
+   "kind": "redundancy",
+   "source": "ax-cnex",
+   "quote": "The complex numbers form a set. This axiom is redundant - see ~ cnexALT - but we provide this axiom because the justification theorem ~ axcnex does not use ~ ax-rep even though the redundancy proof does. Proofs should no",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 1,
+   "role": "restatement",
+   "witness_path": [
+    "cnex",
+    "ax-cnex"
+   ]
+  },
+  {
+   "axiom": "ax-cnex",
+   "theorem": "cnexALT",
+   "kind": "redundancy",
+   "source": "ax-cnex",
+   "quote": "The complex numbers form a set. This axiom is redundant - see ~ cnexALT - but we provide this axiom because the justification theorem ~ axcnex does not use ~ ax-rep even though the redundancy proof does. Proofs should no",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3548,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-cnre",
+   "theorem": "axcnre",
+   "kind": "construction",
+   "source": "ax-cnre",
+   "quote": "in terms of two reals. Definition 10-1.1(v) of [Gleason] p. 130. Axiom 17 of 22 for real and complex numbers, justified by Theorem ~ axcnre . For naming consistency, use ~ cnre for new proofs. (New usage is discouraged.)",
+   "axiom_disjoint": [
+    [
+     "A",
+     "x"
+    ],
+    [
+     "A",
+     "y"
+    ],
+    [
+     "x",
+     "y"
+    ]
+   ],
+   "theorem_disjoint": [
+    [
+     "A",
+     "x"
+    ],
+    [
+     "A",
+     "y"
+    ],
+    [
+     "x",
+     "y"
+    ]
+   ],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3324,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-dc",
+   "theorem": "axdc",
+   "kind": "redundancy",
+   "source": "ax-dc",
+   "quote": "Dependent choice is equivalent to the statement that every (nonempty) pruned tree has a branch. This axiom is redundant in ZFC; see ~ axdc . But ZF+DC is strictly weaker than ZF+AC, so this axiom provides for theorems th",
+   "axiom_disjoint": [
+    [
+     "f",
+     "n"
+    ],
+    [
+     "f",
+     "x"
+    ],
+    [
+     "f",
+     "y"
+    ],
+    [
+     "f",
+     "z"
+    ],
+    [
+     "n",
+     "x"
+    ],
+    [
+     "n",
+     "y"
+    ],
+    [
+     "n",
+     "z"
+    ],
+    [
+     "x",
+     "y"
+    ],
+    [
+     "x",
+     "z"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "theorem_disjoint": [
+    [
+     "f",
+     "n"
+    ],
+    [
+     "f",
+     "x"
+    ],
+    [
+     "f",
+     "y"
+    ],
+    [
+     "f",
+     "z"
+    ],
+    [
+     "n",
+     "x"
+    ],
+    [
+     "n",
+     "y"
+    ],
+    [
+     "n",
+     "z"
+    ],
+    [
+     "x",
+     "y"
+    ],
+    [
+     "x",
+     "z"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 2693,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-distr",
+   "theorem": "axdistr",
+   "kind": "construction",
+   "source": "ax-distr",
+   "quote": "Distributive law for complex numbers (left-distributivity). Axiom 11 of 22 for real and complex numbers, justified by Theorem ~ axdistr . Proofs should normally use ~ adddi instead. (New usage is discouraged.) (Contribut",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3316,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-frege8",
+   "theorem": "pm2.04",
+   "kind": "redundancy",
+   "source": "ax-frege8",
+   "quote": " 1879 work but identical to ~ pm2.04 which can be proved from only ~ ax-mp , ~ ax-frege1 , and ~ ax-frege2 . (Redundant) Axiom 8 of [Frege1879] p. 35. (Contributed by RP, 24-Dec-2019.) (New usage is discouraged.)",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 24,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-i2m1",
+   "theorem": "axi2m1",
+   "kind": "construction",
+   "source": "ax-i2m1",
+   "quote": "i-squared equals -1 (expressed as i-squared plus 1 is 0). Axiom 12 of 22 for real and complex numbers, justified by Theorem ~ axi2m1 . (Contributed by NM, 29-Jan-1995.)",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3322,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-icn",
+   "theorem": "axicn",
+   "kind": "construction",
+   "source": "ax-icn",
+   "quote": "` _i ` is a complex number. Axiom 3 of 22 for real and complex numbers, justified by Theorem ~ axicn . (Contributed by NM, 1-Mar-1995.)",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3158,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-mulass",
+   "theorem": "axmulass",
+   "kind": "construction",
+   "source": "ax-mulass",
+   "quote": "Multiplication of complex numbers is associative. Axiom 10 of 22 for real and complex numbers, justified by Theorem ~ axmulass . Proofs should normally use ~ mulass instead. (New usage is discouraged.) (Contributed by NM",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3317,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-mulcl",
+   "theorem": "axmulcl",
+   "kind": "construction",
+   "source": "ax-mulcl",
+   "quote": "Closure law for multiplication of complex numbers. Axiom 6 of 22 for real and complex numbers, justified by Theorem ~ axmulcl . Proofs should normally use ~ mulcl instead. (New usage is discouraged.) (Contributed by NM, ",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3299,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-mulcom",
+   "theorem": "axmulcom",
+   "kind": "construction",
+   "source": "ax-mulcom",
+   "quote": "Multiplication of complex numbers is commutative. Axiom 8 of 22 for real and complex numbers, justified by Theorem ~ axmulcom . Proofs should normally use ~ mulcom instead. (New usage is discouraged.) (Contributed by NM,",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3292,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-mulf",
+   "theorem": "axmulf",
+   "kind": "construction",
+   "source": "ax-mulf",
+   "quote": " operation ` ( x e. CC , y e. CC |-> ( x x. y ) ) ` in place of ` x. ` , as seen in ~ mpomulf . This axiom is justified by Theorem ~ axmulf . (New usage is discouraged.) (Contributed by NM, 19-Oct-2004.)",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3298,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-mulrcl",
+   "theorem": "axmulrcl",
+   "kind": "construction",
+   "source": "ax-mulrcl",
+   "quote": "e law for multiplication in the real subfield of complex numbers. Axiom 7 of 22 for real and complex numbers, justified by Theorem ~ axmulrcl . Proofs should normally use ~ remulcl instead. (New usage is discouraged.) (C",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3312,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-nul",
+   "theorem": "axnul",
+   "kind": "redundancy",
+   "source": "ax-nul",
+   "quote": "The Null Set Axiom of ZF set theory. It was derived as ~ axnul above and is therefore redundant, but we state it as a separate axiom here so that its uses can be identified more easily. (Contributed by NM, 7-Aug-2003.)",
+   "axiom_disjoint": [
+    [
+     "x",
+     "y"
+    ]
+   ],
+   "theorem_disjoint": [
+    [
+     "x",
+     "y"
+    ]
+   ],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 168,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-pr",
+   "theorem": "axpr",
+   "kind": "redundancy",
+   "source": "ax-pr",
+   "quote": "The Axiom of Pairing of ZF set theory. It was derived as Theorem ~ axpr above and is therefore redundant, but we state it as a separate axiom here so that its uses can be identified more easily. (Contributed by NM, 14-No",
+   "axiom_disjoint": [
+    [
+     "w",
+     "x"
+    ],
+    [
+     "w",
+     "y"
+    ],
+    [
+     "w",
+     "z"
+    ],
+    [
+     "x",
+     "z"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "theorem_disjoint": [
+    [
+     "w",
+     "x"
+    ],
+    [
+     "w",
+     "y"
+    ],
+    [
+     "w",
+     "z"
+    ],
+    [
+     "x",
+     "z"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 328,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-pre-ltadd",
+   "theorem": "axpre-ltadd",
+   "kind": "construction",
+   "source": "ax-pre-ltadd",
+   "quote": "Ordering property of addition on reals. Axiom 20 of 22 for real and complex numbers, justified by Theorem ~ axpre-ltadd . Normally new proofs would use ~ axltadd . (New usage is discouraged.) (Contributed by NM, 13-Oct-2",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3305,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-pre-lttri",
+   "theorem": "axpre-lttri",
+   "kind": "construction",
+   "source": "ax-pre-lttri",
+   "quote": "Ordering on reals satisfies strict trichotomy. Axiom 18 of 22 for real and complex numbers, justified by Theorem ~ axpre-lttri . Note: The more general version for extended reals is ~ axlttri . Normally new proofs would ",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3256,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-pre-lttrn",
+   "theorem": "axpre-lttrn",
+   "kind": "construction",
+   "source": "ax-pre-lttrn",
+   "quote": "Ordering on reals is transitive. Axiom 19 of 22 for real and complex numbers, justified by Theorem ~ axpre-lttrn . Note: The more general version for extended reals is ~ axlttrn . Normally new proofs would use ~ lttr . (",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3257,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-pre-mulgt0",
+   "theorem": "axpre-mulgt0",
+   "kind": "construction",
+   "source": "ax-pre-mulgt0",
+   "quote": "The product of two positive reals is positive. Axiom 21 of 22 for real and complex numbers, justified by Theorem ~ axpre-mulgt0 . Normally new proofs would use ~ axmulgt0 . (New usage is discouraged.) (Contributed by NM,",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3335,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-pre-sup",
+   "theorem": "axpre-sup",
+   "kind": "construction",
+   "source": "ax-pre-sup",
+   "quote": "A nonempty, bounded-above set of reals has a supremum. Axiom 22 of 22 for real and complex numbers, justified by Theorem ~ axpre-sup . Note: Normally new proofs would use ~ axsup . (New usage is discouraged.) (Contribute",
+   "axiom_disjoint": [
+    [
+     "A",
+     "x"
+    ],
+    [
+     "A",
+     "y"
+    ],
+    [
+     "A",
+     "z"
+    ],
+    [
+     "x",
+     "y"
+    ],
+    [
+     "x",
+     "z"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "theorem_disjoint": [
+    [
+     "A",
+     "x"
+    ],
+    [
+     "A",
+     "y"
+    ],
+    [
+     "A",
+     "z"
+    ],
+    [
+     "x",
+     "y"
+    ],
+    [
+     "x",
+     "z"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3364,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-resscn",
+   "theorem": "axresscn",
+   "kind": "construction",
+   "source": "ax-resscn",
+   "quote": "The real numbers are a subset of the complex numbers. Axiom 1 of 22 for real and complex numbers, justified by Theorem ~ axresscn . (Contributed by NM, 1-Mar-1995.)",
+   "axiom_disjoint": [],
+   "theorem_disjoint": [],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3113,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-rnegex",
+   "theorem": "axrnegex",
+   "kind": "construction",
+   "source": "ax-rnegex",
+   "quote": "Existence of negative of real number. Axiom 15 of 22 for real and complex numbers, justified by Theorem ~ axrnegex . (Contributed by Eric Schmidt, 21-May-2007.)",
+   "axiom_disjoint": [
+    [
+     "A",
+     "x"
+    ]
+   ],
+   "theorem_disjoint": [
+    [
+     "A",
+     "x"
+    ]
+   ],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3323,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-rrecex",
+   "theorem": "axrrecex",
+   "kind": "construction",
+   "source": "ax-rrecex",
+   "quote": "Existence of reciprocal of nonzero real number. Axiom 16 of 22 for real and complex numbers, justified by Theorem ~ axrrecex . (Contributed by Eric Schmidt, 11-Apr-2007.)",
+   "axiom_disjoint": [
+    [
+     "A",
+     "x"
+    ]
+   ],
+   "theorem_disjoint": [
+    [
+     "A",
+     "x"
+    ]
+   ],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 3369,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-sep",
+   "theorem": "axsep",
+   "kind": "redundancy",
+   "source": "ax-sep",
+   "quote": "n axiom scheme of Zermelo and Zermelo-Fraenkel set theories. It was derived as ~ axsep above and is therefore redundant in ZF set theory, which contains ~ ax-rep as an axiom (contrary to Zermelo set theory). We state it ",
+   "axiom_disjoint": [
+    [
+     "ph",
+     "y"
+    ],
+    [
+     "ph",
+     "z"
+    ],
+    [
+     "x",
+     "y"
+    ],
+    [
+     "x",
+     "z"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "theorem_disjoint": [
+    [
+     "ph",
+     "y"
+    ],
+    [
+     "ph",
+     "z"
+    ],
+    [
+     "x",
+     "y"
+    ],
+    [
+     "x",
+     "z"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 303,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-tco",
+   "theorem": "axtco",
+   "kind": "redundancy",
+   "source": "ax-tco",
+   "quote": "The Axiom of Transitive Containment of ZF set theory. It was derived as ~ axtco above and is therefore redundant if we assume ~ ax-ext , ~ ax-rep and ~ ax-inf2 , but we state it as a separate axiom here so that its uses ",
+   "axiom_disjoint": [
+    [
+     "w",
+     "x"
+    ],
+    [
+     "w",
+     "y"
+    ],
+    [
+     "w",
+     "z"
+    ],
+    [
+     "x",
+     "y"
+    ],
+    [
+     "x",
+     "z"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "theorem_disjoint": [
+    [
+     "w",
+     "x"
+    ],
+    [
+     "w",
+     "y"
+    ],
+    [
+     "w",
+     "z"
+    ],
+    [
+     "x",
+     "y"
+    ],
+    [
+     "x",
+     "z"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "identical_including_disjoint": true,
+   "disjoint_relation": "same",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 2444,
+   "role": "derivation",
+   "witness_path": []
+  },
+  {
+   "axiom": "ax-tco",
+   "theorem": "axtco1",
+   "kind": "redundancy",
+   "source": "ax-tco",
+   "quote": "The Axiom of Transitive Containment of ZF set theory. It was derived as ~ axtco above and is therefore redundant if we assume ~ ax-ext , ~ ax-rep and ~ ax-inf2 , but we state it as a separate axiom here so that its uses ",
+   "axiom_disjoint": [
+    [
+     "w",
+     "x"
+    ],
+    [
+     "w",
+     "y"
+    ],
+    [
+     "w",
+     "z"
+    ],
+    [
+     "x",
+     "y"
+    ],
+    [
+     "x",
+     "z"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "theorem_disjoint": [
+    [
+     "w",
+     "y"
+    ],
+    [
+     "w",
+     "z"
+    ],
+    [
+     "x",
+     "y"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "identical_including_disjoint": false,
+   "disjoint_relation": "stronger",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 237,
+   "role": "restatement",
+   "witness_path": [
+    "axtco1",
+    "ax-tco"
+   ]
+  },
+  {
+   "axiom": "ax-tco",
+   "theorem": "axtco1from2",
+   "kind": "redundancy",
+   "source": "ax-tco",
+   "quote": "The Axiom of Transitive Containment of ZF set theory. It was derived as ~ axtco above and is therefore redundant if we assume ~ ax-ext , ~ ax-rep and ~ ax-inf2 , but we state it as a separate axiom here so that its uses ",
+   "axiom_disjoint": [
+    [
+     "w",
+     "x"
+    ],
+    [
+     "w",
+     "y"
+    ],
+    [
+     "w",
+     "z"
+    ],
+    [
+     "x",
+     "y"
+    ],
+    [
+     "x",
+     "z"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "theorem_disjoint": [
+    [
+     "w",
+     "y"
+    ],
+    [
+     "w",
+     "z"
+    ],
+    [
+     "x",
+     "y"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ],
+   "identical_including_disjoint": false,
+   "disjoint_relation": "stronger",
+   "weakenings_of_axiom": [],
+   "weakenings_reached": [],
+   "reachable": 282,
+   "role": "restatement",
+   "witness_path": [
+    "axtco1from2",
+    "axtco2",
+    "axtco1",
+    "ax-tco"
+   ]
+  }
+ ]
+}

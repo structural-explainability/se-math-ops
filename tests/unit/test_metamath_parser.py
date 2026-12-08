@@ -101,3 +101,37 @@ def test_line_numbers(mini_text):
     lines = mini_text.splitlines()
     for label in ("wi", "mp", "a1ii", "unfinished"):
         assert lines[s[label].line - 1].lstrip().startswith(label + " ")
+
+
+DISJOINT_DB = """
+$c wff |- -> ( ) $.
+$v x y z w $.
+wx $f wff x $.
+wy $f wff y $.
+wz $f wff z $.
+ww $f wff w $.
+$d x w $.
+${
+  $d x y z $.
+  ax-a $a |- ( x -> y ) $.
+  ${
+    h1 $e |- z $.
+    ax-b $a |- x $.
+  $}
+$}
+ax-c $a |- ( x -> y ) $.
+ax-d $a |- ( x -> w ) $.
+"""
+
+
+def test_mandatory_disjoint_pairs_follow_scope_and_variables():
+    db = parse(DISJOINT_DB)
+    # Only pairs among the assertion's own variables; the global (x, w)
+    # does not apply because w does not occur.
+    assert db.disjoint["ax-a"] == (("x", "y"),)
+    # A variable of an essential hypothesis is mandatory too.
+    assert db.disjoint["ax-b"] == (("x", "z"),)
+    # The scoped $d ends with its scope; the global one stays active.
+    assert "ax-c" not in db.disjoint
+    assert db.disjoint["ax-d"] == (("w", "x"),)
+    assert db.disjoint_declarations == 2

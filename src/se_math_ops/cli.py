@@ -86,7 +86,12 @@ CAPABILITIES: tuple[tuple[str, str, str], ...] = (
         "lean/Invoke-MathlibVerification.ps1",
     ),
     (
-        "Mathlib verification tiers C and D; dependency extraction (prepared)",
+        "Mathlib declaration references (run 2026-12-07)",
+        "implemented",
+        "lean/Invoke-MathlibDependencies.ps1",
+    ),
+    (
+        "Mathlib verification tiers C and D (prepared)",
         "planned",
         "lean/",
     ),
@@ -256,7 +261,9 @@ def cmd_metamath_inventory(args: argparse.Namespace) -> int:
     report = validate(db)
     summary, records = build_inventory(db, report, source)
     out = layout.derived_dir(corpus.id, version.id)
-    written = write_inventory(out, summary, records, summary["sections"])
+    written = write_inventory(
+        out, summary, records, summary["sections"], disjoint=db.disjoint
+    )
     done = time.perf_counter()
     c = summary["counts"]
     print(

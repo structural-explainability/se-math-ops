@@ -93,6 +93,8 @@ def test_inventory_and_observatory(repo, capsys):
         .read_text(encoding="utf-8")
         .splitlines()
     ]
+    # Disjoint-variable pairs go to their own file; the fixture declares none.
+    assert (derived / "disjoint.jsonl").read_text(encoding="utf-8") == ""
     a1i = next(r for r in records if r["label"] == "a1i")
     assert a1i["cross_references"] == ["ax-1"]
     assert a1i["new_usage_discouraged"] is True

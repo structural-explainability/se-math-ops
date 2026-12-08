@@ -31,9 +31,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   plan mode, preflight against the pin list, disk estimates, resumable
   steps, chained amendments and checksummed evidence (`lean/`); Lean
   axiom audit of every declaration, confirmed by `Lean.collectAxioms` on
-  flagged declarations and a sample; declaration reference extraction
-  (prepared); `mathlib evidence` reads and checks the evidence without
-  running Lean.
+  flagged declarations and a sample; declaration reference extraction,
+  run on the verified artifacts (`20261208T002203Z`); `mathlib evidence`
+  reads and checks the evidence without running Lean.
 - Decisions D-011 to D-016.
 
 - Independently executable Metamath structural-analysis CLI for reference
@@ -50,6 +50,16 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   the structural records, with contributor credit and verbatim quotes;
   `recoveries.md` frames the MO-009 follow-ups as recoveries of documented
   results, not discoveries.
+- `metamath inventory` also writes `disjoint.jsonl`: the mandatory
+  disjoint-variable (`$d`) pairs of each assertion. Existing derived files
+  keep their bytes.
+- MO-009D snapshot-v2 (`controls_disjoint.py`): the documented pairs
+  compared with `$d` conditions; snapshot-v1 kept as recorded.
+- MO-010A: Mathlib's deprecations collected from source (date,
+  replacement, message, module header authors), and each deprecated
+  alias checked against the declaration references.
+- Investigation scripts hash their own code with LF line endings, so the
+  recorded `code_sha256` is the same on every checkout.
 
 ### Changed
 
@@ -71,10 +81,19 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   sequences or occurrence counts. No proof verification or mechanism-equivalence
   claim. Browser rendering validation remains outstanding.
 
-- MO-009D recovers all 24 documented construction pairs, 14 of 22 documented
-  redundancy derivations and the dependence of the three former axioms
-  (Schmidt, Fenton). Misses: derivations from `$d`-weakened forms (no `$d`
-  conditions in the records) and former-axiom status (one snapshot).
+- MO-009D recovers all 24 documented construction pairs and the
+  dependence of the three former axioms (Schmidt, Fenton). With `$d`
+  conditions (snapshot-v2), all 22 documented redundancy pairs agree with
+  their source comments, including `ax13`'s derivation through the
+  weakened `ax13v`. Former-axiom status needs an earlier snapshot.
+
+- Mathlib declaration references extracted for 608,072 declarations
+  (10,135,259 type and 16,655,498 value reference edges) from the same
+  compiled library that tier B replayed.
+
+- MO-010A: 6,407 dated deprecations in Mathlib. All 4,761 deprecated
+  aliases that name a replacement refer to it, and only to it, in the
+  elaborated library.
 
 ---
 
@@ -209,12 +228,14 @@ uv run se-math-ops observatory build
 
 Confirm that recorded investigations reproduce.
 MO-009 recomputes in memory and exits 1 on any difference.
-MO-009D writes to an ignored folder, then compares with the recorded evidence.
+MO-009D (snapshots v1 and v2) writes to an ignored folder, then compares with the recorded evidence.
 
 ```shell
 uv run python exploratory/investigations/mo-009-structural-analysis/reproduce.py
 uv run python exploratory/investigations/mo-009d-documented-results/controls.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/checks/mo-009d
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-009d/evidence.json', 'exploratory/investigations/mo-009d-documented-results/runs/snapshot-v1/evidence.json', shallow=False))"
+uv run python exploratory/investigations/mo-009d-documented-results/controls_disjoint.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/checks/mo-009d-v2
+uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-009d-v2/evidence.json', 'exploratory/investigations/mo-009d-documented-results/runs/snapshot-v2/evidence.json', shallow=False))"
 ```
 
 Lean verification of Mathlib (Windows PowerShell or PowerShell 7).
@@ -226,6 +247,22 @@ See [docs/en/verification.md](docs/en/verification.md).
 ```pwsh
 .\lean\Invoke-MathlibVerification.ps1 -Workspace C:\lean\mathlib-6ab08a03
 .\lean\Invoke-MathlibVerification.ps1 -Workspace C:\lean\mathlib-6ab08a03 -Execute
+```
+
+Declaration references, in the workspace that verification checked.
+Extraction took under 3 minutes in run `20261208T002203Z`.
+
+```pwsh
+.\lean\Invoke-MathlibDependencies.ps1 -Workspace C:\lean\mathlib-6ab08a03 -VerificationRunId 20261207T214500Z
+.\lean\Invoke-MathlibDependencies.ps1 -Workspace C:\lean\mathlib-6ab08a03 -VerificationRunId 20261207T214500Z -Execute
+```
+
+MO-010A reads the references of run `20261208T002203Z`, writes to an
+ignored folder, then compares with the recorded evidence and rows.
+
+```shell
+uv run python exploratory/investigations/mo-010a-mathlib-deprecations/deprecations.py corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/checks/mo-010a corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl
+uv run python -c "import filecmp, sys; d = 'exploratory/investigations/mo-010a-mathlib-deprecations/runs/snapshot-v1/'; sys.exit(not all(filecmp.cmp('corpus/derived/checks/mo-010a/' + n, d + n, shallow=False) for n in ('evidence.json', 'deprecations.jsonl')))"
 ```
 
 Check the latest recorded Lean evidence (runs no Lean), then lint and build.

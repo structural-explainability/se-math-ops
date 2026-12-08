@@ -17,6 +17,7 @@ of each result the structural records recover.
 
   The construction pairs are those whose theorem is described as
   "construction-dependent".
+
 - **Measurements.** Three per pair:
   - whether the statements are identical (same formula and same essential
     hypotheses);
@@ -58,7 +59,7 @@ reachability recovers the axiom boundary without reading the comments.
 Commentary links are not proof edges, so the instrument keeps the two
 separate. Here the two kinds of evidence agree.
 
-## 2. Redundant axioms: 14 derivations and 8 restatements
+## 2. Redundant axioms (snapshot-v1)
 
 Twenty-two documented pairs have identical statements.
 
@@ -83,14 +84,17 @@ Twenty-two documented pairs have identical statements.
   - `ax12`, `ax13` and `ax13v`;
   - `axtco1` and `axtco1from2`.
 
-**Negative result (instrument limit).** `ax13` derives `ax-13` from `ax13v`
-(NM, 2015-12-21). `ax13v` is a weakening of `ax-13` by disjoint-variable
+**Snapshot-v1 miss, recovered in snapshot-v2 (§4).** `ax13` derives `ax-13`
+from `ax13v` (NM, 2015-12-21). `ax13v` weakens `ax-13` by disjoint-variable
 conditions, and by design it is the only theorem that references `ax-13`.
-The source documents a real result: the weakened form is sufficient. The
-closure test reports a restatement because the records lack `$d`
-conditions, so the instrument cannot tell a weakening from a copy. `ax12`
-fails the same way (`ax12 → axc11r → ax-12`). Recovering these results
-needs `$d` conditions in the derived records.
+Without `$d` conditions in the records, v1 could not tell this weakening
+from a copy.
+
+**Correction (2026-12-07).** An earlier version of this section also
+counted `ax12` as a miss. That was wrong. The source calls `ax12` a
+rederivation "from ~ ax12v …, ~ axc11r , and ~ axc15", and the comment on
+`axc11r` notes "the use of ~ ax-12 (and not merely ~ ax12v …)". The
+structure (`ax12 → axc11r → ax-12`) matches the documented result.
 
 ## 3. Former axioms: status not recoverable, dependency recovered
 
@@ -109,19 +113,51 @@ Each is "Based on ideas by Eric Schmidt" and credited to Scott Fenton,
 
   So the present structure shows that the documented dependence holds.
   The `addcom` path is the one MO-009C recorded.
+
 - **Not recovered (negative result).** No current axiom has the same
   statement as any of the three. A single snapshot shows only that they are
-  derived. That they *were* axioms is recorded only in the comments.
+  derived. That they _were_ axioms is recorded only in the comments.
   Recovering the change itself needs an earlier acquired snapshot.
+
+## 4. Snapshot-v2: with disjoint-variable conditions
+
+`se-math-ops metamath inventory` now also writes `disjoint.jsonl`: the
+mandatory `$d` pairs of each assertion, 17,809 of them in this snapshot.
+The existing derived files are byte-identical. Script
+`controls_disjoint.py`, evidence `runs/snapshot-v2/evidence.json`.
+Snapshot-v1 is kept as it was.
+
+The records agree with the source where the source states the conditions.
+`ax13v` has the pairs `(x, z)` and `(y, z)`, and its comment describes
+"distinct variable restrictions on pairs `x , z` and `y , z`".
+
+Results for the same 46 documented pairs:
+
+- **Construction pairs.** 24 of 24 remain identical once `$d` conditions are
+  included, and all 24 are derivations.
+- **Redundancy pairs.** 18 of 22 are identical including `$d`. Each pair now
+  agrees with what its source comment documents:
+  - **Derivations, 14.** As in v1, the closure avoids the axiom. These
+    include `ax13w`, which "Uses only Tarski's FOL axiom schemes".
+  - **Derivation through a weakening, 1.** `ax13`. Every route from `ax13`
+    to `ax-13` passes through `ax13v`, a weakening (same formula, more `$d`
+    pairs). The witness path is `ax13 → ax13lem1 → ax13v → ax-13`.
+  - **Proved from the axiom, 7, each as documented:**
+    - `hbn1` and `cnex`, aliases;
+    - `ax5ALT`, which "simply repeats" `ax-5`;
+    - `ax12`, rederived through `axc11r`, which uses `ax-12`;
+    - `ax13v`, a weaker form with more `$d` pairs;
+    - `axtco1` and `axtco1from2`, stronger forms with fewer `$d` pairs.
+      The source says `axtco1` "generalizes the statement of ~ ax-tco".
 
 ## Summary
 
-| Documented result                       | Pairs | Recovered by structure            |
-| --------------------------------------- | ----: | --------------------------------- |
-| Construction justifies axiom            |    24 | 24 (all three measures)           |
-| Axiom redundant, identical theorem      |    22 | 14 as derivations; 8 restatements |
-| Former axiom now dependent on others    |     3 | dependency yes; former status no  |
+| Documented result                    | Pairs | Recovered by structure                                      |
+| ------------------------------------ | ----: | ----------------------------------------------------------- |
+| Construction justifies axiom         |    24 | 24 (all measures, including `$d`)                           |
+| Axiom redundant, same formula        |    22 | 22 agree with the source (v2); 15 derived without the axiom |
+| Former axiom now dependent on others |     3 | dependency yes; former status needs an earlier snapshot     |
 
 Comments supply the history and the credit, and the structure confirms the
-relations they state. Each miss names a field to add to the derived records:
-`$d` conditions and earlier snapshots.
+relations they state. Adding `$d` conditions closed the v1 gap. The former
+axioms' status needs an earlier snapshot (roadmap R-6).

@@ -40,6 +40,8 @@ Results so far, each with preserved evidence:
   ([Lean Verification](verification.md), tier B).
 - Structural records recover results set.mm documents about its own
   axioms, credited to their contributors (MO-009D).
+- Mathlib's declaration references agree with all 4,761 deprecated
+  aliases whose contributors named a replacement (MO-010A).
 
 ## Principles
 

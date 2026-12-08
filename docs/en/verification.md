@@ -1,7 +1,8 @@
 # Lean Verification
 
-Status: tiers A and B ran on 2026-12-07 (run `20261207T214500Z`).
-Tiers C and D and the dependency runner are prepared.
+Status: tiers A and B ran on 2026-12-07 (run `20261207T214500Z`), and
+dependency extraction on the same artifacts (run `20261208T002203Z`).
+Tiers C and D are prepared.
 
 The procedure checks the pinned Mathlib snapshot
 (`2026-12-07-6ab08a03`, revision `6ab08a03`) with Mathlib's own tooling.
@@ -34,6 +35,33 @@ Tiers A and B, Windows 11, Windows PowerShell 5.1, 46 minutes in all.
 
 `uv run se-math-ops mathlib evidence` summarizes the run and confirms
 every recorded checksum.
+
+## Results of Dependency Run `20261208T002203Z`
+
+Run with `-VerificationRunId 20261207T214500Z`, in the workspace that run
+checked, about 170 s in all.
+
+- `MathOpsDependencies.lean` recorded 608,072 declarations in 11,393
+  loaded modules, the same counts as the axiom audit.
+  - 594,257 have a value.
+  - 218,856 have Lean-generated (internal) names.
+  - Type references: 10,135,259 edges. Value references: 16,655,498.
+- `references/dependencies.jsonl` is 706 MB, one line per declaration.
+- The runner records the artifacts' provenance as stated, not checked. A
+  comparison of its `artifacts-workspace.tsv` with the verification
+  run's `artifacts-cached.tsv` found:
+  - every `.olean`, `.olean.private` and `.olean.server` file identical;
+  - 13 additional `mk_all` files, built by the verification run's
+    `mk_all --check` step after its listing was taken;
+  - one changed file, `Mathlib/CategoryTheory/Functor/ReflectsIso/Balanced.olean.hash`
+    (15 bytes before, 16 after), which Lake rewrote during the
+    verification run's status checks.
+
+So the extracted references come from the same compiled library that
+tier B replayed through the kernel.
+
+MO-010A uses these records to check Mathlib's deprecated aliases against
+their documented replacements.
 
 ## Tiers
 
@@ -263,6 +291,9 @@ step's JSON record holds its time, disk change and sampled peak memory.
 
 The toolchain install took about 190 s in an earlier setup step.
 
+Measured in dependency run `20261208T002203Z`: hashing the build
+artifacts 119 s; extraction 50 s at 7.9 GiB peak memory.
+
 Estimates for what has not yet run, and for disk:
 
 | Item                                          | Estimate                                                             | Basis                               |
@@ -271,7 +302,6 @@ Estimates for what has not yet run, and for disk:
 | Toolchain installed                           | about 3 GB                                                           | Estimate                            |
 | Clone at the pinned revision                  | 0.2 to 1 GB (more with full history)                                 | Estimate; pinned files total 103 MB |
 | Tier A: cache download and unpacked artifacts | about 12 GB                                                          | Estimate                            |
-| Dependency extraction                         | minutes; memory as for the axiom audit                               | Estimate; loads the whole library   |
 | Tier C                                        | 2 to 6 hours on 8 or more cores; 16 GB RAM advised; about 12 GB disk | Estimate                            |
 | Tier D export                                 | several GB of text                                                   | Estimate                            |
 
@@ -291,9 +321,9 @@ a 20% margin (`-DiskMarginPercent`, `-AllowLowDisk`).
 
 - Tiers A and B have run on Windows PowerShell 5.1. The runners' plan,
   resume and refusal paths were also exercised with stub commands on
-  Windows PowerShell 5.1 and PowerShell 7. Tiers C and D and the
-  dependency runner are prepared; their first runs will add measured
-  figures.
+  Windows PowerShell 5.1 and PowerShell 7. The dependency runner
+  ran once (`20261208T002203Z`). Tiers C and D are prepared; their first
+  runs will add measured figures.
 - `v4.37.0-rc2` is a prerelease toolchain, as pinned by Mathlib.
 - Mathlib's cache does not verify downloaded bytes against a published
   digest; it identifies inputs, not bytes. The run records SHA-256 of

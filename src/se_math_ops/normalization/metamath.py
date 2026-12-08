@@ -83,6 +83,11 @@ class Database:
     comments: int = 0
     max_scope_depth: int = 0
     includes: list[str] = field(default_factory=list)
+    # Mandatory disjoint-variable pairs per assertion label: active `$d`
+    # pairs whose variables both occur in the assertion or its essential
+    # hypotheses. Kept apart from Statement so statement records keep their
+    # established shape.
+    disjoint: dict[str, tuple[tuple[str, str], ...]] = field(default_factory=dict)
 
 
 def _header(comment: str) -> tuple[int, str, str] | None:
@@ -144,6 +149,26 @@ def _end(
     return match
 
 
+def _mandatory_disjoint(
+    math: list[str],
+    hypotheses: list[list[str]],
+    variable_names: set[str],
+    scope_disjoint: list[list[tuple[str, ...]]],
+) -> tuple[tuple[str, str], ...]:
+    """Active `$d` pairs restricted to an assertion's mandatory variables."""
+    mandatory = {t for t in math if t in variable_names}
+    for hyp in hypotheses:
+        mandatory.update(t for t in hyp if t in variable_names)
+    pairs: set[tuple[str, str]] = set()
+    for scope in scope_disjoint:
+        for group in scope:
+            present = sorted(v for v in set(group) if v in mandatory)
+            for i, x in enumerate(present):
+                for y in present[i + 1 :]:
+                    pairs.add((x, y))
+    return tuple(sorted(pairs))
+
+
 def parse(text: str) -> Database:
     """Parse the text of a Metamath database.
 
@@ -160,6 +185,9 @@ def parse(text: str) -> Database:
     db = Database()
     lines = _LineIndex(text)
     scope_hyps: list[list[str]] = [[]]
+    scope_disjoint: list[list[tuple[str, ...]]] = [[]]
+    variable_names: set[str] = set()
+    hypothesis_math: dict[str, list[str]] = {}
     section_stack: list[int] = []  # indexes into db.sections
     last_comment = ""
     pending_label: tuple[str, int] | None = None
@@ -198,6 +226,7 @@ def parse(text: str) -> Database:
 
         if token == "${":
             scope_hyps.append([])
+            scope_disjoint.append([])
             db.max_scope_depth = max(db.max_scope_depth, len(scope_hyps) - 1)
             continue
 
@@ -206,17 +235,21 @@ def parse(text: str) -> Database:
                 msg = f"Unmatched '$}}' on line {line}."
                 raise MetamathSyntaxError(msg)
             scope_hyps.pop()
+            scope_disjoint.pop()
             continue
 
         if token in {"$c", "$v", "$d"}:
             end = _end(STATEMENT_END, text, pos, token, line)
-            count = len(text[pos : end.start()].split())
+            symbols = text[pos : end.start()].split()
+            count = len(symbols)
             if token == "$c":
                 db.constants += count
             elif token == "$v":
                 db.variables += count
+                variable_names.update(symbols)
             else:
                 db.disjoint_declarations += 1
+                scope_disjoint[-1].append(tuple(symbols))
             pos = end.end()
             continue
 
@@ -259,6 +292,16 @@ def parse(text: str) -> Database:
                 )
             if keyword == "e":
                 scope_hyps[-1].append(label)
+                hypothesis_math[label] = math_tokens[1:]
+            if keyword in {"a", "p"}:
+                pairs = _mandatory_disjoint(
+                    math_tokens[1:],
+                    [hypothesis_math[h] for h in statement.essential_hypotheses],
+                    variable_names,
+                    scope_disjoint,
+                )
+                if pairs:
+                    db.disjoint[label] = pairs
             if keyword == "p":
                 fmt, refs, steps, incomplete = _parse_proof(proof_tokens)
                 statement.proof_format = fmt

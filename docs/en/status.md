@@ -23,13 +23,14 @@ Code with automated tests, run on acquired data.
 | Interactive Mathlib inventory page                                                  | `se-math-ops observatory build`                      |
 | Reading and checking Lean verification evidence (runs no Lean)                      | `se-math-ops mathlib evidence`                       |
 | Mathlib verification, tiers A and B ([Lean Verification](verification.md))          | `lean/Invoke-MathlibVerification.ps1`                |
+| Mathlib declaration references ([Lean Verification](verification.md))               | `lean/Invoke-MathlibDependencies.ps1`                |
 
 ## Proposed
 
 | Capability                                                                                                             | Where it will live                     |
 | ---------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
 | Proof checking with an external Metamath verifier                                                                      | `configs/verifiers.toml`               |
-| Mathlib tiers C and D, dependency extraction (prepared; see [Lean Verification](verification.md))                      | `lean/`                                |
+| Mathlib tiers C and D (prepared; see [Lean Verification](verification.md))                                             | `lean/`                                |
 | NaturalProofs, LeanDojo, Mizar, AFP                                                                                    | `configs/corpora.toml`                 |
 | Dependency graph and provenance network views                                                                          | `visualization`                        |
 | Candidate mechanism extraction and representation                                                                      | `extraction`, `representation`         |

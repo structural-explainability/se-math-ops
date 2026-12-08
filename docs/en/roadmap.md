@@ -37,4 +37,14 @@ Proposed 2026-12-07 after MO-009 and its follow-ups
 | R-6 | An earlier set.mm revision: the `addcom` axiom-to-theorem change      |
 | R-7 | Revision series: identity and attribution under real transformations  |
 
+Progress:
+
+- R-1: in progress. MO-009D covers set.mm's documented axiom results.
+  MO-010A covers Mathlib's deprecated aliases, and all 4,761 that name a
+  replacement are recovered.
+- R-2: `$d` conditions are in the derived records (`disjoint.jsonl`).
+  MO-009D snapshot-v2 uses them to recover `ax13`.
+- R-4: done. Axiom audit in run `20261207T214500Z`; declaration
+  references in run `20261208T002203Z`.
+
 There are no completion deadlines.

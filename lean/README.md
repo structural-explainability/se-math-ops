@@ -4,8 +4,9 @@ Runners and Lean scripts for checking the pinned Mathlib snapshot with
 Mathlib's own tooling. Design, tiers, commands and estimates:
 [docs/en/verification.md](../docs/en/verification.md).
 
-Tiers A and B ran on 2026-12-07 (run `20261207T214500Z`); tiers C and D
-and the dependency runner are prepared.
+Tiers A and B ran on 2026-12-07 (run `20261207T214500Z`), and the
+dependency runner on the same artifacts (run `20261208T002203Z`); tiers C
+and D are prepared.
 
 | File                             | Purpose                                                 |
 | -------------------------------- | ------------------------------------------------------- |

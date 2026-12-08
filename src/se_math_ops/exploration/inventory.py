@@ -281,9 +281,18 @@ def build_inventory(
 
 
 def write_inventory(
-    out_dir: Path, summary: dict, records: list[dict], sections: list[dict]
+    out_dir: Path,
+    summary: dict,
+    records: list[dict],
+    sections: list[dict],
+    disjoint: dict[str, tuple[tuple[str, str], ...]] | None = None,
 ) -> list[Path]:
-    """Write derived artifacts; return the paths written."""
+    """Write derived artifacts; return the paths written.
+
+    With ``disjoint``, also write ``disjoint.jsonl``: one line per assertion
+    with mandatory disjoint-variable pairs, in source order. It is a
+    separate file so that ``statements.jsonl`` keeps its established bytes.
+    """
     out_dir.mkdir(parents=True, exist_ok=True)
     written = []
     statements_path = out_dir / "statements.jsonl"
@@ -292,6 +301,14 @@ def write_inventory(
             handle.write(json.dumps(record, ensure_ascii=False, separators=(",", ":")))
             handle.write("\n")
     written.append(statements_path)
+    if disjoint is not None:
+        disjoint_path = out_dir / "disjoint.jsonl"
+        with disjoint_path.open("w", encoding="utf-8", newline="\n") as handle:
+            for label, pairs in disjoint.items():
+                row = {"label": label, "pairs": [list(p) for p in pairs]}
+                handle.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")))
+                handle.write("\n")
+        written.append(disjoint_path)
     for name, payload in (
         ("inventory.json", summary),
         ("sections.json", sections),

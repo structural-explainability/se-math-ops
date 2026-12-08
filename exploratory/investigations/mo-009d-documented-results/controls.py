@@ -51,6 +51,15 @@ FORMERLY = re.compile(
 )
 
 
+def code_sha256(path: Path) -> str:
+    """SHA-256 of a source file with LF line endings, as Git stores it.
+
+    WHY: checkouts may write CRLF; hashing LF keeps the value the same on
+    every machine and checkout.
+    """
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
 def load(derived: Path) -> dict[str, dict]:
     """Read statements.jsonl into a label index."""
     rows = {}
@@ -246,9 +255,7 @@ def main(derived: Path, out_dir: Path) -> None:
         "semantics": "Distinct proof reference-table labels; complete for axiom reachability, "
         "not decoded proof steps. Comments quoted verbatim. No proof verifier run.",
         "input_sha256": inputs,
-        "code_sha256": {
-            "controls.py": hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
-        },
+        "code_sha256": {"controls.py": code_sha256(Path(__file__))},
         "summary": summary,
         "pairs": results,
         "formerly_axioms": formerly,
