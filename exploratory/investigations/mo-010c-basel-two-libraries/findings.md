@@ -776,6 +776,32 @@ witness paths are longer and cross more areas. Each strip is one
 shortest path among many, so it shows where a route can run, not the
 route the authors had in mind.
 
+## 16. The four tool pairs, drawn
+
+`toolpairs.py` draws section 12's four pairs on one chart
+(`runs/toolpairs-v1/toolpairs.html`, evidence
+`runs/toolpairs-v1/evidence.json`). For each pair and library it counts
+the references between the proof's own part (section 7's family) and
+the tool: 1 when a family member uses it directly, otherwise the steps
+after the last family member on `pairs.py`'s shortest path. The chart
+marks whether the declaration reached is the designated one or another
+form. Section 12's "same statement form" column is shown beside it as
+investigator reading.
+
+| Pair                     | set.mm                               | Mathlib                          |
+| ------------------------ | ------------------------------------ | -------------------------------- |
+| Ptolemy and chords       | not reached                          | 1                                |
+| Heron and law of cosines | 1                                    | 2, through the alias `law_cos`   |
+| Taylor and L'Hôpital     | 1                                    | not reached                      |
+| Area of a circle and FTC | 1, through `ftc2nc` (section 9)      | 2, through a form one step above |
+
+Drawn together, the pairs split as section 12 reads them. The two pairs
+with the same statement form use the tool in both libraries, within two
+references. The two with different forms use it in one library only.
+Where a step is added, it passes through another form of the tool (a
+restatement, an alias, a variant), not a different argument. Four pairs are too few to
+generalize from (Next).
+
 ## Summary
 
 | Question                                           | Result                                                           |
@@ -794,6 +820,7 @@ route the authors had in mind.
 | Closure in place before the theorem entered        | median 77% set.mm, 78% Mathlib (Basel: 70%, 90%)                 |
 | Size of a proof's boundary (distinct targets)      | median 158 set.mm, 190 Mathlib; Leibniz: 287 and 328             |
 | Witness path steps named by source text            | Basel 24/55 set.mm, 2/150 Mathlib; Leibniz 7/45, 2/159           |
+| Tool pairs used in both libraries (of four)        | 2, both where the lists name the same statement form             |
 
 The two libraries' own theorem lists give the correspondence that R-5
 needs. Reach through the other listed theorems shows each formalization's
@@ -847,6 +874,5 @@ compares, run twice, pass.
 - A restatement test for Mathlib (section 10) needs declaration types,
   which the dependency run does not record; a later Lean run could add
   them.
-- The other planned view: the four tool pairs side by side.
 - Per-declaration credit in Mathlib (section 11) would need the
   repository's history, which the pinned snapshot does not include.

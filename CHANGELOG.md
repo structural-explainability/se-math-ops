@@ -108,6 +108,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - MO-010C strips (`strips.py`): the Basel and Leibniz witness paths as
   strips, one cell per step, colored by library area (set.mm part,
   Mathlib module area), with steps named by the source text outlined.
+- MO-010C tool pairs (`toolpairs.py`): section 12's four pairs on one
+  chart, references from each proof's own part to its tool in each
+  library, with designated declarations and other forms marked.
 - Investigation scripts hash their own code with LF line endings, so the
   recorded `code_sha256` is the same on every checkout. MO-009's
   `file-hashes.json` now uses the same rule (correction noted in its
@@ -405,6 +408,8 @@ uv run python exploratory/investigations/mo-010c-basel-two-libraries/boundary.py
 uv run python -c "import filecmp, sys; sys.exit(not all(filecmp.cmp(f'corpus/derived/checks/mo-010c-boundary/{n}', f'exploratory/investigations/mo-010c-basel-two-libraries/runs/boundary-v1/{n}', shallow=False) for n in ('evidence.json', 'boundary.html')))"
 uv run python exploratory/investigations/mo-010c-basel-two-libraries/strips.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 exploratory/investigations/mo-010c-basel-two-libraries/runs corpus/derived/checks/mo-010c-strips
 uv run python -c "import filecmp, sys; sys.exit(not all(filecmp.cmp(f'corpus/derived/checks/mo-010c-strips/{n}', f'exploratory/investigations/mo-010c-basel-two-libraries/runs/strips-v1/{n}', shallow=False) for n in ('evidence.json', 'strips.html')))"
+uv run python exploratory/investigations/mo-010c-basel-two-libraries/toolpairs.py exploratory/investigations/mo-010c-basel-two-libraries/runs corpus/derived/checks/mo-010c-toolpairs
+uv run python -c "import filecmp, sys; sys.exit(not all(filecmp.cmp(f'corpus/derived/checks/mo-010c-toolpairs/{n}', f'exploratory/investigations/mo-010c-basel-two-libraries/runs/toolpairs-v1/{n}', shallow=False) for n in ('evidence.json', 'toolpairs.html')))"
 ```
 
 Check the latest recorded Lean evidence (runs no Lean), then lint and build.

@@ -40,7 +40,8 @@ differ:
   the reach matrix;
 - a view of each proof's own part and its boundary, both libraries side
   by side;
-- the Basel and Leibniz witness paths drawn as strips by library area.
+- the Basel and Leibniz witness paths drawn as strips by library area;
+- section 12's four tool pairs drawn on one chart.
 
 Scope:
 
