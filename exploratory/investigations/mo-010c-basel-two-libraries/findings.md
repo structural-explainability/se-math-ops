@@ -585,6 +585,41 @@ declaration one step above the listed one.
 Reading: here the two formalizations share both the statement's idea and
 the tool, as Leibniz's do (section 4).
 
+### Taylor's theorem (#35) and L'Hôpital's rule (#64)
+
+| Library | Tool reached | Where                             |
+| ------- | ------------ | --------------------------------- |
+| set.mm  | yes          | `taylthlem2` uses `lhop` directly |
+| Mathlib | no           |                                   |
+
+- set.mm, `taylth` (Mario Carneiro): "The Taylor polynomial of a ` N `
+  -times differentiable function is such that the error term goes to
+  zero faster than ` ( x - B ) ^ N `." Its lemma `taylthlem1` explains
+  the tool: "This is the main part of Taylor's theorem, except for the
+  induction step, which is supposed to be proven using L'H&ocirc;pital's
+  rule. However, since our proof of L'H&ocirc;pital assumes that ` S = RR
+  ` , we can only do this part generically, and for ~ taylth itself we
+  must restrict to ` RR ` ."
+- Mathlib lists three declarations for #35, all with an explicit
+  remainder. The first, `taylor_mean_remainder_lagrange`
+  (`Analysis.Calculus.Taylor`, Moritz Doll), is "Taylor's theorem with the
+  Lagrange form of the remainder", and its proof comment reads "We apply
+  the general theorem with g(t) = (x - t)^(n+1)". None of the three
+  reaches L'Hôpital's rule (the reach of section 3 covers every listed
+  declaration of a number).
+- The same Mathlib module also proves the little-o form that set.mm
+  lists, `taylor_isLittleO` ("**Taylor's theorem** using little-o
+  notation"), which Mathlib's list does not name. In the pinned source its
+  proof is also an induction on `n`, and the step applies
+  `Convex.isLittleO_pow_succ_real` from `Analysis.Calculus.MeanValue`.
+
+Reading: the two lists name different forms of Taylor's theorem, little-o
+in set.mm and explicit remainders in Mathlib. For the little-o form both
+libraries argue by induction on `n`, and they differ in the step: set.mm
+takes L'Hôpital's rule, as its comment says, and Mathlib a lemma from its
+mean value module. Its own comment also records a cost of the choice: the
+restriction to ` RR `, inherited from set.mm's L'Hôpital.
+
 ## Summary
 
 | Question                                           | Result                                                           |
