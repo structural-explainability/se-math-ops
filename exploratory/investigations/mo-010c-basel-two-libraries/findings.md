@@ -559,6 +559,32 @@ sines in set.mm and distances between points in Mathlib, and each proof
 uses tools suited to its statement. As with the quartic (section 9), the
 reach follows the statement.
 
+### Heron's formula (#57) and the law of cosines (#94)
+
+| Library | Tool reached | Where                                                                                        |
+| ------- | ------------ | -------------------------------------------------------------------------------------------- |
+| set.mm  | yes          | `heron` uses `lawcos` directly                                                               |
+| Mathlib | yes          | `mul_sin_eq_sqrt_mul_sub_mul_sub_mul_sub` uses `law_cos`, an alias of the listed declaration |
+
+- set.mm, `heron` (Mario Carneiro, "Based on work by Jon Pennant"): "the
+  area of the triangle, represented here as ` ( 1 / 2 ) x. X x. Y x. abs
+  ( sin O ) ` , is equal to the square root of ` S x. ( S - X ) x. ( S -
+  Y ) x. ( S - Z ) `".
+- Mathlib, `EuclideanGeometry.mul_sin_eq_sqrt_mul_sub_mul_sub_mul_sub`
+  (`Geometry.Euclidean.Volume.Triangle`, Weiyi Wang and Matt Kempster):
+  "We show this by equating this formula to `2⁻¹ * a * c * sin γ`, where
+  `γ` is the angle opposite the side `b`." Its proof applies
+  `law_cos p₁ p₂ p₃`, declared as `alias law_cos :=
+  dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle`.
+
+Both proofs pass through the area as half a product of two sides and the
+sine of their angle, and use the law of cosines directly. Section 7 did
+not count Mathlib's use as a direct one, because the alias is a separate
+declaration one step above the listed one.
+
+Reading: here the two formalizations share both the statement's idea and
+the tool, as Leibniz's do (section 4).
+
 ## Summary
 
 | Question                                           | Result                                                           |
@@ -597,6 +623,8 @@ by another.
   Section 9 recovers three such reaches from records; forms without a
   restatement or a relating citation still need reading.
 - Mathlib credit is per module header, not per declaration (section 11).
+- An alias stands between a use and the listed declaration, so section 7
+  misses direct uses through aliases (section 12, Heron).
 - A Mathlib module is a coarse family: it may hold general results not
   written for the theorem, as `ZetaValues` does. set.mm families rely on
   comment and label conventions.
