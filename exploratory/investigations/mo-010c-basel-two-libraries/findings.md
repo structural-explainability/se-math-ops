@@ -136,27 +136,92 @@ itself.
 
 **Reach.** The two proofs share five listed theorems, numbers 25, 44, 63,
 66 and 79. set.mm's also reaches the mean value theorem (#75). Mathlib's also
-reaches #15, #38, #52, #80, #86 and #91. Why Mathlib's arctan route
-reaches integration is not traced here.
+reaches #15, #38, #52, #80, #86 and #91. Section 5 traces how.
 
 Basel and Leibniz bracket the comparison. For Basel the sources describe
 two different proofs, and the structure separates them. For Leibniz they
 describe one proof, and the structure finds its steps in both libraries.
 
+## 5. Witness paths
+
+Script `paths.py`, evidence `runs/paths-v1/evidence.json`. For numbers
+14 and 26, it records one shortest reference path from the proof to each
+listed theorem it reaches. A path is a witness, not the only route.
+
+**Leibniz: the same step, then different tools.** Both libraries obtain the
+arctan series from the Taylor series of the logarithm:
+
+- set.mm: `leibpi → atantayl2 → atantayl → logtayl`. `logtayl`: "The
+  Taylor series for ` -u log ( 1 - A ) `".
+- Mathlib: `Real.tendsto_sum_pi_div_four → Real.hasSum_arctan →
+  Complex.hasSum_arctan → Complex.hasSum_taylorSeries_log`. Docstring: "The
+  Taylor series of the complex logarithm at `1` converges to the logarithm
+  in the open unit disk."
+
+One step further, the paths part:
+
+| Library | Path below the log series                                                                                                                | Listed theorem reached |
+| ------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
+| set.mm  | `logtayl → dv11cn → dvlipcn → dvlip → mvth`                                                                                              | #75 mean value theorem |
+| Mathlib | `hasSum_taylorSeries_log → norm_log_sub_logTaylor_le → integral_unitInterval_deriv_eq_sub → … → integral_eq_sub_of_hasDeriv_right_of_le` | #15 FTC                |
+
+The sources on those steps:
+
+- set.mm `dv11cn`: "Two functions defined on a ball whose derivatives are
+  the same and which are equal at any given point … must be equal
+  everywhere". `dvlip`: "A function with derivative bounded by ` M ` is
+  ` M `-Lipschitz continuous".
+- Mathlib `Complex.norm_log_sub_logTaylor_le` (`Complex/LogBounds`,
+  Michael Stoll): "The difference of `log (1+z)` and its `(n+1)`st Taylor
+  polynomial can be bounded in terms of `‖z‖`".
+
+Reading (investigator interpretation): set.mm identifies the series with
+the logarithm through equal derivatives, which rests on the mean value
+theorem. Mathlib bounds the remainder by an integral, which rests on the
+Fundamental Theorem of Calculus. This is consistent with the reach in
+section 4: #75 on one side, #15 and #86 on the other.
+
+**Other reaches.** Several Mathlib paths pass through declarations that
+no source names as a step of the proof. Reading: these come from general
+structure the library builds on. For #26:
+
+- Schröder–Bernstein and Cantor's theorem through `Summable.norm →
+  summable_norm_iff → Module.finrank → Cardinal.toNat`;
+- #80 through `summable_norm_iff → commRing_strongRankCondition →
+  CommRing.orzechProperty → is_noetherian_subring_closure`;
+- the intermediate value theorem through `Complex.arctan → Complex.log →
+  Complex.arg → Real.arcsin → … → Real.surjOn_sin`.
+
+set.mm has its own counterparts: Schröder–Bernstein through
+`leibpilem2 → iserodd → isercoll2 → isercoll → hashen → carden2 → sbthb`,
+where `hashen` says "Two finite sets have the same number of elements iff
+they are equinumerous"; Cantor's theorem through the order on the reals
+(`mnfnre`), as for Basel.
+
+**Basel.** In Mathlib the FTC is reached through `integral_bernoulliFun`,
+Lebesgue integration (#86) through `AddCircle.fourierCoeff →
+MeasureTheory.integral`, and Cauchy–Schwarz (#78) through
+`AddCircle.hasSum_fourier_series_L2 → MeasureTheory.L2.innerProductSpace`.
+These steps lie on the Fourier route of section 2. In set.mm, #89 is reached through
+`basellem5 → vieta1 → vieta1lem2 → facth`, the roots of a polynomial.
+
 ## Summary
 
-| Question                                           | Result                                                       |
-| -------------------------------------------------- | ------------------------------------------------------------ |
-| Same theorem in both libraries, by their own lists | 69 list numbers                                              |
-| Basel's stated approaches                          | Cauchy (set.mm); Bernoulli polynomials and Fourier (Mathlib) |
-| Listed theorems Basel reaches                      | 6 in set.mm, 10 in Mathlib, 4 in both                        |
-| Leibniz's stated steps                             | the same four in both; each a direct reference               |
-| Listed reach, all 69 theorems                      | 252 set.mm, 219 Mathlib, 104 in both                         |
+| Question                                           | Result                                                           |
+| -------------------------------------------------- | ---------------------------------------------------------------- |
+| Same theorem in both libraries, by their own lists | 69 list numbers                                                  |
+| Basel's stated approaches                          | Cauchy (set.mm); Bernoulli polynomials and Fourier (Mathlib)     |
+| Listed theorems Basel reaches                      | 6 in set.mm, 10 in Mathlib, 4 in both                            |
+| Leibniz's stated steps                             | the same four in both; each a direct reference                   |
+| Where Leibniz's routes part                        | below the log series: mean value theorem (set.mm), FTC (Mathlib) |
+| Listed reach, all 69 theorems                      | 252 set.mm, 219 Mathlib, 104 in both                             |
 
 The two libraries' own theorem lists give the correspondence that R-5
 needs. Reach through the other listed theorems shows each formalization's
 route. For Basel it shows the two approaches the sources describe, and for
-Leibniz the steps of the one approach they share.
+Leibniz the steps of the one approach they share. Witness paths show where
+that shared approach rests on different tools: the mean value theorem in
+set.mm, the Fundamental Theorem of Calculus in Mathlib.
 
 ## Limits
 
@@ -167,7 +232,7 @@ Leibniz the steps of the one approach they share.
 
 ## Next
 
-- Witness paths on the Mathlib side, for each listed theorem it reaches;
-  first, how Leibniz's arctan route reaches integration.
-- The same focus for other matched theorems whose sources name their
-  steps.
+- The same focus and witness paths for other matched theorems whose
+  sources name their steps.
+- A way to tell argument steps from general structure on a path, read from
+  the sources rather than assigned by the investigator.

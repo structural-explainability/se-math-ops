@@ -79,6 +79,8 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - MO-010C focus (`focus.py`): for one matched theorem, the steps each
   source names, checked against the structure, with each step's credit;
   first run on Leibniz's series for π (#26).
+- MO-010C paths (`paths.py`): one shortest reference path from a proof to
+  each listed theorem it reaches, in both libraries; run on #14 and #26.
 - Investigation scripts hash their own code with LF line endings, so the
   recorded `code_sha256` is the same on every checkout. MO-009's
   `file-hashes.json` now uses the same rule (correction noted in its
@@ -130,7 +132,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   inner products in Mathlib (Fourier, Bernoulli polynomials). Leibniz's
   series for π is one route formalized twice: the four steps both sources
   name (alternating series, arctan series, Abel's theorem, continuity) are
-  direct references in both libraries.
+  direct references in both libraries. Below the log series the routes
+  part: set.mm reaches the mean value theorem, Mathlib the Fundamental
+  Theorem of Calculus.
 
 - MO-009A: the largest 14-proof family belongs to a 16-case construction;
   uniform endpoints and symmetry wrappers show where identical-reference
@@ -329,6 +333,8 @@ uv run python exploratory/investigations/mo-010c-basel-two-libraries/two_librari
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json', shallow=False))"
 uv run python exploratory/investigations/mo-010c-basel-two-libraries/focus.py 26 corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-focus-26
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-focus-26/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/focus-26-v1/evidence.json', shallow=False))"
+uv run python exploratory/investigations/mo-010c-basel-two-libraries/paths.py 14,26 corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-paths
+uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-paths/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/paths-v1/evidence.json', shallow=False))"
 ```
 
 Check the latest recorded Lean evidence (runs no Lean), then lint and build.

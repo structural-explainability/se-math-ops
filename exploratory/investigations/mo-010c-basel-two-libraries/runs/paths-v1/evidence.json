@@ -1,0 +1,1547 @@
+{
+ "schema": "se-math-ops/mo-010c-paths/0.1.0",
+ "semantics": "One shortest reference path per reached listed theorem; set.mm proof reference tables, Mathlib type and value references.",
+ "input_sha256": {
+  "statements.jsonl": "f936dd392f2727829fe99b80db5afb32486c344869a2fa3c2fd8dc1c2c8b01f7",
+  "dependencies.jsonl": "1264f3e0bb82f2e851e1d8ccac04c67ada9dccf141e95490fde3a65ad7301a88",
+  "two_libraries evidence.json": "91102bf13400d3c7a4d227abf0670c4e427d0f3dc5a899a7f88f506b723828e7"
+ },
+ "code_sha256": {
+  "paths.py": "004beb506fa918cda4b343aa355fe1402c5a0aa0db42cefda6df3f5802173ae2",
+  "two_libraries.py": "df3774a87d445c6a2ff5eedd338d10aa958374d2f6038c8f78ad1854729bd455"
+ },
+ "theorems": [
+  {
+   "number": 14,
+   "title": "Euler’s Summation of 1 + (1/2)^2 + (1/3)^2 + ….",
+   "setmm": [
+    {
+     "target": "binom",
+     "path": [
+      "basel",
+      "basellem9",
+      "basellem8",
+      "basellem5",
+      "basellem4",
+      "basellem3",
+      "binom"
+     ]
+    },
+    {
+     "target": "canth2",
+     "path": [
+      "basel",
+      "basellem9",
+      "nnne0",
+      "lttrd",
+      "lttr",
+      "axlttrn",
+      "ltxrlt",
+      "mnfnre",
+      "2pwuninel",
+      "canth2g",
+      "canth2"
+     ]
+    },
+    {
+     "target": "facth",
+     "path": [
+      "basel",
+      "basellem9",
+      "basellem8",
+      "basellem5",
+      "vieta1",
+      "vieta1lem2",
+      "facth"
+     ]
+    },
+    {
+     "target": "geoser",
+     "path": [
+      "basel",
+      "basellem9",
+      "basellem8",
+      "tangtx",
+      "cos01bnd",
+      "ef01bndlem",
+      "eftlub",
+      "georeclim",
+      "geolim",
+      "geoser"
+     ]
+    },
+    {
+     "target": "ivth",
+     "path": [
+      "basel",
+      "basellem9",
+      "pire",
+      "pilem3",
+      "ivth2",
+      "ivth"
+     ]
+    },
+    {
+     "target": "plyrem",
+     "path": [
+      "basel",
+      "basellem9",
+      "basellem8",
+      "basellem5",
+      "vieta1",
+      "vieta1lem2",
+      "facth",
+      "plyrem"
+     ]
+    },
+    {
+     "target": "sbth",
+     "path": [
+      "basel",
+      "basellem9",
+      "basellem8",
+      "basellem5",
+      "basellem4",
+      "sbth"
+     ]
+    }
+   ],
+   "mathlib": [
+    {
+     "target": "EuclideanDomain.instIsPrincipalIdealRing",
+     "path": [
+      {
+       "decl": "hasSum_zeta_two",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_zeta_nat",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_cos",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_fourier",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "AddCircle.hasSum_fourier_series_apply_of_summable",
+       "module": "Mathlib.Analysis.Fourier.AddCircle"
+      },
+      {
+       "decl": "AddCircle.hasSum_fourier_series_of_summable",
+       "module": "Mathlib.Analysis.Fourier.AddCircle"
+      },
+      {
+       "decl": "Summable.norm",
+       "module": "Mathlib.Analysis.Normed.Module.FiniteDimension"
+      },
+      {
+       "decl": "summable_norm_iff",
+       "module": "Mathlib.Analysis.Normed.Module.FiniteDimension"
+      },
+      {
+       "decl": "commRing_strongRankCondition",
+       "module": "Mathlib.LinearAlgebra.FreeModule.StrongRankCondition"
+      },
+      {
+       "decl": "CommRing.orzechProperty",
+       "module": "Mathlib.RingTheory.FiniteType"
+      },
+      {
+       "decl": "is_noetherian_subring_closure",
+       "module": "Mathlib.RingTheory.Adjoin.FG"
+      },
+      {
+       "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+       "module": "Mathlib.RingTheory.PrincipalIdealDomain"
+      }
+     ]
+    },
+    {
+     "target": "Function.Embedding.schroeder_bernstein",
+     "path": [
+      {
+       "decl": "hasSum_zeta_two",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_zeta_nat",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_cos",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_fourier",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "fourierCoeff_bernoulli_eq",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "AddCircle.fourierCoeff_liftIco_eq",
+       "module": "Mathlib.Analysis.Fourier.AddCircle"
+      },
+      {
+       "decl": "Real.measureSpace",
+       "module": "Mathlib.MeasureTheory.Measure.Haar.OfBasis"
+      },
+      {
+       "decl": "measureSpaceOfInnerProductSpace",
+       "module": "Mathlib.MeasureTheory.Measure.Haar.OfBasis"
+      },
+      {
+       "decl": "Module.finrank",
+       "module": "Mathlib.LinearAlgebra.Dimension.Finrank"
+      },
+      {
+       "decl": "Cardinal.toNat",
+       "module": "Mathlib.SetTheory.Cardinal.ToNat"
+      },
+      {
+       "decl": "Cardinal.partialOrder",
+       "module": "Mathlib.SetTheory.Cardinal.Order"
+      },
+      {
+       "decl": "Cardinal.partialOrder._proof_4",
+       "module": "Mathlib.SetTheory.Cardinal.Order"
+      },
+      {
+       "decl": "Function.Embedding.antisymm",
+       "module": "Mathlib.SetTheory.Cardinal.SchroederBernstein"
+      },
+      {
+       "decl": "Function.Embedding.schroeder_bernstein",
+       "module": "Mathlib.SetTheory.Cardinal.SchroederBernstein"
+      }
+     ]
+    },
+    {
+     "target": "Function.cantor_surjective",
+     "path": [
+      {
+       "decl": "hasSum_zeta_two",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_zeta_nat",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_cos",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_fourier",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "fourierCoeff_bernoulli_eq",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "AddCircle.fourierCoeff_liftIco_eq",
+       "module": "Mathlib.Analysis.Fourier.AddCircle"
+      },
+      {
+       "decl": "Real.measureSpace",
+       "module": "Mathlib.MeasureTheory.Measure.Haar.OfBasis"
+      },
+      {
+       "decl": "measureSpaceOfInnerProductSpace",
+       "module": "Mathlib.MeasureTheory.Measure.Haar.OfBasis"
+      },
+      {
+       "decl": "Module.finrank",
+       "module": "Mathlib.LinearAlgebra.Dimension.Finrank"
+      },
+      {
+       "decl": "Cardinal.toNat",
+       "module": "Mathlib.SetTheory.Cardinal.ToNat"
+      },
+      {
+       "decl": "Cardinal.toENat",
+       "module": "Mathlib.SetTheory.Cardinal.ENat"
+      },
+      {
+       "decl": "Cardinal.toENat._proof_2",
+       "module": "Mathlib.SetTheory.Cardinal.ENat"
+      },
+      {
+       "decl": "Cardinal.one_le_iff_ne_zero",
+       "module": "Mathlib.SetTheory.Cardinal.Basic"
+      },
+      {
+       "decl": "Cardinal.one_le_iff_pos",
+       "module": "Mathlib.SetTheory.Cardinal.Basic"
+      },
+      {
+       "decl": "Cardinal.instNoMaxOrder",
+       "module": "Mathlib.SetTheory.Cardinal.Order"
+      },
+      {
+       "decl": "Cardinal.cantor",
+       "module": "Mathlib.SetTheory.Cardinal.Order"
+      },
+      {
+       "decl": "Function.cantor_injective",
+       "module": "Mathlib.Logic.Function.Basic"
+      },
+      {
+       "decl": "Function.cantor_surjective",
+       "module": "Mathlib.Logic.Function.Basic"
+      }
+     ]
+    },
+    {
+     "target": "Int.euclideanDomain",
+     "path": [
+      {
+       "decl": "hasSum_zeta_two",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_zeta_nat",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_cos",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_fourier",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "AddCircle.hasSum_fourier_series_apply_of_summable",
+       "module": "Mathlib.Analysis.Fourier.AddCircle"
+      },
+      {
+       "decl": "AddCircle.hasSum_fourier_series_of_summable",
+       "module": "Mathlib.Analysis.Fourier.AddCircle"
+      },
+      {
+       "decl": "Summable.norm",
+       "module": "Mathlib.Analysis.Normed.Module.FiniteDimension"
+      },
+      {
+       "decl": "summable_norm_iff",
+       "module": "Mathlib.Analysis.Normed.Module.FiniteDimension"
+      },
+      {
+       "decl": "commRing_strongRankCondition",
+       "module": "Mathlib.LinearAlgebra.FreeModule.StrongRankCondition"
+      },
+      {
+       "decl": "CommRing.orzechProperty",
+       "module": "Mathlib.RingTheory.FiniteType"
+      },
+      {
+       "decl": "is_noetherian_subring_closure",
+       "module": "Mathlib.RingTheory.Adjoin.FG"
+      },
+      {
+       "decl": "Int.euclideanDomain",
+       "module": "Mathlib.Algebra.EuclideanDomain.Int"
+      }
+     ]
+    },
+    {
+     "target": "MeasureTheory.lintegral",
+     "path": [
+      {
+       "decl": "hasSum_zeta_two",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_zeta_nat",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_cos",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_fourier",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "AddCircle.fourierCoeff",
+       "module": "Mathlib.Analysis.Fourier.AddCircle"
+      },
+      {
+       "decl": "MeasureTheory.integral",
+       "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic"
+      },
+      {
+       "decl": "MeasureTheory.Integrable",
+       "module": "Mathlib.MeasureTheory.Function.L1Space.Integrable"
+      },
+      {
+       "decl": "MeasureTheory.HasFiniteIntegral",
+       "module": "Mathlib.MeasureTheory.Function.L1Space.HasFiniteIntegral"
+      },
+      {
+       "decl": "MeasureTheory.lintegral",
+       "module": "Mathlib.MeasureTheory.Integral.Lebesgue.Basic"
+      }
+     ]
+    },
+    {
+     "target": "Real.geom_mean_le_arith_mean_weighted",
+     "path": [
+      {
+       "decl": "hasSum_zeta_two",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_zeta_nat",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_cos",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_fourier",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "AddCircle.hasSum_fourier_series_apply_of_summable",
+       "module": "Mathlib.Analysis.Fourier.AddCircle"
+      },
+      {
+       "decl": "AddCircle.hasSum_fourier_series_of_summable",
+       "module": "Mathlib.Analysis.Fourier.AddCircle"
+      },
+      {
+       "decl": "AddCircle.hasSum_fourier_series_L2",
+       "module": "Mathlib.Analysis.Fourier.AddCircle"
+      },
+      {
+       "decl": "lp",
+       "module": "Mathlib.Analysis.Normed.Lp.lpSpace"
+      },
+      {
+       "decl": "Memℓp.add",
+       "module": "Mathlib.Analysis.Normed.Lp.lpSpace"
+      },
+      {
+       "decl": "Real.rpow_sum_le_const_mul_sum_rpow_of_nonneg",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "Real.rpow_sum_le_const_mul_sum_rpow",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "NNReal.rpow_sum_le_const_mul_sum_rpow",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "NNReal.inner_le_Lp_mul_Lq",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "_private.Mathlib.Analysis.MeanInequalities.0.NNReal.inner_le_Lp_mul_Lp_of_norm_le_one",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "NNReal.young_inequality_real",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "NNReal.young_inequality",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "Real.young_inequality_of_nonneg",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "Real.geom_mean_le_arith_mean2_weighted",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "NNReal.geom_mean_le_arith_mean2_weighted",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "NNReal.geom_mean_le_arith_mean_weighted",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "Real.geom_mean_le_arith_mean_weighted",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      }
+     ]
+    },
+    {
+     "target": "add_pow",
+     "path": [
+      {
+       "decl": "hasSum_zeta_two",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "bernoulli_eq_bernoulli'_of_ne_one",
+       "module": "Mathlib.NumberTheory.Bernoulli"
+      },
+      {
+       "decl": "bernoulli'_eq_zero_of_odd",
+       "module": "Mathlib.NumberTheory.Bernoulli"
+      },
+      {
+       "decl": "PowerSeries.exp_mul_exp_neg_eq_one",
+       "module": "Mathlib.RingTheory.PowerSeries.Exp"
+      },
+      {
+       "decl": "PowerSeries.exp_mul_exp_eq_exp_add",
+       "module": "Mathlib.RingTheory.PowerSeries.Exp"
+      },
+      {
+       "decl": "add_pow",
+       "module": "Mathlib.Data.Nat.Choose.Sum"
+      }
+     ]
+    },
+    {
+     "target": "intermediate_value_Icc",
+     "path": [
+      {
+       "decl": "hasSum_zeta_two",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_zeta_nat",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_cos",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "AddCircle.fourier_coe_apply",
+       "module": "Mathlib.Analysis.Fourier.AddCircle"
+      },
+      {
+       "decl": "AddCircle.scaled_exp_map_periodic",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle"
+      },
+      {
+       "decl": "Circle.periodic_exp",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle"
+      },
+      {
+       "decl": "Circle.exp_eq_exp",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle"
+      },
+      {
+       "decl": "Complex.exp_eq_exp_iff_exists_int",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Log"
+      },
+      {
+       "decl": "_private.Mathlib.Analysis.SpecialFunctions.Complex.Log.0.Complex.exp_eq_exp_iff_exists_int._simp_1_2",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Log"
+      },
+      {
+       "decl": "Complex.exp_eq_one_iff",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Log"
+      },
+      {
+       "decl": "Complex.log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Log"
+      },
+      {
+       "decl": "Complex.arg",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arg"
+      },
+      {
+       "decl": "Real.arcsin",
+       "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse"
+      },
+      {
+       "decl": "Real.sinOrderIso",
+       "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic"
+      },
+      {
+       "decl": "Real.sinOrderIso._proof_1",
+       "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic"
+      },
+      {
+       "decl": "Real.bijOn_sin",
+       "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic"
+      },
+      {
+       "decl": "Real.surjOn_sin",
+       "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic"
+      },
+      {
+       "decl": "intermediate_value_Icc",
+       "module": "Mathlib.Topology.Order.IntermediateValue"
+      }
+     ]
+    },
+    {
+     "target": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "path": [
+      {
+       "decl": "hasSum_zeta_two",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_zeta_nat",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_cos",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_fourier",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "fourierCoeff_bernoulli_eq",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "bernoulliFourierCoeff_eq",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "bernoulliFourierCoeff_zero",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "integral_bernoulliFun_eq_zero",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "integral_bernoulliFun",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "intervalIntegral.integral_eq_sub_of_hasDerivAt",
+       "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus"
+      },
+      {
+       "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right",
+       "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus"
+      },
+      {
+       "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+       "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus"
+      }
+     ]
+    },
+    {
+     "target": "norm_add_le",
+     "path": [
+      {
+       "decl": "hasSum_zeta_two",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_zeta_nat",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_cos",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "Complex.exp",
+       "module": "Mathlib.Analysis.Complex.Exponential"
+      },
+      {
+       "decl": "Complex.isAbsoluteValueNorm",
+       "module": "Mathlib.Analysis.Complex.Norm"
+      },
+      {
+       "decl": "norm_add_le",
+       "module": "Mathlib.Analysis.Normed.Group.Basic"
+      }
+     ]
+    },
+    {
+     "target": "norm_inner_le_norm",
+     "path": [
+      {
+       "decl": "hasSum_zeta_two",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_zeta_nat",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_cos",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_nat_pow_mul_fourier",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "module": "Mathlib.NumberTheory.ZetaValues"
+      },
+      {
+       "decl": "AddCircle.hasSum_fourier_series_apply_of_summable",
+       "module": "Mathlib.Analysis.Fourier.AddCircle"
+      },
+      {
+       "decl": "AddCircle.hasSum_fourier_series_of_summable",
+       "module": "Mathlib.Analysis.Fourier.AddCircle"
+      },
+      {
+       "decl": "AddCircle.hasSum_fourier_series_L2",
+       "module": "Mathlib.Analysis.Fourier.AddCircle"
+      },
+      {
+       "decl": "MeasureTheory.L2.innerProductSpace",
+       "module": "Mathlib.MeasureTheory.Function.L2Space"
+      },
+      {
+       "decl": "MeasureTheory.L2.innerProductSpace._private_3",
+       "module": "Mathlib.MeasureTheory.Function.L2Space"
+      },
+      {
+       "decl": "_private.Mathlib.MeasureTheory.Function.L2Space.0.MeasureTheory.L2.add_left'",
+       "module": "Mathlib.MeasureTheory.Function.L2Space"
+      },
+      {
+       "decl": "MeasureTheory.L2.integrable_inner",
+       "module": "Mathlib.MeasureTheory.Function.L2Space"
+      },
+      {
+       "decl": "MeasureTheory.L2.mem_L1_inner",
+       "module": "Mathlib.MeasureTheory.Function.L2Space"
+      },
+      {
+       "decl": "MeasureTheory.L2.eLpNorm_inner_lt_top",
+       "module": "Mathlib.MeasureTheory.Function.L2Space"
+      },
+      {
+       "decl": "norm_inner_le_norm",
+       "module": "Mathlib.Analysis.InnerProductSpace.Basic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "title": "Leibniz’s Series for Pi",
+   "setmm": [
+    {
+     "target": "binom",
+     "path": [
+      "leibpi",
+      "atan1",
+      "atantan",
+      "efsub",
+      "efadd",
+      "efaddlem",
+      "binom"
+     ]
+    },
+    {
+     "target": "canth2",
+     "path": [
+      "leibpi",
+      "nnge1",
+      "axltadd",
+      "ltxrlt",
+      "mnfnre",
+      "2pwuninel",
+      "canth2g",
+      "canth2"
+     ]
+    },
+    {
+     "target": "geoser",
+     "path": [
+      "leibpi",
+      "atantayl2",
+      "atantayl",
+      "logtayl",
+      "logtayllem",
+      "geolim",
+      "geoser"
+     ]
+    },
+    {
+     "target": "ivth",
+     "path": [
+      "leibpi",
+      "atan1",
+      "pire",
+      "pilem3",
+      "ivth2",
+      "ivth"
+     ]
+    },
+    {
+     "target": "mvth",
+     "path": [
+      "leibpi",
+      "atantayl2",
+      "atantayl",
+      "logtayl",
+      "dv11cn",
+      "dvlipcn",
+      "dvlip",
+      "mvth"
+     ]
+    },
+    {
+     "target": "sbth",
+     "path": [
+      "leibpi",
+      "leibpilem2",
+      "iserodd",
+      "isercoll2",
+      "isercoll",
+      "hashen",
+      "carden2",
+      "sbthb",
+      "sbth"
+     ]
+    }
+   ],
+   "mathlib": [
+    {
+     "target": "EuclideanDomain.instIsPrincipalIdealRing",
+     "path": [
+      {
+       "decl": "Real.tendsto_sum_pi_div_four",
+       "module": "Mathlib.Analysis.Real.Pi.Leibniz"
+      },
+      {
+       "decl": "Real.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_taylorSeries_log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "Summable.norm",
+       "module": "Mathlib.Analysis.Normed.Module.FiniteDimension"
+      },
+      {
+       "decl": "summable_norm_iff",
+       "module": "Mathlib.Analysis.Normed.Module.FiniteDimension"
+      },
+      {
+       "decl": "commRing_strongRankCondition",
+       "module": "Mathlib.LinearAlgebra.FreeModule.StrongRankCondition"
+      },
+      {
+       "decl": "CommRing.orzechProperty",
+       "module": "Mathlib.RingTheory.FiniteType"
+      },
+      {
+       "decl": "is_noetherian_subring_closure",
+       "module": "Mathlib.RingTheory.Adjoin.FG"
+      },
+      {
+       "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+       "module": "Mathlib.RingTheory.PrincipalIdealDomain"
+      }
+     ]
+    },
+    {
+     "target": "Finset.card_powerset",
+     "path": [
+      {
+       "decl": "Real.tendsto_sum_pi_div_four",
+       "module": "Mathlib.Analysis.Real.Pi.Leibniz"
+      },
+      {
+       "decl": "Real.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_taylorSeries_log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "Complex.norm_log_sub_logTaylor_le",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "Complex.hasDerivAt_log_sub_logTaylor",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "Complex.hasDerivAt_log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv"
+      },
+      {
+       "decl": "Complex.hasStrictDerivAt_log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv"
+      },
+      {
+       "decl": "Complex.hasStrictDerivAt_exp",
+       "module": "Mathlib.Analysis.SpecialFunctions.ExpDeriv"
+      },
+      {
+       "decl": "ContDiff.contDiffAt",
+       "module": "Mathlib.Analysis.Calculus.ContDiff.Defs"
+      },
+      {
+       "decl": "contDiff_iff_contDiffAt",
+       "module": "Mathlib.Analysis.Calculus.ContDiff.Defs"
+      },
+      {
+       "decl": "_private.Mathlib.Analysis.Calculus.ContDiff.Defs.0.contDiff_iff_contDiffAt._simp_1_1",
+       "module": "Mathlib.Analysis.Calculus.ContDiff.Defs"
+      },
+      {
+       "decl": "contDiffOn_univ",
+       "module": "Mathlib.Analysis.Calculus.ContDiff.Defs"
+      },
+      {
+       "decl": "AnalyticOn.iteratedFDerivWithin",
+       "module": "Mathlib.Analysis.Calculus.FDeriv.Analytic"
+      },
+      {
+       "decl": "AnalyticOnNhd.comp_analyticOn",
+       "module": "Mathlib.Analysis.Analytic.Composition"
+      },
+      {
+       "decl": "AnalyticAt.comp_analyticWithinAt",
+       "module": "Mathlib.Analysis.Analytic.Composition"
+      },
+      {
+       "decl": "AnalyticWithinAt.comp",
+       "module": "Mathlib.Analysis.Analytic.Composition"
+      },
+      {
+       "decl": "HasFPowerSeriesWithinAt.comp",
+       "module": "Mathlib.Analysis.Analytic.Composition"
+      },
+      {
+       "decl": "FormalMultilinearSeries.comp_summable_nnreal",
+       "module": "Mathlib.Analysis.Analytic.Composition"
+      },
+      {
+       "decl": "composition_card",
+       "module": "Mathlib.Combinatorics.Enumerative.Composition"
+      },
+      {
+       "decl": "compositionAsSet_card",
+       "module": "Mathlib.Combinatorics.Enumerative.Composition"
+      },
+      {
+       "decl": "Fintype.card_finset",
+       "module": "Mathlib.Data.Fintype.Powerset"
+      },
+      {
+       "decl": "Finset.card_powerset",
+       "module": "Mathlib.Data.Finset.Powerset"
+      }
+     ]
+    },
+    {
+     "target": "Function.Embedding.schroeder_bernstein",
+     "path": [
+      {
+       "decl": "Real.tendsto_sum_pi_div_four",
+       "module": "Mathlib.Analysis.Real.Pi.Leibniz"
+      },
+      {
+       "decl": "Real.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_taylorSeries_log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "Summable.norm",
+       "module": "Mathlib.Analysis.Normed.Module.FiniteDimension"
+      },
+      {
+       "decl": "summable_norm_iff",
+       "module": "Mathlib.Analysis.Normed.Module.FiniteDimension"
+      },
+      {
+       "decl": "Module.finrank",
+       "module": "Mathlib.LinearAlgebra.Dimension.Finrank"
+      },
+      {
+       "decl": "Cardinal.toNat",
+       "module": "Mathlib.SetTheory.Cardinal.ToNat"
+      },
+      {
+       "decl": "Cardinal.partialOrder",
+       "module": "Mathlib.SetTheory.Cardinal.Order"
+      },
+      {
+       "decl": "Cardinal.partialOrder._proof_4",
+       "module": "Mathlib.SetTheory.Cardinal.Order"
+      },
+      {
+       "decl": "Function.Embedding.antisymm",
+       "module": "Mathlib.SetTheory.Cardinal.SchroederBernstein"
+      },
+      {
+       "decl": "Function.Embedding.schroeder_bernstein",
+       "module": "Mathlib.SetTheory.Cardinal.SchroederBernstein"
+      }
+     ]
+    },
+    {
+     "target": "Function.cantor_surjective",
+     "path": [
+      {
+       "decl": "Real.tendsto_sum_pi_div_four",
+       "module": "Mathlib.Analysis.Real.Pi.Leibniz"
+      },
+      {
+       "decl": "Real.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_taylorSeries_log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "Summable.norm",
+       "module": "Mathlib.Analysis.Normed.Module.FiniteDimension"
+      },
+      {
+       "decl": "summable_norm_iff",
+       "module": "Mathlib.Analysis.Normed.Module.FiniteDimension"
+      },
+      {
+       "decl": "Module.finrank",
+       "module": "Mathlib.LinearAlgebra.Dimension.Finrank"
+      },
+      {
+       "decl": "Cardinal.toNat",
+       "module": "Mathlib.SetTheory.Cardinal.ToNat"
+      },
+      {
+       "decl": "Cardinal.toENat",
+       "module": "Mathlib.SetTheory.Cardinal.ENat"
+      },
+      {
+       "decl": "Cardinal.toENat._proof_2",
+       "module": "Mathlib.SetTheory.Cardinal.ENat"
+      },
+      {
+       "decl": "Cardinal.one_le_iff_ne_zero",
+       "module": "Mathlib.SetTheory.Cardinal.Basic"
+      },
+      {
+       "decl": "Cardinal.one_le_iff_pos",
+       "module": "Mathlib.SetTheory.Cardinal.Basic"
+      },
+      {
+       "decl": "Cardinal.instNoMaxOrder",
+       "module": "Mathlib.SetTheory.Cardinal.Order"
+      },
+      {
+       "decl": "Cardinal.cantor",
+       "module": "Mathlib.SetTheory.Cardinal.Order"
+      },
+      {
+       "decl": "Function.cantor_injective",
+       "module": "Mathlib.Logic.Function.Basic"
+      },
+      {
+       "decl": "Function.cantor_surjective",
+       "module": "Mathlib.Logic.Function.Basic"
+      }
+     ]
+    },
+    {
+     "target": "Int.euclideanDomain",
+     "path": [
+      {
+       "decl": "Real.tendsto_sum_pi_div_four",
+       "module": "Mathlib.Analysis.Real.Pi.Leibniz"
+      },
+      {
+       "decl": "Real.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_taylorSeries_log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "Summable.norm",
+       "module": "Mathlib.Analysis.Normed.Module.FiniteDimension"
+      },
+      {
+       "decl": "summable_norm_iff",
+       "module": "Mathlib.Analysis.Normed.Module.FiniteDimension"
+      },
+      {
+       "decl": "commRing_strongRankCondition",
+       "module": "Mathlib.LinearAlgebra.FreeModule.StrongRankCondition"
+      },
+      {
+       "decl": "CommRing.orzechProperty",
+       "module": "Mathlib.RingTheory.FiniteType"
+      },
+      {
+       "decl": "is_noetherian_subring_closure",
+       "module": "Mathlib.RingTheory.Adjoin.FG"
+      },
+      {
+       "decl": "Int.euclideanDomain",
+       "module": "Mathlib.Algebra.EuclideanDomain.Int"
+      }
+     ]
+    },
+    {
+     "target": "MeasureTheory.lintegral",
+     "path": [
+      {
+       "decl": "Real.tendsto_sum_pi_div_four",
+       "module": "Mathlib.Analysis.Real.Pi.Leibniz"
+      },
+      {
+       "decl": "Real.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_taylorSeries_log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "Complex.norm_log_sub_logTaylor_le",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "intervalIntegral.norm_integral_le_of_norm_le",
+       "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic"
+      },
+      {
+       "decl": "MeasureTheory.norm_integral_le_of_norm_le",
+       "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic"
+      },
+      {
+       "decl": "MeasureTheory.norm_integral_le_integral_norm",
+       "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic"
+      },
+      {
+       "decl": "MeasureTheory.lintegral",
+       "module": "Mathlib.MeasureTheory.Integral.Lebesgue.Basic"
+      }
+     ]
+    },
+    {
+     "target": "NNReal.hasSum_geometric",
+     "path": [
+      {
+       "decl": "Real.tendsto_sum_pi_div_four",
+       "module": "Mathlib.Analysis.Real.Pi.Leibniz"
+      },
+      {
+       "decl": "Real.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_taylorSeries_log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "Complex.norm_log_sub_logTaylor_le",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "Complex.hasDerivAt_log_sub_logTaylor",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "Complex.hasDerivAt_log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv"
+      },
+      {
+       "decl": "Complex.hasStrictDerivAt_log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv"
+      },
+      {
+       "decl": "Complex.hasStrictDerivAt_exp",
+       "module": "Mathlib.Analysis.SpecialFunctions.ExpDeriv"
+      },
+      {
+       "decl": "ContDiff.contDiffAt",
+       "module": "Mathlib.Analysis.Calculus.ContDiff.Defs"
+      },
+      {
+       "decl": "contDiff_iff_contDiffAt",
+       "module": "Mathlib.Analysis.Calculus.ContDiff.Defs"
+      },
+      {
+       "decl": "_private.Mathlib.Analysis.Calculus.ContDiff.Defs.0.contDiff_iff_contDiffAt._simp_1_1",
+       "module": "Mathlib.Analysis.Calculus.ContDiff.Defs"
+      },
+      {
+       "decl": "contDiffOn_univ",
+       "module": "Mathlib.Analysis.Calculus.ContDiff.Defs"
+      },
+      {
+       "decl": "AnalyticOn.iteratedFDerivWithin",
+       "module": "Mathlib.Analysis.Calculus.FDeriv.Analytic"
+      },
+      {
+       "decl": "AnalyticOnNhd.comp_analyticOn",
+       "module": "Mathlib.Analysis.Analytic.Composition"
+      },
+      {
+       "decl": "AnalyticAt.comp_analyticWithinAt",
+       "module": "Mathlib.Analysis.Analytic.Composition"
+      },
+      {
+       "decl": "AnalyticWithinAt.comp",
+       "module": "Mathlib.Analysis.Analytic.Composition"
+      },
+      {
+       "decl": "HasFPowerSeriesWithinAt.comp",
+       "module": "Mathlib.Analysis.Analytic.Composition"
+      },
+      {
+       "decl": "FormalMultilinearSeries.comp_summable_nnreal",
+       "module": "Mathlib.Analysis.Analytic.Composition"
+      },
+      {
+       "decl": "NNReal.summable_geometric",
+       "module": "Mathlib.Analysis.SpecificLimits.Basic"
+      },
+      {
+       "decl": "NNReal.hasSum_geometric",
+       "module": "Mathlib.Analysis.SpecificLimits.Basic"
+      }
+     ]
+    },
+    {
+     "target": "Real.geom_mean_le_arith_mean_weighted",
+     "path": [
+      {
+       "decl": "Real.tendsto_sum_pi_div_four",
+       "module": "Mathlib.Analysis.Real.Pi.Leibniz"
+      },
+      {
+       "decl": "Real.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_taylorSeries_log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "Complex.norm_log_sub_logTaylor_le",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "Real.measureSpace",
+       "module": "Mathlib.MeasureTheory.Measure.Haar.OfBasis"
+      },
+      {
+       "decl": "measureSpaceOfInnerProductSpace",
+       "module": "Mathlib.MeasureTheory.Measure.Haar.OfBasis"
+      },
+      {
+       "decl": "OrthonormalBasis.toBasis",
+       "module": "Mathlib.Analysis.InnerProductSpace.PiL2"
+      },
+      {
+       "decl": "PiLp.seminormedAddCommGroup",
+       "module": "Mathlib.Analysis.Normed.Lp.PiLp"
+      },
+      {
+       "decl": "PiLp.instPseudoMetricSpace",
+       "module": "Mathlib.Analysis.Normed.Lp.PiLp"
+      },
+      {
+       "decl": "PiLp.instPseudoMetricSpace._proof_1",
+       "module": "Mathlib.Analysis.Normed.Lp.PiLp"
+      },
+      {
+       "decl": "PiLp.pseudoEmetricAux",
+       "module": "Mathlib.Analysis.Normed.Lp.PiLp"
+      },
+      {
+       "decl": "PiLp.pseudoEmetricAux._proof_2",
+       "module": "Mathlib.Analysis.Normed.Lp.PiLp"
+      },
+      {
+       "decl": "ENNReal.Lp_add_le",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "NNReal.Lp_add_le",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "NNReal.isGreatest_Lp",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "NNReal.inner_le_Lp_mul_Lq",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "_private.Mathlib.Analysis.MeanInequalities.0.NNReal.inner_le_Lp_mul_Lp_of_norm_le_one",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "NNReal.young_inequality_real",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "NNReal.young_inequality",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "Real.young_inequality_of_nonneg",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "Real.geom_mean_le_arith_mean2_weighted",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "NNReal.geom_mean_le_arith_mean2_weighted",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "NNReal.geom_mean_le_arith_mean_weighted",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      },
+      {
+       "decl": "Real.geom_mean_le_arith_mean_weighted",
+       "module": "Mathlib.Analysis.MeanInequalities"
+      }
+     ]
+    },
+    {
+     "target": "add_pow",
+     "path": [
+      {
+       "decl": "Real.tendsto_sum_pi_div_four",
+       "module": "Mathlib.Analysis.Real.Pi.Leibniz"
+      },
+      {
+       "decl": "Real.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.ofReal_arctan._simp_1",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.ofReal_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.arctan_tan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.exp_sub",
+       "module": "Mathlib.Analysis.Complex.Exponential"
+      },
+      {
+       "decl": "Complex.exp_add",
+       "module": "Mathlib.Analysis.Complex.Exponential"
+      },
+      {
+       "decl": "add_pow",
+       "module": "Mathlib.Data.Nat.Choose.Sum"
+      }
+     ]
+    },
+    {
+     "target": "intermediate_value_Icc",
+     "path": [
+      {
+       "decl": "Real.tendsto_sum_pi_div_four",
+       "module": "Mathlib.Analysis.Real.Pi.Leibniz"
+      },
+      {
+       "decl": "Real.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Log"
+      },
+      {
+       "decl": "Complex.arg",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arg"
+      },
+      {
+       "decl": "Real.arcsin",
+       "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse"
+      },
+      {
+       "decl": "Real.sinOrderIso",
+       "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic"
+      },
+      {
+       "decl": "Real.sinOrderIso._proof_1",
+       "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic"
+      },
+      {
+       "decl": "Real.bijOn_sin",
+       "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic"
+      },
+      {
+       "decl": "Real.surjOn_sin",
+       "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic"
+      },
+      {
+       "decl": "intermediate_value_Icc",
+       "module": "Mathlib.Topology.Order.IntermediateValue"
+      }
+     ]
+    },
+    {
+     "target": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "path": [
+      {
+       "decl": "Real.tendsto_sum_pi_div_four",
+       "module": "Mathlib.Analysis.Real.Pi.Leibniz"
+      },
+      {
+       "decl": "Real.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_arctan",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan"
+      },
+      {
+       "decl": "Complex.hasSum_taylorSeries_log",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "Complex.norm_log_sub_logTaylor_le",
+       "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      },
+      {
+       "decl": "intervalIntegral.integral_unitInterval_deriv_eq_sub",
+       "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus"
+      },
+      {
+       "decl": "intervalIntegral.integral_eq_sub_of_hasDerivAt",
+       "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus"
+      },
+      {
+       "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right",
+       "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus"
+      },
+      {
+       "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+       "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus"
+      }
+     ]
+    },
+    {
+     "target": "norm_add_le",
+     "path": [
+      {
+       "decl": "Real.tendsto_sum_pi_div_four",
+       "module": "Mathlib.Analysis.Real.Pi.Leibniz"
+      },
+      {
+       "decl": "Real.tendsto_tsum_powerSeries_nhdsWithin_lt",
+       "module": "Mathlib.Analysis.Complex.AbelLimit"
+      },
+      {
+       "decl": "Complex.tendsto_tsum_powerSeries_nhdsWithin_lt",
+       "module": "Mathlib.Analysis.Complex.AbelLimit"
+      },
+      {
+       "decl": "Complex.tendsto_tsum_powerSeries_nhdsWithin_stolzSet",
+       "module": "Mathlib.Analysis.Complex.AbelLimit"
+      },
+      {
+       "decl": "norm_add_le",
+       "module": "Mathlib.Analysis.Normed.Group.Basic"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

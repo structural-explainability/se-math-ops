@@ -20,7 +20,9 @@ differ:
 - for Basel, the approach each source states, the proof's own lemma
   family, and what each closure contains;
 - for Leibniz's series for π (#26, added at the user's request), the steps
-  each source names and whether the structure contains them.
+  each source names and whether the structure contains them;
+- for #14 and #26, one shortest reference path to each listed theorem the
+  proof reaches, in both libraries.
 
 Scope:
 
