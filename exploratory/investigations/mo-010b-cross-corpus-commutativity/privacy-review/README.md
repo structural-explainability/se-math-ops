@@ -72,8 +72,10 @@ Private scratch and raw browser logs must not be published wholesale. Future
 exports should select safe fields at creation time and keep environment-dependent
 diagnostics private rather than relying on later string replacement.
 
-Model: `Codex (GPT-6 family; exact runtime identifier not exposed):OpenAI:privacy review and portable implementation`.
+Model: `Codex (GPT-6 family; exact runtime identifier not exposed):OpenAI:privacy
+review and portable implementation`.
 Tools: `functions.exec:orchestration`; `exec_command/PowerShell:local inspection and checks`;
 `apply_patch:scoped edits`; `request_permissions:write scope`;
-`mcp__codex_app__update_running_summary:progress labeling`; `uv/Python:existing-environment scan and hashes`;
+`mcp__codex_app__update_running_summary:progress labeling`;
+`uv/Python:existing-environment scan and hashes`;
 `Microsoft Edge:local headless validation`. No Git operation or historical review.

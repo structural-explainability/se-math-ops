@@ -168,7 +168,9 @@ def main(derived: Path, out_dir: Path) -> None:
     }
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "evidence.json").write_text(
-        json.dumps(evidence, indent=1, ensure_ascii=False) + "\n", encoding="utf-8"
+        json.dumps(evidence, indent=1, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+        newline="\n",  # WHY: LF on every platform, as Git stores it.
     )
     print(json.dumps(summary, indent=1))
 

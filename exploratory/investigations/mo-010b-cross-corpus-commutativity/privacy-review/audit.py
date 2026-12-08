@@ -27,15 +27,15 @@ EXTRA = (
     'tests/unit/test_cross_corpus.py',
     'tests/structural_page_smoke.cjs',
 )
-PUBLIC_REFERENCE = (
-    'http://www.cs.utexas.edu/users/ai-lab/pub-view.php?PubID=26805'
-)
+PUBLIC_REFERENCE = 'http://www.cs.utexas.edu/users/ai-lab/pub-view.php?PubID=26805'
 
 
 def main() -> int:
     """Report a bounded scan; retain only relative names and match categories."""
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[4])
+    parser.add_argument(
+        '--root', type=Path, default=Path(__file__).resolve().parents[4]
+    )
     parser.add_argument('--output', type=Path)
     parser.add_argument('--external-html', type=Path)
     args = parser.parse_args()
@@ -70,14 +70,18 @@ def main() -> int:
     for label, path in labeled:
         raw = path.read_bytes()
         text = raw.decode('utf-8-sig')
-        records.append({
-            'path': label,
-            'bytes': len(raw),
-            'sha256': hashlib.sha256(raw).hexdigest(),
-        })
+        records.append(
+            {
+                'path': label,
+                'bytes': len(raw),
+                'sha256': hashlib.sha256(raw).hexdigest(),
+            }
+        )
         count = text.count(PUBLIC_REFERENCE)
         if count:
-            retained.append({'path': label, 'category': 'public_scholarly_url', 'count': count})
+            retained.append(
+                {'path': label, 'category': 'public_scholarly_url', 'count': count}
+            )
             text = text.replace(PUBLIC_REFERENCE, '')
         for category, pattern in compiled.items():
             count = sum(1 for _ in pattern.finditer(text))

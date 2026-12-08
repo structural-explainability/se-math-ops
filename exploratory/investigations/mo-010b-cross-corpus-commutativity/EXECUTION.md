@@ -48,7 +48,8 @@ cross-system equivalence proof remain outside this investigation's evidence.
 
 ## Model, tools and attribution
 
-`Codex (GPT-6 family; exact runtime model identifier not exposed):OpenAI:source comparison, analysis, implementation, testing and research drafting`.
+`Codex (GPT-6 family; exact runtime model identifier not exposed):OpenAI:source
+comparison, analysis, implementation, testing and research drafting`.
 
 `functions.exec:orchestration`; `exec_command / PowerShell:local inspection and
 execution`; `apply_patch:new scoped files`; `request_permissions:write scope`;

@@ -1,19 +1,19 @@
 {
   "exploratory/investigations/mo-009-structural-analysis/BRIEF.md": {
-    "sha256": "2f3821ff08900b869686dfce08c96d851f41c92fffda20e7eb51f3e26e068cbf",
-    "bytes": 5076
+    "sha256": "9d538ae1f4124bb3f3c624382f2707447a30e1d3368d6dc018a5153095f5405e",
+    "bytes": 4952
   },
   "exploratory/investigations/mo-009-structural-analysis/execution.md": {
-    "sha256": "4998aee11db8866fbb2ec2f76deea7e7c546f997c3713b64b9b4b3cf53aeb124",
-    "bytes": 10184
+    "sha256": "a89d480a870fbb377afc92e9c0d2a140d5eb4c6da761f76529e10f03b7bb25e7",
+    "bytes": 10965
   },
   "exploratory/investigations/mo-009-structural-analysis/findings.md": {
-    "sha256": "66ec7faebd3a4827118c9c5c40e90c12c05d7d966d29d9089ad18fbfba8a7cfc",
-    "bytes": 9485
+    "sha256": "b4752d2a6f2c12cf236ccad0dfa0716708dab1983999af7e748e3a4757e662ba",
+    "bytes": 10499
   },
   "exploratory/investigations/mo-009-structural-analysis/follow-up.md": {
-    "sha256": "2f19c0d4c87205592b5df764e0da0b29757aeda245743d2c952769e443fffac8",
-    "bytes": 3063
+    "sha256": "abd861a6bab579f7c62fd066e00c1b091b0c90e8461c367aba0622aa00c86d07",
+    "bytes": 3223
   },
   "exploratory/investigations/mo-009-structural-analysis/methods.md": {
     "sha256": "23b25db87753025291848a779392ccf4205246db451d647d9cdbf4cacf56c3fa",
@@ -28,44 +28,44 @@
     "bytes": 4143
   },
   "exploratory/investigations/mo-009-structural-analysis/reproduction-check.json": {
-    "sha256": "b2d8965994535eb7eeb5a5d5dcdaf6956d03984a8a436f383c6ee7636211c89a",
-    "bytes": 433
+    "sha256": "11976a3036c11e2fd4cb6cbc2d740ea177ad587d91b97f3727f10c0964299437",
+    "bytes": 421
   },
   "exploratory/investigations/mo-009-structural-analysis/runs/baseline-v1/analysis.json": {
-    "sha256": "2615fffda0f144b97d41ddccc17694e9b17887661d357737f783128d9994a08c",
-    "bytes": 396015
+    "sha256": "d8901514d6bd6e1a6b26d3688bdd7568ba0895ead218ecdbb3b4ff4a4e023e52",
+    "bytes": 378099
   },
   "exploratory/investigations/mo-009-structural-analysis/runs/baseline-v1/metrics.json": {
-    "sha256": "658d95abe902223c66f8a479accd8b90156fe60a7d0486af657665b1192c4f70",
-    "bytes": 273
+    "sha256": "1d8c4af2be0d2bcf1e5b21738f255d7bfb3de1538068aaec234c7684daa682d1",
+    "bytes": 264
   },
   "exploratory/investigations/mo-009-structural-analysis/runs/baseline-v1/observatory.html": {
-    "sha256": "0cde9a0e609cc95ba24db12bda357e27980f29f26fc86d87be1772809e77c901",
-    "bytes": 41749672
+    "sha256": "5083800a45d71302d38f4c4c4df40fcabda5e645d9a5c5a56bd3eaae2c166d93",
+    "bytes": 41749580
   },
   "exploratory/investigations/mo-009-structural-analysis/runs/final-v2/analysis.json": {
-    "sha256": "0b316e9efd431271022b34adfd9ababa7e6af73e05b738e1580838ad33a7ebe3",
-    "bytes": 425130
+    "sha256": "d534817aeca3f5d4c804307de7877edb7c98dfcaf0e681ea75bc7ab06aeab901",
+    "bytes": 405800
   },
   "exploratory/investigations/mo-009-structural-analysis/runs/final-v2/metrics.json": {
-    "sha256": "f5a909195515094ae4ecb1348c706792576e4196bfb3b28d0bd2ca09c8c31dac",
-    "bytes": 269
+    "sha256": "f9e7d71c568139ca4c00bc64b14e1f14364936c3bace8fa81e209b6c2becd020",
+    "bytes": 260
   },
   "exploratory/investigations/mo-009-structural-analysis/runs/final-v2/observatory.html": {
-    "sha256": "0b2f3e0d0d4a8cb0bdfbce6d7cd5604cab0d39d41abd9cd31e8b59667f8a6628",
-    "bytes": 41766759
+    "sha256": "060b37ba7502db2efb0909bcea2ce023931d32286625f062fdc4322526cd1520",
+    "bytes": 41766667
   },
   "exploratory/investigations/mo-009-structural-analysis/runs/vocabulary-300-v1/analysis.json": {
-    "sha256": "e6ac50cf0e07dcf3255b7ffe19ec748cbed3c43ba809ecc32253d1e98ec111fb",
-    "bytes": 425044
+    "sha256": "8914d9a7c6cbd71402e65c1377216878da35017914337db91f07701ecbc4a026",
+    "bytes": 405716
   },
   "exploratory/investigations/mo-009-structural-analysis/runs/vocabulary-300-v1/metrics.json": {
-    "sha256": "ac1ff3415a499e19f3aa0241614c8f237ebe3285116a55876fbc30f6582c92c3",
-    "bytes": 273
+    "sha256": "2f1f050d414c2f3aa07a7ae28304c54abdcb54a9bf4e07859d971bfb9abf36ca",
+    "bytes": 264
   },
   "exploratory/investigations/mo-009-structural-analysis/runs/vocabulary-300-v1/observatory.html": {
-    "sha256": "a399993bcc54c25f6a99242e516aa3a25cfb7f6553727f11995bdf11f2efe134",
-    "bytes": 41766687
+    "sha256": "3d4e55d7f7cffc294523bbdbae746a097a491da3e492461c0f8de00caec5d328",
+    "bytes": 41766595
   },
   "src/se_math_ops/exploration/structural.py": {
     "sha256": "bdacadb1dffa9679af5fe73de167a85ff65aa23f2b70a215c0cfee8f06fe0f26",

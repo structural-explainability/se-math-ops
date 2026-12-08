@@ -69,8 +69,13 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - MO-010A: Mathlib's deprecations collected from source (date,
   replacement, message, module header authors), and each deprecated
   alias checked against the declaration references.
+- MO-010A replacements (`replacements.py`): replacements named in the
+  `deprecated` attribute resolved and compared with the old declarations,
+  read against Lean's `+typeChanged` marker.
 - Investigation scripts hash their own code with LF line endings, so the
-  recorded `code_sha256` is the same on every checkout.
+  recorded `code_sha256` is the same on every checkout. MO-009's
+  `file-hashes.json` now uses the same rule (correction noted in its
+  `execution.md`).
 
 ### Changed
 
@@ -108,7 +113,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 - MO-010A: 6,407 dated deprecations in Mathlib. All 4,761 deprecated
   aliases that name a replacement refer to it, and only to it, in the
-  elaborated library.
+  elaborated library. Of 1,032 replacements named in the attribute, 1,030
+  resolve; comparing type references agrees with the contributors'
+  `+typeChanged` marker for 921 of 997 pairs, and the rest show why.
 
 - MO-009A: the largest 14-proof family belongs to a 16-case construction;
   uniform endpoints and symmetry wrappers show where identical-reference
@@ -261,11 +268,13 @@ uv run se-math-ops observatory build
 ```
 
 Confirm that recorded investigations reproduce.
-MO-009 recomputes in memory and exits 1 on any difference.
+MO-009 recomputes in memory and exits 1 on any difference; the next command
+lists any file whose LF hash no longer matches `file-hashes.json`.
 MO-009D (snapshots v1 and v2) writes to an ignored folder, then compares with the recorded evidence.
 
 ```shell
 uv run python exploratory/investigations/mo-009-structural-analysis/reproduce.py
+uv run python -c "import hashlib, json, pathlib, sys; m = json.load(open('exploratory/investigations/mo-009-structural-analysis/file-hashes.json')); bad = [p for p, e in m.items() if hashlib.sha256(pathlib.Path(p).read_bytes().replace(b'\r\n', b'\n')).hexdigest() != e['sha256']]; print(*bad, sep='\n'); sys.exit(bool(bad))"
 uv run python exploratory/investigations/mo-009d-documented-results/controls.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/checks/mo-009d
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-009d/evidence.json', 'exploratory/investigations/mo-009d-documented-results/runs/snapshot-v1/evidence.json', shallow=False))"
 uv run python exploratory/investigations/mo-009d-documented-results/controls_disjoint.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/checks/mo-009d-v2
@@ -299,6 +308,8 @@ ignored folder, then compares with the recorded evidence and rows.
 ```shell
 uv run python exploratory/investigations/mo-010a-mathlib-deprecations/deprecations.py corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/checks/mo-010a corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl
 uv run python -c "import filecmp, sys; d = 'exploratory/investigations/mo-010a-mathlib-deprecations/runs/snapshot-v1/'; sys.exit(not all(filecmp.cmp('corpus/derived/checks/mo-010a/' + n, d + n, shallow=False) for n in ('evidence.json', 'deprecations.jsonl')))"
+uv run python exploratory/investigations/mo-010a-mathlib-deprecations/replacements.py exploratory/investigations/mo-010a-mathlib-deprecations/runs/snapshot-v1/deprecations.jsonl corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/checks/mo-010a-replacements
+uv run python -c "import filecmp, sys; d = 'exploratory/investigations/mo-010a-mathlib-deprecations/runs/replacements-v1/'; sys.exit(not all(filecmp.cmp('corpus/derived/checks/mo-010a-replacements/' + n, d + n, shallow=False) for n in ('evidence.json', 'replacements.jsonl')))"
 ```
 
 Check the latest recorded Lean evidence (runs no Lean), then lint and build.

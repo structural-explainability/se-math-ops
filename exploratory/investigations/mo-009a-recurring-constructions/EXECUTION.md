@@ -53,15 +53,17 @@ location is resolved from the script, scratch defaults to system temp, and
 external locations can be supplied as parameters. Original local script bytes
 are retained privately outside the repository. The MO-010B `privacy-review`
 record distinguishes that script from its public revision and new validation.
-The Python builders themselves use portable paths. The first headless-test attempt hit a locked redirected-output file; the
-harness was corrected to read shared output and await its result marker. The
-completed retry passed. An earlier interactive browser-preview attempt stalled
-and supplied no validation evidence. Scope of validation is extraction logic,
-determinism and UI behavior, not formal mathematical proof checking.
+The Python builders themselves use portable paths. The first headless-test
+attempt hit a locked redirected-output file; the harness was corrected to
+read shared output and await its result marker. The completed retry passed.
+An earlier interactive browser-preview attempt stalled and supplied no
+validation evidence. Scope of validation is extraction logic, determinism
+and UI behavior, not formal mathematical proof checking.
 
 ## Attribution and tools
 
-- `Codex (GPT-6 family; exact runtime model identifier not exposed):OpenAI:analysis, implementation, source comparison and research drafting`.
+- `Codex (GPT-6 family; exact runtime model identifier not exposed):OpenAI:analysis,
+  implementation, source comparison and research drafting`.
 - `functions.exec:tool orchestration and result inspection`.
 - `exec_command / PowerShell:local read-only inspection, scoped execution and artifact copying`.
 - `apply_patch:new scoped code, tests and research records`.

@@ -40,8 +40,9 @@ Proposed 2026-12-07 after MO-009 and its follow-ups
 Progress:
 
 - R-1: in progress. MO-009D covers set.mm's documented axiom results.
-  MO-010A covers Mathlib's deprecated aliases, and all 4,761 that name a
-  replacement are recovered.
+  MO-010A covers Mathlib's deprecations: all 4,761 aliases that name a
+  replacement are recovered, and 1,030 of 1,032 replacements named in the
+  attribute resolve, read against Lean's `+typeChanged` marker.
 - R-2: `$d` conditions are in the derived records (`disjoint.jsonl`).
   MO-009D snapshot-v2 uses them to recover `ax13`.
 - R-4: done. Axiom audit in run `20261207T214500Z`; declaration

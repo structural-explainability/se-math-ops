@@ -1,0 +1,42 @@
+{
+ "schema": "se-math-ops/mo-010a-replacements/0.1.0",
+ "semantics": "Replacements named in @[deprecated] attributes, resolved through namespaces, root, then `open` commands of the pinned source (verified by `corpus verify mathlib`); references of the elaborated declarations. Type comparison is by referenced constants, not by type.",
+ "input_sha256": {
+  "deprecations.jsonl": "f6414d4dde412c704f6481f03d7d2226a5e0f49f476de788c060bed05ca80f4e",
+  "dependencies.jsonl": "1264f3e0bb82f2e851e1d8ccac04c67ada9dccf141e95490fde3a65ad7301a88"
+ },
+ "code_sha256": {
+  "replacements.py": "71809fe605db69f34450ca02bed0773b3421ee538e57caf262d73a9fae5316e1"
+ },
+ "summary": {
+  "attribute_replacements": 1032,
+  "old_found_in_dependencies": 1030,
+  "replacement_resolved": 1030,
+  "resolved_outside_roots": 31,
+  "resolved_with_several_candidates": 27,
+  "checked_pairs": 1028,
+  "without_type_changed_marker": {
+   "pairs": 101,
+   "value_refers_to_replacement": 56,
+   "types_compared": 77,
+   "type_refs_identical": 50
+  },
+  "with_type_changed_marker": {
+   "pairs": 927,
+   "value_refers_to_replacement": 398,
+   "types_compared": 920,
+   "type_refs_identical": 49
+  },
+  "same_module": 498,
+  "replacement_itself_deprecated": 4,
+  "replacement_kinds": {
+   "theorem": 895,
+   "def": 95,
+   "null": 31,
+   "inductive": 5,
+   "constructor": 2
+  }
+ },
+ "rows_file": "replacements.jsonl",
+ "rows_sha256": "472a6858eec8b2f8f77858050a12c5ed2f3c6efd3b2d34c9e397bdec6877c635"
+}
