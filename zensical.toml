@@ -31,7 +31,7 @@ nav = [
     ] },
     { "Observatory" = [
         { "Overview" = "en/observatory.md" },
-        { "Visualizing Mathematics" = "en/visualizing-mathematics.md" },
+        { "Visualizing Mathematics" = "en/visualizing-mathematical-knowledge.md" },
         { "Metamath Inventory" = "en/explore/metamath/index.md" },
         { "Mathlib Inventory" = "en/explore/mathlib/index.md" },
         { "Basel in Two Libraries" = "en/explore/basel/index.md" },
@@ -84,7 +84,6 @@ language = "en"
 features = [
     "navigation.tracking",
     "navigation.path",
-    "navigation.indexes",
     "navigation.sections",
     "toc.follow",
     "navigation.top",

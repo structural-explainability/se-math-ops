@@ -22,46 +22,46 @@ exploratory ([Basel in Two Libraries](explore/basel/index.md), MO-010C).
 <div class="grid cards" markdown>
 
 - [![Metamath set.mm inventory](../assets/screens/metamath-inventory-light.png#only-light)](explore/metamath/index.md)
-  [![Metamath set.mm inventory](../assets/screens/metamath-inventory-dark.png#only-dark)](explore/metamath/index.md)
+    [![Metamath set.mm inventory](../assets/screens/metamath-inventory-dark.png#only-dark)](explore/metamath/index.md)
 
-  **[Metamath set.mm inventory](explore/metamath/index.md)**
+    **[Metamath set.mm inventory](explore/metamath/index.md)**
 
-  Sections, credit over time, citation within proofs, proof sizes.
+    Sections, credit over time, citation within proofs, proof sizes.
 
 - [![Mathlib inventory](../assets/screens/mathlib-inventory-light.png#only-light)](explore/mathlib/index.md)
-  [![Mathlib inventory](../assets/screens/mathlib-inventory-dark.png#only-dark)](explore/mathlib/index.md)
+    [![Mathlib inventory](../assets/screens/mathlib-inventory-dark.png#only-dark)](explore/mathlib/index.md)
 
-  **[Mathlib inventory](explore/mathlib/index.md)**
+    **[Mathlib inventory](explore/mathlib/index.md)**
 
-  Library areas, imports between them, authors, cited works.
+    Library areas, imports between them, authors, cited works.
 
 - [![Shoulders over time: share of a proof closure credited by each date](../assets/screens/mo-010c-views-light.png#only-light)](explore/basel/views.html)
-  [![Shoulders over time: share of a proof closure credited by each date](../assets/screens/mo-010c-views-dark.png#only-dark)](explore/basel/views.html)
+    [![Shoulders over time: share of a proof closure credited by each date](../assets/screens/mo-010c-views-dark.png#only-dark)](explore/basel/views.html)
 
-  **[Shoulders over time, and reach](explore/basel/views.html)**
+    **[Shoulders over time, and reach](explore/basel/views.html)**
 
-  Whose work each proof stands on, and when it entered each library.
+    Whose work each proof stands on, and when it entered each library.
 
 - [![Leibniz's series: the proof's own part and its references](../assets/screens/mo-010c-boundary-light.png#only-light)](explore/basel/boundary.html)
-  [![Leibniz's series: the proof's own part and its references](../assets/screens/mo-010c-boundary-dark.png#only-dark)](explore/basel/boundary.html)
+    [![Leibniz's series: the proof's own part and its references](../assets/screens/mo-010c-boundary-dark.png#only-dark)](explore/basel/boundary.html)
 
-  **[A proof's own part and its boundary](explore/basel/boundary.html)**
+    **[A proof's own part and its boundary](explore/basel/boundary.html)**
 
-  The lemmas written for a proof, and every reference out of them.
+    The lemmas written for a proof, and every reference out of them.
 
 - [![Witness paths for Basel, one strip per path](../assets/screens/mo-010c-strips-light.png#only-light)](explore/basel/strips.html)
-  [![Witness paths for Basel, one strip per path](../assets/screens/mo-010c-strips-dark.png#only-dark)](explore/basel/strips.html)
+    [![Witness paths for Basel, one strip per path](../assets/screens/mo-010c-strips-dark.png#only-dark)](explore/basel/strips.html)
 
-  **[Witness paths by library area](explore/basel/strips.html)**
+    **[Witness paths by library area](explore/basel/strips.html)**
 
-  One route through each library, step by step.
+    One route through each library, step by step.
 
 - [![Four tool pairs, set.mm and Mathlib](../assets/screens/mo-010c-toolpairs-light.png#only-light)](explore/basel/toolpairs.html)
-  [![Four tool pairs, set.mm and Mathlib](../assets/screens/mo-010c-toolpairs-dark.png#only-dark)](explore/basel/toolpairs.html)
+    [![Four tool pairs, set.mm and Mathlib](../assets/screens/mo-010c-toolpairs-dark.png#only-dark)](explore/basel/toolpairs.html)
 
-  **[One theorem as a tool for another](explore/basel/toolpairs.html)**
+    **[One theorem as a tool for another](explore/basel/toolpairs.html)**
 
-  How far each proof sits from the theorem it uses.
+    How far each proof sits from the theorem it uses.
 
 </div>
 
