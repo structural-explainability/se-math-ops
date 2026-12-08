@@ -1,0 +1,224 @@
+{
+ "schema": "se-math-ops/mo-010c-focus/0.1.0",
+ "number": 67,
+ "title": "e is Transcendental",
+ "semantics": "Source text quoted; set.mm citations checked against proof reference tables; Mathlib direct references from type and value references, tactic internals left out by name.",
+ "input_sha256": {
+  "statements.jsonl": "f936dd392f2727829fe99b80db5afb32486c344869a2fa3c2fd8dc1c2c8b01f7",
+  "modules.jsonl": "83edbc28ae6e6a2c3b0b40412074bcb1c88c1794721fd49f51985793457bbb43",
+  "declarations.jsonl": "e6852f50da0565c9e8bbdeb8ea7399bb7d4ee7bfb79201f6c832c5d5653e30f0",
+  "dependencies.jsonl": "1264f3e0bb82f2e851e1d8ccac04c67ada9dccf141e95490fde3a65ad7301a88",
+  "two_libraries evidence.json": "27b10d11cb8cf857518d35adcd745d2f7e5239f54acf6653da43cf29590b734a"
+ },
+ "code_sha256": {
+  "focus.py": "95931ecdf156af30a3ee75c1126be367844ba4b56a6f807ea4fa1e88f0ec912c",
+  "two_libraries.py": "b93ee37887498236fd732d4919268935f98a0ea4b48c6d4b53f8a206252b4762"
+ },
+ "setmm": [
+  {
+   "label": "etransc",
+   "comment": "` _e ` is transcendental. Section *5 of [Juillerat] p. 11 can be used as a reference for this proof. This is Metamath 100 proof #67. (Contributed by Glauco Siliprandi, 5-Apr-2020.) (Proof shortened by AV, 28-Sep-2020.)",
+   "credits": [
+    {
+     "role": "contributed",
+     "name": "Glauco Siliprandi",
+     "date": "2020-04-05"
+    },
+    {
+     "role": "proof shortened",
+     "name": "AV",
+     "date": "2020-09-28"
+    }
+   ],
+   "cited": []
+  }
+ ],
+ "mathlib": [
+  {
+   "decl": "Complex.transcendental_e",
+   "module": "Mathlib.NumberTheory.Transcendental.Lindemann.Basic",
+   "module_authors": [
+    "Yuyang Zhao"
+   ],
+   "docstring": "",
+   "proof_comments": [],
+   "direct_theorems_outside_tactics": [
+    {
+     "decl": "Complex.instCharZero",
+     "module": "Mathlib.Basic.Complex.Basic",
+     "module_authors": [
+      "Kevin Buzzard",
+      "Mario Carneiro"
+     ]
+    },
+    {
+     "decl": "Complex.transcendental_exp",
+     "module": "Mathlib.NumberTheory.Transcendental.Lindemann.Basic",
+     "module_authors": [
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "Int.instNontrivial",
+     "module": "Mathlib.Data.Int.Basic",
+     "module_authors": [
+      "Jeremy Avigad"
+     ]
+    },
+    {
+     "decl": "NeZero.charZero_one",
+     "module": "Mathlib.Algebra.CharZero.Defs",
+     "module_authors": [
+      "Mario Carneiro"
+     ]
+    },
+    {
+     "decl": "isAlgebraic_one",
+     "module": "Mathlib.RingTheory.Algebraic.Basic",
+     "module_authors": [
+      "Johan Commelin"
+     ]
+    },
+    {
+     "decl": "one_ne_zero",
+     "module": "Mathlib.Algebra.NeZero",
+     "module_authors": [
+      "Eric Rodriguez"
+     ]
+    }
+   ]
+  }
+ ],
+ "reach": {
+  "setmm_reached_labels": [
+   "bezout",
+   "binom",
+   "canth2",
+   "ftc1",
+   "ftc2",
+   "geoser",
+   "itgcl",
+   "ivth",
+   "mvth",
+   "qnnen",
+   "sbth"
+  ],
+  "mathlib_reached_decls": [
+   {
+    "decl": "Complex.exists_root",
+    "kind": "theorem"
+   },
+   {
+    "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+    "kind": "theorem"
+   },
+   {
+    "decl": "Finset.card_powerset",
+    "kind": "theorem"
+   },
+   {
+    "decl": "Finset.mem_powersetCard",
+    "kind": "theorem"
+   },
+   {
+    "decl": "Function.Embedding.schroeder_bernstein",
+    "kind": "theorem"
+   },
+   {
+    "decl": "Function.cantor_surjective",
+    "kind": "theorem"
+   },
+   {
+    "decl": "Int.euclideanDomain",
+    "kind": "def"
+   },
+   {
+    "decl": "Matrix.aeval_self_charpoly",
+    "kind": "theorem"
+   },
+   {
+    "decl": "MeasureTheory.lintegral",
+    "kind": "def"
+   },
+   {
+    "decl": "NNReal.hasSum_geometric",
+    "kind": "theorem"
+   },
+   {
+    "decl": "Nat.exists_infinite_primes",
+    "kind": "theorem"
+   },
+   {
+    "decl": "Polynomial.dvd_iff_isRoot",
+    "kind": "theorem"
+   },
+   {
+    "decl": "Real.geom_mean_le_arith_mean_weighted",
+    "kind": "theorem"
+   },
+   {
+    "decl": "UniqueFactorizationMonoid",
+    "kind": "inductive"
+   },
+   {
+    "decl": "UniqueFactorizationMonoid.factors_unique",
+    "kind": "theorem"
+   },
+   {
+    "decl": "add_pow",
+    "kind": "theorem"
+   },
+   {
+    "decl": "intermediate_value_Icc",
+    "kind": "theorem"
+   },
+   {
+    "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+    "kind": "theorem"
+   },
+   {
+    "decl": "norm_add_le",
+    "kind": "theorem"
+   }
+  ],
+  "setmm_reaches": [
+   3,
+   15,
+   25,
+   44,
+   60,
+   63,
+   66,
+   75,
+   79,
+   86
+  ],
+  "mathlib_reaches": [
+   2,
+   11,
+   15,
+   25,
+   38,
+   44,
+   49,
+   52,
+   58,
+   63,
+   66,
+   79,
+   80,
+   86,
+   89,
+   91
+  ],
+  "reached_in_both": [
+   15,
+   25,
+   44,
+   63,
+   66,
+   79,
+   86
+  ]
+ }
+}

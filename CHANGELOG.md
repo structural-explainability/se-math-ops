@@ -78,7 +78,7 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   the Basel problem in detail, with credit and stated approaches.
 - MO-010C focus (`focus.py`): for one matched theorem, the steps each
   source names, checked against the structure, with each step's credit;
-  first run on Leibniz's series for π (#26).
+  runs on Leibniz's series for π (#26) and e is transcendental (#67).
 - MO-010C paths (`paths.py`): one shortest reference path from a proof to
   each listed theorem it reaches, in both libraries; run on #14 and #26.
 - MO-010C named (`named.py`): which recorded references the sources' own
@@ -149,7 +149,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   Mathlib modules are named by the referring declaration. The proof's own
   part, recovered from records, has Leibniz's stated steps on its boundary
   in both libraries; across the 69 theorems, 15 listed theorems are used
-  directly at a proof's boundary.
+  directly at a proof's boundary. For e (#67), both proofs choose a large
+  prime, set.mm through `prmunb` and Mathlib through its #11 declaration,
+  so listed landmarks miss the shared step.
 
 - MO-009A: the largest 14-proof family belongs to a 16-case construction;
   uniform endpoints and symmetry wrappers show where identical-reference
@@ -348,6 +350,8 @@ uv run python exploratory/investigations/mo-010c-basel-two-libraries/two_librari
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json', shallow=False))"
 uv run python exploratory/investigations/mo-010c-basel-two-libraries/focus.py 26 corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-focus-26
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-focus-26/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/focus-26-v1/evidence.json', shallow=False))"
+uv run python exploratory/investigations/mo-010c-basel-two-libraries/focus.py 67 corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-focus-67
+uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-focus-67/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/focus-67-v1/evidence.json', shallow=False))"
 uv run python exploratory/investigations/mo-010c-basel-two-libraries/paths.py 14,26 corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-paths
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-paths/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/paths-v1/evidence.json', shallow=False))"
 uv run python exploratory/investigations/mo-010c-basel-two-libraries/named.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json exploratory/investigations/mo-010c-basel-two-libraries/runs/paths-v1/evidence.json corpus/derived/checks/mo-010c-named

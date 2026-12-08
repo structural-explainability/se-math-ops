@@ -357,6 +357,42 @@ units differ, as for the closures.
 Leibniz the boundary contains the stated steps in both libraries. Across
 the 69 theorems it narrows listed reach to 15 direct uses.
 
+## 8. e is transcendental (#67): a shared step under different labels
+
+Script `focus.py`, evidence `runs/focus-67-v1/evidence.json`, with the
+family run of section 7.
+
+**Source evidence.**
+
+- set.mm, `etransc` (Glauco Siliprandi; proof shortened by AV): "Section
+  *5 of [Juillerat] p. 11 can be used as a reference for this proof." Its
+  family is `etransc` and 47 of the lemmas `etransclem1` to
+  `etransclem48`; `etransclem27` is referenced by no proof.
+  `etransclem48`: "In this lemma, a large enough prime ` p ` is chosen: it
+  will be used by subsequent lemmas."
+- Mathlib, `Complex.transcendental_e`
+  (`NumberTheory.Transcendental.Lindemann.Basic`, Yuyang Zhao): a
+  consequence of the Lindemann–Weierstrass theorem. The module "prove[s]
+  the second formulation and deduce[s] the first from it, along with
+  classical consequences such as the transcendence of `e` and `π`." The
+  family is `transcendental_e`, `transcendental_exp` and
+  `linearIndependent_exp`, whose proof starts with the comment "Start of
+  proof of theorem 4.22 (Jacobson, p. 281)". It obtains a prime `q`
+  larger than a bound `N` from `Nat.exists_infinite_primes`.
+
+**Structure.** Both proofs choose a large prime. Mathlib's family uses the
+declaration its list names for #11, so section 7 counts it as a direct
+use. set.mm's family uses `prmunb` ("The primes are unbounded", Paul
+Chapman), not `infpn2`, which set.mm designates for #11 (NM: "There exist
+infinitely many prime numbers"). Neither label lies in the other's
+closure, so the landmark comparison does not see the shared step. set.mm
+has a third form, `infpn` (NM), from which `infpn2` is proved.
+
+Reading: a library may hold more than one formalization of the same fact,
+and listed landmarks see only the designated one. #67 also differs in
+scope, a direct proof for e in set.mm and a general theorem in Mathlib,
+as Basel differs in approach.
+
 ## Summary
 
 | Question                                           | Result                                                           |
@@ -388,6 +424,8 @@ by another.
   in set.mm; type and value references, including automation, in Mathlib.
 - Only listed theorems serve as landmarks. Unlisted intermediate results
   are counted in the closures but not compared.
+- Landmarks are the designated declarations. Another formalization of
+  the same fact, as `prmunb` for #11, is not matched (section 8).
 - A Mathlib module is a coarse family: it may hold general results not
   written for the theorem, as `ZetaValues` does. set.mm families rely on
   comment and label conventions.
