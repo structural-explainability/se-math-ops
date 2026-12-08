@@ -586,3 +586,8 @@ compares, run twice, pass.
   library's proof calls directly, for theorems beyond Leibniz.
 - The 15 direct uses read against their sources, where the text says why
   one theorem is used for another.
+- A restatement test for Mathlib (section 10) needs declaration types,
+  which the dependency run does not record; a later Lean run could add
+  them.
+- Per-declaration credit in Mathlib (section 11) would need the
+  repository's history, which the pinned snapshot does not include.
