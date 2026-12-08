@@ -68,6 +68,8 @@ Progress:
   MO-009D snapshot-v2 uses them to recover `ax13`.
 - R-4: done. Axiom audit in run `20261207T214500Z`; declaration
   references in run `20261208T002203Z`.
+- R-5: started. MO-010C matches 69 theorems through both libraries'
+  100-theorems lists and compares their routes, the Basel problem first.
 
 Guiding question for R-5 to R-7: when a theorem is formalized twice or
 revised, what in its structure persists, and what changes?

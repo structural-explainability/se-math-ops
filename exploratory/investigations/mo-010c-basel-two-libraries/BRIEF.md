@@ -1,0 +1,34 @@
+# MO-010C — The Basel problem in two libraries
+
+Human-requested first case of roadmap R-5, 2026-12-07.
+Exploratory. Carried out by Claude at the user's request.
+
+Euler's sum 1 + 1/4 + 1/9 + … = π²/6 is formalized in both pinned
+libraries: `basel` in set.mm and `hasSum_zeta_two` in Mathlib. Both
+libraries say so themselves. set.mm's comment calls `basel` "Metamath 100
+proof #14", and Mathlib's `docs/100.yaml` lists `hasSum_zeta_two` as entry
+14 of the same list of 100 theorems.
+
+The investigation asks what the two formalizations share and where they
+differ:
+
+- the correspondence between the libraries, read from both sources: each
+  list number that set.mm's comments name and Mathlib's list maps to a
+  declaration;
+- for each matched theorem, which other matched theorems its proof
+  reaches in each library;
+- for Basel, the approach each source states, the proof's own lemma
+  family, and what each closure contains.
+
+Scope:
+
+- set.mm snapshot `2026-12-07-22572c1d`: distinct proof reference-table
+  labels, as in MO-009;
+- Mathlib snapshot `2026-12-07-6ab08a03`: type and value references from
+  dependency run `20261208T002203Z`, which include what automation
+  inserted;
+- credit as each source records it (set.mm contribution notes, Mathlib
+  list authors and module headers);
+- the Python standard library plus the instrument's own theorem-list parser.
+
+Earlier investigations and shared code are preserved as they are.

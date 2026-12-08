@@ -72,6 +72,10 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - MO-010A replacements (`replacements.py`): replacements named in the
   `deprecated` attribute resolved and compared with the old declarations,
   read against Lean's `+typeChanged` marker.
+- MO-010C (`two_libraries.py`): the 100-theorems list numbers that set.mm's
+  comments and Mathlib's `docs/100.yaml` both name, and for each matched
+  theorem the other listed theorems its proof reaches in each library;
+  the Basel problem in detail, with credit and stated approaches.
 - Investigation scripts hash their own code with LF line endings, so the
   recorded `code_sha256` is the same on every checkout. MO-009's
   `file-hashes.json` now uses the same rule (correction noted in its
@@ -116,6 +120,11 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   elaborated library. Of 1,032 replacements named in the attribute, 1,030
   resolve; comparing type references agrees with the contributors'
   `+typeChanged` marker for 921 of 997 pairs, and the rest show why.
+
+- MO-010C: 69 theorems formalized in both libraries, matched by their own
+  theorem lists. Basel's proofs reach the listed theorems their stated
+  approaches suggest: polynomial roots in set.mm (Cauchy), integration and
+  inner products in Mathlib (Fourier, Bernoulli polynomials).
 
 - MO-009A: the largest 14-proof family belongs to a 16-case construction;
   uniform endpoints and symmetry wrappers show where identical-reference
@@ -302,14 +311,16 @@ $mathlibWorkspace = Read-Host 'Path to the existing Mathlib workspace'
 .\lean\Invoke-MathlibDependencies.ps1 -Workspace $mathlibWorkspace -VerificationRunId 20261207T214500Z -Execute
 ```
 
-MO-010A reads the references of run `20261208T002203Z`, writes to an
-ignored folder, then compares with the recorded evidence and rows.
+MO-010A and MO-010C read the references of run `20261208T002203Z`, write
+to an ignored folder, then compare with the recorded evidence and rows.
 
 ```shell
 uv run python exploratory/investigations/mo-010a-mathlib-deprecations/deprecations.py corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/checks/mo-010a corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl
 uv run python -c "import filecmp, sys; d = 'exploratory/investigations/mo-010a-mathlib-deprecations/runs/snapshot-v1/'; sys.exit(not all(filecmp.cmp('corpus/derived/checks/mo-010a/' + n, d + n, shallow=False) for n in ('evidence.json', 'deprecations.jsonl')))"
 uv run python exploratory/investigations/mo-010a-mathlib-deprecations/replacements.py exploratory/investigations/mo-010a-mathlib-deprecations/runs/snapshot-v1/deprecations.jsonl corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/checks/mo-010a-replacements
 uv run python -c "import filecmp, sys; d = 'exploratory/investigations/mo-010a-mathlib-deprecations/runs/replacements-v1/'; sys.exit(not all(filecmp.cmp('corpus/derived/checks/mo-010a-replacements/' + n, d + n, shallow=False) for n in ('evidence.json', 'replacements.jsonl')))"
+uv run python exploratory/investigations/mo-010c-basel-two-libraries/two_libraries.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl corpus/derived/checks/mo-010c
+uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json', shallow=False))"
 ```
 
 Check the latest recorded Lean evidence (runs no Lean), then lint and build.

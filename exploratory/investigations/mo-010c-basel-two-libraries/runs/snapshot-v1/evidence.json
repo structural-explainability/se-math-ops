@@ -1,0 +1,4874 @@
+{
+ "schema": "se-math-ops/mo-010c-two-libraries/0.1.0",
+ "semantics": "List numbers from set.mm comments and Mathlib docs/100.yaml. set.mm reach: distinct proof reference-table labels. Mathlib reach: type and value references, including automation-inserted ones.",
+ "input_sha256": {
+  "statements.jsonl": "f936dd392f2727829fe99b80db5afb32486c344869a2fa3c2fd8dc1c2c8b01f7",
+  "sections.json": "96bfaa10a77293a8c9238905ace672032cfb0f0a4485e15a2eb00f83b7d14fa1",
+  "modules.jsonl": "83edbc28ae6e6a2c3b0b40412074bcb1c88c1794721fd49f51985793457bbb43",
+  "docs/100.yaml": "bbc362917d82ffe9e2f9e159fd1b428c49148df839967b2c1d7f923058da37cd",
+  "dependencies.jsonl": "1264f3e0bb82f2e851e1d8ccac04c67ada9dccf141e95490fde3a65ad7301a88"
+ },
+ "code_sha256": {
+  "two_libraries.py": "df3774a87d445c6a2ff5eedd338d10aa958374d2f6038c8f78ad1854729bd455"
+ },
+ "summary": {
+  "setmm_list_numbers": 74,
+  "mathlib_list_numbers_with_decl": 80,
+  "in_both": 69,
+  "mathlib_reference_cycles_met": 0,
+  "reach_edges": {
+   "setmm": 252,
+   "mathlib": 219,
+   "mathlib_by_theorem": 208,
+   "both": 104,
+   "both_by_theorem": 100
+  },
+  "basel": {
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    79,
+    89
+   ],
+   "mathlib_reaches": [
+    15,
+    25,
+    38,
+    44,
+    63,
+    78,
+    79,
+    80,
+    86,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    15,
+    25,
+    38,
+    44,
+    63,
+    78,
+    79,
+    80,
+    91
+   ],
+   "setmm_closure_assertions": 8082,
+   "mathlib_closure_in_roots": 36153
+  }
+ },
+ "basel": {
+  "setmm": {
+   "label": "basel",
+   "comment": "The sum of the inverse squares is ` _pi ^ 2 / 6 ` . This is commonly known as the Basel problem, with the first known proof attributed to Euler. See ~ http://en.wikipedia.org/wiki/Basel_problem . This particular proof approach is due to Cauchy (1821). This is Metamath 100 proof #14. (Contributed by Mario Carneiro, 30-Jul-2014.)",
+   "credits": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-07-30"
+    }
+   ],
+   "lemma_family": [
+    "basellem1",
+    "basellem2",
+    "basellem3",
+    "basellem4",
+    "basellem5",
+    "basellem6",
+    "basellem7",
+    "basellem8",
+    "basellem9"
+   ],
+   "lemma_family_in_closure": 9,
+   "lemma_family_credits": {
+    "basellem1": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2014-07-30"
+     },
+     {
+      "role": "revised",
+      "name": "Wolf Lammen",
+      "date": "2020-09-18"
+     }
+    ],
+    "basellem2": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2014-07-30"
+     }
+    ],
+    "basellem3": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2014-07-30"
+     }
+    ],
+    "basellem4": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2014-07-28"
+     }
+    ],
+    "basellem5": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2014-07-29"
+     }
+    ],
+    "basellem6": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2014-07-28"
+     }
+    ],
+    "basellem7": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2014-07-28"
+     }
+    ],
+    "basellem8": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2014-07-29"
+     }
+    ],
+    "basellem9": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2014-07-28"
+     }
+    ]
+   },
+   "closure_labels": 8110,
+   "closure_assertions": 8082,
+   "closure_by_part": {
+    "ZF (ZERMELO-FRAENKEL) SET THEORY": 3270,
+    "REAL AND COMPLEX NUMBERS": 2266,
+    "CLASSICAL FIRST-ORDER LOGIC WITH EQUALITY": 1416,
+    "BASIC TOPOLOGY": 505,
+    "BASIC STRUCTURES": 243,
+    "BASIC REAL AND COMPLEX FUNCTIONS": 159,
+    "BASIC ALGEBRAIC STRUCTURES": 147,
+    "BASIC REAL AND COMPLEX ANALYSIS": 76
+   }
+  },
+  "mathlib": {
+   "decl": "hasSum_zeta_two",
+   "module": "Mathlib.NumberTheory.ZetaValues",
+   "module_authors": [
+    "David Loeffler"
+   ],
+   "list_authors": "Marc Masdeu and David Loeffler",
+   "direct_references_in_roots": 134,
+   "direct_theorems_outside_tactics": [
+    "Even.neg_pow",
+    "FloorSemiring.instCharZero",
+    "Nat.instAtLeastTwoHAddOfNat",
+    "Rat.cast_inv",
+    "Rat.cast_ofNat",
+    "bernoulli'_two",
+    "bernoulli_eq_bernoulli'_of_ne_one",
+    "even_two._simp_1",
+    "hasSum_zeta_nat",
+    "mul_one",
+    "one_mul",
+    "one_ne_zero",
+    "one_pow",
+    "pow_one",
+    "zero_add"
+   ],
+   "closure_declarations": 38517,
+   "closure_in_extracted_roots": 36153,
+   "closure_by_kind": {
+    "theorem": 28143,
+    "def": 6459,
+    "constructor": 727,
+    "inductive": 709,
+    "recursor": 115
+   },
+   "closure_by_area": {
+    "Algebra": 8464,
+    "Topology": 5906,
+    "Order": 5433,
+    "Data": 3889,
+    "MeasureTheory": 3785,
+    "Analysis": 3414,
+    "Basic": 1631,
+    "LinearAlgebra": 965,
+    "SetTheory": 758,
+    "Logic": 662,
+    "RingTheory": 540,
+    "Tactic": 344,
+    "GroupTheory": 257,
+    "NumberTheory": 74,
+    "Geometry": 14,
+    "Dynamics": 11,
+    "Lean": 6
+   }
+  }
+ },
+ "theorems": [
+  {
+   "number": 1,
+   "title": "The Irrationality of the Square Root of 2",
+   "setmm_labels": [
+    "sqrt2irrlem"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "NM",
+     "date": "2001-08-20"
+    },
+    {
+     "role": "revised",
+     "name": "Mario Carneiro",
+     "date": "2015-09-12"
+    },
+    {
+     "role": "proof shortened",
+     "name": "JV",
+     "date": "2022-01-04"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "irrational_sqrt_two",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "mathlib",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 2,
+   "title": "Fundamental Theorem of Algebra",
+   "setmm_labels": [
+    "fta"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-09-15"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Complex.exists_root",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Chris Hughes",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.card_powerset",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Int.euclideanDomain",
+     "kind": "def"
+    },
+    {
+     "decl": "MeasureTheory.lintegral",
+     "kind": "def"
+    },
+    {
+     "decl": "NNReal.hasSum_geometric",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Polynomial.dvd_iff_isRoot",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Real.geom_mean_le_arith_mean_weighted",
+     "kind": "theorem"
+    },
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    79
+   ],
+   "mathlib_reaches": [
+    15,
+    25,
+    38,
+    44,
+    52,
+    63,
+    66,
+    79,
+    80,
+    86,
+    89,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    15,
+    25,
+    38,
+    44,
+    52,
+    63,
+    66,
+    79,
+    80,
+    89,
+    91
+   ],
+   "reached_in_both": [
+    25,
+    44,
+    63,
+    66,
+    79
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    44,
+    63,
+    66,
+    79
+   ]
+  },
+  {
+   "number": 3,
+   "title": "The Denumerability of the Rational Numbers",
+   "setmm_labels": [
+    "qnnen"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "NM",
+     "date": "2004-07-31"
+    },
+    {
+     "role": "revised",
+     "name": "Mario Carneiro",
+     "date": "2013-03-03"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Rat.instDenumerable",
+     "kind": "def"
+    }
+   ],
+   "mathlib_list_authors": "Chris Hughes",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 4,
+   "title": "Pythagorean Theorem",
+   "setmm_labels": [
+    "cphpyth"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "NM",
+     "date": "2008-04-17"
+    },
+    {
+     "role": "revised",
+     "name": "SN",
+     "date": "2024-09-22"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_iff_angle_eq_pi_div_two",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Joseph Myers",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [
+    44,
+    79,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    44,
+    79,
+    91
+   ],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 7,
+   "title": "Law of Quadratic Reciprocity",
+   "setmm_labels": [
+    "lgsquad"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-06-19"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "legendreSym.quadratic_reciprocity",
+     "kind": "theorem"
+    },
+    {
+     "decl": "jacobiSym.quadratic_reciprocity",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Chris Hughes (first) and Michael Stoll (second)",
+   "setmm_reached_labels": [
+    "bezout",
+    "canth2",
+    "eulerth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "EuclideanDomain.dvd_gcd",
+     "kind": "theorem"
+    },
+    {
+     "decl": "EuclideanDomain.gcd",
+     "kind": "def"
+    },
+    {
+     "decl": "EuclideanDomain.gcd_dvd",
+     "kind": "theorem"
+    },
+    {
+     "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Int.euclideanDomain",
+     "kind": "def"
+    },
+    {
+     "decl": "Matrix.aeval_self_charpoly",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Matrix.mulVec_cramer",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Nat.gcd_eq_gcd_ab",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Polynomial.dvd_iff_isRoot",
+     "kind": "theorem"
+    },
+    {
+     "decl": "UniqueFactorizationMonoid",
+     "kind": "inductive"
+    },
+    {
+     "decl": "UniqueFactorizationMonoid.factors_unique",
+     "kind": "theorem"
+    },
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    10,
+    25,
+    60,
+    63
+   ],
+   "mathlib_reaches": [
+    25,
+    44,
+    49,
+    60,
+    63,
+    69,
+    79,
+    80,
+    89,
+    91,
+    97
+   ],
+   "mathlib_reaches_by_theorem": [
+    25,
+    44,
+    49,
+    60,
+    63,
+    69,
+    79,
+    80,
+    89,
+    91,
+    97
+   ],
+   "reached_in_both": [
+    25,
+    60,
+    63
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    60,
+    63
+   ]
+  },
+  {
+   "number": 9,
+   "title": "The Area of a Circle",
+   "setmm_labels": [
+    "areacirc"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Brendan Leahy",
+     "date": "2017-08-31"
+    },
+    {
+     "role": "revised",
+     "name": "Brendan Leahy",
+     "date": "2017-09-22"
+    },
+    {
+     "role": "revised",
+     "name": "Brendan Leahy",
+     "date": "2018-07-11"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Theorems100.area_disc",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "James Arthur and Benjamin Davidson and Andrew Souther",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "geoser",
+    "itgcl",
+    "ivth",
+    "mvth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.card_powerset",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Int.euclideanDomain",
+     "kind": "def"
+    },
+    {
+     "decl": "MeasureTheory.lintegral",
+     "kind": "def"
+    },
+    {
+     "decl": "NNReal.hasSum_geometric",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Real.geom_mean_le_arith_mean_weighted",
+     "kind": "theorem"
+    },
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "geom_sum_Ico",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    75,
+    79,
+    86
+   ],
+   "mathlib_reaches": [
+    15,
+    25,
+    38,
+    44,
+    52,
+    63,
+    66,
+    79,
+    80,
+    86,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    15,
+    25,
+    38,
+    44,
+    52,
+    63,
+    66,
+    79,
+    80,
+    91
+   ],
+   "reached_in_both": [
+    25,
+    44,
+    63,
+    66,
+    79,
+    86
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    44,
+    63,
+    66,
+    79
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Euler’s Generalization of Fermat’s Little Theorem",
+   "setmm_labels": [
+    "eulerth"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-02-28"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Nat.ModEq.pow_totient",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Chris Hughes",
+   "setmm_reached_labels": [
+    "bezout",
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Nat.gcd_eq_gcd_ab",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    60,
+    63
+   ],
+   "mathlib_reaches": [
+    25,
+    60,
+    63
+   ],
+   "mathlib_reaches_by_theorem": [
+    25,
+    60,
+    63
+   ],
+   "reached_in_both": [
+    25,
+    60,
+    63
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    60,
+    63
+   ]
+  },
+  {
+   "number": 11,
+   "title": "The Infinitude of Primes",
+   "setmm_labels": [
+    "infpn2"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "NM",
+     "date": "2005-05-05"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Nat.exists_infinite_primes",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Jeremy Avigad",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 14,
+   "title": "Euler’s Summation of 1 + (1/2)^2 + (1/3)^2 + ….",
+   "setmm_labels": [
+    "basel"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-07-30"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "hasSum_zeta_two",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Marc Masdeu and David Loeffler",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "facth",
+    "geoser",
+    "ivth",
+    "plyrem",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Int.euclideanDomain",
+     "kind": "def"
+    },
+    {
+     "decl": "MeasureTheory.lintegral",
+     "kind": "def"
+    },
+    {
+     "decl": "Real.geom_mean_le_arith_mean_weighted",
+     "kind": "theorem"
+    },
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_inner_le_norm",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    79,
+    89
+   ],
+   "mathlib_reaches": [
+    15,
+    25,
+    38,
+    44,
+    63,
+    78,
+    79,
+    80,
+    86,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    15,
+    25,
+    38,
+    44,
+    63,
+    78,
+    79,
+    80,
+    91
+   ],
+   "reached_in_both": [
+    25,
+    44,
+    63,
+    79
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    44,
+    63,
+    79
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Fundamental Theorem of Integral Calculus",
+   "setmm_labels": [
+    "ftc1",
+    "ftc2"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-09-01"
+    },
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-09-02"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "intervalIntegral.integral_hasStrictDerivAt_of_tendsto_ae_right",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Yury G. Kudryashov (first) and Benjamin Davidson (second)",
+   "setmm_reached_labels": [
+    "canth2",
+    "geoser",
+    "itgcl",
+    "ivth",
+    "mvth",
+    "qnnen",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Int.euclideanDomain",
+     "kind": "def"
+    },
+    {
+     "decl": "MeasureTheory.lintegral",
+     "kind": "def"
+    },
+    {
+     "decl": "Real.geom_mean_le_arith_mean_weighted",
+     "kind": "theorem"
+    },
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    3,
+    25,
+    63,
+    66,
+    75,
+    79,
+    86
+   ],
+   "mathlib_reaches": [
+    25,
+    38,
+    44,
+    63,
+    79,
+    80,
+    86,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    25,
+    38,
+    44,
+    63,
+    79,
+    80,
+    91
+   ],
+   "reached_in_both": [
+    25,
+    63,
+    79,
+    86
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    63,
+    79
+   ]
+  },
+  {
+   "number": 17,
+   "title": "De Moivre’s Formula",
+   "setmm_labels": [
+    "demoivreALT"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Steve Rodriguez",
+     "date": "2006-11-10"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Complex.cos_add_sin_mul_I_pow",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Abhimanyu Pallavi Sudhir",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "geoser",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66
+   ],
+   "mathlib_reaches": [
+    44,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    44,
+    91
+   ],
+   "reached_in_both": [
+    44
+   ],
+   "reached_in_both_by_theorem": [
+    44
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Liouville’s Theorem and the Construction of Transcendental Numbers",
+   "setmm_labels": [
+    "aaliou"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Stefan O'Rear",
+     "date": "2014-11-16"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Liouville.transcendental",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Jujian Zhang",
+   "setmm_reached_labels": [
+    "canth2",
+    "facth",
+    "mvth",
+    "plyrem",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Polynomial.dvd_iff_isRoot",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    63,
+    75,
+    89
+   ],
+   "mathlib_reaches": [
+    89,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    89,
+    91
+   ],
+   "reached_in_both": [
+    89
+   ],
+   "reached_in_both_by_theorem": [
+    89
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Four Squares Theorem",
+   "setmm_labels": [
+    "4sq"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-07-16"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Nat.sum_four_squares",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Chris Hughes",
+   "setmm_reached_labels": [
+    "bezout",
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Nat.gcd_eq_gcd_ab",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Nat.primeFactorsList_unique",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Polynomial.dvd_iff_isRoot",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    60,
+    63
+   ],
+   "mathlib_reaches": [
+    25,
+    60,
+    63,
+    80,
+    89
+   ],
+   "mathlib_reaches_by_theorem": [
+    25,
+    60,
+    63,
+    80,
+    89
+   ],
+   "reached_in_both": [
+    25,
+    60,
+    63
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    60,
+    63
+   ]
+  },
+  {
+   "number": 20,
+   "title": "All Primes (1 mod 4) Equal the Sum of Two Squares",
+   "setmm_labels": [
+    "2sq"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-06-20"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Nat.Prime.sq_add_sq",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Chris Hughes",
+   "setmm_reached_labels": [
+    "bezout",
+    "canth2",
+    "eulerth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Nat.gcd_eq_gcd_ab",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Polynomial.dvd_iff_isRoot",
+     "kind": "theorem"
+    },
+    {
+     "decl": "UniqueFactorizationMonoid",
+     "kind": "inductive"
+    }
+   ],
+   "setmm_reaches": [
+    10,
+    25,
+    60,
+    63
+   ],
+   "mathlib_reaches": [
+    25,
+    60,
+    63,
+    80,
+    89
+   ],
+   "mathlib_reaches_by_theorem": [
+    25,
+    60,
+    63,
+    80,
+    89
+   ],
+   "reached_in_both": [
+    25,
+    60,
+    63
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    60,
+    63
+   ]
+  },
+  {
+   "number": 22,
+   "title": "The Non-Denumerability of the Continuum",
+   "setmm_labels": [
+    "ruc"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "NM",
+     "date": "2004-10-13"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Cardinal.not_countable_real",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Floris van Doorn",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches_by_theorem": [
+    25,
+    63
+   ],
+   "reached_in_both": [
+    25,
+    63
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    63
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Formula for Pythagorean Triples",
+   "setmm_labels": [
+    "pythagtrip"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Scott Fenton",
+     "date": "2014-04-19"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "PythagoreanTriple.classification",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Paul van Wamelen",
+   "setmm_reached_labels": [
+    "bezout",
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Int.euclideanDomain",
+     "kind": "def"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    60,
+    63
+   ],
+   "mathlib_reaches": [
+    80
+   ],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 25,
+   "title": "Schroeder-Bernstein Theorem",
+   "setmm_labels": [
+    "sbth"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "NM",
+     "date": "1998-06-08"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Mario Carneiro",
+   "setmm_reached_labels": [],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 26,
+   "title": "Leibniz’s Series for Pi",
+   "setmm_labels": [
+    "leibpi"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-04-07"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Real.tendsto_sum_pi_div_four",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Benjamin Davidson",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "mvth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.card_powerset",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Int.euclideanDomain",
+     "kind": "def"
+    },
+    {
+     "decl": "MeasureTheory.lintegral",
+     "kind": "def"
+    },
+    {
+     "decl": "NNReal.hasSum_geometric",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Real.geom_mean_le_arith_mean_weighted",
+     "kind": "theorem"
+    },
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    75,
+    79
+   ],
+   "mathlib_reaches": [
+    15,
+    25,
+    38,
+    44,
+    52,
+    63,
+    66,
+    79,
+    80,
+    86,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    15,
+    25,
+    38,
+    44,
+    52,
+    63,
+    66,
+    79,
+    80,
+    91
+   ],
+   "reached_in_both": [
+    25,
+    44,
+    63,
+    66,
+    79
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    44,
+    63,
+    66,
+    79
+   ]
+  },
+  {
+   "number": 27,
+   "title": "Sum of the Angles of a Triangle",
+   "setmm_labels": [
+    "ang180"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-09-23"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "EuclideanGeometry.angle_add_angle_add_angle_eq_pi",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Joseph Myers",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "inner_mul_inner_self_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_inner_le_norm",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    79
+   ],
+   "mathlib_reaches": [
+    44,
+    78,
+    79,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    44,
+    78,
+    79,
+    91
+   ],
+   "reached_in_both": [
+    44,
+    79
+   ],
+   "reached_in_both_by_theorem": [
+    44,
+    79
+   ]
+  },
+  {
+   "number": 30,
+   "title": "The Ballot Problem",
+   "setmm_labels": [
+    "ballotth"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Thierry Arnoux",
+     "date": "2016-12-07"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Ballot.ballot_problem",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Bhavik Mehta and Kexing Ying",
+   "setmm_reached_labels": [
+    "canth2",
+    "hashbc",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    58,
+    63
+   ],
+   "mathlib_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches_by_theorem": [
+    25,
+    63
+   ],
+   "reached_in_both": [
+    25,
+    63
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    63
+   ]
+  },
+  {
+   "number": 34,
+   "title": "Divergence of the Harmonic Series",
+   "setmm_labels": [
+    "harmonic"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-07-11"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Real.tendsto_sum_range_one_div_nat_succ_atTop",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Anatole Dedecker and Yury Kudryashov",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [
+    44,
+    79,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    44,
+    79,
+    91
+   ],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 35,
+   "title": "Taylor’s Theorem",
+   "setmm_labels": [
+    "taylth"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2017-01-01"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "taylor_mean_remainder_lagrange",
+     "kind": "theorem"
+    },
+    {
+     "decl": "taylor_mean_remainder_cauchy",
+     "kind": "theorem"
+    },
+    {
+     "decl": "map_add_eq_sum_add_integral_iteratedFDeriv",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Moritz Doll",
+   "setmm_reached_labels": [
+    "canth2",
+    "lhop",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.card_powerset",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Int.euclideanDomain",
+     "kind": "def"
+    },
+    {
+     "decl": "MeasureTheory.lintegral",
+     "kind": "def"
+    },
+    {
+     "decl": "NNReal.hasSum_geometric",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Real.geom_mean_le_arith_mean_weighted",
+     "kind": "theorem"
+    },
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    63,
+    64
+   ],
+   "mathlib_reaches": [
+    15,
+    25,
+    38,
+    44,
+    52,
+    63,
+    66,
+    79,
+    80,
+    86,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    15,
+    25,
+    38,
+    44,
+    52,
+    63,
+    66,
+    79,
+    80,
+    91
+   ],
+   "reached_in_both": [
+    25,
+    63
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    63
+   ]
+  },
+  {
+   "number": 37,
+   "title": "The Solution of a Cubic",
+   "setmm_labels": [
+    "cubic"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-04-26"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Theorems100.cubic_eq_zero_iff",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Jeoff Lee",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Nat.gcd_eq_gcd_ab",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Polynomial.dvd_iff_isRoot",
+     "kind": "theorem"
+    },
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    79
+   ],
+   "mathlib_reaches": [
+    44,
+    60,
+    79,
+    89,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    44,
+    60,
+    79,
+    89,
+    91
+   ],
+   "reached_in_both": [
+    44,
+    79
+   ],
+   "reached_in_both_by_theorem": [
+    44,
+    79
+   ]
+  },
+  {
+   "number": 38,
+   "title": "Arithmetic Mean/Geometric Mean",
+   "setmm_labels": [
+    "amgm"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-06-20"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Real.geom_mean_le_arith_mean_weighted",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Yury G. Kudryashov",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "mvth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    75,
+    79
+   ],
+   "mathlib_reaches": [
+    44,
+    79,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    44,
+    79,
+    91
+   ],
+   "reached_in_both": [
+    44,
+    79
+   ],
+   "reached_in_both_by_theorem": [
+    44,
+    79
+   ]
+  },
+  {
+   "number": 39,
+   "title": "Solutions to Pell’s Equation",
+   "setmm_labels": [
+    "rmxycomplete"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Stefan O'Rear",
+     "date": "2014-09-22"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Pell.eq_pell",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Pell.exists_of_not_isSquare",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Mario Carneiro (first), Michael Stoll (second)",
+   "setmm_reached_labels": [
+    "bezout",
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "qnnen",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    3,
+    25,
+    44,
+    60,
+    63,
+    66,
+    79
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 42,
+   "title": "Sum of the Reciprocals of the Triangular Numbers",
+   "setmm_labels": [
+    "trirecip"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Scott Fenton",
+     "date": "2014-04-23"
+    },
+    {
+     "role": "revised",
+     "name": "Mario Carneiro",
+     "date": "2014-05-22"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Theorems100.inverse_triangle_sum",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Jalex Stark and Yury Kudryashov",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 44,
+   "title": "The Binomial Theorem",
+   "setmm_labels": [
+    "binom"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "NM",
+     "date": "2005-12-07"
+    },
+    {
+     "role": "proof shortened",
+     "name": "Mario Carneiro",
+     "date": "2014-04-24"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Chris Hughes",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 45,
+   "title": "The Partition Theorem",
+   "setmm_labels": [
+    "eulerpart"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Thierry Arnoux",
+     "date": "2018-08-14"
+    },
+    {
+     "role": "revised",
+     "name": "Thierry Arnoux",
+     "date": "2019-09-01"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Nat.Partition.card_odds_eq_card_distincts",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Bhavik Mehta, Aaron Anderson, and Weiyi Wang",
+   "setmm_reached_labels": [
+    "canth2",
+    "pw2en",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    52,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 46,
+   "title": "The Solution of the General Quartic Equation",
+   "setmm_labels": [
+    "quart"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-05-06"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Theorems100.quartic_eq_zero_iff",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Thomas Zhu",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    79
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 48,
+   "title": "Dirichlet’s Theorem",
+   "setmm_labels": [
+    "dirith"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2016-05-12"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Nat.infinite_setOfPred_prime_and_eq_mod",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "David Loeffler, Michael Stoll",
+   "setmm_reached_labels": [
+    "bezout",
+    "binom",
+    "canth2",
+    "facth",
+    "geoser",
+    "hashbc",
+    "ivth",
+    "lagsubg",
+    "mvth",
+    "plyrem",
+    "sbth",
+    "sylow1"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Complex.exists_root",
+     "kind": "theorem"
+    },
+    {
+     "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.card_powerset",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.card_powersetCard",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.mem_powersetCard",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Int.euclideanDomain",
+     "kind": "def"
+    },
+    {
+     "decl": "Matrix.aeval_self_charpoly",
+     "kind": "theorem"
+    },
+    {
+     "decl": "MeasureTheory.lintegral",
+     "kind": "def"
+    },
+    {
+     "decl": "NNReal.hasSum_geometric",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Nat.exists_infinite_primes",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Nat.gcd_eq_gcd_ab",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Nat.primeFactorsList_unique",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Polynomial.dvd_iff_isRoot",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Real.geom_mean_le_arith_mean_weighted",
+     "kind": "theorem"
+    },
+    {
+     "decl": "UniqueFactorizationMonoid",
+     "kind": "inductive"
+    },
+    {
+     "decl": "UniqueFactorizationMonoid.factors_unique",
+     "kind": "theorem"
+    },
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_inner_le_norm",
+     "kind": "theorem"
+    },
+    {
+     "decl": "not_summable_one_div_on_primes",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    58,
+    60,
+    63,
+    66,
+    71,
+    72,
+    75,
+    79,
+    89
+   ],
+   "mathlib_reaches": [
+    2,
+    11,
+    15,
+    25,
+    38,
+    44,
+    49,
+    52,
+    58,
+    60,
+    63,
+    66,
+    78,
+    79,
+    80,
+    81,
+    86,
+    89,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    2,
+    11,
+    15,
+    25,
+    38,
+    44,
+    49,
+    52,
+    58,
+    60,
+    63,
+    66,
+    78,
+    79,
+    80,
+    81,
+    89,
+    91
+   ],
+   "reached_in_both": [
+    25,
+    44,
+    58,
+    60,
+    63,
+    66,
+    79,
+    89
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    44,
+    58,
+    60,
+    63,
+    66,
+    79,
+    89
+   ]
+  },
+  {
+   "number": 49,
+   "title": "The Cayley-Hamilton Theorem",
+   "setmm_labels": [
+    "cayleyhamilton"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Alexander van der Vekens",
+     "date": "2019-11-25"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Matrix.aeval_self_charpoly",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Kim Morrison",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 51,
+   "title": "Wilson’s Lemma",
+   "setmm_labels": [
+    "wilth"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-01-24"
+    },
+    {
+     "role": "proof shortened",
+     "name": "Fan Zheng",
+     "date": "2016-06-16"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "ZMod.wilsons_lemma",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Chris Hughes",
+   "setmm_reached_labels": [
+    "bezout",
+    "canth2",
+    "eulerth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Nat.gcd_eq_gcd_ab",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    10,
+    25,
+    60,
+    63
+   ],
+   "mathlib_reaches": [
+    60
+   ],
+   "mathlib_reaches_by_theorem": [
+    60
+   ],
+   "reached_in_both": [
+    60
+   ],
+   "reached_in_both_by_theorem": [
+    60
+   ]
+  },
+  {
+   "number": 52,
+   "title": "The Number of Subsets of a Set",
+   "setmm_labels": [
+    "pw2en"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "NM",
+     "date": "2004-01-29"
+    },
+    {
+     "role": "proof shortened",
+     "name": "Mario Carneiro",
+     "date": "2015-07-01"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Finset.card_powerset",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "mathlib",
+   "setmm_reached_labels": [],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 54,
+   "title": "Königsberg Bridges Problem",
+   "setmm_labels": [
+    "konigsberg"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-03-11"
+    },
+    {
+     "role": "revised",
+     "name": "Mario Carneiro",
+     "date": "2016-02-28"
+    },
+    {
+     "role": "revised",
+     "name": "AV",
+     "date": "2021-03-09"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Konigsberg.not_isEulerian",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Kyle Miller",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 55,
+   "title": "Product of Segments of Chords",
+   "setmm_labels": [
+    "chordthm"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "David Moews",
+     "date": "2017-02-28"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Manuel Candales",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "lawcos",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_inner_le_norm",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    79,
+    94
+   ],
+   "mathlib_reaches": [
+    44,
+    78,
+    79,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    44,
+    78,
+    79,
+    91
+   ],
+   "reached_in_both": [
+    44,
+    79
+   ],
+   "reached_in_both_by_theorem": [
+    44,
+    79
+   ]
+  },
+  {
+   "number": 57,
+   "title": "Heron’s Formula",
+   "setmm_labels": [
+    "heron"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2019-03-10"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Affine.Triangle.volume_eq_sqrt_mul_sub_mul_sub_mul_sub",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Matt Kempster",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "lawcos",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+     "kind": "theorem"
+    },
+    {
+     "decl": "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.card_powerset",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Int.euclideanDomain",
+     "kind": "def"
+    },
+    {
+     "decl": "MeasureTheory.lintegral",
+     "kind": "def"
+    },
+    {
+     "decl": "NNReal.hasSum_geometric",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Real.geom_mean_le_arith_mean_weighted",
+     "kind": "theorem"
+    },
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_inner_le_norm",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    79,
+    94
+   ],
+   "mathlib_reaches": [
+    15,
+    25,
+    38,
+    44,
+    52,
+    63,
+    66,
+    78,
+    79,
+    80,
+    86,
+    91,
+    94
+   ],
+   "mathlib_reaches_by_theorem": [
+    15,
+    25,
+    38,
+    44,
+    52,
+    63,
+    66,
+    78,
+    79,
+    80,
+    91,
+    94
+   ],
+   "reached_in_both": [
+    25,
+    44,
+    63,
+    66,
+    79,
+    94
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    44,
+    63,
+    66,
+    79,
+    94
+   ]
+  },
+  {
+   "number": 58,
+   "title": "Formula for the Number of Combinations",
+   "setmm_labels": [
+    "hashbc"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-07-13"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Finset.card_powersetCard",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.mem_powersetCard",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "mathlib <!--Jeremy Avigad in lean 2-->",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 60,
+   "title": "Bezout’s Theorem",
+   "setmm_labels": [
+    "bezout"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-02-22"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Nat.gcd_eq_gcd_ab",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "mathlib",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 61,
+   "title": "Theorem of Ceva",
+   "setmm_labels": [
+    "cevath"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Saveliy Skresanov",
+     "date": "2017-09-24"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Affine.Triangle.prod_dist_div_dist_eq_one_of_mem_line_of_mem_line",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Joseph Myers",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 63,
+   "title": "Cantor’s Theorem",
+   "setmm_labels": [
+    "canth2"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "NM",
+     "date": "1994-08-07"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Johannes Hölzl and Mario Carneiro",
+   "setmm_reached_labels": [],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 64,
+   "title": "L’Hopital’s Rule",
+   "setmm_labels": [
+    "lhop"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2016-12-30"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "deriv.lhopital_zero_nhds",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Anatole Dedecker",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    91
+   ],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 65,
+   "title": "Isosceles Triangle Theorem",
+   "setmm_labels": [
+    "isosctr"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Saveliy Skresanov",
+     "date": "2017-01-01"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "EuclideanGeometry.angle_eq_angle_of_dist_eq",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Joseph Myers",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_inner_le_norm",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    79
+   ],
+   "mathlib_reaches": [
+    44,
+    78,
+    79,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    44,
+    78,
+    79,
+    91
+   ],
+   "reached_in_both": [
+    44,
+    79
+   ],
+   "reached_in_both_by_theorem": [
+    44,
+    79
+   ]
+  },
+  {
+   "number": 66,
+   "title": "Sum of a Geometric Series",
+   "setmm_labels": [
+    "geoser"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "NM",
+     "date": "2006-05-12"
+    },
+    {
+     "role": "proof shortened",
+     "name": "Mario Carneiro",
+     "date": "2014-06-15"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "geom_sum_Ico",
+     "kind": "theorem"
+    },
+    {
+     "decl": "NNReal.hasSum_geometric",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Sander R. Dahmen (finite) and Johannes Hölzl (infinite)",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 67,
+   "title": "e is Transcendental",
+   "setmm_labels": [
+    "etransc"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Glauco Siliprandi",
+     "date": "2020-04-05"
+    },
+    {
+     "role": "proof shortened",
+     "name": "AV",
+     "date": "2020-09-28"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Complex.transcendental_e",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Jujian Zhang (outside mathlib), Yuyang Zhao (in mathlib)",
+   "setmm_reached_labels": [
+    "bezout",
+    "binom",
+    "canth2",
+    "ftc1",
+    "ftc2",
+    "geoser",
+    "itgcl",
+    "ivth",
+    "mvth",
+    "qnnen",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Complex.exists_root",
+     "kind": "theorem"
+    },
+    {
+     "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.card_powerset",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.mem_powersetCard",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Int.euclideanDomain",
+     "kind": "def"
+    },
+    {
+     "decl": "Matrix.aeval_self_charpoly",
+     "kind": "theorem"
+    },
+    {
+     "decl": "MeasureTheory.lintegral",
+     "kind": "def"
+    },
+    {
+     "decl": "NNReal.hasSum_geometric",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Nat.exists_infinite_primes",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Polynomial.dvd_iff_isRoot",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Real.geom_mean_le_arith_mean_weighted",
+     "kind": "theorem"
+    },
+    {
+     "decl": "UniqueFactorizationMonoid",
+     "kind": "inductive"
+    },
+    {
+     "decl": "UniqueFactorizationMonoid.factors_unique",
+     "kind": "theorem"
+    },
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    3,
+    15,
+    25,
+    44,
+    60,
+    63,
+    66,
+    75,
+    79,
+    86
+   ],
+   "mathlib_reaches": [
+    2,
+    11,
+    15,
+    25,
+    38,
+    44,
+    49,
+    52,
+    58,
+    63,
+    66,
+    79,
+    80,
+    86,
+    89,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    2,
+    11,
+    15,
+    25,
+    38,
+    44,
+    49,
+    52,
+    58,
+    63,
+    66,
+    79,
+    80,
+    89,
+    91
+   ],
+   "reached_in_both": [
+    15,
+    25,
+    44,
+    63,
+    66,
+    79,
+    86
+   ],
+   "reached_in_both_by_theorem": [
+    15,
+    25,
+    44,
+    63,
+    66,
+    79
+   ]
+  },
+  {
+   "number": 68,
+   "title": "Sum of an arithmetic series",
+   "setmm_labels": [
+    "arisum"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "FL",
+     "date": "2006-11-16"
+    },
+    {
+     "role": "proof shortened",
+     "name": "Mario Carneiro",
+     "date": "2014-05-22"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Finset.sum_range_id",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Johannes Hölzl",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 69,
+   "title": "Greatest Common Divisor Algorithm",
+   "setmm_labels": [
+    "eucalg"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Paul Chapman",
+     "date": "2011-03-31"
+    },
+    {
+     "role": "proof shortened",
+     "name": "Mario Carneiro",
+     "date": "2014-05-29"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "EuclideanDomain.gcd",
+     "kind": "def"
+    },
+    {
+     "decl": "EuclideanDomain.gcd_dvd",
+     "kind": "theorem"
+    },
+    {
+     "decl": "EuclideanDomain.dvd_gcd",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "mathlib",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 70,
+   "title": "The Perfect Number Theorem",
+   "setmm_labels": [
+    "perfect",
+    "perfectALTV"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2016-05-17"
+    },
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2016-05-17"
+    },
+    {
+     "role": "revised",
+     "name": "AV",
+     "date": "2020-07-01"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Theorems100.Nat.eq_two_pow_mul_prime_mersenne_of_even_perfect",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Aaron Anderson",
+   "setmm_reached_labels": [
+    "bezout",
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    44,
+    60,
+    63,
+    66,
+    79
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 71,
+   "title": "Order of a Subgroup",
+   "setmm_labels": [
+    "lagsubg"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-07-11"
+    },
+    {
+     "role": "revised",
+     "name": "Mario Carneiro",
+     "date": "2015-08-12"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Subgroup.card_subgroup_dvd_card",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "mathlib",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches_by_theorem": [
+    25,
+    63
+   ],
+   "reached_in_both": [
+    25,
+    63
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    63
+   ]
+  },
+  {
+   "number": 72,
+   "title": "Sylow’s Theorem",
+   "setmm_labels": [
+    "sylow1",
+    "sylow2b",
+    "sylow2",
+    "sylow3"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-01-16"
+    },
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-01-18"
+    },
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-01-18"
+    },
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-01-19"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Sylow.exists_subgroup_card_pow_prime",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Sylow.isPretransitive_of_finite",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Sylow.card_dvd_index",
+     "kind": "theorem"
+    },
+    {
+     "decl": "card_sylow_modEq_one",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Chris Hughes",
+   "setmm_reached_labels": [
+    "bezout",
+    "canth2",
+    "hashbc",
+    "lagsubg",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Nat.primeFactorsList_unique",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    58,
+    60,
+    63,
+    71
+   ],
+   "mathlib_reaches": [
+    25,
+    63,
+    80
+   ],
+   "mathlib_reaches_by_theorem": [
+    25,
+    63,
+    80
+   ],
+   "reached_in_both": [
+    25,
+    63
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    63
+   ]
+  },
+  {
+   "number": 73,
+   "title": "Ascending or Descending Sequences (Erdős–Szekeres Theorem)",
+   "setmm_labels": [
+    "erdsze",
+    "erdsze2"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-01-22"
+    },
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-01-22"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Theorems100.erdos_szekeres",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Bhavik Mehta",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 75,
+   "title": "The Mean Value Theorem",
+   "setmm_labels": [
+    "mvth"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-09-01"
+    },
+    {
+     "role": "proof shortened",
+     "name": "Mario Carneiro",
+     "date": "2016-12-29"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "exists_deriv_eq_slope",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Yury G. Kudryashov",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    91
+   ],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 77,
+   "title": "Sum of kth powers",
+   "setmm_labels": [
+    "fsumkthpow"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Scott Fenton",
+     "date": "2014-05-16"
+    },
+    {
+     "role": "revised",
+     "name": "Mario Carneiro",
+     "date": "2014-06-16"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "sum_range_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "sum_Ico_pow",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Moritz Firsching and Fabian Kruse and Ashvni Narayanan",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63
+   ],
+   "mathlib_reaches": [
+    44
+   ],
+   "mathlib_reaches_by_theorem": [
+    44
+   ],
+   "reached_in_both": [
+    44
+   ],
+   "reached_in_both_by_theorem": [
+    44
+   ]
+  },
+  {
+   "number": 78,
+   "title": "The Cauchy-Schwarz Inequality",
+   "setmm_labels": [
+    "ipcau"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "NM",
+     "date": "2008-01-12"
+    },
+    {
+     "role": "revised",
+     "name": "Mario Carneiro",
+     "date": "2015-10-11"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "inner_mul_inner_self_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_inner_le_norm",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Zhouhang Zhou",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 79,
+   "title": "The Intermediate Value Theorem",
+   "setmm_labels": [
+    "ivth"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Paul Chapman",
+     "date": "2008-01-22"
+    },
+    {
+     "role": "proof shortened",
+     "name": "Mario Carneiro",
+     "date": "2014-04-30"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Rob Lewis and Chris Hughes",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 80,
+   "title": "The Fundamental Theorem of Arithmetic",
+   "setmm_labels": [
+    "1arith2"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Paul Chapman",
+     "date": "2012-11-17"
+    },
+    {
+     "role": "revised",
+     "name": "Mario Carneiro",
+     "date": "2014-05-30"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Nat.primeFactorsList_unique",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Int.euclideanDomain",
+     "kind": "def"
+    },
+    {
+     "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+     "kind": "theorem"
+    },
+    {
+     "decl": "UniqueFactorizationMonoid",
+     "kind": "inductive"
+    },
+    {
+     "decl": "UniqueFactorizationMonoid.factors_unique",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Chris Hughes",
+   "setmm_reached_labels": [
+    "bezout",
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    60,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 81,
+   "title": "Divergence of the Prime Reciprocal Series",
+   "setmm_labels": [
+    "prmrec"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-08-06"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Theorems100.Real.tendsto_sum_one_div_prime_atTop",
+     "kind": "theorem"
+    },
+    {
+     "decl": "not_summable_one_div_on_primes",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Manuel Candales (archive), Michael Stoll (mathlib)",
+   "setmm_reached_labels": [
+    "bezout",
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Finset.card_powerset",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Nat.exists_infinite_primes",
+     "kind": "theorem"
+    },
+    {
+     "decl": "UniqueFactorizationMonoid",
+     "kind": "inductive"
+    },
+    {
+     "decl": "UniqueFactorizationMonoid.factors_unique",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    60,
+    63
+   ],
+   "mathlib_reaches": [
+    11,
+    52,
+    80
+   ],
+   "mathlib_reaches_by_theorem": [
+    11,
+    52,
+    80
+   ],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 83,
+   "title": "The Friendship Theorem",
+   "setmm_labels": [
+    "friendship"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Alexander van der Vekens",
+     "date": "2018-10-09"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Theorems100.friendship_theorem",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Aaron Anderson and Jalex Stark and Kyle Miller",
+   "setmm_reached_labels": [
+    "bezout",
+    "canth2",
+    "eulerth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Nat.gcd_eq_gcd_ab",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    10,
+    25,
+    60,
+    63
+   ],
+   "mathlib_reaches": [
+    25,
+    60,
+    63
+   ],
+   "mathlib_reaches_by_theorem": [
+    25,
+    60,
+    63
+   ],
+   "reached_in_both": [
+    25,
+    60,
+    63
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    60,
+    63
+   ]
+  },
+  {
+   "number": 85,
+   "title": "Divisibility by 3 Rule",
+   "setmm_labels": [
+    "3dvds"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-07-14"
+    },
+    {
+     "role": "revised",
+     "name": "Mario Carneiro",
+     "date": "2015-01-17"
+    },
+    {
+     "role": "revised",
+     "name": "AV",
+     "date": "2021-09-08"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Nat.three_dvd_iff",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Kim Morrison",
+   "setmm_reached_labels": [
+    "canth2",
+    "geoser",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63,
+    66
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 86,
+   "title": "Lebesgue Measure and Integration",
+   "setmm_labels": [
+    "itgcl"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-06-29"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "MeasureTheory.lintegral",
+     "kind": "def"
+    }
+   ],
+   "mathlib_list_authors": "Johannes Hölzl",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches_by_theorem": [
+    25,
+    63
+   ],
+   "reached_in_both": [
+    25,
+    63
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    63
+   ]
+  },
+  {
+   "number": 88,
+   "title": "Derangements Formula",
+   "setmm_labels": [
+    "subfaclim",
+    "derangfmla"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-01-23"
+    },
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-01-23"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "card_derangements_eq_numDerangements",
+     "kind": "theorem"
+    },
+    {
+     "decl": "numDerangements_sum",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Henry Swanson",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "geoser",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 89,
+   "title": "The Factor and Remainder Theorems",
+   "setmm_labels": [
+    "plyrem",
+    "facth"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-07-26"
+    },
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-07-26"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Polynomial.dvd_iff_isRoot",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Polynomial.mod_X_sub_C_eq_C_eval",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Chris Hughes",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 90,
+   "title": "Stirling’s Formula",
+   "setmm_labels": [
+    "stirling"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Glauco Siliprandi",
+     "date": "2017-06-29"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Stirling.tendsto_stirlingSeq_sqrt_pi",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Moritz Firsching and Fabian Kruse and Nikolas Kuhn and Heather Macbeth",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "ftc1",
+    "ftc2",
+    "geoser",
+    "itgcl",
+    "ivth",
+    "mvth",
+    "qnnen",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.card_powerset",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Int.euclideanDomain",
+     "kind": "def"
+    },
+    {
+     "decl": "MeasureTheory.lintegral",
+     "kind": "def"
+    },
+    {
+     "decl": "NNReal.hasSum_geometric",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Real.geom_mean_le_arith_mean_weighted",
+     "kind": "theorem"
+    },
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    3,
+    15,
+    25,
+    44,
+    63,
+    66,
+    75,
+    79,
+    86
+   ],
+   "mathlib_reaches": [
+    15,
+    25,
+    38,
+    44,
+    52,
+    63,
+    66,
+    79,
+    80,
+    86,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    15,
+    25,
+    38,
+    44,
+    52,
+    63,
+    66,
+    79,
+    80,
+    91
+   ],
+   "reached_in_both": [
+    15,
+    25,
+    44,
+    63,
+    66,
+    79,
+    86
+   ],
+   "reached_in_both_by_theorem": [
+    15,
+    25,
+    44,
+    63,
+    66,
+    79
+   ]
+  },
+  {
+   "number": 91,
+   "title": "The Triangle Inequality",
+   "setmm_labels": [
+    "abstrii"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "NM",
+     "date": "1999-10-02"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Zhouhang Zhou",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 93,
+   "title": "The Birthday Problem",
+   "setmm_labels": [
+    "birthday"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-04-17"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Theorems100.birthday",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Theorems100.birthday_measure",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Eric Rodriguez",
+   "setmm_reached_labels": [
+    "arisum",
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "mvth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    68,
+    75,
+    79
+   ],
+   "mathlib_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches_by_theorem": [
+    25,
+    63
+   ],
+   "reached_in_both": [
+    25,
+    63
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    63
+   ]
+  },
+  {
+   "number": 94,
+   "title": "The Law of Cosines",
+   "setmm_labels": [
+    "lawcos"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "David A. Wheeler",
+     "date": "2015-06-12"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Joseph Myers",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_inner_le_norm",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    79
+   ],
+   "mathlib_reaches": [
+    44,
+    78,
+    79,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    44,
+    78,
+    79,
+    91
+   ],
+   "reached_in_both": [
+    44,
+    79
+   ],
+   "reached_in_both_by_theorem": [
+    44,
+    79
+   ]
+  },
+  {
+   "number": 95,
+   "title": "Ptolemy’s Theorem",
+   "setmm_labels": [
+    "ptolemy"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "David A. Wheeler",
+     "date": "2015-05-31"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "EuclideanGeometry.mul_dist_add_mul_dist_eq_mul_dist_of_cospherical",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Manuel Candales",
+   "setmm_reached_labels": [
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle",
+     "kind": "theorem"
+    },
+    {
+     "decl": "EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi",
+     "kind": "theorem"
+    },
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_inner_le_norm",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    63,
+    66,
+    79
+   ],
+   "mathlib_reaches": [
+    44,
+    55,
+    78,
+    79,
+    91,
+    94
+   ],
+   "mathlib_reaches_by_theorem": [
+    44,
+    55,
+    78,
+    79,
+    91,
+    94
+   ],
+   "reached_in_both": [
+    44,
+    79
+   ],
+   "reached_in_both_by_theorem": [
+    44,
+    79
+   ]
+  },
+  {
+   "number": 96,
+   "title": "Principle of Inclusion/Exclusion",
+   "setmm_labels": [
+    "incexc"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2017-08-07"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Finset.inclusion_exclusion_sum_biUnion",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.inclusion_exclusion_card_biUnion",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.inclusion_exclusion_sum_inf_compl",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Finset.inclusion_exclusion_card_inf_compl",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Neil Strickland (outside mathlib), Yaël Dillies (in mathlib)",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 97,
+   "title": "Cramer’s Rule",
+   "setmm_labels": [
+    "cramer"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Alexander van der Vekens",
+     "date": "2019-02-21"
+    },
+    {
+     "role": "revised",
+     "name": "Alexander van der Vekens",
+     "date": "2019-03-01"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Matrix.mulVec_cramer",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Anne Baanen",
+   "setmm_reached_labels": [
+    "canth2",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [],
+   "setmm_reaches": [
+    25,
+    63
+   ],
+   "mathlib_reaches": [],
+   "mathlib_reaches_by_theorem": [],
+   "reached_in_both": [],
+   "reached_in_both_by_theorem": []
+  },
+  {
+   "number": 98,
+   "title": "Bertrand’s Postulate",
+   "setmm_labels": [
+    "bpos"
+   ],
+   "setmm_credit": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2014-03-14"
+    }
+   ],
+   "mathlib_decls": [
+    {
+     "decl": "Nat.bertrand",
+     "kind": "theorem"
+    }
+   ],
+   "mathlib_list_authors": "Bolton Bailey and Patrick Stevens",
+   "setmm_reached_labels": [
+    "bezout",
+    "binom",
+    "canth2",
+    "geoser",
+    "ivth",
+    "sbth"
+   ],
+   "mathlib_reached_decls": [
+    {
+     "decl": "Finset.card_powerset",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.Embedding.schroeder_bernstein",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Function.cantor_surjective",
+     "kind": "theorem"
+    },
+    {
+     "decl": "NNReal.hasSum_geometric",
+     "kind": "theorem"
+    },
+    {
+     "decl": "Nat.primeFactorsList_unique",
+     "kind": "theorem"
+    },
+    {
+     "decl": "add_pow",
+     "kind": "theorem"
+    },
+    {
+     "decl": "exists_deriv_eq_slope",
+     "kind": "theorem"
+    },
+    {
+     "decl": "geom_sum_Ico",
+     "kind": "theorem"
+    },
+    {
+     "decl": "intermediate_value_Icc",
+     "kind": "theorem"
+    },
+    {
+     "decl": "norm_add_le",
+     "kind": "theorem"
+    }
+   ],
+   "setmm_reaches": [
+    25,
+    44,
+    60,
+    63,
+    66,
+    79
+   ],
+   "mathlib_reaches": [
+    25,
+    44,
+    52,
+    63,
+    66,
+    75,
+    79,
+    80,
+    91
+   ],
+   "mathlib_reaches_by_theorem": [
+    25,
+    44,
+    52,
+    63,
+    66,
+    75,
+    79,
+    80,
+    91
+   ],
+   "reached_in_both": [
+    25,
+    44,
+    63,
+    66,
+    79
+   ],
+   "reached_in_both_by_theorem": [
+    25,
+    44,
+    63,
+    66,
+    79
+   ]
+  }
+ ]
+}
