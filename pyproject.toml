@@ -27,7 +27,7 @@ build-backend = "hatchling.build"
 # === 1. PROJECT IDENTITY ===
 name = "se-math-ops"
 dynamic = ["version"]
-description = "Research instrument for exploring the structural and compositional organization of mathematical knowledge with preserved attribution."
+description = "Open research project exploring the structural and compositional organization of mathematical knowledge with preserved attribution."
 readme = "README.md"
 
 # === 2. PROJECT ATTRIBUTION ===

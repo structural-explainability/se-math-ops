@@ -1,4 +1,4 @@
-"""Repository-relative locations used by the research instrument."""
+"""Repository-relative locations."""
 
 from dataclasses import dataclass
 from pathlib import Path

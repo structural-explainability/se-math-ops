@@ -6,7 +6,8 @@ top to bottom, then the investigation's `BRIEF.md`.
 
 ## What This Is
 
-Math Ops is a research instrument for the structural and compositional
+Math Ops is an open research project.
+It explores the structural and compositional
 organization of mathematical knowledge.
 Source evidence, extraction and interpretation are kept separate.
 Attribution must survive every transformation.

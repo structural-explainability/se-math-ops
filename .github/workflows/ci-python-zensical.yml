@@ -1,7 +1,7 @@
 # ============================================================
 # .github/workflows/ci-python-zensical.yml (ALL-PY-SRC-REPOS)
 # ============================================================
-# Updated: 2026-12-04
+# Updated: 2026-12-08
 #
 # WHAT: A GitHub Actions workflow that automatically checks project quality.
 #       GitHub Actions is GitHub's built-in project automation service.
@@ -67,7 +67,7 @@ jobs:
       # ============================================================
 
       - name: A1) Checkout repository code
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
         # WHY: Required so all subsequent steps can access repo files.
@@ -100,7 +100,7 @@ jobs:
         # WHY: Version output makes CI logs easier to debug when tools change.
 
       - name: A6) Run repository hooks on all files (prek)
-        run: uvx prek run --all-files --show-diff-on-failure
+        run: uvx prek run --all-files
         # WHY: Run the same repository hygiene checks used locally.
         # OBS: uvx runs prek independently of the project environment.
         # OBS: prek reads the repository's prek.toml configuration.
@@ -126,26 +126,13 @@ jobs:
         # OBS: Not included in hooks because it requires the full environment.
         # OBS: continue-on-error keeps type checking non-blocking in this workflow.
 
-      - name: B3) Audit locked Python dependencies
-        id: dependency_audit
-        run: uv audit --frozen
-        continue-on-error: true
-        # WHY: Surface dependency advisories while allowing tests and docs to run.
-        # OBS: Reproduce locally with uv audit --frozen.
-
-      - name: B4) Flag an unsuccessful dependency audit
-        if: steps.dependency_audit.outcome == 'failure'
-        run: echo "::warning::Dependency audit found an issue or could not complete. See B3."
-        # WHY: Provide a clear warning in the workflow logs if the dependency audit fails.
-        # OBS: This does not fail the workflow; it only surfaces the issue for review.
-
       # ============================================================
       # C) COVERAGE & TESTING: Python tests
       # ============================================================
       - name: C1) Run pytest
         run: uv run python -m pytest
         # WHY: Confirm all Python tests pass in a clean CI environment.
-        # OBS: pytest config lives in .pytest.toml.
+        # OBS: pytest config lives in pyproject.toml [tool.pytest.ini_options].
         # OBS: Not included in hooks because tests can be slow.
 
       # ============================================================

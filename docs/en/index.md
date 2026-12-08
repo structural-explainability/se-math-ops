@@ -3,8 +3,8 @@
 > Explore the structural and compositional organization
 > of mathematical knowledge.
 
-Math Ops is an open research instrument.
-It acquires public mathematical corpora at pinned versions,
+Math Ops is an open research project.
+The project acquires public mathematical corpora at pinned versions,
 checks Mathlib with Lean's own tooling, exposes the structure
 of each corpus with contributor attribution preserved,
 and supports human and AI investigators in examining them.

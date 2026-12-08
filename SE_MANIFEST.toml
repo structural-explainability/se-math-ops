@@ -18,7 +18,7 @@ class = "pilot"
 kind = "math-ops"
 status = "active"
 since = "2026"
-summary = "Open research instrument for exploring the structural and compositional organization of mathematical knowledge while preserving scholarly attribution."
+summary = "Open research project exploring the structural and compositional organization of mathematical knowledge while preserving scholarly attribution."
 
 [layer]
 space = "research"

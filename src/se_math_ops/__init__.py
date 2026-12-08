@@ -1,4 +1,4 @@
-"""SE Math Ops: research instrument for mathematical knowledge.
+"""SE Math Ops: an open research project on mathematical knowledge.
 
 Explore the structural and compositional organization of mathematical
 knowledge while preserving scholarly attribution.

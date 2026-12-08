@@ -407,7 +407,7 @@ def build_parser() -> argparse.ArgumentParser:
     """Build the argument parser."""
     parser = argparse.ArgumentParser(
         prog="se-math-ops",
-        description="Research instrument for the structural organization of mathematical knowledge.",
+        description="Explore the structural and compositional organization of mathematical knowledge.",
     )
     parser.add_argument(
         "--version", action="version", version=f"se-math-ops {__version__}"
