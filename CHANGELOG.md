@@ -84,6 +84,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - MO-010C named (`named.py`): which recorded references the sources' own
   text names, down (a proof citing its step) or up (a lemma naming what it
   is for), across both libraries and along the witness paths.
+- MO-010C family (`family.py`): for each matched theorem, the part of the
+  proof written for it (set.mm lemma family, Mathlib module) and its
+  boundary, the references into the rest of the library.
 - Investigation scripts hash their own code with LF line endings, so the
   recorded `code_sha256` is the same on every checkout. MO-009's
   `file-hashes.json` now uses the same rule (correction noted in its
@@ -91,6 +94,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ### Changed
 
+- MO-010C's shared `Graph` assigns ids in sorted order, so witness paths
+  and boundary lists no longer depend on Python's string hashing. Recorded
+  results are unchanged; code and input hashes are updated.
 - Browser validation resolves the repository dynamically, uses system-temp
   scratch by default and accepts external locations as parameters. Public
   execution records normalize local paths; original local evidence is retained
@@ -140,7 +146,10 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   Theorem of Calculus.
   The sources' own text names the top of an argument and rarely what lies
   below: 3,149 of 1,576,573 set.mm references and 11,487 of 18,059,039 in
-  Mathlib modules are named by the referring declaration.
+  Mathlib modules are named by the referring declaration. The proof's own
+  part, recovered from records, has Leibniz's stated steps on its boundary
+  in both libraries; across the 69 theorems, 15 listed theorems are used
+  directly at a proof's boundary.
 
 - MO-009A: the largest 14-proof family belongs to a 16-case construction;
   uniform endpoints and symmetry wrappers show where identical-reference
@@ -343,6 +352,8 @@ uv run python exploratory/investigations/mo-010c-basel-two-libraries/paths.py 14
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-paths/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/paths-v1/evidence.json', shallow=False))"
 uv run python exploratory/investigations/mo-010c-basel-two-libraries/named.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json exploratory/investigations/mo-010c-basel-two-libraries/runs/paths-v1/evidence.json corpus/derived/checks/mo-010c-named
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-named/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/named-v1/evidence.json', shallow=False))"
+uv run python exploratory/investigations/mo-010c-basel-two-libraries/family.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-family
+uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-family/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/family-v1/evidence.json', shallow=False))"
 ```
 
 Check the latest recorded Lean evidence (runs no Lean), then lint and build.

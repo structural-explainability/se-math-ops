@@ -25,7 +25,10 @@ differ:
   proof reaches, in both libraries;
 - which recorded references the sources' own text names (set.mm `~`
   citations; Mathlib docstrings and proof comments), across each library
-  and along those paths.
+  and along those paths;
+- for each matched theorem, the part of the proof written for it (its
+  lemma family or module) and the references by which that part leaves
+  into the rest of the library.
 
 Scope:
 

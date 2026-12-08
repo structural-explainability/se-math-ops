@@ -109,7 +109,8 @@ class Graph:
                 i = self.id(d["name"])
                 refs = set(d["type_refs"]) | set(d["value_refs"])
                 refs.discard(d["name"])
-                self.adj[i] = array("i", sorted(self.id(r) for r in refs))
+                # WHY: sorted, so ids do not depend on string hash order.
+                self.adj[i] = array("i", sorted(self.id(r) for r in sorted(refs)))
                 self.module[i] = d["module"]
                 self.kind[i] = d["kind"]
 

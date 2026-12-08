@@ -88,7 +88,8 @@ the same thing.
   each reached by 66 of the 69 set.mm proofs, against 22 in Mathlib. For
   Basel, the witness paths are:
   - `basel → basellem9 → basellem8 → basellem5 → basellem4 → sbth`
-    (`basellem4` cites Schröder–Bernstein directly);
+    (`basellem4` uses Schröder–Bernstein directly; its comment cites
+    `fta1`, see section 7);
   - `basel → basellem9 → nnne0 → lttrd → lttr → axlttrn → ltxrlt → mnfnre
     → 2pwuninel → canth2g → canth2`. The order on the real numbers passes
     through `mnfnre` (minus infinity is not a real number), which is proved
@@ -277,6 +278,85 @@ picture. MO-002 asks whether method boundaries can be recovered from
 formal proofs. Here, the boundary the authors mark in text is visible near
 the top in set.mm and rarely in Mathlib.
 
+## 7. The proof's own part and its boundary
+
+Script `family.py`, evidence `runs/family-v1/evidence.json`.
+
+Authors decompose a proof into lemmas written for it. Two records mark
+that part without interpretation:
+
+- **Family.** From the theorem, follow references while they stay in the
+  proof's own part. In set.mm this means into a label whose comment cites
+  its referrer ("Lemma for ~ basel") or whose label extends the
+  theorem's with `lem`. In Mathlib it means into a declaration in the
+  theorem's own module.
+- **Boundary.** The references from the family to the rest of the library.
+
+**Leibniz (#26).**
+
+- set.mm: the family is `leibpi`, `leibpilem1` and `leibpilem2`. The
+  boundary theorems the family's text names are `iseralt`, `atantayl2`,
+  `abelth2` and `atancn`, the four steps of section 4. The fifth label
+  `leibpi` cites, `leibpilem2`, is in the family.
+- Mathlib: the family is `Real.tendsto_sum_pi_div_four` and two generated
+  `simp` lemmas. Its 83 boundary theorems include the four declarations of
+  section 4; most of the others are order, topology and arithmetic lemmas
+  and instances. The text names none of the four by identifier; its proof
+  comments describe them in prose.
+
+**Basel (#14).**
+
+- set.mm: the family is `basel` and `basellem1` to `basellem9` (Mario
+  Carneiro; Wolf Lammen). Two listed theorems lie on its boundary. The
+  binomial theorem is used by `basellem3`: "Using the binomial theorem and
+  de Moivre's formula". Schröder–Bernstein is used by `basellem4`, whose
+  comment cites another result: "which must therefore be all the roots by
+  ~ fta1", "The easy direction of the Fundamental Theorem of Algebra".
+- Mathlib: the family is 35 declarations of `NumberTheory.ZetaValues`
+  (David Loeffler), 24 of them not generated: Bernoulli functions, their
+  Fourier coefficients and integrals. No listed theorem lies on its
+  boundary. The integration, measure and inner products of section 2 are
+  reached deeper in the library.
+
+**Across the 69 matched theorems**, 10 of the 257 listed declarations the
+set.mm proofs reach lie on a boundary, and 5 of 245 in Mathlib:
+
+| Proof                         | Uses at its boundary                           | Library |
+| ----------------------------- | ---------------------------------------------- | ------- |
+| #3 Rationals countable        | #25 Schröder–Bernstein                         | set.mm  |
+| #14 Basel                     | #44 Binomial theorem; #25 Schröder–Bernstein   | set.mm  |
+| #15 FTC                       | #86 `itgcl`                                    | set.mm  |
+| #20 Primes 1 mod 4            | #80 `EuclideanDomain.instIsPrincipalIdealRing` | Mathlib |
+| #23 Pythagorean triples       | #80 `Int.euclideanDomain`                      | Mathlib |
+| #35 Taylor's theorem          | #64 L'Hôpital's rule                           | set.mm  |
+| #57 Heron's formula           | #94 Law of cosines                             | set.mm  |
+| #67 e is transcendental       | #15 FTC; #86 `itgcl`                           | set.mm  |
+| #67 e is transcendental       | #11 Infinitude of primes                       | Mathlib |
+| #72 Sylow's theorem           | #58 `hashbc` (number of subsets)               | set.mm  |
+| #81 Prime reciprocals diverge | #52 `Finset.card_powerset`                     | Mathlib |
+| #85 Divisibility by 3         | #66 Geometric series                           | set.mm  |
+| #95 Ptolemy's theorem         | #55 Intersecting chords                        | Mathlib |
+
+None of the 15 is named by a `~` citation or backticked identifier in the
+family's text. Mathlib's Ptolemy proof (Manuel Candales, Benjamin
+Davidson) opens with the chords theorem: `have hmul :=
+mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi h' hapc hbpd`.
+
+Reading: these are places where one listed theorem is a tool of another,
+such as Heron from the law of cosines and Ptolemy from intersecting
+chords. Some entries are instead declarations a list names for a whole
+area: set.mm's `itgcl` for #86 ("The integral of an integrable function
+is a complex number"), and Mathlib's instances for #80. The rest of the
+reach in section 3 lies deeper in the library than the proof's own part.
+
+**Family sizes.** set.mm median 2 labels (27 proofs are a single label);
+Mathlib median 3 declarations that are not generated (15 single). The
+units differ, as for the closures.
+
+**Result.** Family and boundary come from records, not reading. For
+Leibniz the boundary contains the stated steps in both libraries. Across
+the 69 theorems it narrows listed reach to 15 direct uses.
+
 ## Summary
 
 | Question                                           | Result                                                           |
@@ -287,6 +367,7 @@ the top in set.mm and rarely in Mathlib.
 | Leibniz's stated steps                             | the same four in both; each a direct reference                   |
 | Where Leibniz's routes part                        | below the log series: mean value theorem (set.mm), FTC (Mathlib) |
 | Steps the sources name                             | the top of an argument; rarely below it                          |
+| Listed theorems used at a proof's boundary         | 10 in set.mm, 5 in Mathlib (of 257 and 245 reached)              |
 | Listed reach, all 69 theorems                      | 252 set.mm, 219 Mathlib, 104 in both                             |
 
 The two libraries' own theorem lists give the correspondence that R-5
@@ -297,6 +378,9 @@ that shared approach rests on different tools: the mean value theorem in
 set.mm, the Fundamental Theorem of Calculus in Mathlib.
 The sources' own text names the top of each argument, not the rest, so
 separating argument from general structure below that is interpretation.
+The records do mark the proof's own part: its boundary holds Leibniz's
+stated steps in both libraries, and 15 direct uses of one listed theorem
+by another.
 
 ## Limits
 
@@ -304,12 +388,25 @@ separating argument from general structure below that is interpretation.
   in set.mm; type and value references, including automation, in Mathlib.
 - Only listed theorems serve as landmarks. Unlisted intermediate results
   are counted in the closures but not compared.
+- A Mathlib module is a coarse family: it may hold general results not
+  written for the theorem, as `ZetaValues` does. set.mm families rely on
+  comment and label conventions.
+
+## Correction (2026-12-08)
+
+`two_libraries.py` assigned ids to names seen only as references in set
+iteration order, which follows Python's per-process string hashing. Ids
+could therefore differ between runs. Reach and counts do not depend on
+ids, but shortest-path tie-breaking and id-sorted lists do. The code now
+sorts first. Every run was regenerated: the recorded results are unchanged
+and only the code and input hashes differ. The release procedure's
+compares, run twice, pass.
 
 ## Next
 
 - The same focus and witness paths for other matched theorems whose
   sources name their steps.
-- Records other than text that may mark argument boundaries: set.mm's
-  lemma-family labels (`basellem1` to `basellem9`), and Mathlib's private
-  and generated auxiliary declarations (`_proof_`, `_simp_`) and module
-  boundaries.
+- The boundaries of matched pairs side by side: which stated steps each
+  library's proof calls directly, for theorems beyond Leibniz.
+- The 15 direct uses read against their sources, where the text says why
+  one theorem is used for another.
