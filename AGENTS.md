@@ -30,7 +30,8 @@ Attribution must survive every transformation.
 
 ## Repository Boundaries
 
-- `README.md` is authoritative. Do not edit it.
+- `README.md` is an introduction; it links to the docs, which hold the detail.
+- Edit `README.md` only when it develops errors as the work progresses.
 - `exploratory/investigations/` is maintained by the project's
   researchers. Do not edit it unless asked by them.
 - Do not edit existing submissions, reviews, freezes, registrations,
