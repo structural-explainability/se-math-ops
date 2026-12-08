@@ -22,7 +22,10 @@ differ:
 - for Leibniz's series for π (#26, added at the user's request), the steps
   each source names and whether the structure contains them;
 - for #14 and #26, one shortest reference path to each listed theorem the
-  proof reaches, in both libraries.
+  proof reaches, in both libraries;
+- which recorded references the sources' own text names (set.mm `~`
+  citations; Mathlib docstrings and proof comments), across each library
+  and along those paths.
 
 Scope:
 

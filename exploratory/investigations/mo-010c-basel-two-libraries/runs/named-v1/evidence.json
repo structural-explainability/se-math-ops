@@ -1,0 +1,3727 @@
+{
+ "schema": "se-math-ops/mo-010c-named/0.1.0",
+ "semantics": "A recorded reference u -> v is source-named down when u's text names v and up when v's text names u. set.mm text: the comment's `~ label` citations. Mathlib text: backticked identifiers in the docstring and proof comments, matching a full name or a dotted suffix. Baseline counts references named down only; for Mathlib, declarations in Mathlib modules.",
+ "input_sha256": {
+  "statements.jsonl": "f936dd392f2727829fe99b80db5afb32486c344869a2fa3c2fd8dc1c2c8b01f7",
+  "declarations.jsonl": "e6852f50da0565c9e8bbdeb8ea7399bb7d4ee7bfb79201f6c832c5d5653e30f0",
+  "dependencies.jsonl": "1264f3e0bb82f2e851e1d8ccac04c67ada9dccf141e95490fde3a65ad7301a88",
+  "two_libraries evidence.json": "91102bf13400d3c7a4d227abf0670c4e427d0f3dc5a899a7f88f506b723828e7",
+  "paths evidence.json": "5d4d42db7ddf02505cfe35c9737cd4688e3283b7d627ea11d4305a4889145896"
+ },
+ "code_sha256": {
+  "named.py": "961cb488386e245104b0a6565f9cd404fb7d40b4050bc269d70440a1e01c81a8",
+  "focus.py": "95931ecdf156af30a3ee75c1126be367844ba4b56a6f807ea4fa1e88f0ec912c",
+  "two_libraries.py": "df3774a87d445c6a2ff5eedd338d10aa958374d2f6038c8f78ad1854729bd455"
+ },
+ "baseline": {
+  "setmm": {
+   "references": 1576573,
+   "named_down": 3149,
+   "labels_naming_a_reference": 2584,
+   "named_down_by_target_kind": {
+    "assertion-theorem": 2788,
+    "assertion-axiom": 350,
+    "syntax-axiom": 8,
+    "syntax-theorem": 3
+   }
+  },
+  "mathlib_modules": {
+   "references": 18059039,
+   "named_down": 11487,
+   "declarations_naming_a_reference": 9185,
+   "named_down_by_target_kind": {
+    "def": 5701,
+    "inductive": 3352,
+    "theorem": 1423,
+    "None": 951,
+    "constructor": 41,
+    "opaque": 19
+   }
+  }
+ },
+ "summary": {
+  "setmm": {
+   "theorems": 69,
+   "with_a_named_direct_reference": 42,
+   "listed_reached": 257,
+   "listed_reached_by_named_path": 1
+  },
+  "mathlib": {
+   "theorems": 69,
+   "with_a_named_direct_reference": 9,
+   "listed_reached": 245,
+   "listed_reached_by_named_path": 0
+  }
+ },
+ "theorems": [
+  {
+   "number": 1,
+   "title": "The Irrationality of the Square Root of 2",
+   "setmm": {
+    "start": "sqrt2irrlem",
+    "direct_references": 48,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "irrational_sqrt_two",
+    "direct_references": 12,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 2,
+   "title": "Fundamental Theorem of Algebra",
+   "setmm": {
+    "start": "fta",
+    "direct_references": 54,
+    "direct_named": [
+     "ftalem2 [assertion-theorem] (up: ~ fta)",
+     "ftalem3 [assertion-theorem] (up: ~ fta)",
+     "ftalem7 [assertion-theorem] (up: ~ fta)"
+    ],
+    "named_closure_size": 4,
+    "listed_reached": 5,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Complex.exists_root",
+    "direct_references": 142,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 13,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 3,
+   "title": "The Denumerability of the Rational Numbers",
+   "setmm": {
+    "start": "qnnen",
+    "direct_references": 59,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Rat.instDenumerable",
+    "direct_references": 5,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 4,
+   "title": "Pythagorean Theorem",
+   "setmm": {
+    "start": "cphpyth",
+    "direct_references": 35,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_iff_angle_eq_pi_div_two",
+    "direct_references": 67,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 7,
+   "title": "Law of Quadratic Reciprocity",
+   "setmm": {
+    "start": "lgsquad",
+    "direct_references": 34,
+    "direct_named": [
+     "lgsquadlem3 [assertion-theorem] (up: ~ lgsquad)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 4,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "legendreSym.quadratic_reciprocity",
+    "direct_references": 134,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 16,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 9,
+   "title": "The Area of a Circle",
+   "setmm": {
+    "start": "areacirc",
+    "direct_references": 279,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 7,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Theorems100.area_disc",
+    "direct_references": 556,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 13,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 10,
+   "title": "Euler’s Generalization of Fermat’s Little Theorem",
+   "setmm": {
+    "start": "eulerth",
+    "direct_references": 60,
+    "direct_named": [
+     "eulerthlem2 [assertion-theorem] (up: ~ eulerth)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Nat.ModEq.pow_totient",
+    "direct_references": 49,
+    "direct_named": [
+     "ZMod.pow_totient [theorem] (down: `ZMod.pow_totient`)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 11,
+   "title": "The Infinitude of Primes",
+   "setmm": {
+    "start": "infpn2",
+    "direct_references": 54,
+    "direct_named": [
+     "infpn [assertion-theorem] (down: ~ infpn)",
+     "unben [assertion-theorem] (down: ~ unben)"
+    ],
+    "named_closure_size": 5,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Nat.exists_infinite_primes",
+    "direct_references": 34,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 14,
+   "title": "Euler’s Summation of 1 + (1/2)^2 + (1/3)^2 + ….",
+   "setmm": {
+    "start": "basel",
+    "direct_references": 30,
+    "direct_named": [
+     "basellem9 [assertion-theorem] (up: ~ basel)"
+    ],
+    "named_closure_size": 6,
+    "listed_reached": 7,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "hasSum_zeta_two",
+    "direct_references": 186,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 11,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 15,
+   "title": "Fundamental Theorem of Integral Calculus",
+   "setmm": {
+    "start": "ftc1",
+    "direct_references": 46,
+    "direct_named": [
+     "ftc1lem2 [assertion-theorem] (up: ~ ftc1)",
+     "ftc1lem3 [assertion-theorem] (up: ~ ftc1)",
+     "ftc1lem6 [assertion-theorem] (up: ~ ftc1)"
+    ],
+    "named_closure_size": 4,
+    "listed_reached": 7,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "intervalIntegral.integral_hasStrictDerivAt_of_tendsto_ae_right",
+    "direct_references": 63,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 9,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 17,
+   "title": "De Moivre’s Formula",
+   "setmm": {
+    "start": "demoivreALT",
+    "direct_references": 85,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 4,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Complex.cos_add_sin_mul_I_pow",
+    "direct_references": 35,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 18,
+   "title": "Liouville’s Theorem and the Construction of Transcendental Numbers",
+   "setmm": {
+    "start": "aaliou",
+    "direct_references": 62,
+    "direct_named": [
+     "aalioulem6 [assertion-theorem] (up: ~ aaliou)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 5,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Liouville.transcendental",
+    "direct_references": 232,
+    "direct_named": [
+     "Liouville.exists_pos_real_of_irrational_root [theorem] (down: `exists_pos_real_of_irrational_root`)"
+    ],
+    "named_closure_size": 3,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 19,
+   "title": "Four Squares Theorem",
+   "setmm": {
+    "start": "4sq",
+    "direct_references": 21,
+    "direct_named": [
+     "4sqlem19 [assertion-theorem] (up: ~ 4sq)",
+     "4sqlem2 [assertion-theorem] (up: ~ 4sq)"
+    ],
+    "named_closure_size": 6,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Nat.sum_four_squares",
+    "direct_references": 33,
+    "direct_named": [
+     "Nat.Prime.sum_four_squares [theorem] (up: `Nat.sum_four_squares`)",
+     "Nat.euler_four_squares [theorem] (down: `Nat.euler_four_squares`)"
+    ],
+    "named_closure_size": 3,
+    "listed_reached": 5,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 20,
+   "title": "All Primes (1 mod 4) Equal the Sum of Two Squares",
+   "setmm": {
+    "start": "2sq",
+    "direct_references": 38,
+    "direct_named": [
+     "2sqlem11 [assertion-theorem] (up: ~ 2sq)",
+     "2sqlem2 [assertion-theorem] (up: ~ 2sq)"
+    ],
+    "named_closure_size": 3,
+    "listed_reached": 4,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Nat.Prime.sq_add_sq",
+    "direct_references": 51,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 6,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 22,
+   "title": "The Non-Denumerability of the Continuum",
+   "setmm": {
+    "start": "ruc",
+    "direct_references": 27,
+    "direct_named": [
+     "ruclem13 [assertion-theorem] (down: ~ ruclem13)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Cardinal.not_countable_real",
+    "direct_references": 6,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 23,
+   "title": "Formula for Pythagorean Triples",
+   "setmm": {
+    "start": "pythagtrip",
+    "direct_references": 71,
+    "direct_named": [
+     "pythagtriplem19 [assertion-theorem] (up: ~ pythagtrip)",
+     "pythagtriplem2 [assertion-theorem] (up: ~ pythagtrip)"
+    ],
+    "named_closure_size": 3,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "PythagoreanTriple.classification",
+    "direct_references": 153,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 1,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 25,
+   "title": "Schroeder-Bernstein Theorem",
+   "setmm": {
+    "start": "sbth",
+    "direct_references": 42,
+    "direct_named": [
+     "sbthlem10 [assertion-theorem] (down: ~ sbthlem10)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Function.Embedding.schroeder_bernstein",
+    "direct_references": 11,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 26,
+   "title": "Leibniz’s Series for Pi",
+   "setmm": {
+    "start": "leibpi",
+    "direct_references": 251,
+    "direct_named": [
+     "abelth2 [assertion-theorem] (down: ~ abelth2)",
+     "atancn [assertion-theorem] (down: ~ atancn)",
+     "atantayl2 [assertion-theorem] (down: ~ atantayl2)",
+     "iseralt [assertion-theorem] (down: ~ iseralt)",
+     "leibpilem1 [assertion-theorem] (up: ~ leibpi)",
+     "leibpilem2 [assertion-theorem] (down: ~ leibpilem2)"
+    ],
+    "named_closure_size": 10,
+    "listed_reached": 6,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Real.tendsto_sum_pi_div_four",
+    "direct_references": 327,
+    "direct_named": [
+     "Real.arctan [def] (down: `arctan`)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 12,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 27,
+   "title": "Sum of the Angles of a Triangle",
+   "setmm": {
+    "start": "ang180",
+    "direct_references": 34,
+    "direct_named": [
+     "ang180lem5 [assertion-theorem] (up: ~ ang180)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 5,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "EuclideanGeometry.angle_add_angle_add_angle_eq_pi",
+    "direct_references": 58,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 5,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 30,
+   "title": "The Ballot Problem",
+   "setmm": {
+    "start": "ballotth",
+    "direct_references": 109,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Ballot.ballot_problem",
+    "direct_references": 222,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 34,
+   "title": "Divergence of the Harmonic Series",
+   "setmm": {
+    "start": "harmonic",
+    "direct_references": 100,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Real.tendsto_sum_range_one_div_nat_succ_atTop",
+    "direct_references": 91,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 35,
+   "title": "Taylor’s Theorem",
+   "setmm": {
+    "start": "taylth",
+    "direct_references": 43,
+    "direct_named": [
+     "taylthlem1 [assertion-theorem] (up: ~ taylth)",
+     "taylthlem2 [assertion-theorem] (up: ~ taylth)"
+    ],
+    "named_closure_size": 3,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "taylor_mean_remainder_lagrange",
+    "direct_references": 280,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 12,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 37,
+   "title": "The Solution of a Cubic",
+   "setmm": {
+    "start": "cubic",
+    "direct_references": 82,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 5,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Theorems100.cubic_eq_zero_iff",
+    "direct_references": 229,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 5,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 38,
+   "title": "Arithmetic Mean/Geometric Mean",
+   "setmm": {
+    "start": "amgm",
+    "direct_references": 139,
+    "direct_named": [
+     "amgmlem [assertion-theorem] (up: ~ amgm)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 6,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Real.geom_mean_le_arith_mean_weighted",
+    "direct_references": 129,
+    "direct_named": [
+     "Real.exp [def] (down: `exp`)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 39,
+   "title": "Solutions to Pell’s Equation",
+   "setmm": {
+    "start": "rmxycomplete",
+    "direct_references": 94,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 7,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Pell.eq_pell",
+    "direct_references": 59,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 42,
+   "title": "Sum of the Reciprocals of the Triangular Numbers",
+   "setmm": {
+    "start": "trirecip",
+    "direct_references": 51,
+    "direct_named": [
+     "trireciplem [assertion-theorem] (up: ~ trirecip)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Theorems100.inverse_triangle_sum",
+    "direct_references": 251,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 44,
+   "title": "The Binomial Theorem",
+   "setmm": {
+    "start": "binom",
+    "direct_references": 55,
+    "direct_named": [
+     "binomlem [assertion-theorem] (down: ~ binomlem)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "add_pow",
+    "direct_references": 36,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 45,
+   "title": "The Partition Theorem",
+   "setmm": {
+    "start": "eulerpart",
+    "direct_references": 95,
+    "direct_named": [
+     "eulerpartlemn [assertion-theorem] (up: ~ eulerpart)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Nat.Partition.card_odds_eq_card_distincts",
+    "direct_references": 63,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 46,
+   "title": "The Solution of the General Quartic Equation",
+   "setmm": {
+    "start": "quart",
+    "direct_references": 96,
+    "direct_named": [
+     "quart1cl [assertion-theorem] (up: ~ quart)",
+     "quartlem1 [assertion-theorem] (up: ~ quart)",
+     "quartlem2 [assertion-theorem] (up: ~ quart)",
+     "quartlem3 [assertion-theorem] (up: ~ quart)",
+     "quartlem4 [assertion-theorem] (up: ~ quart)"
+    ],
+    "named_closure_size": 6,
+    "listed_reached": 5,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Theorems100.quartic_eq_zero_iff",
+    "direct_references": 225,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 48,
+   "title": "Dirichlet’s Theorem",
+   "setmm": {
+    "start": "dirith",
+    "direct_references": 51,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 12,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Nat.infinite_setOfPred_prime_and_eq_mod",
+    "direct_references": 55,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 24,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 49,
+   "title": "The Cayley-Hamilton Theorem",
+   "setmm": {
+    "start": "cayleyhamilton",
+    "direct_references": 38,
+    "direct_named": [
+     "cayleyhamilton0 [assertion-theorem] (up: ~ cayleyhamilton)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Matrix.aeval_self_charpoly",
+    "direct_references": 115,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 51,
+   "title": "Wilson’s Lemma",
+   "setmm": {
+    "start": "wilth",
+    "direct_references": 72,
+    "direct_named": [
+     "wilthlem3 [assertion-theorem] (down: ~ wilthlem3)"
+    ],
+    "named_closure_size": 5,
+    "listed_reached": 4,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "ZMod.wilsons_lemma",
+    "direct_references": 155,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 1,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 52,
+   "title": "The Number of Subsets of a Set",
+   "setmm": {
+    "start": "pw2en",
+    "direct_references": 10,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Finset.card_powerset",
+    "direct_references": 23,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 54,
+   "title": "Königsberg Bridges Problem",
+   "setmm": {
+    "start": "konigsberg",
+    "direct_references": 54,
+    "direct_named": [
+     "eulerpath [assertion-theorem] (down: ~ eulerpath)",
+     "konigsberglem5 [assertion-theorem] (up: ~ konigsberg)"
+    ],
+    "named_closure_size": 3,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Konigsberg.not_isEulerian",
+    "direct_references": 89,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 55,
+   "title": "Product of Segments of Chords",
+   "setmm": {
+    "start": "chordthm",
+    "direct_references": 37,
+    "direct_named": [
+     "chordthmlem5 [assertion-theorem] (down: ~ chordthmlem5)"
+    ],
+    "named_closure_size": 13,
+    "listed_reached": 6,
+    "listed_reached_by_named_path": [
+     {
+      "target": {
+       "label": "lawcos"
+      },
+      "named_path": [
+       {
+        "label": "chordthm",
+        "named": ""
+       },
+       {
+        "label": "chordthmlem5",
+        "named": "down: ~ chordthmlem5"
+       },
+       {
+        "label": "chordthmlem3",
+        "named": "down: ~ chordthmlem3"
+       },
+       {
+        "label": "pythag",
+        "named": "down: ~ pythag"
+       },
+       {
+        "label": "lawcos",
+        "named": "down: ~ lawcos"
+       }
+      ]
+     }
+    ]
+   },
+   "mathlib": {
+    "start": "EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi",
+    "direct_references": 37,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 4,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 57,
+   "title": "Heron’s Formula",
+   "setmm": {
+    "start": "heron",
+    "direct_references": 110,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 6,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Affine.Triangle.volume_eq_sqrt_mul_sub_mul_sub_mul_sub",
+    "direct_references": 53,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 14,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 58,
+   "title": "Formula for the Number of Combinations",
+   "setmm": {
+    "start": "hashbc",
+    "direct_references": 88,
+    "direct_named": [
+     "hashbclem [assertion-theorem] (up: ~ hashbc)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Finset.card_powersetCard",
+    "direct_references": 17,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 60,
+   "title": "Bezout’s Theorem",
+   "setmm": {
+    "start": "bezout",
+    "direct_references": 54,
+    "direct_named": [
+     "bezoutlem4 [assertion-theorem] (up: ~ bezout)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Nat.gcd_eq_gcd_ab",
+    "direct_references": 39,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 61,
+   "title": "Theorem of Ceva",
+   "setmm": {
+    "start": "cevath",
+    "direct_references": 17,
+    "direct_named": [
+     "cevathlem1 [assertion-theorem] (down: ~ cevathlem1)",
+     "cevathlem2 [assertion-theorem] (down: ~ cevathlem2)"
+    ],
+    "named_closure_size": 3,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Affine.Triangle.prod_dist_div_dist_eq_one_of_mem_line_of_mem_line",
+    "direct_references": 126,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 63,
+   "title": "Cantor’s Theorem",
+   "setmm": {
+    "start": "canth2",
+    "direct_references": 36,
+    "direct_named": [
+     "canth [assertion-theorem] (down: ~ canth)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Function.cantor_surjective",
+    "direct_references": 13,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 64,
+   "title": "L’Hopital’s Rule",
+   "setmm": {
+    "start": "lhop",
+    "direct_references": 186,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "deriv.lhopital_zero_nhds",
+    "direct_references": 36,
+    "direct_named": [
+     "deriv [def] (down: `deriv`)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 1,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 65,
+   "title": "Isosceles Triangle Theorem",
+   "setmm": {
+    "start": "isosctr",
+    "direct_references": 31,
+    "direct_named": [
+     "isosctrlem3 [assertion-theorem] (up: ~ isosctr)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 5,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "EuclideanGeometry.angle_eq_angle_of_dist_eq",
+    "direct_references": 39,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 4,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 66,
+   "title": "Sum of a Geometric Series",
+   "setmm": {
+    "start": "geoser",
+    "direct_references": 28,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "geom_sum_Ico",
+    "direct_references": 48,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 67,
+   "title": "e is Transcendental",
+   "setmm": {
+    "start": "etransc",
+    "direct_references": 103,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 11,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Complex.transcendental_e",
+    "direct_references": 19,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 19,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 68,
+   "title": "Sum of an arithmetic series",
+   "setmm": {
+    "start": "arisum",
+    "direct_references": 72,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Finset.sum_range_id",
+    "direct_references": 24,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 69,
+   "title": "Greatest Common Divisor Algorithm",
+   "setmm": {
+    "start": "eucalg",
+    "direct_references": 59,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "EuclideanDomain.gcd",
+    "direct_references": 4,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 70,
+   "title": "The Perfect Number Theorem",
+   "setmm": {
+    "start": "perfect",
+    "direct_references": 86,
+    "direct_named": [
+     "mersenne [assertion-theorem] (down: ~ mersenne)",
+     "perfectlem2 [assertion-theorem] (up: ~ perfect)"
+    ],
+    "named_closure_size": 3,
+    "listed_reached": 6,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Theorems100.Nat.eq_two_pow_mul_prime_mersenne_of_even_perfect",
+    "direct_references": 198,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 71,
+   "title": "Order of a Subgroup",
+   "setmm": {
+    "start": "lagsubg",
+    "direct_references": 37,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Subgroup.card_subgroup_dvd_card",
+    "direct_references": 28,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 72,
+   "title": "Sylow’s Theorem",
+   "setmm": {
+    "start": "sylow1",
+    "direct_references": 62,
+    "direct_named": [
+     "sylow1lem3 [assertion-theorem] (up: ~ sylow1)",
+     "sylow1lem5 [assertion-theorem] (up: ~ sylow1)"
+    ],
+    "named_closure_size": 3,
+    "listed_reached": 5,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Sylow.exists_subgroup_card_pow_prime",
+    "direct_references": 44,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 73,
+   "title": "Ascending or Descending Sequences (Erdős–Szekeres Theorem)",
+   "setmm": {
+    "start": "erdsze",
+    "direct_references": 48,
+    "direct_named": [
+     "erdszelem11 [assertion-theorem] (up: ~ erdsze)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Theorems100.erdos_szekeres",
+    "direct_references": 140,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 75,
+   "title": "The Mean Value Theorem",
+   "setmm": {
+    "start": "mvth",
+    "direct_references": 94,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "exists_deriv_eq_slope",
+    "direct_references": 55,
+    "direct_named": [
+     "deriv [def] (down: `deriv`)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 1,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 77,
+   "title": "Sum of kth powers",
+   "setmm": {
+    "start": "fsumkthpow",
+    "direct_references": 56,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "sum_range_pow",
+    "direct_references": 417,
+    "direct_named": [
+     "PowerSeries.coeff_mul [theorem] (down: `PowerSeries.coeff_mul`)",
+     "mul_right_inj' [theorem] (down: `mul_right_inj'`)"
+    ],
+    "named_closure_size": 3,
+    "listed_reached": 1,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 78,
+   "title": "The Cauchy-Schwarz Inequality",
+   "setmm": {
+    "start": "ipcau",
+    "direct_references": 38,
+    "direct_named": [
+     "ipcau2 [assertion-theorem] (up: ~ ipcau)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "inner_mul_inner_self_le",
+    "direct_references": 36,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 79,
+   "title": "The Intermediate Value Theorem",
+   "setmm": {
+    "start": "ivth",
+    "direct_references": 24,
+    "direct_named": [
+     "ivthlem3 [assertion-theorem] (up: ~ ivth)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "intermediate_value_Icc",
+    "direct_references": 30,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 80,
+   "title": "The Fundamental Theorem of Arithmetic",
+   "setmm": {
+    "start": "1arith2",
+    "direct_references": 19,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Nat.primeFactorsList_unique",
+    "direct_references": 52,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 81,
+   "title": "Divergence of the Prime Reciprocal Series",
+   "setmm": {
+    "start": "prmrec",
+    "direct_references": 77,
+    "direct_named": [
+     "prmreclem6 [assertion-theorem] (up: ~ prmrec)"
+    ],
+    "named_closure_size": 5,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Theorems100.Real.tendsto_sum_one_div_prime_atTop",
+    "direct_references": 223,
+    "direct_named": [
+     "Theorems100.M [def] (down: `M`)",
+     "Theorems100.U [def] (down: `U`)"
+    ],
+    "named_closure_size": 3,
+    "listed_reached": 4,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 83,
+   "title": "The Friendship Theorem",
+   "setmm": {
+    "start": "friendship",
+    "direct_references": 66,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 4,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Theorems100.friendship_theorem",
+    "direct_references": 40,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 85,
+   "title": "Divisibility by 3 Rule",
+   "setmm": {
+    "start": "3dvds",
+    "direct_references": 90,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 3,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Nat.three_dvd_iff",
+    "direct_references": 15,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 86,
+   "title": "Lebesgue Measure and Integration",
+   "setmm": {
+    "start": "itgcl",
+    "direct_references": 41,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "MeasureTheory.lintegral",
+    "direct_references": 18,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 88,
+   "title": "Derangements Formula",
+   "setmm": {
+    "start": "subfaclim",
+    "direct_references": 144,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 4,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "card_derangements_eq_numDerangements",
+    "direct_references": 25,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 89,
+   "title": "The Factor and Remainder Theorems",
+   "setmm": {
+    "start": "plyrem",
+    "direct_references": 95,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Polynomial.dvd_iff_isRoot",
+    "direct_references": 61,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 90,
+   "title": "Stirling’s Formula",
+   "setmm": {
+    "start": "stirling",
+    "direct_references": 35,
+    "direct_named": [
+     "stirlinglem15 [assertion-theorem] (up: ~ stirling)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 10,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Stirling.tendsto_stirlingSeq_sqrt_pi",
+    "direct_references": 81,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 12,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 91,
+   "title": "The Triangle Inequality",
+   "setmm": {
+    "start": "abstrii",
+    "direct_references": 10,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "norm_add_le",
+    "direct_references": 38,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 93,
+   "title": "The Birthday Problem",
+   "setmm": {
+    "start": "birthday",
+    "direct_references": 95,
+    "direct_named": [
+     "birthdaylem1 [assertion-theorem] (up: ~ birthday)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 7,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Theorems100.birthday",
+    "direct_references": 39,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 94,
+   "title": "The Law of Cosines",
+   "setmm": {
+    "start": "lawcos",
+    "direct_references": 64,
+    "direct_named": [
+     "lawcoslem1 [assertion-theorem] (down: ~ lawcoslem1)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 5,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle",
+    "direct_references": 57,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 4,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 95,
+   "title": "Ptolemy’s Theorem",
+   "setmm": {
+    "start": "ptolemy",
+    "direct_references": 78,
+    "direct_named": [
+     "sinmul [assertion-theorem] (down: ~ sinmul)"
+    ],
+    "named_closure_size": 4,
+    "listed_reached": 5,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "EuclideanGeometry.mul_dist_add_mul_dist_eq_mul_dist_of_cospherical",
+    "direct_references": 168,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 6,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 96,
+   "title": "Principle of Inclusion/Exclusion",
+   "setmm": {
+    "start": "incexc",
+    "direct_references": 104,
+    "direct_named": [
+     "incexclem [assertion-theorem] (up: ~ incexc)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Finset.inclusion_exclusion_sum_biUnion",
+    "direct_references": 250,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 97,
+   "title": "Cramer’s Rule",
+   "setmm": {
+    "start": "cramer",
+    "direct_references": 33,
+    "direct_named": [
+     "cramerlem1 [assertion-theorem] (up: ~ cramer)",
+     "cramerlem3 [assertion-theorem] (up: ~ cramer)"
+    ],
+    "named_closure_size": 3,
+    "listed_reached": 2,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Matrix.mulVec_cramer",
+    "direct_references": 69,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 0,
+    "listed_reached_by_named_path": []
+   }
+  },
+  {
+   "number": 98,
+   "title": "Bertrand’s Postulate",
+   "setmm": {
+    "start": "bpos",
+    "direct_references": 43,
+    "direct_named": [
+     "bposlem9 [assertion-theorem] (up: ~ bpos)"
+    ],
+    "named_closure_size": 2,
+    "listed_reached": 6,
+    "listed_reached_by_named_path": []
+   },
+   "mathlib": {
+    "start": "Nat.bertrand",
+    "direct_references": 15,
+    "direct_named": [],
+    "named_closure_size": 1,
+    "listed_reached": 10,
+    "listed_reached_by_named_path": []
+   }
+  }
+ ],
+ "witness_paths": [
+  {
+   "number": 14,
+   "setmm": [
+    [
+     {
+      "label": "basel",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "basellem9",
+      "kind": "assertion-theorem",
+      "named": "up: ~ basel"
+     },
+     {
+      "label": "basellem8",
+      "kind": "assertion-theorem",
+      "named": "down: ~ basellem8"
+     },
+     {
+      "label": "basellem5",
+      "kind": "assertion-theorem",
+      "named": "down: ~ basellem5"
+     },
+     {
+      "label": "basellem4",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "basellem3",
+      "kind": "assertion-theorem",
+      "named": "down: ~ basellem3"
+     },
+     {
+      "label": "binom",
+      "kind": "assertion-theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "label": "basel",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "basellem9",
+      "kind": "assertion-theorem",
+      "named": "up: ~ basel"
+     },
+     {
+      "label": "nnne0",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "lttrd",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "lttr",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "axlttrn",
+      "kind": "assertion-theorem",
+      "named": "down: ~ axlttrn"
+     },
+     {
+      "label": "ltxrlt",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "mnfnre",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "2pwuninel",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "canth2g",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "canth2",
+      "kind": "assertion-theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "label": "basel",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "basellem9",
+      "kind": "assertion-theorem",
+      "named": "up: ~ basel"
+     },
+     {
+      "label": "basellem8",
+      "kind": "assertion-theorem",
+      "named": "down: ~ basellem8"
+     },
+     {
+      "label": "basellem5",
+      "kind": "assertion-theorem",
+      "named": "down: ~ basellem5"
+     },
+     {
+      "label": "vieta1",
+      "kind": "assertion-theorem",
+      "named": "down: ~ vieta1"
+     },
+     {
+      "label": "vieta1lem2",
+      "kind": "assertion-theorem",
+      "named": "up: ~ vieta1"
+     },
+     {
+      "label": "facth",
+      "kind": "assertion-theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "label": "basel",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "basellem9",
+      "kind": "assertion-theorem",
+      "named": "up: ~ basel"
+     },
+     {
+      "label": "basellem8",
+      "kind": "assertion-theorem",
+      "named": "down: ~ basellem8"
+     },
+     {
+      "label": "tangtx",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "cos01bnd",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "ef01bndlem",
+      "kind": "assertion-theorem",
+      "named": "up: ~ cos01bnd"
+     },
+     {
+      "label": "eftlub",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "georeclim",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "geolim",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "geoser",
+      "kind": "assertion-theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "label": "basel",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "basellem9",
+      "kind": "assertion-theorem",
+      "named": "up: ~ basel"
+     },
+     {
+      "label": "pire",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "pilem3",
+      "kind": "assertion-theorem",
+      "named": "up: ~ pire"
+     },
+     {
+      "label": "ivth2",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "ivth",
+      "kind": "assertion-theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "label": "basel",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "basellem9",
+      "kind": "assertion-theorem",
+      "named": "up: ~ basel"
+     },
+     {
+      "label": "basellem8",
+      "kind": "assertion-theorem",
+      "named": "down: ~ basellem8"
+     },
+     {
+      "label": "basellem5",
+      "kind": "assertion-theorem",
+      "named": "down: ~ basellem5"
+     },
+     {
+      "label": "vieta1",
+      "kind": "assertion-theorem",
+      "named": "down: ~ vieta1"
+     },
+     {
+      "label": "vieta1lem2",
+      "kind": "assertion-theorem",
+      "named": "up: ~ vieta1"
+     },
+     {
+      "label": "facth",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "plyrem",
+      "kind": "assertion-theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "label": "basel",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "basellem9",
+      "kind": "assertion-theorem",
+      "named": "up: ~ basel"
+     },
+     {
+      "label": "basellem8",
+      "kind": "assertion-theorem",
+      "named": "down: ~ basellem8"
+     },
+     {
+      "label": "basellem5",
+      "kind": "assertion-theorem",
+      "named": "down: ~ basellem5"
+     },
+     {
+      "label": "basellem4",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "sbth",
+      "kind": "assertion-theorem",
+      "named": null
+     }
+    ]
+   ],
+   "mathlib": [
+    [
+     {
+      "decl": "hasSum_zeta_two",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_zeta_nat",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_cos",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_fourier",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.hasSum_fourier_series_apply_of_summable",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.hasSum_fourier_series_of_summable",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Summable.norm",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "summable_norm_iff",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "commRing_strongRankCondition",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "CommRing.orzechProperty",
+      "kind": "theorem",
+      "named": "up: `commRing_strongRankCondition`"
+     },
+     {
+      "decl": "is_noetherian_subring_closure",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "hasSum_zeta_two",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_zeta_nat",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_cos",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_fourier",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "fourierCoeff_bernoulli_eq",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.fourierCoeff_liftIco_eq",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.measureSpace",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "measureSpaceOfInnerProductSpace",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Module.finrank",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.toNat",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.partialOrder",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.partialOrder._proof_4",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Function.Embedding.antisymm",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Function.Embedding.schroeder_bernstein",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "hasSum_zeta_two",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_zeta_nat",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_cos",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_fourier",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "fourierCoeff_bernoulli_eq",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.fourierCoeff_liftIco_eq",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.measureSpace",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "measureSpaceOfInnerProductSpace",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Module.finrank",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.toNat",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.toENat",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.toENat._proof_2",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.one_le_iff_ne_zero",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.one_le_iff_pos",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.instNoMaxOrder",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.cantor",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Function.cantor_injective",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Function.cantor_surjective",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "hasSum_zeta_two",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_zeta_nat",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_cos",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_fourier",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.hasSum_fourier_series_apply_of_summable",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.hasSum_fourier_series_of_summable",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Summable.norm",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "summable_norm_iff",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "commRing_strongRankCondition",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "CommRing.orzechProperty",
+      "kind": "theorem",
+      "named": "up: `commRing_strongRankCondition`"
+     },
+     {
+      "decl": "is_noetherian_subring_closure",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Int.euclideanDomain",
+      "kind": "def",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "hasSum_zeta_two",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_zeta_nat",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_cos",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_fourier",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.fourierCoeff",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "MeasureTheory.integral",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "MeasureTheory.Integrable",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "MeasureTheory.HasFiniteIntegral",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "MeasureTheory.lintegral",
+      "kind": "def",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "hasSum_zeta_two",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_zeta_nat",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_cos",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_fourier",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.hasSum_fourier_series_apply_of_summable",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.hasSum_fourier_series_of_summable",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.hasSum_fourier_series_L2",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "lp",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Memℓp.add",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.rpow_sum_le_const_mul_sum_rpow_of_nonneg",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.rpow_sum_le_const_mul_sum_rpow",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.rpow_sum_le_const_mul_sum_rpow",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.inner_le_Lp_mul_Lq",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "_private.Mathlib.Analysis.MeanInequalities.0.NNReal.inner_le_Lp_mul_Lp_of_norm_le_one",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.young_inequality_real",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.young_inequality",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.young_inequality_of_nonneg",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.geom_mean_le_arith_mean2_weighted",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.geom_mean_le_arith_mean2_weighted",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.geom_mean_le_arith_mean_weighted",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.geom_mean_le_arith_mean_weighted",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "hasSum_zeta_two",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "bernoulli_eq_bernoulli'_of_ne_one",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "bernoulli'_eq_zero_of_odd",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "PowerSeries.exp_mul_exp_neg_eq_one",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "PowerSeries.exp_mul_exp_eq_exp_add",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "add_pow",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "hasSum_zeta_two",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_zeta_nat",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_cos",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.fourier_coe_apply",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.scaled_exp_map_periodic",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Circle.periodic_exp",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Circle.exp_eq_exp",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.exp_eq_exp_iff_exists_int",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "_private.Mathlib.Analysis.SpecialFunctions.Complex.Log.0.Complex.exp_eq_exp_iff_exists_int._simp_1_2",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.exp_eq_one_iff",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.log",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Complex.arg",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Real.arcsin",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Real.sinOrderIso",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Real.sinOrderIso._proof_1",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.bijOn_sin",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.surjOn_sin",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "intermediate_value_Icc",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "hasSum_zeta_two",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_zeta_nat",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_cos",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_fourier",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "fourierCoeff_bernoulli_eq",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "bernoulliFourierCoeff_eq",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "bernoulliFourierCoeff_zero",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "integral_bernoulliFun_eq_zero",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "integral_bernoulliFun",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "intervalIntegral.integral_eq_sub_of_hasDerivAt",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "hasSum_zeta_two",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_zeta_nat",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_cos",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.exp",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Complex.isAbsoluteValueNorm",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "norm_add_le",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "hasSum_zeta_two",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_zeta_nat",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_cos",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_nat_pow_mul_fourier",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.hasSum_fourier_series_apply_of_summable",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.hasSum_fourier_series_of_summable",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AddCircle.hasSum_fourier_series_L2",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "MeasureTheory.L2.innerProductSpace",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "MeasureTheory.L2.innerProductSpace._private_3",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "_private.Mathlib.MeasureTheory.Function.L2Space.0.MeasureTheory.L2.add_left'",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "MeasureTheory.L2.integrable_inner",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "MeasureTheory.L2.mem_L1_inner",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "MeasureTheory.L2.eLpNorm_inner_lt_top",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "norm_inner_le_norm",
+      "kind": "theorem",
+      "named": null
+     }
+    ]
+   ]
+  },
+  {
+   "number": 26,
+   "setmm": [
+    [
+     {
+      "label": "leibpi",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "atan1",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "atantan",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "efsub",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "efadd",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "efaddlem",
+      "kind": "assertion-theorem",
+      "named": "up: ~ efadd"
+     },
+     {
+      "label": "binom",
+      "kind": "assertion-theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "label": "leibpi",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "nnge1",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "axltadd",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "ltxrlt",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "mnfnre",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "2pwuninel",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "canth2g",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "canth2",
+      "kind": "assertion-theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "label": "leibpi",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "atantayl2",
+      "kind": "assertion-theorem",
+      "named": "down: ~ atantayl2"
+     },
+     {
+      "label": "atantayl",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "logtayl",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "logtayllem",
+      "kind": "assertion-theorem",
+      "named": "up: ~ logtayl"
+     },
+     {
+      "label": "geolim",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "geoser",
+      "kind": "assertion-theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "label": "leibpi",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "atan1",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "pire",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "pilem3",
+      "kind": "assertion-theorem",
+      "named": "up: ~ pire"
+     },
+     {
+      "label": "ivth2",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "ivth",
+      "kind": "assertion-theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "label": "leibpi",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "atantayl2",
+      "kind": "assertion-theorem",
+      "named": "down: ~ atantayl2"
+     },
+     {
+      "label": "atantayl",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "logtayl",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "dv11cn",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "dvlipcn",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "dvlip",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "mvth",
+      "kind": "assertion-theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "label": "leibpi",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "leibpilem2",
+      "kind": "assertion-theorem",
+      "named": "down: ~ leibpilem2"
+     },
+     {
+      "label": "iserodd",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "isercoll2",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "isercoll",
+      "kind": "assertion-theorem",
+      "named": "down: ~ isercoll"
+     },
+     {
+      "label": "hashen",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "carden2",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "sbthb",
+      "kind": "assertion-theorem",
+      "named": null
+     },
+     {
+      "label": "sbth",
+      "kind": "assertion-theorem",
+      "named": null
+     }
+    ]
+   ],
+   "mathlib": [
+    [
+     {
+      "decl": "Real.tendsto_sum_pi_div_four",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_taylorSeries_log",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Summable.norm",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "summable_norm_iff",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "commRing_strongRankCondition",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "CommRing.orzechProperty",
+      "kind": "theorem",
+      "named": "up: `commRing_strongRankCondition`"
+     },
+     {
+      "decl": "is_noetherian_subring_closure",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "Real.tendsto_sum_pi_div_four",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_taylorSeries_log",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.norm_log_sub_logTaylor_le",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasDerivAt_log_sub_logTaylor",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasDerivAt_log",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasStrictDerivAt_log",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasStrictDerivAt_exp",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "ContDiff.contDiffAt",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "contDiff_iff_contDiffAt",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "_private.Mathlib.Analysis.Calculus.ContDiff.Defs.0.contDiff_iff_contDiffAt._simp_1_1",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "contDiffOn_univ",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AnalyticOn.iteratedFDerivWithin",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AnalyticOnNhd.comp_analyticOn",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AnalyticAt.comp_analyticWithinAt",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AnalyticWithinAt.comp",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "HasFPowerSeriesWithinAt.comp",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "FormalMultilinearSeries.comp_summable_nnreal",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "composition_card",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "compositionAsSet_card",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Fintype.card_finset",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Finset.card_powerset",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "Real.tendsto_sum_pi_div_four",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_taylorSeries_log",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Summable.norm",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "summable_norm_iff",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Module.finrank",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.toNat",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.partialOrder",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.partialOrder._proof_4",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Function.Embedding.antisymm",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Function.Embedding.schroeder_bernstein",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "Real.tendsto_sum_pi_div_four",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_taylorSeries_log",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Summable.norm",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "summable_norm_iff",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Module.finrank",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.toNat",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.toENat",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.toENat._proof_2",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.one_le_iff_ne_zero",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.one_le_iff_pos",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.instNoMaxOrder",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Cardinal.cantor",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Function.cantor_injective",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Function.cantor_surjective",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "Real.tendsto_sum_pi_div_four",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_taylorSeries_log",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Summable.norm",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "summable_norm_iff",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "commRing_strongRankCondition",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "CommRing.orzechProperty",
+      "kind": "theorem",
+      "named": "up: `commRing_strongRankCondition`"
+     },
+     {
+      "decl": "is_noetherian_subring_closure",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Int.euclideanDomain",
+      "kind": "def",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "Real.tendsto_sum_pi_div_four",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_taylorSeries_log",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.norm_log_sub_logTaylor_le",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "intervalIntegral.norm_integral_le_of_norm_le",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "MeasureTheory.norm_integral_le_of_norm_le",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "MeasureTheory.norm_integral_le_integral_norm",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "MeasureTheory.lintegral",
+      "kind": "def",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "Real.tendsto_sum_pi_div_four",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_taylorSeries_log",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.norm_log_sub_logTaylor_le",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasDerivAt_log_sub_logTaylor",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasDerivAt_log",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasStrictDerivAt_log",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasStrictDerivAt_exp",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "ContDiff.contDiffAt",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "contDiff_iff_contDiffAt",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "_private.Mathlib.Analysis.Calculus.ContDiff.Defs.0.contDiff_iff_contDiffAt._simp_1_1",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "contDiffOn_univ",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AnalyticOn.iteratedFDerivWithin",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AnalyticOnNhd.comp_analyticOn",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AnalyticAt.comp_analyticWithinAt",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "AnalyticWithinAt.comp",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "HasFPowerSeriesWithinAt.comp",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "FormalMultilinearSeries.comp_summable_nnreal",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.summable_geometric",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.hasSum_geometric",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "Real.tendsto_sum_pi_div_four",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_taylorSeries_log",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.norm_log_sub_logTaylor_le",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.measureSpace",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "measureSpaceOfInnerProductSpace",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "OrthonormalBasis.toBasis",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "PiLp.seminormedAddCommGroup",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "PiLp.instPseudoMetricSpace",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "PiLp.instPseudoMetricSpace._proof_1",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "PiLp.pseudoEmetricAux",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "PiLp.pseudoEmetricAux._proof_2",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "ENNReal.Lp_add_le",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.Lp_add_le",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.isGreatest_Lp",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.inner_le_Lp_mul_Lq",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "_private.Mathlib.Analysis.MeanInequalities.0.NNReal.inner_le_Lp_mul_Lp_of_norm_le_one",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.young_inequality_real",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.young_inequality",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.young_inequality_of_nonneg",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.geom_mean_le_arith_mean2_weighted",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.geom_mean_le_arith_mean2_weighted",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "NNReal.geom_mean_le_arith_mean_weighted",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.geom_mean_le_arith_mean_weighted",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "Real.tendsto_sum_pi_div_four",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.ofReal_arctan._simp_1",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.ofReal_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.arctan_tan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.exp_sub",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.exp_add",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "add_pow",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "Real.tendsto_sum_pi_div_four",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.arctan",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Complex.log",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Complex.arg",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Real.arcsin",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Real.sinOrderIso",
+      "kind": "def",
+      "named": null
+     },
+     {
+      "decl": "Real.sinOrderIso._proof_1",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.bijOn_sin",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.surjOn_sin",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "intermediate_value_Icc",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "Real.tendsto_sum_pi_div_four",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_arctan",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.hasSum_taylorSeries_log",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.norm_log_sub_logTaylor_le",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "intervalIntegral.integral_unitInterval_deriv_eq_sub",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "intervalIntegral.integral_eq_sub_of_hasDerivAt",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+      "kind": "theorem",
+      "named": null
+     }
+    ],
+    [
+     {
+      "decl": "Real.tendsto_sum_pi_div_four",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Real.tendsto_tsum_powerSeries_nhdsWithin_lt",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.tendsto_tsum_powerSeries_nhdsWithin_lt",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "Complex.tendsto_tsum_powerSeries_nhdsWithin_stolzSet",
+      "kind": "theorem",
+      "named": null
+     },
+     {
+      "decl": "norm_add_le",
+      "kind": "theorem",
+      "named": null
+     }
+    ]
+   ]
+  }
+ ]
+}

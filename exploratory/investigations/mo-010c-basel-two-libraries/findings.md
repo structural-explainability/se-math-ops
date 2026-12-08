@@ -202,8 +202,80 @@ they are equinumerous"; Cantor's theorem through the order on the reals
 Lebesgue integration (#86) through `AddCircle.fourierCoeff →
 MeasureTheory.integral`, and Cauchy–Schwarz (#78) through
 `AddCircle.hasSum_fourier_series_L2 → MeasureTheory.L2.innerProductSpace`.
-These steps lie on the Fourier route of section 2. In set.mm, #89 is reached through
-`basellem5 → vieta1 → vieta1lem2 → facth`, the roots of a polynomial.
+These steps lie on the Fourier route of section 2. In set.mm, #89 is
+reached through `basellem5 → vieta1 → vieta1lem2 → facth`, the roots of a
+polynomial.
+
+## 6. Which steps the sources name
+
+Script `named.py`, evidence `runs/named-v1/evidence.json`.
+
+Section 5 separated argument from general structure by reading. This
+section asks what the sources themselves mark. A recorded reference from
+u to v is *source-named*:
+
+- **down** when u's text names v, as a proof citing its step;
+- **up** when v's text names u, as a lemma saying what it is for.
+
+The text is a set.mm comment's `~ label` citations, and a Mathlib
+docstring's or proof comment's backticked identifiers. An identifier names
+a declaration if it equals the full name or a dotted suffix of it.
+
+**Across each library (named down):**
+
+| Recorded references                         |    set.mm | Mathlib modules |
+| ------------------------------------------- | --------: | --------------: |
+| All                                         | 1,576,573 |      18,059,039 |
+| Named by the referring declaration's text   |     3,149 |          11,487 |
+| … naming a theorem                          |     2,788 |           1,423 |
+| … naming an axiom or definition             |       350 |           5,701 |
+| … naming an inductive type                  |         — |           3,352 |
+| Declarations naming one of their references |     2,584 |           9,185 |
+
+set.mm's 350 are 202 axioms and 148 definitions; 11 more name syntax
+statements. Mathlib's remaining 1,011 name declarations outside the
+extracted roots (951), constructors and opaque constants.
+
+Reading: when a set.mm comment cites something its proof uses, it is
+usually a result. When a Mathlib docstring names something its proof
+uses, it is usually a definition or type the statement is about.
+
+**The 69 matched theorems.**
+
+- set.mm: 42 proofs have a source-named direct reference; for 32 of them
+  a lemma names the theorem it serves ("Lemma for ~ basel"). Mathlib: 9,
+  of which 4 name a function (`arctan`, `exp`, `deriv` twice).
+- Of 257 listed declarations the set.mm proofs reach, one is reached by a
+  path named at every step. David Moews's chord theorem (#55) cites
+  `chordthmlem5`, which cites `chordthmlem3`, which cites `pythag`, which
+  cites `lawcos` (#94, law of cosines). In Mathlib none of 245 is.
+
+**The witness paths of section 5**, marked step by step (`⇒` named, `→`
+not):
+
+- Basel, set.mm: `basel ⇒ basellem9 ⇒ basellem8 ⇒ basellem5 ⇒ vieta1 ⇒
+  vieta1lem2 → facth`. The named part runs through Cauchy's argument to
+  the roots of the polynomial and stops one step before the factor
+  theorem.
+- Leibniz, set.mm: `leibpi ⇒ atantayl2 → atantayl → logtayl → …`: only
+  the step the theorem's comment names.
+- Mathlib, both: no step of the argument is named. The one named step on
+  any path is `commRing_strongRankCondition ⇒ CommRing.orzechProperty`,
+  named up, inside the general structure of section 5.
+
+**Result.** The sources' own text marks the top of an argument: the steps
+a theorem cites and, in set.mm, the lemmas written for it. Below that, it
+does not separate argument from general structure in either library, so
+the split in section 5 remains the investigator's reading.
+
+**Related work.** Melis (1995, IJCAI), discussed in MO-002, models
+analogy between proofs at the level of proof plans, whose named methods
+stand above the detailed steps. Reading (the comparison is the
+investigator's, not Melis's): Leibniz's two formalizations share the steps
+their sources name and differ below them (section 5), which fits that
+picture. MO-002 asks whether method boundaries can be recovered from
+formal proofs. Here, the boundary the authors mark in text is visible near
+the top in set.mm and rarely in Mathlib.
 
 ## Summary
 
@@ -214,6 +286,7 @@ These steps lie on the Fourier route of section 2. In set.mm, #89 is reached thr
 | Listed theorems Basel reaches                      | 6 in set.mm, 10 in Mathlib, 4 in both                            |
 | Leibniz's stated steps                             | the same four in both; each a direct reference                   |
 | Where Leibniz's routes part                        | below the log series: mean value theorem (set.mm), FTC (Mathlib) |
+| Steps the sources name                             | the top of an argument; rarely below it                          |
 | Listed reach, all 69 theorems                      | 252 set.mm, 219 Mathlib, 104 in both                             |
 
 The two libraries' own theorem lists give the correspondence that R-5
@@ -222,6 +295,8 @@ route. For Basel it shows the two approaches the sources describe, and for
 Leibniz the steps of the one approach they share. Witness paths show where
 that shared approach rests on different tools: the mean value theorem in
 set.mm, the Fundamental Theorem of Calculus in Mathlib.
+The sources' own text names the top of each argument, not the rest, so
+separating argument from general structure below that is interpretation.
 
 ## Limits
 
@@ -234,5 +309,7 @@ set.mm, the Fundamental Theorem of Calculus in Mathlib.
 
 - The same focus and witness paths for other matched theorems whose
   sources name their steps.
-- A way to tell argument steps from general structure on a path, read from
-  the sources rather than assigned by the investigator.
+- Records other than text that may mark argument boundaries: set.mm's
+  lemma-family labels (`basellem1` to `basellem9`), and Mathlib's private
+  and generated auxiliary declarations (`_proof_`, `_simp_`) and module
+  boundaries.
