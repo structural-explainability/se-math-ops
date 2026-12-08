@@ -26,21 +26,21 @@ knowledge, including:
 The following projects and resources offer complementary perspectives
 on mathematical knowledge and its representation.
 
-| Project                                                                      | Focus                                                                                                     |
-| ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| [Axiom: The Stacks Project](https://stacks.axiommath.ai/)                    | Parallel exploration of informal mathematics, formal Lean representations, and mathematical dependencies. |
-| [Formal Atlas](https://torus.riemannlab.com/atlas/method)                    | Cross-library organization of mathematical statements, formalizations, and provenance.                    |
-| [Formalizing 100 Theorems](https://www.cs.ru.nl/F.Wiedijk/100/)              | Comparative inventory of mathematical theorems formalized across proof systems.                           |
-| [Gonzalgo Indexes](https://f-keys.com/gonzalgo/data/)                        | Comparative measurement of foundational assumptions and axiom dependencies across formal libraries.       |
-| [Mathlib Graph](https://matthewbhattacharya.github.io/mathlib-graph/)        | Graph-based structural and statistical analysis of Mathlib.                                               |
-| [Mathlib Map](https://nashchennc.github.io/mathlib-map/)                     | Interactive exploration of dependencies among Mathlib modules.                                            |
-| [MathlibExplorer](https://github.com/Crispher/MathlibExplorer)               | Interactive visualization of relationships among mathematical theories in Mathlib.                        |
-| [Metamath Contribution History](https://www.youtube.com/watch?v=LVGSeDjWzUo) | Animated visualization of contributions to the Metamath set.mm library over time.                         |
-| [Metamath Proof Explorer](https://us.metamath.org/mpeuni/mmset.html)         | Detailed exploration of formal mathematical statements, proofs, and references.                           |
-| [Metamath-lamp](https://lamp-guide.metamath.org/)                            | Interactive exploration, construction, and visualization of Metamath proofs.                              |
-| [Proof Atlas](https://moiseevigor.github.io/projects/proof-atlas/app/)       | Geometric and interactive representations of Lean proof structures and relationships.                     |
-| [Proof Maps](https://isitsolved.com/maps)                                    | Structural maps of formal proofs and their underlying dependencies.                                       |
-| [TheoremGraph](https://www.theoremsearch.com/theorem-graph)                  | Statement-level dependency relationships spanning formal and informal mathematics.                        |
+| Project | Focus |
+| --- | --- |
+| [The Formal Atlas](https://torus.riemannlab.com/atlas/method) | Organization of machine-verified mathematics across formal libraries, emphasizing statement fidelity, alignment evidence, and provenance. |
+| [Formalizing 100 Theorems](https://www.cs.ru.nl/F.Wiedijk/100/) | Tracking formalizations of 100 selected mathematical theorems across proof systems. |
+| [Gonzalgo Indexes](https://f-keys.com/gonzalgo/data/) | Versioned measurements of the foundational assumptions and axiom dependencies of formal mathematical libraries. |
+| [Mathlib Graph](https://matthewbhattacharya.github.io/mathlib-graph/) | Mathematical meta-analysis through queryable proof dependency graphs, structural metrics, and statistical analysis of Mathlib. |
+| [Mathlib Network Explorer](https://nashchennc.github.io/mathlib-map/) | Open-source reproduction of MathlibExplorer, supporting interactive exploration of Mathlib module dependencies and graph metrics. |
+| [MathlibExplorer](https://github.com/Crispher/MathlibExplorer) | Interactive visualization of import relationships within Mathlib, supporting exploration of connections among mathematical theories. |
+| [Metamath Contribution History](https://www.youtube.com/watch?v=LVGSeDjWzUo) | Gource visualization of contributions to the Metamath set.mm library through April 29, 2020. |
+| [Metamath Proof Explorer](https://us.metamath.org/mpeuni/mmset.html) | Exploration of formal mathematical statements, definitions, proofs, and foundational axioms in set.mm. |
+| [Metamath-lamp](https://expln.github.io/lamp/latest/index.html) | Browser-based proof assistant for developing formal mathematical proofs in Metamath. |
+| [Proof Atlas](https://moiseevigor.github.io/projects/proof-atlas/app/) | Interactive exploration of Lean proof geometry through named declarations, dependencies, branches, mathematical ideas, and formal syntax. |
+| [Proof Maps](https://isitsolved.com/maps) | Structural visualization of selected formal proofs, grouping dependency declarations around essential passage points. |
+| [Stacks Project in Lean](https://stacks.axiommath.ai/) | Formalization of the Stacks Project as a reusable Lean library built on Mathlib, with mathematical dependency exploration. |
+| [TheoremGraph](https://www.theoremsearch.com/theorem-graph) | Integrated statement-level dependency graph connecting informal mathematical literature and formal mathematical libraries. |
 
 ## The Math Ops Project
 
