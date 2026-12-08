@@ -1,0 +1,979 @@
+{
+ "schema": "se-math-ops/mo-010c-focus/0.1.0",
+ "number": 26,
+ "title": "Leibniz’s Series for Pi",
+ "semantics": "Source text quoted; set.mm citations checked against proof reference tables; Mathlib direct references from type and value references, tactic internals left out by name.",
+ "input_sha256": {
+  "statements.jsonl": "f936dd392f2727829fe99b80db5afb32486c344869a2fa3c2fd8dc1c2c8b01f7",
+  "modules.jsonl": "83edbc28ae6e6a2c3b0b40412074bcb1c88c1794721fd49f51985793457bbb43",
+  "declarations.jsonl": "e6852f50da0565c9e8bbdeb8ea7399bb7d4ee7bfb79201f6c832c5d5653e30f0",
+  "dependencies.jsonl": "1264f3e0bb82f2e851e1d8ccac04c67ada9dccf141e95490fde3a65ad7301a88",
+  "two_libraries evidence.json": "91102bf13400d3c7a4d227abf0670c4e427d0f3dc5a899a7f88f506b723828e7"
+ },
+ "code_sha256": {
+  "focus.py": "95931ecdf156af30a3ee75c1126be367844ba4b56a6f807ea4fa1e88f0ec912c",
+  "two_libraries.py": "df3774a87d445c6a2ff5eedd338d10aa958374d2f6038c8f78ad1854729bd455"
+ },
+ "setmm": [
+  {
+   "label": "leibpi",
+   "comment": "The Leibniz formula for ` _pi ` . This proof depends on three main facts: (1) the series ` F ` is convergent, because it is an alternating series ( ~ iseralt ). (2) Using ~ leibpilem2 to rewrite the series as a power series, it is the ` x = 1 ` special case of the Taylor series for ` arctan ` ( ~ atantayl2 ). (3) Although we cannot directly plug ` x = 1 ` into ~ atantayl2 , Abel's theorem ( ~ abelth2 ) says that the limit along any sequence converging to ` 1 ` , such as ` 1 - 1 / n ` , of the power series converges to the power series extended to ` 1 ` , and then since ` arctan ` is continuous at ` 1 ` ( ~ atancn ) we get the desired result. This is Metamath 100 proof #26. (Contributed by Mario Carneiro, 7-Apr-2015.)",
+   "credits": [
+    {
+     "role": "contributed",
+     "name": "Mario Carneiro",
+     "date": "2015-04-07"
+    }
+   ],
+   "cited": [
+    {
+     "label": "iseralt",
+     "direct_reference": true,
+     "in_closure": true,
+     "credits": [
+      {
+       "role": "contributed",
+       "name": "Mario Carneiro",
+       "date": "2015-04-07"
+      },
+      {
+       "role": "proof shortened",
+       "name": "AV",
+       "date": "2022-07-09"
+      }
+     ],
+     "comment_start": "The alternating series test. If ` G ( k ) ` is a decreasing sequence that converges to ` 0 ` , then ` sum_ k e. Z ( -u 1 ^ k ) x. G ( k ) ` is a convergent series. (Note that the first term is positiv"
+    },
+    {
+     "label": "leibpilem2",
+     "direct_reference": true,
+     "in_closure": true,
+     "credits": [
+      {
+       "role": "contributed",
+       "name": "Mario Carneiro",
+       "date": "2015-04-07"
+      }
+     ],
+     "comment_start": "The Leibniz formula for ` _pi ` . (Contributed by Mario Carneiro, 7-Apr-2015.)"
+    },
+    {
+     "label": "atantayl2",
+     "direct_reference": true,
+     "in_closure": true,
+     "credits": [
+      {
+       "role": "contributed",
+       "name": "Mario Carneiro",
+       "date": "2015-04-01"
+      }
+     ],
+     "comment_start": "The Taylor series for ` arctan ( A ) ` . (Contributed by Mario Carneiro, 1-Apr-2015.)"
+    },
+    {
+     "label": "abelth2",
+     "direct_reference": true,
+     "in_closure": true,
+     "credits": [
+      {
+       "role": "contributed",
+       "name": "Mario Carneiro",
+       "date": "2015-04-02"
+      }
+     ],
+     "comment_start": "Abel's theorem, restricted to the ` [ 0 , 1 ] ` interval. (Contributed by Mario Carneiro, 2-Apr-2015.)"
+    },
+    {
+     "label": "atancn",
+     "direct_reference": true,
+     "in_closure": true,
+     "credits": [
+      {
+       "role": "contributed",
+       "name": "Mario Carneiro",
+       "date": "2015-04-07"
+      }
+     ],
+     "comment_start": "The arctangent is a continuous function. (Contributed by Mario Carneiro, 7-Apr-2015.)"
+    }
+   ]
+  }
+ ],
+ "mathlib": [
+  {
+   "decl": "Real.tendsto_sum_pi_div_four",
+   "module": "Mathlib.Analysis.Real.Pi.Leibniz",
+   "module_authors": [
+    "Benjamin Davidson",
+    "Jeremy Tan"
+   ],
+   "docstring": "**Leibniz's series for `π`**. The alternating sum of odd number reciprocals is `π / 4`, proved by using Abel's limit theorem to extend the Maclaurin series of `arctan` to 1.",
+   "proof_comments": [
+    "The series is alternating with terms of decreasing magnitude, so it converges to some limit",
+    "Abel's limit theorem states that the corresponding power series has the same limit as `x → 1⁻`",
+    "Massage the expression to get `x ^ (2 * n + 1)` in the tsum rather than `x ^ n`...",
+    "...so that we can replace the tsum with the real arctangent function",
+    "But `arctan` is continuous everywhere, so the limit is `arctan 1 = π / 4`"
+   ],
+   "direct_theorems_outside_tactics": [
+    {
+     "decl": "Antitone.tendsto_alternating_series_of_tendsto_zero",
+     "module": "Mathlib.Analysis.SpecificLimits.Normed",
+     "module_authors": [
+      "Anatole Dedecker",
+      "Sébastien Gouëzel",
+      "Yury Kudryashov",
+      "Dylan MacKenzie",
+      "Patrick Massot"
+     ]
+    },
+    {
+     "decl": "Continuous.tendsto",
+     "module": "Mathlib.Topology.Continuous",
+     "module_authors": [
+      "Johannes Hölzl",
+      "Mario Carneiro",
+      "Jeremy Avigad"
+     ]
+    },
+    {
+     "decl": "EMetricSpace.metrizableSpace",
+     "module": "Mathlib.Topology.Metrizable.Uniformity",
+     "module_authors": [
+      "Yury Kudryashov"
+     ]
+    },
+    {
+     "decl": "Filter.Tendsto.comp",
+     "module": "Mathlib.Order.Filter.Tendsto",
+     "module_authors": [
+      "Johannes Hölzl",
+      "Jeremy Avigad"
+     ]
+    },
+    {
+     "decl": "Filter.Tendsto.congr'",
+     "module": "Mathlib.Order.Filter.Tendsto",
+     "module_authors": [
+      "Johannes Hölzl",
+      "Jeremy Avigad"
+     ]
+    },
+    {
+     "decl": "Filter.Tendsto.const_mul_atTop",
+     "module": "Mathlib.Order.Filter.AtTopBot.Field",
+     "module_authors": [
+      "Yury Kudryashov"
+     ]
+    },
+    {
+     "decl": "Filter.Tendsto.inv_tendsto_atTop",
+     "module": "Mathlib.Topology.Algebra.Order.Field",
+     "module_authors": [
+      "Benjamin Davidson",
+      "Devon Tuma",
+      "Eric Rodriguez",
+      "Oliver Nash"
+     ]
+    },
+    {
+     "decl": "Filter.Tendsto.mono_left",
+     "module": "Mathlib.Order.Filter.Tendsto",
+     "module_authors": [
+      "Johannes Hölzl",
+      "Jeremy Avigad"
+     ]
+    },
+    {
+     "decl": "Filter.Tendsto.mul",
+     "module": "Mathlib.Topology.Algebra.Monoid.Defs",
+     "module_authors": [
+      "Johannes Hölzl"
+     ]
+    },
+    {
+     "decl": "Filter.Tendsto.pow",
+     "module": "Mathlib.Topology.Algebra.Monoid",
+     "module_authors": [
+      "Johannes Hölzl",
+      "Mario Carneiro",
+      "Mitchell Lee"
+     ]
+    },
+    {
+     "decl": "Filter.eventually_iff_exists_mem",
+     "module": "Mathlib.Order.Filter.Basic",
+     "module_authors": [
+      "Johannes Hölzl",
+      "Jeremy Avigad"
+     ]
+    },
+    {
+     "decl": "Filter.tendsto_atTop_add_const_right",
+     "module": "Mathlib.Order.Filter.AtTopBot.Group",
+     "module_authors": [
+      "Yury Kudryashov"
+     ]
+    },
+    {
+     "decl": "FloorSemiring.instCharZero",
+     "module": "Mathlib.Algebra.Order.Floor.Defs",
+     "module_authors": [
+      "Mario Carneiro",
+      "Kevin Kappelmann"
+     ]
+    },
+    {
+     "decl": "HasSolidNorm.orderClosedTopology",
+     "module": "Mathlib.Analysis.Normed.Order.Lattice",
+     "module_authors": [
+      "Christopher Hoskin"
+     ]
+    },
+    {
+     "decl": "HasSum.tsum_eq",
+     "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+     "module_authors": [
+      "Johannes Hölzl"
+     ]
+    },
+    {
+     "decl": "Int.cast_negSucc._simp_1",
+     "module": "Mathlib.Data.Int.Cast.Basic",
+     "module_authors": [
+      "Mario Carneiro",
+      "Gabriel Ebner"
+     ]
+    },
+    {
+     "decl": "Int.cast_pow._simp_1",
+     "module": "Mathlib.Algebra.Ring.Int.Defs",
+     "module_authors": [
+      "Jeremy Avigad"
+     ]
+    },
+    {
+     "decl": "Ioo_mem_nhdsLT",
+     "module": "Mathlib.Topology.Order.OrderClosed",
+     "module_authors": [
+      "Johannes Hölzl",
+      "Mario Carneiro",
+      "Yury Kudryashov"
+     ]
+    },
+    {
+     "decl": "IsOrderedAddMonoid.toAddLeftMono",
+     "module": "Mathlib.Algebra.Order.Monoid.Defs",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Johannes Hölzl",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "IsOrderedAddMonoid.toAddRightMono",
+     "module": "Mathlib.Algebra.Order.Monoid.Defs",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Johannes Hölzl",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "IsOrderedRing.toPosMulMono",
+     "module": "Mathlib.Algebra.Order.Ring.Defs",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Yaël Dillies",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "IsStrictOrderedRing.toMulPosStrictMono",
+     "module": "Mathlib.Algebra.Order.Ring.Defs",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Yaël Dillies",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "IsStrictOrderedRing.toPosMulStrictMono",
+     "module": "Mathlib.Algebra.Order.Ring.Defs",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Yaël Dillies",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "IsTopologicalRing.toIsTopologicalSemiring",
+     "module": "Mathlib.Topology.Algebra.Ring.Basic",
+     "module_authors": [
+      "Patrick Massot",
+      "Johannes Hölzl"
+     ]
+    },
+    {
+     "decl": "IsTopologicalSemiring.toContinuousMul",
+     "module": "Mathlib.Topology.Algebra.Ring.Basic",
+     "module_authors": [
+      "Patrick Massot",
+      "Johannes Hölzl"
+     ]
+    },
+    {
+     "decl": "LinearOrderedSemiField.toDenselyOrdered",
+     "module": "Mathlib.Algebra.Order.Field.Basic",
+     "module_authors": [
+      "Robert Y. Lewis",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Floris van Doorn"
+     ]
+    },
+    {
+     "decl": "Metric.eventually_nhds_iff",
+     "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Robert Y. Lewis",
+      "Johannes Hölzl",
+      "Mario Carneiro",
+      "Sébastien Gouëzel"
+     ]
+    },
+    {
+     "decl": "MulPosReflectLE.toMulPosReflectLT",
+     "module": "Mathlib.Algebra.Order.GroupWithZero.Basic",
+     "module_authors": [
+      "Damiano Testa",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "MulPosStrictMono.toMulPosReflectLE",
+     "module": "Mathlib.Algebra.Order.GroupWithZero.Defs",
+     "module_authors": [
+      "Damiano Testa",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "Nat.cast_add._simp_1",
+     "module": "Mathlib.Data.Nat.Cast.Defs",
+     "module_authors": [
+      "Mario Carneiro",
+      "Gabriel Ebner"
+     ]
+    },
+    {
+     "decl": "Nat.cast_mul._simp_1",
+     "module": "Mathlib.Data.Nat.Cast.Basic",
+     "module_authors": [
+      "Mario Carneiro"
+     ]
+    },
+    {
+     "decl": "Nat.cast_nonneg'",
+     "module": "Mathlib.Data.Nat.Cast.Order.Basic",
+     "module_authors": [
+      "Mario Carneiro"
+     ]
+    },
+    {
+     "decl": "Nat.cast_one",
+     "module": "Mathlib.Data.Nat.Cast.Defs",
+     "module_authors": [
+      "Mario Carneiro",
+      "Gabriel Ebner"
+     ]
+    },
+    {
+     "decl": "Nat.cast_zero",
+     "module": "Mathlib.Data.Nat.Cast.Defs",
+     "module_authors": [
+      "Mario Carneiro",
+      "Gabriel Ebner"
+     ]
+    },
+    {
+     "decl": "Nat.instAtLeastTwoHAddOfNat",
+     "module": "Mathlib.Data.Nat.Init",
+     "module_authors": [
+      "Floris van Doorn",
+      "Leonardo de Moura",
+      "Jeremy Avigad",
+      "Mario Carneiro"
+     ]
+    },
+    {
+     "decl": "Nat.mono_cast",
+     "module": "Mathlib.Data.Nat.Cast.Order.Basic",
+     "module_authors": [
+      "Mario Carneiro"
+     ]
+    },
+    {
+     "decl": "NeZero.charZero_one",
+     "module": "Mathlib.Algebra.CharZero.Defs",
+     "module_authors": [
+      "Mario Carneiro"
+     ]
+    },
+    {
+     "decl": "PosMulReflectLE.toPosMulReflectLT",
+     "module": "Mathlib.Algebra.Order.GroupWithZero.Basic",
+     "module_authors": [
+      "Damiano Testa",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "PosMulStrictMono.toPosMulReflectLE",
+     "module": "Mathlib.Algebra.Order.GroupWithZero.Defs",
+     "module_authors": [
+      "Damiano Testa",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "Real.arctan_one",
+     "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+     "module_authors": [
+      "Chris Hughes",
+      "Abhimanyu Pallavi Sudhir",
+      "Jean Lo",
+      "Calle Sönne",
+      "Benjamin Davidson"
+     ]
+    },
+    {
+     "decl": "Real.continuous_arctan",
+     "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+     "module_authors": [
+      "Chris Hughes",
+      "Abhimanyu Pallavi Sudhir",
+      "Jean Lo",
+      "Calle Sönne",
+      "Benjamin Davidson"
+     ]
+    },
+    {
+     "decl": "Real.dist_eq",
+     "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Robert Y. Lewis",
+      "Johannes Hölzl",
+      "Mario Carneiro",
+      "Sébastien Gouëzel"
+     ]
+    },
+    {
+     "decl": "Real.hasSum_arctan",
+     "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+     "module_authors": [
+      "Jeremy Tan"
+     ]
+    },
+    {
+     "decl": "Real.instArchimedean",
+     "module": "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+     "module_authors": [
+      "Mario Carneiro",
+      "Floris van Doorn"
+     ]
+    },
+    {
+     "decl": "Real.instIsOrderedAddMonoid",
+     "module": "Mathlib.Basic.Real.Basic",
+     "module_authors": [
+      "Mario Carneiro",
+      "Floris van Doorn"
+     ]
+    },
+    {
+     "decl": "Real.instIsOrderedRing",
+     "module": "Mathlib.Basic.Real.Basic",
+     "module_authors": [
+      "Mario Carneiro",
+      "Floris van Doorn"
+     ]
+    },
+    {
+     "decl": "Real.instIsStrictOrderedRing",
+     "module": "Mathlib.Basic.Real.Basic",
+     "module_authors": [
+      "Mario Carneiro",
+      "Floris van Doorn"
+     ]
+    },
+    {
+     "decl": "Real.instNontrivial",
+     "module": "Mathlib.Basic.Real.Basic",
+     "module_authors": [
+      "Mario Carneiro",
+      "Floris van Doorn"
+     ]
+    },
+    {
+     "decl": "Real.instZeroLEOneClass",
+     "module": "Mathlib.Basic.Real.Basic",
+     "module_authors": [
+      "Mario Carneiro",
+      "Floris van Doorn"
+     ]
+    },
+    {
+     "decl": "Real.norm_eq_abs",
+     "module": "Mathlib.Analysis.Normed.Group.Real",
+     "module_authors": [
+      "Patrick Massot",
+      "Johannes Hölzl",
+      "Yaël Dillies"
+     ]
+    },
+    {
+     "decl": "Real.tendsto_tsum_powerSeries_nhdsWithin_lt",
+     "module": "Mathlib.Analysis.Complex.AbelLimit",
+     "module_authors": [
+      "Jeremy Tan"
+     ]
+    },
+    {
+     "decl": "Right.add_pos_of_nonneg_of_pos",
+     "module": "Mathlib.Algebra.Order.Monoid.Unbundled.Basic",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Johannes Hölzl",
+      "Damiano Testa",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "Set.mem_Iio",
+     "module": "Mathlib.Order.Interval.Set.Defs",
+     "module_authors": [
+      "Johannes Hölzl"
+     ]
+    },
+    {
+     "decl": "Set.mem_Ioo",
+     "module": "Mathlib.Order.Interval.Set.Defs",
+     "module_authors": [
+      "Johannes Hölzl"
+     ]
+    },
+    {
+     "decl": "SummationFilter.instNeBotUnconditional",
+     "module": "Mathlib.Topology.Algebra.InfiniteSum.SummationFilter",
+     "module_authors": [
+      "David Loeffler"
+     ]
+    },
+    {
+     "decl": "TopologicalSpace.t2Space_of_metrizableSpace",
+     "module": "Mathlib.Topology.Metrizable.Basic",
+     "module_authors": [
+      "Yury Kudryashov"
+     ]
+    },
+    {
+     "decl": "_private.Mathlib.Analysis.Real.Pi.Leibniz.0.Real.tendsto_sum_pi_div_four._simp_1_1",
+     "module": "Mathlib.Analysis.Real.Pi.Leibniz",
+     "module_authors": [
+      "Benjamin Davidson",
+      "Jeremy Tan"
+     ]
+    },
+    {
+     "decl": "_private.Mathlib.Analysis.Real.Pi.Leibniz.0.Real.tendsto_sum_pi_div_four._simp_1_2",
+     "module": "Mathlib.Analysis.Real.Pi.Leibniz",
+     "module_authors": [
+      "Benjamin Davidson",
+      "Jeremy Tan"
+     ]
+    },
+    {
+     "decl": "abs_lt",
+     "module": "Mathlib.Algebra.Order.Group.Unbundled.Abs",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Johannes Hölzl"
+     ]
+    },
+    {
+     "decl": "abs_sub_lt_iff",
+     "module": "Mathlib.Algebra.Order.Group.Abs",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Johannes Hölzl"
+     ]
+    },
+    {
+     "decl": "add_le_add",
+     "module": "Mathlib.Algebra.Order.Monoid.Unbundled.Basic",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Johannes Hölzl",
+      "Damiano Testa",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "antitone_iff_forall_lt",
+     "module": "Mathlib.Order.Monotone.Defs",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Mario Carneiro",
+      "Yaël Dillies"
+     ]
+    },
+    {
+     "decl": "div_mul_eq_mul_div",
+     "module": "Mathlib.Algebra.Group.Basic",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Simon Hudon",
+      "Mario Carneiro"
+     ]
+    },
+    {
+     "decl": "eventuallyEq_nhdsWithin_iff",
+     "module": "Mathlib.Topology.NhdsWithin",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Sébastien Gouëzel"
+     ]
+    },
+    {
+     "decl": "instClosedIicTopology",
+     "module": "Mathlib.Topology.Order.OrderClosed",
+     "module_authors": [
+      "Johannes Hölzl",
+      "Mario Carneiro",
+      "Yury Kudryashov"
+     ]
+    },
+    {
+     "decl": "instHasSolidNormReal",
+     "module": "Mathlib.Analysis.Normed.Order.Lattice",
+     "module_authors": [
+      "Christopher Hoskin"
+     ]
+    },
+    {
+     "decl": "instIsTopologicalRingReal",
+     "module": "Mathlib.Topology.Algebra.Ring.Real",
+     "module_authors": [
+      "Johannes Hölzl",
+      "Mario Carneiro"
+     ]
+    },
+    {
+     "decl": "instNoMinOrderOfNontrivial",
+     "module": "Mathlib.Algebra.Order.Ring.Defs",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Yaël Dillies",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "instOrderTopologyReal",
+     "module": "Mathlib.Topology.MetricSpace.Pseudo.Lemmas",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Robert Y. Lewis",
+      "Johannes Hölzl",
+      "Mario Carneiro",
+      "Sébastien Gouëzel"
+     ]
+    },
+    {
+     "decl": "inv_anti₀",
+     "module": "Mathlib.Algebra.Order.GroupWithZero.Basic",
+     "module_authors": [
+      "Damiano Testa",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "le_of_lt",
+     "module": "Mathlib.Order.Defs.PartialOrder",
+     "module_authors": [
+      "Leonardo de Moura"
+     ]
+    },
+    {
+     "decl": "le_refl",
+     "module": "Mathlib.Order.Defs.PartialOrder",
+     "module_authors": [
+      "Leonardo de Moura"
+     ]
+    },
+    {
+     "decl": "lt_of_not_ge",
+     "module": "Mathlib.Order.Defs.LinearOrder",
+     "module_authors": [
+      "Leonardo de Moura"
+     ]
+    },
+    {
+     "decl": "mul_assoc",
+     "module": "Mathlib.Algebra.Group.Semigroup",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Simon Hudon",
+      "Mario Carneiro"
+     ]
+    },
+    {
+     "decl": "mul_le_mul_of_nonneg_left",
+     "module": "Mathlib.Algebra.Order.GroupWithZero.Defs",
+     "module_authors": [
+      "Damiano Testa",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "mul_nonneg",
+     "module": "Mathlib.Algebra.Order.GroupWithZero.Basic",
+     "module_authors": [
+      "Damiano Testa",
+      "Yuyang Zhao"
+     ]
+    },
+    {
+     "decl": "mul_one",
+     "module": "Mathlib.Algebra.Group.Monoid",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Simon Hudon",
+      "Mario Carneiro"
+     ]
+    },
+    {
+     "decl": "neg_lt_self_iff._simp_1",
+     "module": "Mathlib.Algebra.Order.Group.Defs",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Johannes Hölzl"
+     ]
+    },
+    {
+     "decl": "nhdsLT_neBot",
+     "module": "Mathlib.Topology.Order.DenselyOrdered",
+     "module_authors": [
+      "Johannes Hölzl",
+      "Mario Carneiro",
+      "Yury Kudryashov"
+     ]
+    },
+    {
+     "decl": "one_pow",
+     "module": "Mathlib.Algebra.Group.Monoid",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Simon Hudon",
+      "Mario Carneiro"
+     ]
+    },
+    {
+     "decl": "sq_lt_one_iff_abs_lt_one",
+     "module": "Mathlib.Algebra.Order.Ring.Abs",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro"
+     ]
+    },
+    {
+     "decl": "tendsto_natCast_atTop_atTop",
+     "module": "Mathlib.Order.Filter.AtTopBot.Archimedean",
+     "module_authors": [
+      "Johannes Hölzl",
+      "Yury Kudryashov"
+     ]
+    },
+    {
+     "decl": "tendsto_nhdsWithin_of_tendsto_nhds",
+     "module": "Mathlib.Topology.NhdsWithin",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Sébastien Gouëzel"
+     ]
+    },
+    {
+     "decl": "tendsto_nhdsWithin_of_tendsto_nhds_of_eventually_within",
+     "module": "Mathlib.Topology.NhdsWithin",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Sébastien Gouëzel"
+     ]
+    },
+    {
+     "decl": "tendsto_nhds_unique",
+     "module": "Mathlib.Topology.Separation.Hausdorff",
+     "module_authors": [
+      "Johannes Hölzl",
+      "Mario Carneiro"
+     ]
+    },
+    {
+     "decl": "tsum_mul_right",
+     "module": "Mathlib.Topology.Algebra.InfiniteSum.Ring",
+     "module_authors": [
+      "Johannes Hölzl"
+     ]
+    },
+    {
+     "decl": "zero_lt_one",
+     "module": "Mathlib.Algebra.Order.ZeroLEOne",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Johannes Hölzl"
+     ]
+    },
+    {
+     "decl": "zero_lt_one._simp_1",
+     "module": "Mathlib.Algebra.Order.ZeroLEOne",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Johannes Hölzl"
+     ]
+    },
+    {
+     "decl": "zero_lt_two",
+     "module": "Mathlib.Algebra.Order.Monoid.NatCast",
+     "module_authors": [
+      "Jeremy Avigad",
+      "Leonardo de Moura",
+      "Mario Carneiro",
+      "Johannes Hölzl",
+      "Yuyang Zhao"
+     ]
+    }
+   ]
+  }
+ ],
+ "reach": {
+  "setmm_reached_labels": [
+   "binom",
+   "canth2",
+   "geoser",
+   "ivth",
+   "mvth",
+   "sbth"
+  ],
+  "mathlib_reached_decls": [
+   {
+    "decl": "EuclideanDomain.instIsPrincipalIdealRing",
+    "kind": "theorem"
+   },
+   {
+    "decl": "Finset.card_powerset",
+    "kind": "theorem"
+   },
+   {
+    "decl": "Function.Embedding.schroeder_bernstein",
+    "kind": "theorem"
+   },
+   {
+    "decl": "Function.cantor_surjective",
+    "kind": "theorem"
+   },
+   {
+    "decl": "Int.euclideanDomain",
+    "kind": "def"
+   },
+   {
+    "decl": "MeasureTheory.lintegral",
+    "kind": "def"
+   },
+   {
+    "decl": "NNReal.hasSum_geometric",
+    "kind": "theorem"
+   },
+   {
+    "decl": "Real.geom_mean_le_arith_mean_weighted",
+    "kind": "theorem"
+   },
+   {
+    "decl": "add_pow",
+    "kind": "theorem"
+   },
+   {
+    "decl": "intermediate_value_Icc",
+    "kind": "theorem"
+   },
+   {
+    "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+    "kind": "theorem"
+   },
+   {
+    "decl": "norm_add_le",
+    "kind": "theorem"
+   }
+  ],
+  "setmm_reaches": [
+   25,
+   44,
+   63,
+   66,
+   75,
+   79
+  ],
+  "mathlib_reaches": [
+   15,
+   25,
+   38,
+   44,
+   52,
+   63,
+   66,
+   79,
+   80,
+   86,
+   91
+  ],
+  "reached_in_both": [
+   25,
+   44,
+   63,
+   66,
+   79
+  ]
+ }
+}

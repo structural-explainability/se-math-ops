@@ -18,7 +18,9 @@ differ:
 - for each matched theorem, which other matched theorems its proof
   reaches in each library;
 - for Basel, the approach each source states, the proof's own lemma
-  family, and what each closure contains.
+  family, and what each closure contains;
+- for Leibniz's series for π (#26, added at the user's request), the steps
+  each source names and whether the structure contains them.
 
 Scope:
 

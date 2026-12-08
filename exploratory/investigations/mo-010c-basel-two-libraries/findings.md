@@ -99,6 +99,50 @@ the same thing.
 - In Mathlib the most widely reached listed theorem is the triangle
   inequality (#91), in 25 proofs.
 
+## 4. Leibniz's series for π (#26): one route, formalized twice
+
+Script `focus.py`, evidence `runs/focus-26-v1/evidence.json`.
+
+**Source evidence.**
+
+- set.mm, `leibpi` (Mario Carneiro, 2015-04-07): "This proof depends on
+  three main facts". The comment cites `iseralt` ("it is an alternating
+  series"), `leibpilem2` (rewriting the series as a power series),
+  `atantayl2` ("the Taylor series for ` arctan `"), `abelth2` ("Abel's
+  theorem") and `atancn` ("` arctan ` is continuous at ` 1 `").
+- Mathlib, `Real.tendsto_sum_pi_div_four` (`Analysis/Real/Pi/Leibniz`, by
+  Benjamin Davidson and Jeremy Tan; list author Benjamin Davidson). The
+  docstring says it is "proved by using Abel's limit theorem to extend the
+  Maclaurin series of `arctan` to 1". The comments inside the proof mark
+  the same steps: "The series is alternating …", "Abel's limit theorem
+  states …", "But `arctan` is continuous everywhere …".
+
+**Structure.** Each step that a source names is a direct reference of its
+proof: all five labels cited in `leibpi`'s comment, and in Mathlib the
+four declarations below.
+
+**Steps paired (investigator reading of the quotes above):**
+
+| Step                         | set.mm                                      | Mathlib                                                                         |
+| ---------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------- |
+| Alternating series converges | `iseralt` (Mario Carneiro; shortened by AV) | `Antitone.tendsto_alternating_series_of_tendsto_zero` (`SpecificLimits.Normed`) |
+| Power series of arctan       | `atantayl2` (Mario Carneiro)                | `Real.hasSum_arctan` (`Complex.Arctan`, Jeremy Tan)                             |
+| Abel's theorem               | `abelth2` (Mario Carneiro)                  | `Real.tendsto_tsum_powerSeries_nhdsWithin_lt` (`Complex.AbelLimit`, Jeremy Tan) |
+| Arctan continuous at 1       | `atancn` (Mario Carneiro)                   | `Real.continuous_arctan` (`Trigonometric.Arctan`)                               |
+
+The set.mm credits are the labels' own contribution notes. The Mathlib
+credits are module header authors, not authors of the declaration
+itself.
+
+**Reach.** The two proofs share five listed theorems, numbers 25, 44, 63,
+66 and 79. set.mm's also reaches the mean value theorem (#75). Mathlib's also
+reaches #15, #38, #52, #80, #86 and #91. Why Mathlib's arctan route
+reaches integration is not traced here.
+
+Basel and Leibniz bracket the comparison. For Basel the sources describe
+two different proofs, and the structure separates them. For Leibniz they
+describe one proof, and the structure finds its steps in both libraries.
+
 ## Summary
 
 | Question                                           | Result                                                       |
@@ -106,11 +150,13 @@ the same thing.
 | Same theorem in both libraries, by their own lists | 69 list numbers                                              |
 | Basel's stated approaches                          | Cauchy (set.mm); Bernoulli polynomials and Fourier (Mathlib) |
 | Listed theorems Basel reaches                      | 6 in set.mm, 10 in Mathlib, 4 in both                        |
+| Leibniz's stated steps                             | the same four in both; each a direct reference               |
 | Listed reach, all 69 theorems                      | 252 set.mm, 219 Mathlib, 104 in both                         |
 
 The two libraries' own theorem lists give the correspondence that R-5
 needs. Reach through the other listed theorems shows each formalization's
-route, and for Basel it shows the two approaches the sources describe.
+route. For Basel it shows the two approaches the sources describe, and for
+Leibniz the steps of the one approach they share.
 
 ## Limits
 
@@ -121,6 +167,7 @@ route, and for Basel it shows the two approaches the sources describe.
 
 ## Next
 
-- Witness paths on the Mathlib side, for each listed theorem it reaches.
-- The same comparison for Leibniz's series for π (#26), whose set.mm
-  comment names the three facts its proof depends on.
+- Witness paths on the Mathlib side, for each listed theorem it reaches;
+  first, how Leibniz's arctan route reaches integration.
+- The same focus for other matched theorems whose sources name their
+  steps.
