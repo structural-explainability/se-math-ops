@@ -110,10 +110,11 @@ with your own agent, or see [Contribute](https://structural-explainability.githu
 
 ## Related Resources
 
-| Resource                                                                                 | Description                                                                                      |
-| ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| [Structural Explainability](https://github.com/structural-explainability)                | Broader research program investigating structure, identity, correspondence, and transformation.  |
-| [Bibliography](https://structural-explainability.github.io/se-math-ops/en/bibliography/) | Curated scholarship supporting mathematical exploration, abstraction, representation, and reuse. |
+| Resource                                                                                                                             | Description                                                                                          |
+| ------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------- |
+| [Structural Explainability](https://github.com/structural-explainability)                                                            | Broader research program investigating structure, identity, correspondence, and transformation.      |
+| [Bibliography](https://structural-explainability.github.io/se-math-ops/en/bibliography/)                                             | Curated scholarship supporting mathematical exploration, abstraction, representation, and reuse.     |
+| [Visualizing Mathematical Knowledge](https://structural-explainability.github.io/se-math-ops/en/visualizing-mathematical-knowledge/) | Explore complementary projects that make mathematical knowledge visible, accessible, and explorable. |
 
 ## Status
 
