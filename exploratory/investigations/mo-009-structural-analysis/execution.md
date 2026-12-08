@@ -1,5 +1,10 @@
 # Execution record and disclosure
 
+Public portability correction: the cache-location example below is normalized
+to a caller-supplied location. Pre-correction bytes are retained privately outside
+the repository; this is not a new execution. See the MO-010B `privacy-review`
+record for the correction scope and hash provenance.
+
 Date: 2026-12-07, America/Chicago. Local drafting and computation only.
 
 No Git commands, staging, commits, tags, pushes, downloads, package installs,
@@ -71,7 +76,7 @@ All Python commands ran through `uv`. Because the default sandbox cache initiall
 reported access-denied retries, subsequent invocations used the prefix:
 
 ```powershell
-uv --cache-dir C:\Users\<user>\Documents\Codex\2026-12-07\work\uv-cache run --no-sync
+uv --cache-dir <scratch-cache-directory> run --no-sync
 ```
 
 The commands below show the remainder after that prefix where appropriate.

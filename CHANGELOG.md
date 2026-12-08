@@ -45,6 +45,17 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - MO-009 exploratory research record, reproducible analytical outputs,
   input/artifact hashes, resource measurements and automated analysis/UI-script
   tests; existing acquisition and normalization interfaces remain unchanged.
+- Separate MO-009A/B/C follow-up investigations of recurring constructions,
+  compositional compatibility and identity under transformation, with
+  reproducible evidence and standalone interactive comparison views.
+  Coverage includes all 171 repeated-reference families, all 80 absent and
+  418 infrequent pairs, and the `addcom`/`mulcom` foundational interfaces.
+- MO-010B / R-5 exploratory Metamath–Mathlib correspondence investigation:
+  five comparison cases covering commutativity, generalization, closure and
+  complex-number constructions; separate dependency views preserve Metamath
+  reference-table semantics and Lean type/value-reference semantics.
+  Evidence retains mandatory disjoint-variable conditions, source excerpts,
+  corpus revisions, contributor attribution and recorded artifact provenance.
 - MO-009D positive controls: results set.mm documents about its own axioms
   (construction-justified, redundant and former axioms) are checked against
   the structural records, with contributor credit and verbatim quotes;
@@ -63,6 +74,10 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ### Changed
 
+- Browser validation resolves the repository dynamically, uses system-temp
+  scratch by default and accepts external locations as parameters. Public
+  execution records normalize local paths; original local evidence is retained
+  privately with a separate sanitization record.
 - `observatory build` builds every view with data; `--corpus` selects one.
 - `corpus plan` summarizes versions with many files (`--files` lists all).
 
@@ -94,6 +109,25 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - MO-010A: 6,407 dated deprecations in Mathlib. All 4,761 deprecated
   aliases that name a replacement refer to it, and only to it, in the
   elaborated library.
+
+- MO-009A: the largest 14-proof family belongs to a 16-case construction;
+  uniform endpoints and symmetry wrappers show where identical-reference
+  grouping splits related mathematics. All 48 selected truth, equivalence
+  transport and exclusive-or interfaces pass bounded Boolean checks;
+  these checks are not Metamath proof verification.
+- MO-009B/C: absent co-occurrence does not establish incompatibility;
+  contextual constraints and a composable absent pair are documented.
+  Current formula identity is distinguished from proof and foundational
+  role; the historical addition-axiom transition still needs earlier sources.
+- MO-010B / R-5: source-supported correspondence candidates distinguish
+  generic commutativity assumptions from concrete instance constructions,
+  and closure theorems from typed operation codomains. No cross-system
+  formal equivalence or historical derivation is claimed. Complete
+  elaborated Lean signatures remain an identified evidence gap.
+- MO-009A/B/C and MO-010B: deterministic recomputation reproduces the saved
+  evidence and HTML; 19 focused tests, scoped lint/type checks and 808
+  headless-browser assertions passed. These checks cover the research
+  instruments, not new formal proof verification.
 
 ---
 
@@ -245,16 +279,18 @@ The first command prints the plan; `-Execute` runs it.
 See [docs/en/verification.md](docs/en/verification.md).
 
 ```pwsh
-.\lean\Invoke-MathlibVerification.ps1 -Workspace C:\lean\mathlib-6ab08a03
-.\lean\Invoke-MathlibVerification.ps1 -Workspace C:\lean\mathlib-6ab08a03 -Execute
+$mathlibWorkspace = Read-Host 'Path to the existing Mathlib workspace'
+.\lean\Invoke-MathlibVerification.ps1 -Workspace $mathlibWorkspace
+.\lean\Invoke-MathlibVerification.ps1 -Workspace $mathlibWorkspace -Execute
 ```
 
 Declaration references, in the workspace that verification checked.
 Extraction took under 3 minutes in run `20261208T002203Z`.
 
 ```pwsh
-.\lean\Invoke-MathlibDependencies.ps1 -Workspace C:\lean\mathlib-6ab08a03 -VerificationRunId 20261207T214500Z
-.\lean\Invoke-MathlibDependencies.ps1 -Workspace C:\lean\mathlib-6ab08a03 -VerificationRunId 20261207T214500Z -Execute
+$mathlibWorkspace = Read-Host 'Path to the existing Mathlib workspace'
+.\lean\Invoke-MathlibDependencies.ps1 -Workspace $mathlibWorkspace -VerificationRunId 20261207T214500Z
+.\lean\Invoke-MathlibDependencies.ps1 -Workspace $mathlibWorkspace -VerificationRunId 20261207T214500Z -Execute
 ```
 
 MO-010A reads the references of run `20261208T002203Z`, writes to an

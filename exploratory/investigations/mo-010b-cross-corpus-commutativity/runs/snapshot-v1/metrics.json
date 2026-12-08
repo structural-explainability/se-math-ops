@@ -1,0 +1,16 @@
+{
+  "wall_seconds": 3.9003709999960847,
+  "cpu_seconds": 3.84375,
+  "retained_declarations": 234,
+  "files": {
+    "evidence.json": {
+      "bytes": 635101,
+      "sha256": "3fd2f83489844156d1c36bda624eb82d4225dbfc62c08a09759d9ddd1786ab75"
+    },
+    "observatory.html": {
+      "bytes": 442298,
+      "sha256": "e42464946b2a5ff4afc031efc9728ad943eadf7ce70af432eaa13d6ae4a360b6"
+    }
+  },
+  "resources": "Sequential streaming; two passes over existing 705 MB dependency export; no full Mathlib graph, Lean invocation or installation."
+}

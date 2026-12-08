@@ -37,6 +37,32 @@ Attribution must survive every transformation.
   results or interpretations. Add new records instead.
 - `corpus/raw/` holds original bytes. Never modify them.
 
+## Privacy and Portability
+
+All repository content MUST be suitable for public distribution.
+
+- Never include personal usernames, home directory paths,
+  machine names, account identifiers, credentials,
+  or other private environment details.
+- Use repository-relative paths wherever possible.
+- Resolve machine-specific paths dynamically.
+- Accept external workspace locations as parameters.
+- Do not hardcode investigator-specific filesystem paths.
+- Apply these requirements to source code, tests, scripts,
+  documentation, logs, manifests, generated HTML,
+  research records, and other generated artifacts.
+- Inspect new and modified files for unintended personal
+  information before reporting work complete.
+
+Preserve scientific provenance and attribution.
+Distinguish scholarly attribution from private
+investigator environment information.
+
+When raw execution evidence contains private information,
+retain the original locally and produce a clearly identified
+sanitized public record. Record any redactions without
+silently modifying finalized evidence.
+
 ## Workflow
 
 Use `uv` for every Python command. Do not use `pip`.

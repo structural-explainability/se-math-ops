@@ -1,0 +1,75 @@
+{
+  "kind": "explicit-public-sanitization-record",
+  "original_storage": "Private local storage outside the public repository; original values and locations intentionally omitted.",
+  "changes": [
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/execution.md",
+      "reason": "Normalize machine-specific cache example; mark public correction.",
+      "pre_edit_local": {
+        "sha256": "bf3e24dcc40b397e64f67d2790e2ecbdfe8a1d12be50753d8754d288ed12b56a",
+        "bytes": 9922
+      },
+      "sanitized_public": {
+        "sha256": "4998aee11db8866fbb2ec2f76deea7e7c546f997c3713b64b9b4b3cf53aeb124",
+        "bytes": 10184
+      }
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/browser-check.ps1",
+      "reason": "Replace personal project/scratch paths and fixed browser location with dynamic defaults and parameters; keep raw diagnostics private.",
+      "pre_edit_local": {
+        "sha256": "14edc35b155e10c7984d1f51d11465a61b49eddf0b1735a281a3eb9730c74ced",
+        "bytes": 5154
+      },
+      "sanitized_public": {
+        "sha256": "ddd64dcbf303bb5aee53ee14ce018a9e742470ae012e01b6fe22629ac14f7ff5",
+        "bytes": 7208
+      }
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/EXECUTION.md",
+      "reason": "Describe sanitized public harness separately from original execution.",
+      "pre_edit_local": {
+        "sha256": "b6842c5b4999440ad84353fe70af815a75e0b40024e7a9f43d8d143c9037e424",
+        "bytes": 4517
+      },
+      "sanitized_public": {
+        "sha256": "873362075129efd5f230fc1f670853168672a58e745f59daf35fb17f568ff2ba",
+        "bytes": 4865
+      }
+    },
+    {
+      "path": "CHANGELOG.md",
+      "reason": "Document portable implementation and use a caller-supplied external workspace.",
+      "pre_edit_local": {
+        "sha256": "274b26092ca77813cc4574485929d8441903793d71ce1d9eb017041448e37e2b",
+        "bytes": 14635
+      },
+      "sanitized_public": {
+        "sha256": "3bcd1054cc0de6e7135787a600ec104be29cb2c4ddcaf7728a78478766f929e4",
+        "bytes": 15026
+      }
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/file-hashes.json",
+      "reason": "Refresh the affected execution-record checksum; retain previous manifest privately.",
+      "pre_edit_local": {
+        "sha256": "f8982e382cd0908e39d4e77893c08e80086d0c30cafa8151075ee6fb33fbd373",
+        "bytes": 3841
+      },
+      "sanitized_public": {
+        "sha256": "07941813e24713546881eea99edc2bf52142c9657314569f9dd70e235be5a72d",
+        "bytes": 3842
+      }
+    }
+  ],
+  "prior_recorded_execution_checksum": {
+    "sha256": "e57bb7992f8ba7b8db267ecf30c2950f20db929591541cd2f70b3e5d1da55342",
+    "bytes": 9703
+  },
+  "research_runs": "Existing run evidence, metrics, source attribution and validation records unchanged.",
+  "new_browser_validation": {
+    "sha256": "9b3682561ac0881e42e124ff2196b9558f52e157ff6661582b8cd6cdc27a2017",
+    "bytes": 631
+  }
+}

@@ -113,7 +113,7 @@ the use of artificial intelligence in this project.
 
 ---
 
-Now, more than ever, *we stand on the shoulders of giants.*
+Now, more than ever, _we stand on the shoulders of giants._
 
 ---
 

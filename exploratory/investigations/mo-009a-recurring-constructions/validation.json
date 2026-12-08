@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "investigation": "mo-009a-recurring-constructions",
+      "recomputed_payload_equal": true,
+      "html_bytes_equal": true,
+      "code_hashes_match": true,
+      "baseline_inputs_match": true
+    },
+    {
+      "investigation": "mo-009b-compositional-compatibility",
+      "recomputed_payload_equal": true,
+      "html_bytes_equal": true,
+      "code_hashes_match": true,
+      "baseline_inputs_match": true
+    },
+    {
+      "investigation": "mo-009c-identity-under-transformation",
+      "recomputed_payload_equal": true,
+      "html_bytes_equal": true,
+      "code_hashes_match": true,
+      "baseline_inputs_match": true
+    }
+  ],
+  "scope": "Deterministic recomputation of selected analyses and exact HTML rendering; not proof verification."
+}

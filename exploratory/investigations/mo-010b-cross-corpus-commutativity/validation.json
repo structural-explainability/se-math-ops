@@ -1,0 +1,12 @@
+{
+  "recomputed_evidence_equal": true,
+  "html_bytes_equal": true,
+  "code_hashes_match": true,
+  "recorded_input_hashes_match": {
+    "dependency_export": true,
+    "axiom_audit": true,
+    "verification_artifact_list": true,
+    "dependency_artifact_list": true
+  },
+  "scope": "Read-only deterministic recomputation; no new Lean or Metamath proof checking."
+}

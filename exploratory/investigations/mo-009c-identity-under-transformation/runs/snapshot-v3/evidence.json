@@ -1,0 +1,1479 @@
+{
+  "investigation": "mo-009c-identity-under-transformation",
+  "run": "snapshot-v3",
+  "source": {
+    "corpus_id": "metamath-set-mm",
+    "corpus_title": "Metamath Proof Explorer (set.mm)",
+    "version_id": "2026-12-07-22572c1d",
+    "upstream": "https://github.com/metamath/set.mm",
+    "revision": "22572c1dcbf0cdafb706813109f3791d853c9309",
+    "revision_date": "2026-12-07T09:59:01Z",
+    "license": "CC0-1.0",
+    "retrieved_at": "2026-12-07T17:27:33Z",
+    "file": "set.mm",
+    "bytes": 52294133,
+    "sha256": "fd6d00168ded9a389b3945f55c697783fdf5d2694735578efa22997df0ce9ea3"
+  },
+  "input_sha256": {
+    "statements.jsonl": "f936dd392f2727829fe99b80db5afb32486c344869a2fa3c2fd8dc1c2c8b01f7",
+    "inventory.json": "e10488c20ae8ba75a4f0e39650666ed40aae04c63aaa737a68ab6a28f637cad5",
+    "sections.json": "96bfaa10a77293a8c9238905ace672032cfb0f0a4485e15a2eb00f83b7d14fa1"
+  },
+  "baseline_sha256": "d534817aeca3f5d4c804307de7877edb7c98dfcaf0e681ea75bc7ab06aeab901",
+  "manifest": {
+    "path": "corpus/manifests/metamath-set-mm/2026-12-07-22572c1d.acquisition.toml",
+    "sha256": "294802d8044596c0ea486d6ddf970de9c9834bdd5ad6f832146e96f606c12e96"
+  },
+  "semantics": "Distinct normalized reference-table labels, not decoded proof steps. No proof verifier run.",
+  "limits": {
+    "Boolean_variables": 10,
+    "pair_vocabulary": 300,
+    "full_transitive_queries": 3
+  },
+  "code_sha256": {
+    "mechanisms.py": "e99e3d848cc410babbd5edbd1b21dea6ccf9fd4ff9d086b55e677977c8bec68d",
+    "mechanisms_page.py": "3f47763503e15a600177ebaa6a71a21d4dc4b8ffbc5b33efa45889377dd4ab7a"
+  },
+  "summaries": {
+    "addcom": {
+      "direct": 25,
+      "reachable_count": 2237,
+      "assertion_axiom_leaves": [
+        "ax-1",
+        "ax-10",
+        "ax-11",
+        "ax-12",
+        "ax-1cn",
+        "ax-1ne0",
+        "ax-1rid",
+        "ax-2",
+        "ax-3",
+        "ax-4",
+        "ax-5",
+        "ax-6",
+        "ax-7",
+        "ax-8",
+        "ax-9",
+        "ax-addass",
+        "ax-addcl",
+        "ax-addrcl",
+        "ax-cnre",
+        "ax-distr",
+        "ax-ext",
+        "ax-gen",
+        "ax-i2m1",
+        "ax-icn",
+        "ax-mp",
+        "ax-mulass",
+        "ax-mulcl",
+        "ax-mulcom",
+        "ax-mulrcl",
+        "ax-nul",
+        "ax-pow",
+        "ax-pr",
+        "ax-pre-ltadd",
+        "ax-pre-lttri",
+        "ax-pre-lttrn",
+        "ax-resscn",
+        "ax-rnegex",
+        "ax-rrecex",
+        "ax-sep",
+        "ax-un",
+        "df-3an",
+        "df-3or",
+        "df-an",
+        "df-bi",
+        "df-br",
+        "df-clab",
+        "df-clel",
+        "df-cleq",
+        "df-cnv",
+        "df-co",
+        "df-csb",
+        "df-dif",
+        "df-dm",
+        "df-dom",
+        "df-en",
+        "df-er",
+        "df-eu",
+        "df-ex",
+        "df-f",
+        "df-f1",
+        "df-f1o",
+        "df-fal",
+        "df-fn",
+        "df-fo",
+        "df-fun",
+        "df-fv",
+        "df-id",
+        "df-if",
+        "df-ima",
+        "df-in",
+        "df-iota",
+        "df-ltxr",
+        "df-mnf",
+        "df-mo",
+        "df-mpt",
+        "df-ne",
+        "df-nel",
+        "df-nf",
+        "df-nfc",
+        "df-nul",
+        "df-op",
+        "df-opab",
+        "df-or",
+        "df-ov",
+        "df-pnf",
+        "df-po",
+        "df-pr",
+        "df-pw",
+        "df-rab",
+        "df-ral",
+        "df-rel",
+        "df-res",
+        "df-rex",
+        "df-rn",
+        "df-sb",
+        "df-sbc",
+        "df-sdom",
+        "df-sn",
+        "df-so",
+        "df-ss",
+        "df-tru",
+        "df-un",
+        "df-uni",
+        "df-v",
+        "df-xp"
+      ],
+      "witness_path": [
+        "addcom",
+        "1p1times",
+        "mullid",
+        "mulcom",
+        "ax-mulcom"
+      ]
+    },
+    "mulcom": {
+      "direct": 1,
+      "reachable_count": 1,
+      "assertion_axiom_leaves": [
+        "ax-mulcom"
+      ],
+      "witness_path": [
+        "mulcom",
+        "ax-mulcom"
+      ]
+    },
+    "axmulcom": {
+      "direct": 22,
+      "reachable_count": 3292,
+      "assertion_axiom_leaves": [
+        "ax-1",
+        "ax-10",
+        "ax-11",
+        "ax-12",
+        "ax-2",
+        "ax-3",
+        "ax-4",
+        "ax-5",
+        "ax-6",
+        "ax-7",
+        "ax-8",
+        "ax-9",
+        "ax-ext",
+        "ax-gen",
+        "ax-inf2",
+        "ax-mp",
+        "ax-nul",
+        "ax-pow",
+        "ax-pr",
+        "ax-sep",
+        "ax-un",
+        "df-1nq",
+        "df-1o",
+        "df-1st",
+        "df-2nd",
+        "df-3an",
+        "df-3or",
+        "df-an",
+        "df-bi",
+        "df-br",
+        "df-c",
+        "df-clab",
+        "df-clel",
+        "df-cleq",
+        "df-cnv",
+        "df-co",
+        "df-csb",
+        "df-dif",
+        "df-dm",
+        "df-ec",
+        "df-enq",
+        "df-enr",
+        "df-eprel",
+        "df-er",
+        "df-erq",
+        "df-eu",
+        "df-ex",
+        "df-f",
+        "df-f1",
+        "df-f1o",
+        "df-fal",
+        "df-fn",
+        "df-fo",
+        "df-fr",
+        "df-frecs",
+        "df-fun",
+        "df-fv",
+        "df-id",
+        "df-if",
+        "df-ima",
+        "df-in",
+        "df-int",
+        "df-iota",
+        "df-iun",
+        "df-lim",
+        "df-lti",
+        "df-ltnq",
+        "df-ltp",
+        "df-ltpq",
+        "df-mi",
+        "df-mo",
+        "df-mp",
+        "df-mpo",
+        "df-mpq",
+        "df-mpt",
+        "df-mq",
+        "df-mr",
+        "df-mul",
+        "df-ne",
+        "df-nf",
+        "df-nfc",
+        "df-ni",
+        "df-np",
+        "df-nq",
+        "df-nr",
+        "df-nul",
+        "df-oadd",
+        "df-om",
+        "df-omul",
+        "df-on",
+        "df-op",
+        "df-opab",
+        "df-oprab",
+        "df-or",
+        "df-ord",
+        "df-ov",
+        "df-pli",
+        "df-plp",
+        "df-plpq",
+        "df-plq",
+        "df-plr",
+        "df-po",
+        "df-pr",
+        "df-pred",
+        "df-pss",
+        "df-pw",
+        "df-qs",
+        "df-rab",
+        "df-ral",
+        "df-rdg",
+        "df-recs",
+        "df-rel",
+        "df-res",
+        "df-reu",
+        "df-rex",
+        "df-rmo",
+        "df-rn",
+        "df-rq",
+        "df-sb",
+        "df-sbc",
+        "df-sn",
+        "df-so",
+        "df-ss",
+        "df-suc",
+        "df-tr",
+        "df-tru",
+        "df-un",
+        "df-uni",
+        "df-v",
+        "df-we",
+        "df-wrecs",
+        "df-xp"
+      ],
+      "witness_path": []
+    }
+  },
+  "comparisons": [
+    {
+      "labels": [
+        "mulcom",
+        "ax-mulcom"
+      ],
+      "same_formula_tokens": true,
+      "same_essential_hypothesis_formulas": true,
+      "same_keyword": false,
+      "same_recorded_reference_set": false
+    },
+    {
+      "labels": [
+        "mulcom",
+        "axmulcom"
+      ],
+      "same_formula_tokens": true,
+      "same_essential_hypothesis_formulas": true,
+      "same_keyword": true,
+      "same_recorded_reference_set": false
+    },
+    {
+      "labels": [
+        "addcom",
+        "mulcom"
+      ],
+      "same_formula_tokens": false,
+      "same_essential_hypothesis_formulas": true,
+      "same_keyword": true,
+      "same_recorded_reference_set": false
+    },
+    {
+      "labels": [
+        "addcomi",
+        "mulcomi"
+      ],
+      "same_formula_tokens": false,
+      "same_essential_hypothesis_formulas": true,
+      "same_keyword": true,
+      "same_recorded_reference_set": false
+    }
+  ],
+  "relations": [
+    {
+      "from": "mulcom",
+      "to": "ax-mulcom",
+      "kind": "recorded-proof-reference"
+    },
+    {
+      "from": "ax-mulcom",
+      "to": "axmulcom",
+      "kind": "commentary-justification-link"
+    }
+  ],
+  "historical_status": "Present source reports addcom was formerly an axiom. No prior snapshot acquired or checked in this follow-up.",
+  "cards": {
+    "1p1times": {
+      "label": "1p1times",
+      "keyword": "p",
+      "kind": "assertion-theorem",
+      "typecode": "|-",
+      "math": "( A e. CC -> ( ( 1 + 1 ) x. A ) = ( A + A ) )",
+      "line": 131239,
+      "comment": "Two times a number. (Contributed by NM, 18-May-1999.) (Revised by Mario Carneiro, 27-May-2016.)",
+      "section": [
+        "REAL AND COMPLEX NUMBERS",
+        "Derive the basic properties from the field axioms",
+        "Initial properties of the complex numbers"
+      ],
+      "credits": [
+        {
+          "role": "contributed",
+          "name": "NM",
+          "date": "1999-05-18"
+        },
+        {
+          "role": "revised",
+          "name": "Mario Carneiro",
+          "date": "2016-05-27"
+        }
+      ],
+      "bibliography_tags": [],
+      "cross_references": [],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "cc",
+          "line": 128836
+        },
+        {
+          "label": "wcel",
+          "line": 18278
+        },
+        {
+          "label": "c1",
+          "line": 128842
+        },
+        {
+          "label": "caddc",
+          "line": 128846
+        },
+        {
+          "label": "co",
+          "line": 72932
+        },
+        {
+          "label": "1cnd",
+          "line": 129909
+        },
+        {
+          "label": "id",
+          "line": 885
+        },
+        {
+          "label": "cmul",
+          "line": 128850
+        },
+        {
+          "label": "mullid",
+          "line": 129945
+        },
+        {
+          "label": "oveq12d",
+          "line": 73062
+        },
+        {
+          "label": "joinlmuladdmuld",
+          "line": 130148
+        }
+      ],
+      "side_conditions": "Normalized records omit disjoint-variable constraints. Consult pinned source; displayed hypotheses alone are not a complete formal interface."
+    },
+    "addassd": {
+      "label": "addassd",
+      "keyword": "p",
+      "kind": "assertion-theorem",
+      "typecode": "|-",
+      "math": "( ph -> ( ( A + B ) + C ) = ( A + ( B + C ) ) )",
+      "line": 130108,
+      "comment": "Associative law for addition. (Contributed by Mario Carneiro, 27-May-2016.)",
+      "section": [
+        "REAL AND COMPLEX NUMBERS",
+        "Derive the basic properties from the field axioms",
+        "Some deductions from the field axioms for complex numbers"
+      ],
+      "credits": [
+        {
+          "role": "contributed",
+          "name": "Mario Carneiro",
+          "date": "2016-05-27"
+        }
+      ],
+      "bibliography_tags": [],
+      "cross_references": [],
+      "hypotheses": [
+        {
+          "label": "addcld.1",
+          "math": "( ph -> A e. CC )",
+          "typecode": "|-",
+          "line": 130078
+        },
+        {
+          "label": "addcld.2",
+          "math": "( ph -> B e. CC )",
+          "typecode": "|-",
+          "line": 130089
+        },
+        {
+          "label": "addassd.3",
+          "math": "( ph -> C e. CC )",
+          "typecode": "|-",
+          "line": 130105
+        }
+      ],
+      "references": [
+        {
+          "label": "cc",
+          "line": 128836
+        },
+        {
+          "label": "wcel",
+          "line": 18278
+        },
+        {
+          "label": "caddc",
+          "line": 128846
+        },
+        {
+          "label": "co",
+          "line": 72932
+        },
+        {
+          "label": "wceq",
+          "line": 12372
+        },
+        {
+          "label": "addass",
+          "line": 129809
+        },
+        {
+          "label": "syl3anc",
+          "line": 10828
+        }
+      ],
+      "side_conditions": "Normalized records omit disjoint-variable constraints. Consult pinned source; displayed hypotheses alone are not a complete formal interface."
+    },
+    "addcan": {
+      "label": "addcan",
+      "keyword": "p",
+      "kind": "assertion-theorem",
+      "typecode": "|-",
+      "math": "( ( A e. CC /\\ B e. CC /\\ C e. CC ) -> ( ( A + B ) = ( A + C ) <-> B = C ) )",
+      "line": 131442,
+      "comment": "Cancellation law for addition. Theorem I.1 of [Apostol] p. 18. (Contributed by NM, 22-Nov-1994.) (Proof shortened by Mario Carneiro, 27-May-2016.)",
+      "section": [
+        "REAL AND COMPLEX NUMBERS",
+        "Derive the basic properties from the field axioms",
+        "Initial properties of the complex numbers"
+      ],
+      "credits": [
+        {
+          "role": "contributed",
+          "name": "NM",
+          "date": "1994-11-22"
+        },
+        {
+          "role": "proof shortened",
+          "name": "Mario Carneiro",
+          "date": "2016-05-27"
+        }
+      ],
+      "bibliography_tags": [
+        "Apostol"
+      ],
+      "cross_references": [],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "vx",
+          "line": 14963
+        },
+        {
+          "label": "cc",
+          "line": 128836
+        },
+        {
+          "label": "wcel",
+          "line": 18278
+        },
+        {
+          "label": "w3a",
+          "line": 9174
+        },
+        {
+          "label": "cv",
+          "line": 12339
+        },
+        {
+          "label": "caddc",
+          "line": 128846
+        },
+        {
+          "label": "co",
+          "line": 72932
+        },
+        {
+          "label": "cc0",
+          "line": 128840
+        },
+        {
+          "label": "wceq",
+          "line": 12372
+        },
+        {
+          "label": "wb",
+          "line": 2451
+        },
+        {
+          "label": "wa",
+          "line": 4097
+        },
+        {
+          "label": "oveq1d",
+          "line": 73045
+        },
+        {
+          "label": "addassd",
+          "line": 130108
+        },
+        {
+          "label": "addlid",
+          "line": 131429
+        },
+        {
+          "label": "3eqtr3d",
+          "line": 26165
+        },
+        {
+          "label": "oveq2",
+          "line": 72996
+        },
+        {
+          "label": "syl",
+          "line": 829
+        },
+        {
+          "label": "wrex",
+          "line": 28834
+        },
+        {
+          "label": "cnegex2",
+          "line": 131415
+        },
+        {
+          "label": "simprr",
+          "line": 6846
+        },
+        {
+          "label": "simprl",
+          "line": 6834
+        },
+        {
+          "label": "simpl1",
+          "line": 9845
+        },
+        {
+          "label": "simpl2",
+          "line": 9850
+        },
+        {
+          "label": "simpl3",
+          "line": 9855
+        },
+        {
+          "label": "eqeq12d",
+          "line": 25946
+        },
+        {
+          "label": "impbid1",
+          "line": 2671
+        },
+        {
+          "label": "3ad2ant1",
+          "line": 9469
+        },
+        {
+          "label": "imbitrid",
+          "line": 2853
+        },
+        {
+          "label": "rexlimddv",
+          "line": 29510
+        }
+      ],
+      "side_conditions": "Normalized records omit disjoint-variable constraints. Consult pinned source; displayed hypotheses alone are not a complete formal interface."
+    },
+    "addcan2": {
+      "label": "addcan2",
+      "keyword": "p",
+      "kind": "assertion-theorem",
+      "typecode": "|-",
+      "math": "( ( A e. CC /\\ B e. CC /\\ C e. CC ) -> ( ( A + C ) = ( B + C ) <-> A = B ) )",
+      "line": 131454,
+      "comment": "Cancellation law for addition. (Contributed by NM, 30-Jul-2004.) (Revised by Scott Fenton, 3-Jan-2013.)",
+      "section": [
+        "REAL AND COMPLEX NUMBERS",
+        "Derive the basic properties from the field axioms",
+        "Initial properties of the complex numbers"
+      ],
+      "credits": [
+        {
+          "role": "contributed",
+          "name": "NM",
+          "date": "2004-07-30"
+        },
+        {
+          "role": "revised",
+          "name": "Scott Fenton",
+          "date": "2013-01-03"
+        }
+      ],
+      "bibliography_tags": [],
+      "cross_references": [],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "vx",
+          "line": 14963
+        },
+        {
+          "label": "cc",
+          "line": 128836
+        },
+        {
+          "label": "wcel",
+          "line": 18278
+        },
+        {
+          "label": "w3a",
+          "line": 9174
+        },
+        {
+          "label": "cv",
+          "line": 12339
+        },
+        {
+          "label": "caddc",
+          "line": 128846
+        },
+        {
+          "label": "co",
+          "line": 72932
+        },
+        {
+          "label": "cc0",
+          "line": 128840
+        },
+        {
+          "label": "wb",
+          "line": 2451
+        },
+        {
+          "label": "wa",
+          "line": 4097
+        },
+        {
+          "label": "oveq1",
+          "line": 72990
+        },
+        {
+          "label": "addassd",
+          "line": 130108
+        },
+        {
+          "label": "oveq2d",
+          "line": 73050
+        },
+        {
+          "label": "addrid",
+          "line": 131366
+        },
+        {
+          "label": "3eqtrd",
+          "line": 26135
+        },
+        {
+          "label": "wceq",
+          "line": 12372
+        },
+        {
+          "label": "syl",
+          "line": 829
+        },
+        {
+          "label": "wrex",
+          "line": 28834
+        },
+        {
+          "label": "cnegex",
+          "line": 131395
+        },
+        {
+          "label": "3ad2ant3",
+          "line": 9479
+        },
+        {
+          "label": "simpl1",
+          "line": 9845
+        },
+        {
+          "label": "simpl3",
+          "line": 9855
+        },
+        {
+          "label": "simprl",
+          "line": 6834
+        },
+        {
+          "label": "simprr",
+          "line": 6846
+        },
+        {
+          "label": "simpl2",
+          "line": 9850
+        },
+        {
+          "label": "imbitrid",
+          "line": 2853
+        },
+        {
+          "label": "eqeq12d",
+          "line": 25946
+        },
+        {
+          "label": "impbid1",
+          "line": 2671
+        },
+        {
+          "label": "rexlimddv",
+          "line": 29510
+        }
+      ],
+      "side_conditions": "Normalized records omit disjoint-variable constraints. Consult pinned source; displayed hypotheses alone are not a complete formal interface."
+    },
+    "addcom": {
+      "label": "addcom",
+      "keyword": "p",
+      "kind": "assertion-theorem",
+      "typecode": "|-",
+      "math": "( ( A e. CC /\\ B e. CC ) -> ( A + B ) = ( B + A ) )",
+      "line": 131468,
+      "comment": "Addition is commutative. This used to be one of our complex number axioms, until it was found to be dependent on the others. Based on ideas by Eric Schmidt. (Contributed by Scott Fenton, 3-Jan-2013.)",
+      "section": [
+        "REAL AND COMPLEX NUMBERS",
+        "Derive the basic properties from the field axioms",
+        "Initial properties of the complex numbers"
+      ],
+      "credits": [
+        {
+          "role": "contributed",
+          "name": "Scott Fenton",
+          "date": "2013-01-03"
+        }
+      ],
+      "bibliography_tags": [],
+      "cross_references": [],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "cc",
+          "line": 128836
+        },
+        {
+          "label": "wcel",
+          "line": 18278
+        },
+        {
+          "label": "wa",
+          "line": 4097
+        },
+        {
+          "label": "caddc",
+          "line": 128846
+        },
+        {
+          "label": "co",
+          "line": 72932
+        },
+        {
+          "label": "wceq",
+          "line": 12372
+        },
+        {
+          "label": "c1",
+          "line": 128842
+        },
+        {
+          "label": "cmul",
+          "line": 128850
+        },
+        {
+          "label": "1cnd",
+          "line": 129909
+        },
+        {
+          "label": "addcld",
+          "line": 130092
+        },
+        {
+          "label": "simpl",
+          "line": 4676
+        },
+        {
+          "label": "simpr",
+          "line": 4689
+        },
+        {
+          "label": "1p1times",
+          "line": 131239
+        },
+        {
+          "label": "addassd",
+          "line": 130108
+        },
+        {
+          "label": "adddid",
+          "line": 130120
+        },
+        {
+          "label": "wb",
+          "line": 2451
+        },
+        {
+          "label": "syl3anc",
+          "line": 10828
+        },
+        {
+          "label": "mpbid",
+          "line": 2733
+        },
+        {
+          "label": "oveqan12d",
+          "line": 73070
+        },
+        {
+          "label": "3eqtr3rd",
+          "line": 26170
+        },
+        {
+          "label": "3eqtr4d",
+          "line": 26180
+        },
+        {
+          "label": "addcan2",
+          "line": 131454
+        },
+        {
+          "label": "3eqtr3d",
+          "line": 26165
+        },
+        {
+          "label": "addcan",
+          "line": 131442
+        },
+        {
+          "label": "syl",
+          "line": 829
+        }
+      ],
+      "side_conditions": "Normalized records omit disjoint-variable constraints. Consult pinned source; displayed hypotheses alone are not a complete formal interface."
+    },
+    "addcomi": {
+      "label": "addcomi",
+      "keyword": "p",
+      "kind": "assertion-theorem",
+      "typecode": "|-",
+      "math": "( A + B ) = ( B + A )",
+      "line": 131502,
+      "comment": "Addition is commutative. Based on ideas by Eric Schmidt. (Contributed by Scott Fenton, 3-Jan-2013.)",
+      "section": [
+        "REAL AND COMPLEX NUMBERS",
+        "Derive the basic properties from the field axioms",
+        "Initial properties of the complex numbers"
+      ],
+      "credits": [
+        {
+          "role": "contributed",
+          "name": "Scott Fenton",
+          "date": "2013-01-03"
+        }
+      ],
+      "bibliography_tags": [],
+      "cross_references": [],
+      "hypotheses": [
+        {
+          "label": "mul.1",
+          "math": "A e. CC",
+          "typecode": "|-",
+          "line": 131478
+        },
+        {
+          "label": "mul.2",
+          "math": "B e. CC",
+          "typecode": "|-",
+          "line": 131499
+        }
+      ],
+      "references": [
+        {
+          "label": "cc",
+          "line": 128836
+        },
+        {
+          "label": "wcel",
+          "line": 18278
+        },
+        {
+          "label": "caddc",
+          "line": 128846
+        },
+        {
+          "label": "co",
+          "line": 72932
+        },
+        {
+          "label": "wceq",
+          "line": 12372
+        },
+        {
+          "label": "addcom",
+          "line": 131468
+        },
+        {
+          "label": "mp2an",
+          "line": 6297
+        }
+      ],
+      "side_conditions": "Normalized records omit disjoint-variable constraints. Consult pinned source; displayed hypotheses alone are not a complete formal interface."
+    },
+    "adddid": {
+      "label": "adddid",
+      "keyword": "p",
+      "kind": "assertion-theorem",
+      "typecode": "|-",
+      "math": "( ph -> ( A x. ( B + C ) ) = ( ( A x. B ) + ( A x. C ) ) )",
+      "line": 130120,
+      "comment": "Distributive law (left-distributivity). (Contributed by Mario Carneiro, 27-May-2016.)",
+      "section": [
+        "REAL AND COMPLEX NUMBERS",
+        "Derive the basic properties from the field axioms",
+        "Some deductions from the field axioms for complex numbers"
+      ],
+      "credits": [
+        {
+          "role": "contributed",
+          "name": "Mario Carneiro",
+          "date": "2016-05-27"
+        }
+      ],
+      "bibliography_tags": [],
+      "cross_references": [],
+      "hypotheses": [
+        {
+          "label": "addcld.1",
+          "math": "( ph -> A e. CC )",
+          "typecode": "|-",
+          "line": 130078
+        },
+        {
+          "label": "addcld.2",
+          "math": "( ph -> B e. CC )",
+          "typecode": "|-",
+          "line": 130089
+        },
+        {
+          "label": "addassd.3",
+          "math": "( ph -> C e. CC )",
+          "typecode": "|-",
+          "line": 130105
+        }
+      ],
+      "references": [
+        {
+          "label": "cc",
+          "line": 128836
+        },
+        {
+          "label": "wcel",
+          "line": 18278
+        },
+        {
+          "label": "caddc",
+          "line": 128846
+        },
+        {
+          "label": "co",
+          "line": 72932
+        },
+        {
+          "label": "cmul",
+          "line": 128850
+        },
+        {
+          "label": "wceq",
+          "line": 12372
+        },
+        {
+          "label": "adddi",
+          "line": 129821
+        },
+        {
+          "label": "syl3anc",
+          "line": 10828
+        }
+      ],
+      "side_conditions": "Normalized records omit disjoint-variable constraints. Consult pinned source; displayed hypotheses alone are not a complete formal interface."
+    },
+    "ax-mulcom": {
+      "label": "ax-mulcom",
+      "keyword": "a",
+      "kind": "assertion-axiom",
+      "typecode": "|-",
+      "math": "( ( A e. CC /\\ B e. CC ) -> ( A x. B ) = ( B x. A ) )",
+      "line": 129613,
+      "comment": "Multiplication of complex numbers is commutative. Axiom 8 of 22 for real and complex numbers, justified by Theorem ~ axmulcom . Proofs should normally use ~ mulcom instead. (New usage is discouraged.) (Contributed by NM, 22-Nov-1994.)",
+      "section": [
+        "REAL AND COMPLEX NUMBERS",
+        "Construction and axiomatization of real and complex numbers",
+        "Real and complex number postulates restated as axioms"
+      ],
+      "credits": [
+        {
+          "role": "contributed",
+          "name": "NM",
+          "date": "1994-11-22"
+        }
+      ],
+      "bibliography_tags": [],
+      "cross_references": [
+        "axmulcom",
+        "mulcom"
+      ],
+      "hypotheses": [],
+      "references": [],
+      "side_conditions": "Normalized records omit disjoint-variable constraints. Consult pinned source; displayed hypotheses alone are not a complete formal interface."
+    },
+    "axmulcom": {
+      "label": "axmulcom",
+      "keyword": "p",
+      "kind": "assertion-theorem",
+      "typecode": "|-",
+      "math": "( ( A e. CC /\\ B e. CC ) -> ( A x. B ) = ( B x. A ) )",
+      "line": 129212,
+      "comment": "Multiplication of complex numbers is commutative. Axiom 8 of 22 for real and complex numbers, derived from ZF set theory. This construction-dependent theorem should not be referenced directly, nor should the proven axiom ~ ax-mulcom be used later. Instead, use ~ mulcom . (Contributed by NM, 31-Aug-1995.) (New usage is discouraged.)",
+      "section": [
+        "REAL AND COMPLEX NUMBERS",
+        "Construction and axiomatization of real and complex numbers",
+        "Final derivation of real and complex number postulates"
+      ],
+      "credits": [
+        {
+          "role": "contributed",
+          "name": "NM",
+          "date": "1995-08-31"
+        }
+      ],
+      "bibliography_tags": [],
+      "cross_references": [
+        "ax-mulcom",
+        "mulcom"
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "vx",
+          "line": 14963
+        },
+        {
+          "label": "vy",
+          "line": 14965
+        },
+        {
+          "label": "vz",
+          "line": 14967
+        },
+        {
+          "label": "vw",
+          "line": 14969
+        },
+        {
+          "label": "cc",
+          "line": 128836
+        },
+        {
+          "label": "cv",
+          "line": 12339
+        },
+        {
+          "label": "cmr",
+          "line": 125348
+        },
+        {
+          "label": "co",
+          "line": 72932
+        },
+        {
+          "label": "cm1r",
+          "line": 125344
+        },
+        {
+          "label": "cplr",
+          "line": 125346
+        },
+        {
+          "label": "cmul",
+          "line": 128850
+        },
+        {
+          "label": "cep",
+          "line": 53829
+        },
+        {
+          "label": "ccnv",
+          "line": 54861
+        },
+        {
+          "label": "cnr",
+          "line": 125338
+        },
+        {
+          "label": "mulcnsrec",
+          "line": 129065
+        },
+        {
+          "label": "mulcomsr",
+          "line": 128406
+        },
+        {
+          "label": "dfcnqs",
+          "line": 129043
+        },
+        {
+          "label": "oveq12i",
+          "line": 73021
+        },
+        {
+          "label": "oveq2i",
+          "line": 73014
+        },
+        {
+          "label": "addcomsr",
+          "line": 128387
+        },
+        {
+          "label": "eqtri",
+          "line": 26000
+        },
+        {
+          "label": "ecovcom",
+          "line": 92760
+        }
+      ],
+      "side_conditions": "Normalized records omit disjoint-variable constraints. Consult pinned source; displayed hypotheses alone are not a complete formal interface."
+    },
+    "joinlmuladdmuld": {
+      "label": "joinlmuladdmuld",
+      "keyword": "p",
+      "kind": "assertion-theorem",
+      "typecode": "|-",
+      "math": "( ph -> ( ( A + C ) x. B ) = D )",
+      "line": 130148,
+      "comment": "Join AB+CB into (A+C) on LHS. (Contributed by David A. Wheeler, 26-Oct-2019.)",
+      "section": [
+        "REAL AND COMPLEX NUMBERS",
+        "Derive the basic properties from the field axioms",
+        "Some deductions from the field axioms for complex numbers"
+      ],
+      "credits": [
+        {
+          "role": "contributed",
+          "name": "David A. Wheeler",
+          "date": "2019-10-26"
+        }
+      ],
+      "bibliography_tags": [],
+      "cross_references": [],
+      "hypotheses": [
+        {
+          "label": "joinlmuladdmuld.1",
+          "math": "( ph -> A e. CC )",
+          "typecode": "|-",
+          "line": 130142
+        },
+        {
+          "label": "joinlmuladdmuld.2",
+          "math": "( ph -> B e. CC )",
+          "typecode": "|-",
+          "line": 130143
+        },
+        {
+          "label": "joinlmuladdmuld.3",
+          "math": "( ph -> C e. CC )",
+          "typecode": "|-",
+          "line": 130144
+        },
+        {
+          "label": "joinlmuladdmuld.4",
+          "math": "( ph -> ( ( A x. B ) + ( C x. B ) ) = D )",
+          "typecode": "|-",
+          "line": 130145
+        }
+      ],
+      "references": [
+        {
+          "label": "caddc",
+          "line": 128846
+        },
+        {
+          "label": "co",
+          "line": 72932
+        },
+        {
+          "label": "cmul",
+          "line": 128850
+        },
+        {
+          "label": "adddird",
+          "line": 130126
+        },
+        {
+          "label": "eqtrd",
+          "line": 26098
+        }
+      ],
+      "side_conditions": "Normalized records omit disjoint-variable constraints. Consult pinned source; displayed hypotheses alone are not a complete formal interface."
+    },
+    "mulcom": {
+      "label": "mulcom",
+      "keyword": "p",
+      "kind": "assertion-theorem",
+      "typecode": "|-",
+      "math": "( ( A e. CC /\\ B e. CC ) -> ( A x. B ) = ( B x. A ) )",
+      "line": 129804,
+      "comment": "Alias for ~ ax-mulcom , for naming consistency with ~ mulcomi . (Contributed by NM, 10-Mar-2008.)",
+      "section": [
+        "REAL AND COMPLEX NUMBERS",
+        "Derive the basic properties from the field axioms",
+        "Some deductions from the field axioms for complex numbers"
+      ],
+      "credits": [
+        {
+          "role": "contributed",
+          "name": "NM",
+          "date": "2008-03-10"
+        }
+      ],
+      "bibliography_tags": [],
+      "cross_references": [
+        "ax-mulcom",
+        "mulcomi"
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "ax-mulcom",
+          "line": 129613
+        }
+      ],
+      "side_conditions": "Normalized records omit disjoint-variable constraints. Consult pinned source; displayed hypotheses alone are not a complete formal interface."
+    },
+    "mulcomi": {
+      "label": "mulcomi",
+      "keyword": "p",
+      "kind": "assertion-theorem",
+      "typecode": "|-",
+      "math": "( A x. B ) = ( B x. A )",
+      "line": 130025,
+      "comment": "Commutative law for multiplication. (Contributed by NM, 23-Nov-1994.)",
+      "section": [
+        "REAL AND COMPLEX NUMBERS",
+        "Derive the basic properties from the field axioms",
+        "Some deductions from the field axioms for complex numbers"
+      ],
+      "credits": [
+        {
+          "role": "contributed",
+          "name": "NM",
+          "date": "1994-11-23"
+        }
+      ],
+      "bibliography_tags": [],
+      "cross_references": [],
+      "hypotheses": [
+        {
+          "label": "axi.1",
+          "math": "A e. CC",
+          "typecode": "|-",
+          "line": 130005
+        },
+        {
+          "label": "axi.2",
+          "math": "B e. CC",
+          "typecode": "|-",
+          "line": 130014
+        }
+      ],
+      "references": [
+        {
+          "label": "cc",
+          "line": 128836
+        },
+        {
+          "label": "wcel",
+          "line": 18278
+        },
+        {
+          "label": "cmul",
+          "line": 128850
+        },
+        {
+          "label": "co",
+          "line": 72932
+        },
+        {
+          "label": "wceq",
+          "line": 12372
+        },
+        {
+          "label": "mulcom",
+          "line": 129804
+        },
+        {
+          "label": "mp2an",
+          "line": 6297
+        }
+      ],
+      "side_conditions": "Normalized records omit disjoint-variable constraints. Consult pinned source; displayed hypotheses alone are not a complete formal interface."
+    },
+    "mullid": {
+      "label": "mullid",
+      "keyword": "p",
+      "kind": "assertion-theorem",
+      "typecode": "|-",
+      "math": "( A e. CC -> ( 1 x. A ) = A )",
+      "line": 129945,
+      "comment": "Identity law for multiplication. See ~ mulrid for commuted version. (Contributed by NM, 8-Oct-1999.)",
+      "section": [
+        "REAL AND COMPLEX NUMBERS",
+        "Derive the basic properties from the field axioms",
+        "Some deductions from the field axioms for complex numbers"
+      ],
+      "credits": [
+        {
+          "role": "contributed",
+          "name": "NM",
+          "date": "1999-10-08"
+        }
+      ],
+      "bibliography_tags": [],
+      "cross_references": [
+        "mulrid"
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "cc",
+          "line": 128836
+        },
+        {
+          "label": "wcel",
+          "line": 18278
+        },
+        {
+          "label": "c1",
+          "line": 128842
+        },
+        {
+          "label": "cmul",
+          "line": 128850
+        },
+        {
+          "label": "co",
+          "line": 72932
+        },
+        {
+          "label": "wceq",
+          "line": 12372
+        },
+        {
+          "label": "ax-1cn",
+          "line": 129572
+        },
+        {
+          "label": "mulcom",
+          "line": 129804
+        },
+        {
+          "label": "mpan",
+          "line": 6278
+        },
+        {
+          "label": "mulrid",
+          "line": 129933
+        },
+        {
+          "label": "eqtrd",
+          "line": 26098
+        }
+      ],
+      "side_conditions": "Normalized records omit disjoint-variable constraints. Consult pinned source; displayed hypotheses alone are not a complete formal interface."
+    }
+  }
+}

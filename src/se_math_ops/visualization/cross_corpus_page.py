@@ -5,7 +5,9 @@ import json
 
 def render_html(data: dict) -> str:
     """Embed a bounded selection of evidence using inert, safely escaped text."""
-    payload = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+    payload = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace(
+        '<', '\\u003c'
+    )
     return TEMPLATE.replace('/*DATA*/', payload)
 
 

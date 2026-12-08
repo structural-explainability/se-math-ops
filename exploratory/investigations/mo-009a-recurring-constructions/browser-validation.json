@@ -1,0 +1,34 @@
+[
+  {
+    "run": "snapshot-v3",
+    "result": {
+      "passed": true,
+      "checks": 224
+    },
+    "view": "mo-009a-recurring-constructions"
+  },
+  {
+    "run": "snapshot-v3",
+    "result": {
+      "passed": true,
+      "checks": 504
+    },
+    "view": "mo-009b-compositional-compatibility"
+  },
+  {
+    "run": "snapshot-v3",
+    "result": {
+      "passed": true,
+      "checks": 8
+    },
+    "view": "mo-009c-identity-under-transformation"
+  },
+  {
+    "run": "snapshot-v2",
+    "result": {
+      "passed": true,
+      "checks": 72
+    },
+    "view": "mo-010b-cross-corpus-commutativity"
+  }
+]

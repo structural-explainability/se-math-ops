@@ -1,0 +1,416 @@
+{
+  "scope": "Declared investigation-owned files and optional delivered HTML; not all repository content.",
+  "files_scanned": 76,
+  "findings": [
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/privacy-review/README.md",
+      "category": "home_path",
+      "count": 1
+    }
+  ],
+  "retained_scholarly_references": [
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/runs/baseline-v1/observatory.html",
+      "category": "public_scholarly_url",
+      "count": 2
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/runs/final-v2/observatory.html",
+      "category": "public_scholarly_url",
+      "count": 2
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/runs/vocabulary-300-v1/observatory.html",
+      "category": "public_scholarly_url",
+      "count": 2
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/privacy-review/audit.py",
+      "category": "public_scholarly_url",
+      "count": 1
+    }
+  ],
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 15026,
+      "sha256": "3bcd1054cc0de6e7135787a600ec104be29cb2c4ddcaf7728a78478766f929e4"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/BRIEF.md",
+      "bytes": 4952,
+      "sha256": "9d538ae1f4124bb3f3c624382f2707447a30e1d3368d6dc018a5153095f5405e"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/execution.md",
+      "bytes": 10184,
+      "sha256": "4998aee11db8866fbb2ec2f76deea7e7c546f997c3713b64b9b4b3cf53aeb124"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/file-hashes.json",
+      "bytes": 3842,
+      "sha256": "07941813e24713546881eea99edc2bf52142c9657314569f9dd70e235be5a72d"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/findings.md",
+      "bytes": 10499,
+      "sha256": "b4752d2a6f2c12cf236ccad0dfa0716708dab1983999af7e748e3a4757e662ba"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/follow-up.md",
+      "bytes": 3223,
+      "sha256": "abd861a6bab579f7c62fd066e00c1b091b0c90e8461c367aba0622aa00c86d07"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/methods.md",
+      "bytes": 5647,
+      "sha256": "23b25db87753025291848a779392ccf4205246db451d647d9cdbf4cacf56c3fa"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/README.md",
+      "bytes": 3513,
+      "sha256": "579bc4badb2d9c67b5d720cd9154a9bc7a37cacb20d362362a3022d770784d05"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/recoveries.md",
+      "bytes": 7774,
+      "sha256": "0c4dd888c1390815d46398b026dcf1b8537028e1e7b7cb65942896abd2424eea"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/reproduce.py",
+      "bytes": 4143,
+      "sha256": "6607e6048a3e56ae6d6c26c56dd795297b495c6e13e5d3bf607569c39a20c81b"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/reproduction-check.json",
+      "bytes": 421,
+      "sha256": "11976a3036c11e2fd4cb6cbc2d740ea177ad587d91b97f3727f10c0964299437"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/runs/baseline-v1/analysis.json",
+      "bytes": 378099,
+      "sha256": "d8901514d6bd6e1a6b26d3688bdd7568ba0895ead218ecdbb3b4ff4a4e023e52"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/runs/baseline-v1/metrics.json",
+      "bytes": 264,
+      "sha256": "1d8c4af2be0d2bcf1e5b21738f255d7bfb3de1538068aaec234c7684daa682d1"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/runs/baseline-v1/observatory.html",
+      "bytes": 41749672,
+      "sha256": "0cde9a0e609cc95ba24db12bda357e27980f29f26fc86d87be1772809e77c901"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/runs/final-v2/analysis.json",
+      "bytes": 405800,
+      "sha256": "d534817aeca3f5d4c804307de7877edb7c98dfcaf0e681ea75bc7ab06aeab901"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/runs/final-v2/metrics.json",
+      "bytes": 260,
+      "sha256": "f9e7d71c568139ca4c00bc64b14e1f14364936c3bace8fa81e209b6c2becd020"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/runs/final-v2/observatory.html",
+      "bytes": 41766759,
+      "sha256": "0b2f3e0d0d4a8cb0bdfbce6d7cd5604cab0d39d41abd9cd31e8b59667f8a6628"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/runs/vocabulary-300-v1/analysis.json",
+      "bytes": 405716,
+      "sha256": "8914d9a7c6cbd71402e65c1377216878da35017914337db91f07701ecbc4a026"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/runs/vocabulary-300-v1/metrics.json",
+      "bytes": 264,
+      "sha256": "2f1f050d414c2f3aa07a7ae28304c54abdcb54a9bf4e07859d971bfb9abf36ca"
+    },
+    {
+      "path": "exploratory/investigations/mo-009-structural-analysis/runs/vocabulary-300-v1/observatory.html",
+      "bytes": 41766687,
+      "sha256": "a399993bcc54c25f6a99242e516aa3a25cfb7f6553727f11995bdf11f2efe134"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/BRIEF.md",
+      "bytes": 1044,
+      "sha256": "556b04864841ebeacfee7ee26871b5e103566a9d5d7efc9286e57054c37c45d2"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/browser-check.ps1",
+      "bytes": 7208,
+      "sha256": "ddd64dcbf303bb5aee53ee14ce018a9e742470ae012e01b6fe22629ac14f7ff5"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/browser-validation.json",
+      "bytes": 631,
+      "sha256": "2dae60b890351cb3e940a2f742037d34d46828b52a27fddc92656f94e22364eb"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/EXECUTION.md",
+      "bytes": 4865,
+      "sha256": "873362075129efd5f230fc1f670853168672a58e745f59daf35fb17f568ff2ba"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/README.md",
+      "bytes": 6481,
+      "sha256": "19ac362a6540e243c5735dd802b921de7b95678f2dc25b275048f9dbb437bb45"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/runs/snapshot-v1/evidence.json",
+      "bytes": 1974265,
+      "sha256": "6e4423b71987efd3c3638c37efed52879131d6e7839a046b0b8674b8c4e40c02"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/runs/snapshot-v1/observatory.html",
+      "bytes": 1250635,
+      "sha256": "a0e1315a84261235ba59013499f237b81cdbf3ee626792806e2a7d3395763fc1"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/runs/snapshot-v1/run-metrics.json",
+      "bytes": 1657,
+      "sha256": "5ce1ed8edb9b2ceb8bdf406c461f706d3e3d4d380d1fbaa5dea21091ed6a7cd2"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/runs/snapshot-v2/evidence.json",
+      "bytes": 2066639,
+      "sha256": "9352a5c586d4521b74eb8ecd93ccc0503914eb3b59ccc9a6ddaeb85c2f9ac1c8"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/runs/snapshot-v2/observatory.html",
+      "bytes": 1314807,
+      "sha256": "ad65e415e5c3b87ca0e0f952ce1aa1cc594a9177124881fb91746e7adbaf1674"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/runs/snapshot-v2/run-metrics.json",
+      "bytes": 1656,
+      "sha256": "03926a006a6b82e2c80b5be0915252a5c3a0e7ed7ca777235b16c1b61ce44f27"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/runs/snapshot-v3/evidence.json",
+      "bytes": 2066639,
+      "sha256": "b7e429a2486453bf6cfb7cc547901cd5f97abc2fffb1523cc6825305b7286e2e"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/runs/snapshot-v3/observatory.html",
+      "bytes": 1314964,
+      "sha256": "5c0008e68ca813258d81cf3749ecb6537bec793dd4f17bca211b9134910d1509"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/runs/snapshot-v3/run-metrics.json",
+      "bytes": 1656,
+      "sha256": "86726966f40923571aaf7052427d60e90b39509a7e10d7694d0db0f68ccb4f21"
+    },
+    {
+      "path": "exploratory/investigations/mo-009a-recurring-constructions/validation.json",
+      "bytes": 806,
+      "sha256": "38fa645d392f518b32c0fd58b58d2613b7a46e522464a6bd654a46d850148079"
+    },
+    {
+      "path": "exploratory/investigations/mo-009b-compositional-compatibility/BRIEF.md",
+      "bytes": 1002,
+      "sha256": "6c3133b6e2dffc674542c11c143e08cdaabaf7a9b2016f1b35604bdfd0db8409"
+    },
+    {
+      "path": "exploratory/investigations/mo-009b-compositional-compatibility/README.md",
+      "bytes": 5657,
+      "sha256": "290e0ec99c0758c9d62acf37778b758709dfe1188784140471aa9419f61c4714"
+    },
+    {
+      "path": "exploratory/investigations/mo-009b-compositional-compatibility/runs/snapshot-v1/evidence.json",
+      "bytes": 5198377,
+      "sha256": "d7614fb4d670a07cd11b822039a336ab278994c8e0140c46297a9ff8e3be3d03"
+    },
+    {
+      "path": "exploratory/investigations/mo-009b-compositional-compatibility/runs/snapshot-v1/observatory.html",
+      "bytes": 2599637,
+      "sha256": "ce6fdc3bb1ae1c73821f1ba22288ea64d949a999c5ca9ded064c63f72171a922"
+    },
+    {
+      "path": "exploratory/investigations/mo-009b-compositional-compatibility/runs/snapshot-v2/evidence.json",
+      "bytes": 5198377,
+      "sha256": "186f1fdb6780d854fca451fb30747977582bf4136d0005fa545066c21ae5d5cd"
+    },
+    {
+      "path": "exploratory/investigations/mo-009b-compositional-compatibility/runs/snapshot-v2/observatory.html",
+      "bytes": 2599637,
+      "sha256": "a00200a2077f88206ac76a41089f27950a10dc366745185fe62585b679e30fab"
+    },
+    {
+      "path": "exploratory/investigations/mo-009b-compositional-compatibility/runs/snapshot-v3/evidence.json",
+      "bytes": 5198377,
+      "sha256": "f5d40a18afab1a11696a0e84abb1791c27d6807c63cecd596c8c315d6bdf7844"
+    },
+    {
+      "path": "exploratory/investigations/mo-009b-compositional-compatibility/runs/snapshot-v3/observatory.html",
+      "bytes": 2599794,
+      "sha256": "51fe14a2966c734b65adbf2c7ba71dfb89c09809c85608646d8f3ef330270518"
+    },
+    {
+      "path": "exploratory/investigations/mo-009c-identity-under-transformation/BRIEF.md",
+      "bytes": 1035,
+      "sha256": "1a8e2025bcab2a1bc60975560b777788f3b0aa9f6acb80d2617ba66952083f2f"
+    },
+    {
+      "path": "exploratory/investigations/mo-009c-identity-under-transformation/README.md",
+      "bytes": 5165,
+      "sha256": "002d3bbd3d5c384161d3fc00981bd3209ef7493a2923b3fcfe770c2433832cdc"
+    },
+    {
+      "path": "exploratory/investigations/mo-009c-identity-under-transformation/runs/snapshot-v1/evidence.json",
+      "bytes": 34946,
+      "sha256": "e28a140c1a847cd6680bff00b6f19be60c3e420603b83b38986549bdbe2c0204"
+    },
+    {
+      "path": "exploratory/investigations/mo-009c-identity-under-transformation/runs/snapshot-v1/observatory.html",
+      "bytes": 38670,
+      "sha256": "c9d6e5202d6e2750bf3481b0698c126308d50130771823bdbcf66528c7b0c259"
+    },
+    {
+      "path": "exploratory/investigations/mo-009c-identity-under-transformation/runs/snapshot-v2/evidence.json",
+      "bytes": 34946,
+      "sha256": "9841f5951883634ecf89d9e7820735ab469bc95bb51713921f42f6e292c4bf0b"
+    },
+    {
+      "path": "exploratory/investigations/mo-009c-identity-under-transformation/runs/snapshot-v2/observatory.html",
+      "bytes": 38670,
+      "sha256": "233602191467be033951bfe0ed7844e26c5f721e8f18de85cc2b05dd37195a1a"
+    },
+    {
+      "path": "exploratory/investigations/mo-009c-identity-under-transformation/runs/snapshot-v3/evidence.json",
+      "bytes": 34946,
+      "sha256": "257b887973979a0fb4ea0e4507bf2f966ee40a12b042769f64c6ec25204d502e"
+    },
+    {
+      "path": "exploratory/investigations/mo-009c-identity-under-transformation/runs/snapshot-v3/observatory.html",
+      "bytes": 38827,
+      "sha256": "5e19ba1da540a15719c90286576e91e619125bb4ad886d7dfafbcb54075085d5"
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/BRIEF.md",
+      "bytes": 1388,
+      "sha256": "83ced74f0679206ace5e83d4ac7ab6b2cac1922bfe445e2f129c93008f90c9f2"
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/EXECUTION.md",
+      "bytes": 3546,
+      "sha256": "c6307295cc2cc41eed4e06e3d4f38c5fc4a82e1a1d544c7b00f00d8d1d4a9ddf"
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/privacy-review/audit.py",
+      "bytes": 4187,
+      "sha256": "e2891f9ec7b179de8a811fa6e0e828ae7b4697375ee781aa0ed04882fdcc6aa5"
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/privacy-review/browser-validation.json",
+      "bytes": 631,
+      "sha256": "9b3682561ac0881e42e124ff2196b9558f52e157ff6661582b8cd6cdc27a2017"
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/privacy-review/README.md",
+      "bytes": 4589,
+      "sha256": "6c87c5967c9ef41513614abf8ddc1ec0ce73cba5102acd74a8058e722aee998b"
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/privacy-review/sanitization.json",
+      "bytes": 3005,
+      "sha256": "f22d2f55a1da14044e570d8aff927d55b906667219547a9907d3590e50dd01db"
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/README.md",
+      "bytes": 11784,
+      "sha256": "caa5d47bfd61b7828554847181a9740d7b4d4c5de411bc021768bb4b5dc0b53c"
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/runs/snapshot-v1/evidence.json",
+      "bytes": 635101,
+      "sha256": "3fd2f83489844156d1c36bda624eb82d4225dbfc62c08a09759d9ddd1786ab75"
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/runs/snapshot-v1/metrics.json",
+      "bytes": 538,
+      "sha256": "884dfa86e59695da43c68e945f4d3c46e29ecab84b49a8e5f7ee984ae0851712"
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/runs/snapshot-v1/observatory.html",
+      "bytes": 442298,
+      "sha256": "e42464946b2a5ff4afc031efc9728ad943eadf7ce70af432eaa13d6ae4a360b6"
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/runs/snapshot-v2/evidence.json",
+      "bytes": 635357,
+      "sha256": "cc3ef3e54860c47928fca05a0c339d726d1ab8461fe4003e6aad021da029f5d2"
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/runs/snapshot-v2/metrics.json",
+      "bytes": 536,
+      "sha256": "f590125ea3e38a0e98e42488276351dbecd49578d98be5900be21c564ee34762"
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/runs/snapshot-v2/observatory.html",
+      "bytes": 442495,
+      "sha256": "ef4edb403aeb43cf297da826ae68a44337d3c16d2fa6b7372996cbd383d0ddd8"
+    },
+    {
+      "path": "exploratory/investigations/mo-010b-cross-corpus-commutativity/validation.json",
+      "bytes": 375,
+      "sha256": "d480e67ade0b69e105d70518563ad26d86713b773eb20aedcbc6e64fdf238865"
+    },
+    {
+      "path": "src/se_math_ops/exploration/cross_corpus.py",
+      "bytes": 19873,
+      "sha256": "626e46696c02b7476453c308039ed7c9e8676df6c349e29c2065e60d9b03394c"
+    },
+    {
+      "path": "src/se_math_ops/exploration/mechanisms.py",
+      "bytes": 22932,
+      "sha256": "e99e3d848cc410babbd5edbd1b21dea6ccf9fd4ff9d086b55e677977c8bec68d"
+    },
+    {
+      "path": "src/se_math_ops/exploration/structural.py",
+      "bytes": 11958,
+      "sha256": "bdacadb1dffa9679af5fe73de167a85ff65aa23f2b70a215c0cfee8f06fe0f26"
+    },
+    {
+      "path": "src/se_math_ops/visualization/cross_corpus_page.py",
+      "bytes": 11413,
+      "sha256": "94962988aab5791775b128bdef78dd4e1914d075a847bbeb275c18c1e950d939"
+    },
+    {
+      "path": "src/se_math_ops/visualization/mechanisms_page.py",
+      "bytes": 18215,
+      "sha256": "3f47763503e15a600177ebaa6a71a21d4dc4b8ffbc5b33efa45889377dd4ab7a"
+    },
+    {
+      "path": "src/se_math_ops/visualization/structural_page.py",
+      "bytes": 14997,
+      "sha256": "8c34a703f20215c61ca10d5ea4f6a79b76eea0ec2ec7bbcf2363d7bc1f4d0779"
+    },
+    {
+      "path": "tests/structural_page_smoke.cjs",
+      "bytes": 3055,
+      "sha256": "5be141f7d74bc9e492206070c8e5d039fbb8c18adb3786a06887fb8abed7ea09"
+    },
+    {
+      "path": "tests/unit/test_cross_corpus.py",
+      "bytes": 2725,
+      "sha256": "316c8a490ac3b3c7eb51dd9b5e69df4432c2830d7b9efc55f8ba011f9ddd8503"
+    },
+    {
+      "path": "tests/unit/test_mechanisms.py",
+      "bytes": 4259,
+      "sha256": "9d7e4ad8bb0e94de94fe16c14e6d82c170aabb6ae07c79c54b59adcb0ba869ac"
+    },
+    {
+      "path": "tests/unit/test_structural.py",
+      "bytes": 5352,
+      "sha256": "ebe6a0d1e782ce0adabb920ce1f94769b93d13d34b73be7562f7d5fc153cf596"
+    },
+    {
+      "path": "external-deliverable/cross-corpus.html",
+      "bytes": 442495,
+      "sha256": "ef4edb403aeb43cf297da826ae68a44337d3c16d2fa6b7372996cbd383d0ddd8"
+    }
+  ],
+  "limitations": "Pattern screening and manual review do not prove absence of every possible private value. Raw local browser evidence is outside public scope."
+}
