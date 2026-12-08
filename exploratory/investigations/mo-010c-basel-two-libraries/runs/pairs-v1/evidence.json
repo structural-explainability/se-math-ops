@@ -1,0 +1,330 @@
+{
+ "schema": "se-math-ops/mo-010c-pairs/0.1.0",
+ "semantics": "For each (proof, tool) pair of list numbers: whether the tool's declarations (set.mm: designated labels and their other forms; Mathlib: listed declarations) are used by the proof's own part, lie deeper in its closure, or are not reached; the users or a shortest path, with source text.",
+ "input_sha256": {
+  "statements.jsonl": "f936dd392f2727829fe99b80db5afb32486c344869a2fa3c2fd8dc1c2c8b01f7",
+  "declarations.jsonl": "e6852f50da0565c9e8bbdeb8ea7399bb7d4ee7bfb79201f6c832c5d5653e30f0",
+  "dependencies.jsonl": "1264f3e0bb82f2e851e1d8ccac04c67ada9dccf141e95490fde3a65ad7301a88",
+  "snapshot-v1 evidence.json": "27b10d11cb8cf857518d35adcd745d2f7e5239f54acf6653da43cf29590b734a",
+  "family-v1 evidence.json": "767f1e66d5b014e3e064ecbe8f24a5a5864725c0bca2abc039cf71aa00da6b18",
+  "variants-v1 evidence.json": "9b9607466755a7fa6aa80a59c8fc5f45d177714954d91f716f53a6f98dea0c7d"
+ },
+ "code_sha256": {
+  "pairs.py": "655aa9dacd03531f232002a69970fa8cca78fe2ec8df09d896dffacf71239087",
+  "focus.py": "95931ecdf156af30a3ee75c1126be367844ba4b56a6f807ea4fa1e88f0ec912c",
+  "two_libraries.py": "b93ee37887498236fd732d4919268935f98a0ea4b48c6d4b53f8a206252b4762"
+ },
+ "pairs": [
+  {
+   "proof": 95,
+   "proof_title": "Ptolemy’s Theorem",
+   "tool": 55,
+   "tool_title": "Product of Segments of Chords",
+   "setmm": {
+    "proof": {
+     "label": "ptolemy",
+     "comment": "Ptolemy's Theorem. This theorem is named after the Greek astronomer and mathematician Ptolemy (Claudius Ptolemaeus). This particular version is expressed using the sine function. It is proved by expanding all the multiplication of sines to a product of cosines of differences using ~ sinmul , then using algebraic simplification to show that both sides are equal. This formalization is based on the proof in \"Trigonometry\" by Gelfand and Saul. This is Metamath 100 proof #95. (Contributed by David A. Wheeler, 31-May-2015.)",
+     "credits": [
+      {
+       "role": "contributed",
+       "name": "David A. Wheeler",
+       "date": "2015-05-31"
+      }
+     ]
+    },
+    "tool_declarations": [
+     "chordthm",
+     "chordthmALT"
+    ],
+    "reached": [],
+    "at_boundary": false,
+    "users": [],
+    "path": []
+   },
+   "mathlib": {
+    "proof": {
+     "decl": "EuclideanGeometry.mul_dist_add_mul_dist_eq_mul_dist_of_cospherical",
+     "module": "Mathlib.Geometry.Euclidean.Sphere.Ptolemy",
+     "docstring": "**Ptolemy’s Theorem**.",
+     "proof_comments": []
+    },
+    "tool_declarations": [
+     "EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi"
+    ],
+    "reached": [
+     "EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi"
+    ],
+    "at_boundary": true,
+    "users": [
+     {
+      "decl": "EuclideanGeometry.mul_dist_add_mul_dist_eq_mul_dist_of_cospherical",
+      "module": "Mathlib.Geometry.Euclidean.Sphere.Ptolemy",
+      "docstring": "**Ptolemy’s Theorem**.",
+      "proof_comments": [],
+      "uses": [
+       "EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi"
+      ],
+      "lines_naming_it": [
+       "have hmul := mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi h' hapc hbpd"
+      ]
+     }
+    ],
+    "path": []
+   }
+  },
+  {
+   "proof": 57,
+   "proof_title": "Heron’s Formula",
+   "tool": 94,
+   "tool_title": "The Law of Cosines",
+   "setmm": {
+    "proof": {
+     "label": "heron",
+     "comment": "Heron's formula gives the area of a triangle given only the side lengths. If points A, B, C form a triangle, then the area of the triangle, represented here as ` ( 1 / 2 ) x. X x. Y x. abs ( sin O ) ` , is equal to the square root of ` S x. ( S - X ) x. ( S - Y ) x. ( S - Z ) ` , where ` S = ( X + Y + Z ) / 2 ` is half the perimeter of the triangle. Based on work by Jon Pennant. This is Metamath 100 proof #57. (Contributed by Mario Carneiro, 10-Mar-2019.)",
+     "credits": [
+      {
+       "role": "contributed",
+       "name": "Mario Carneiro",
+       "date": "2019-03-10"
+      }
+     ]
+    },
+    "tool_declarations": [
+     "lawcos"
+    ],
+    "reached": [
+     "lawcos"
+    ],
+    "at_boundary": true,
+    "users": [
+     {
+      "label": "heron",
+      "comment": "Heron's formula gives the area of a triangle given only the side lengths. If points A, B, C form a triangle, then the area of the triangle, represented here as ` ( 1 / 2 ) x. X x. Y x. abs ( sin O ) ` , is equal to the square root of ` S x. ( S - X ) x. ( S - Y ) x. ( S - Z ) ` , where ` S = ( X + Y + Z ) / 2 ` is half the perimeter of the triangle. Based on work by Jon Pennant. This is Metamath 100 proof #57. (Contributed by Mario Carneiro, 10-Mar-2019.)",
+      "credits": [
+       {
+        "role": "contributed",
+        "name": "Mario Carneiro",
+        "date": "2019-03-10"
+       }
+      ],
+      "uses": [
+       "lawcos"
+      ]
+     }
+    ],
+    "path": []
+   },
+   "mathlib": {
+    "proof": {
+     "decl": "Affine.Triangle.volume_eq_sqrt_mul_sub_mul_sub_mul_sub",
+     "module": "Mathlib.Geometry.Euclidean.Volume.Triangle",
+     "docstring": "**Heron's formula** for triangle. The area of a triangle with side lengths `a`, `b`, and `c` is `√(s * (s - a) * (s - b) * (s - c))` where `s = (a + b + c) / 2` is the semiperimeter.",
+     "proof_comments": []
+    },
+    "tool_declarations": [
+     "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle"
+    ],
+    "reached": [
+     "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle"
+    ],
+    "at_boundary": false,
+    "users": [],
+    "path": [
+     {
+      "decl": "Affine.Triangle.volume_eq_sqrt_mul_sub_mul_sub_mul_sub",
+      "module": "Mathlib.Geometry.Euclidean.Volume.Triangle",
+      "docstring": "**Heron's formula** for triangle. The area of a triangle with side lengths `a`, `b`, and `c` is `√(s * (s - a) * (s - b) * (s - c))` where `s = (a + b + c) / 2` is the semiperimeter.",
+      "proof_comments": []
+     },
+     {
+      "decl": "EuclideanGeometry.mul_sin_eq_sqrt_mul_sub_mul_sub_mul_sub",
+      "module": "Mathlib.Geometry.Euclidean.Volume.Triangle",
+      "docstring": "**Heron's formula** for possibly degenerate triangle. The area of a triangle with side lengths `a`, `b`, and `c` is `√(s * (s - a) * (s - b) * (s - c))` where `s = (a + b + c) / 2` is the semiperimeter. We show this by equating this formula to `2⁻¹ * a * c * sin γ`, where `γ` is the angle opposite the side `b`.",
+      "proof_comments": []
+     },
+     {
+      "decl": "EuclideanGeometry.law_cos",
+      "module": "Mathlib.Geometry.Euclidean.Triangle",
+      "docstring": "",
+      "proof_comments": []
+     },
+     {
+      "decl": "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle",
+      "module": "Mathlib.Geometry.Euclidean.Triangle",
+      "docstring": "**Law of cosines** (cosine rule), angle-at-point form.",
+      "proof_comments": []
+     }
+    ]
+   }
+  },
+  {
+   "proof": 35,
+   "proof_title": "Taylor’s Theorem",
+   "tool": 64,
+   "tool_title": "L’Hopital’s Rule",
+   "setmm": {
+    "proof": {
+     "label": "taylth",
+     "comment": "Taylor's theorem. The Taylor polynomial of a ` N ` -times differentiable function is such that the error term goes to zero faster than ` ( x - B ) ^ N ` . This is Metamath 100 proof #35. (Contributed by Mario Carneiro, 1-Jan-2017.)",
+     "credits": [
+      {
+       "role": "contributed",
+       "name": "Mario Carneiro",
+       "date": "2017-01-01"
+      }
+     ]
+    },
+    "tool_declarations": [
+     "lhop"
+    ],
+    "reached": [
+     "lhop"
+    ],
+    "at_boundary": true,
+    "users": [
+     {
+      "label": "taylthlem2",
+      "comment": "Lemma for ~ taylth . (Contributed by Mario Carneiro, 1-Jan-2017.) Avoid ~ ax-mulf . (Revised by GG, 19-Apr-2025.)",
+      "credits": [
+       {
+        "role": "contributed",
+        "name": "Mario Carneiro",
+        "date": "2017-01-01"
+       },
+       {
+        "role": "revised",
+        "name": "GG",
+        "date": "2025-04-19"
+       }
+      ],
+      "uses": [
+       "lhop"
+      ]
+     }
+    ],
+    "path": []
+   },
+   "mathlib": {
+    "proof": {
+     "decl": "taylor_mean_remainder_lagrange",
+     "module": "Mathlib.Analysis.Calculus.Taylor",
+     "docstring": "**Taylor's theorem** with the Lagrange form of the remainder. We assume that `f` is `n`-times continuously differentiable in the closed set `uIcc x₀ x` and `n+1`-times differentiable on the open set `uIoo x₀ x`. Then there exists an `x' ∈ uIoo x₀ x` such that $$f(x) - (P_n f)(x₀, x) = \\frac{f^{(n+1)}(x') (x - x₀)^{n+1}}{(n+1)!},$$ where $P_n f$ denotes the Taylor polynomial of degree $n$ and $f^{(n+1)}$ is the $n+1$-th iterated derivative.",
+     "proof_comments": [
+      "We apply the general theorem with g(t) = (x - t)^(n+1)"
+     ]
+    },
+    "tool_declarations": [
+     "deriv.lhopital_zero_nhds"
+    ],
+    "reached": [],
+    "at_boundary": false,
+    "users": [],
+    "path": []
+   }
+  },
+  {
+   "proof": 9,
+   "proof_title": "The Area of a Circle",
+   "tool": 15,
+   "tool_title": "Fundamental Theorem of Integral Calculus",
+   "setmm": {
+    "proof": {
+     "label": "areacirc",
+     "comment": "The area of a circle of radius ` R ` is ` _pi x. R ^ 2 ` . This is Metamath 100 proof #9. (Contributed by Brendan Leahy, 31-Aug-2017.) (Revised by Brendan Leahy, 22-Sep-2017.) (Revised by Brendan Leahy, 11-Jul-2018.)",
+     "credits": [
+      {
+       "role": "contributed",
+       "name": "Brendan Leahy",
+       "date": "2017-08-31"
+      },
+      {
+       "role": "revised",
+       "name": "Brendan Leahy",
+       "date": "2017-09-22"
+      },
+      {
+       "role": "revised",
+       "name": "Brendan Leahy",
+       "date": "2018-07-11"
+      }
+     ]
+    },
+    "tool_declarations": [
+     "dvrelog2",
+     "ftc1",
+     "ftc2",
+     "ftc2ditg",
+     "ftc2nc"
+    ],
+    "reached": [
+     "ftc2nc"
+    ],
+    "at_boundary": true,
+    "users": [
+     {
+      "label": "areacirc",
+      "comment": "The area of a circle of radius ` R ` is ` _pi x. R ^ 2 ` . This is Metamath 100 proof #9. (Contributed by Brendan Leahy, 31-Aug-2017.) (Revised by Brendan Leahy, 22-Sep-2017.) (Revised by Brendan Leahy, 11-Jul-2018.)",
+      "credits": [
+       {
+        "role": "contributed",
+        "name": "Brendan Leahy",
+        "date": "2017-08-31"
+       },
+       {
+        "role": "revised",
+        "name": "Brendan Leahy",
+        "date": "2017-09-22"
+       },
+       {
+        "role": "revised",
+        "name": "Brendan Leahy",
+        "date": "2018-07-11"
+       }
+      ],
+      "uses": [
+       "ftc2nc"
+      ]
+     }
+    ],
+    "path": []
+   },
+   "mathlib": {
+    "proof": {
+     "decl": "Theorems100.area_disc",
+     "module": "Archive.Wiedijk100Theorems.AreaOfACircle",
+     "docstring": "**Area of a Circle**: The area of a disc with radius `r` is `π * r ^ 2`.",
+     "proof_comments": []
+    },
+    "tool_declarations": [
+     "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "intervalIntegral.integral_hasStrictDerivAt_of_tendsto_ae_right"
+    ],
+    "reached": [
+     "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le"
+    ],
+    "at_boundary": false,
+    "users": [],
+    "path": [
+     {
+      "decl": "Theorems100.area_disc",
+      "module": "Archive.Wiedijk100Theorems.AreaOfACircle",
+      "docstring": "**Area of a Circle**: The area of a disc with radius `r` is `π * r ^ 2`.",
+      "proof_comments": []
+     },
+     {
+      "decl": "intervalIntegral.integral_eq_sub_of_hasDerivAt_of_le",
+      "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+      "docstring": "Fundamental theorem of calculus-2: If `f : ℝ → E` is continuous on `[a, b]` (where `a ≤ b`) and has a derivative at `f' x` for all `x` in `(a, b)`, and `f'` is integrable on `[a, b]`, then `∫ y in a..b, f' y` equals `f b - f a`.",
+      "proof_comments": []
+     },
+     {
+      "decl": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+      "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+      "docstring": "**Fundamental theorem of calculus-2**: If `f : ℝ → E` is continuous on `[a, b]` (where `a ≤ b`) and has a right derivative at `f' x` for all `x` in `(a, b)`, and `f'` is integrable on `[a, b]`, then `∫ y in a..b, f' y` equals `f b - f a`.",
+      "proof_comments": []
+     }
+    ]
+   }
+  }
+ ]
+}

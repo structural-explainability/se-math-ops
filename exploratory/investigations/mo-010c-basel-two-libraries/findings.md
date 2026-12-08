@@ -526,6 +526,39 @@ Reading: every set.mm proof rests on a broad common base, with 45 of the
 its numbers (section 3). Mathlib closures vary far more in whose work
 they include, from 3 module authors to 215.
 
+## 12. One theorem as a tool for another
+
+Script `pairs.py`, evidence `runs/pairs-v1/evidence.json`.
+
+Section 7 found listed theorems used directly at a proof's boundary.
+This section takes four such pairs and asks, in both libraries, whether
+the proof uses the tool, where, and what the sources say. For set.mm the
+tool's declarations include the other forms of section 9.
+
+### Ptolemy's theorem (#95) and intersecting chords (#55)
+
+| Library | Tool reached | Where                                                                                             |
+| ------- | ------------ | ------------------------------------------------------------------------------------------------- |
+| set.mm  | no           |                                                                                                   |
+| Mathlib | yes          | the first step of the proof (`have hmul := mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi …`) |
+
+- set.mm, `ptolemy` (David A. Wheeler): "This particular version is
+  expressed using the sine function. It is proved by expanding all the
+  multiplication of sines to a product of cosines of differences using
+  ~ sinmul , then using algebraic simplification to show that both sides
+  are equal. This formalization is based on the proof in "Trigonometry"
+  by Gelfand and Saul."
+- Mathlib, `EuclideanGeometry.mul_dist_add_mul_dist_eq_mul_dist_of_cospherical`
+  (`Geometry.Euclidean.Sphere.Ptolemy`, Manuel Candales and Benjamin
+  Davidson): a statement about the distances between four points on a
+  sphere whose diagonals cross at a point `p`. The proof starts from the
+  chords theorem at `p`.
+
+Reading: the two formalizations state Ptolemy's theorem differently, with
+sines in set.mm and distances between points in Mathlib, and each proof
+uses tools suited to its statement. As with the quartic (section 9), the
+reach follows the statement.
+
 ## Summary
 
 | Question                                           | Result                                                           |

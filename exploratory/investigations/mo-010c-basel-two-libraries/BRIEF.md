@@ -33,7 +33,9 @@ differ:
 - other set.mm labels for the designated listed facts (restatements and
   relating citations), and the reach they add; the same search in Mathlib
   docstrings;
-- who is credited across each matched proof's closure.
+- who is credited across each matched proof's closure;
+- four pairs where one listed theorem is a tool for another, in both
+  libraries.
 
 Scope:
 

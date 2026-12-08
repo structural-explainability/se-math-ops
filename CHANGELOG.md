@@ -94,6 +94,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - MO-010C shoulders (`shoulders.py`): who is credited across each matched
   proof's closure, from set.mm contribution notes and Mathlib module
   headers.
+- MO-010C pairs (`pairs.py`): for pairs of listed theorems, whether and
+  where a proof uses the other as a tool, in both libraries, with the
+  source text.
 - Investigation scripts hash their own code with LF line endings, so the
   recorded `code_sha256` is the same on every checkout. MO-009's
   `file-hashes.json` now uses the same rule (correction noted in its
@@ -376,6 +379,8 @@ uv run python exploratory/investigations/mo-010c-basel-two-libraries/variants_ma
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-variants-mathlib/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/variants-mathlib-v1/evidence.json', shallow=False))"
 uv run python exploratory/investigations/mo-010c-basel-two-libraries/shoulders.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-shoulders
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-shoulders/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/shoulders-v1/evidence.json', shallow=False))"
+uv run python exploratory/investigations/mo-010c-basel-two-libraries/pairs.py 95:55,57:94,35:64,9:15 corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs corpus/derived/checks/mo-010c-pairs
+uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-pairs/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/pairs-v1/evidence.json', shallow=False))"
 ```
 
 Check the latest recorded Lean evidence (runs no Lean), then lint and build.
