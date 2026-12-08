@@ -14,6 +14,46 @@ def embed(data: dict) -> str:
     return text.replace("</", "<\\/")
 
 
+# WHY: a page shown inside the documentation site follows the site's
+# light/dark toggle. Zensical (like Material for MkDocs) stores the choice
+# in localStorage under "<site root path>.__palette"; "slate" is dark,
+# "default" light, and media "(prefers-color-scheme)" means follow the
+# system, which the page's CSS already does. A "storage" event updates a
+# page in an iframe when the toggle changes. Outside the site nothing is
+# stored and the page follows the system.
+THEME_SCRIPT = """<script>
+(function () {
+  function theme() {
+    try {
+      var key = null, len = -1;
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (k && k.slice(-10) === ".__palette") {
+          var root = k.slice(0, -10);
+          if (location.pathname.indexOf(root) === 0 && root.length > len) { key = k; len = root.length; }
+        }
+      }
+      if (!key) return null;
+      var c = (JSON.parse(localStorage.getItem(key)) || {}).color || {};
+      if (c.media === "(prefers-color-scheme)") return null;
+      return c.scheme === "slate" ? "dark" : c.scheme === "default" ? "light" : null;
+    } catch (e) { return null; }
+  }
+  function apply() {
+    var t = theme(), r = document.documentElement;
+    if (t) r.setAttribute("data-theme", t); else r.removeAttribute("data-theme");
+  }
+  apply();
+  window.addEventListener("storage", apply);
+})();
+</script>"""
+
+
+def with_theme(html: str) -> str:
+    """Add the documentation-theme script to a page's head."""
+    return html.replace("</head>", THEME_SCRIPT + "\n</head>", 1)
+
+
 BASE_CSS = r""".viz-root {
   color-scheme: light;
   --surface-1: #ffffff; --page: #f9f9f9;

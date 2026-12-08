@@ -118,6 +118,11 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ### Changed
 
+- Documentation site: a light/dark toggle. Observatory pages (the corpus
+  inventories and the MO-010C views) follow it, through one shared script
+  in `visualization/common.py`; outside the site they follow the system
+  setting. MO-010C page code changed, so its runs were regenerated:
+  recorded results are unchanged, and code hashes and pages are updated.
 - The archive acquisition test builds its tarball with a fixed gzip
   mtime, so it no longer fails when two builds fall in different seconds.
 - MO-010C's shared `Graph` assigns ids in sorted order, so witness paths

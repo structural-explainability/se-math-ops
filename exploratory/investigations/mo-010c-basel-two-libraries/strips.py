@@ -34,7 +34,7 @@ from pathlib import Path
 import sys
 from typing import Any
 
-from se_math_ops.visualization.common import BASE_CSS, embed
+from se_math_ops.visualization.common import BASE_CSS, embed, with_theme
 
 sys.path.insert(0, str(Path(__file__).parent))
 import two_libraries as tl  # noqa: E402
@@ -211,7 +211,9 @@ def main(argv: list[str]) -> None:
     html = TEMPLATE.replace("/*CSS*/", BASE_CSS + views.EXTRA_CSS + EXTRA_CSS).replace(
         "/*DATA*/", embed(page)
     )
-    (out_dir / "strips.html").write_text(html, encoding="utf-8", newline="\n")
+    (out_dir / "strips.html").write_text(
+        with_theme(html), encoding="utf-8", newline="\n"
+    )
     print(json.dumps(evidence["legend"], indent=1, ensure_ascii=False))
     print(json.dumps(summary, indent=1, ensure_ascii=False))
 

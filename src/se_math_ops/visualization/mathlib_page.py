@@ -7,7 +7,7 @@ upstream revision on GitHub, so every aggregate can be traced to source.
 
 from pathlib import Path
 
-from se_math_ops.visualization.common import BASE_CSS, embed
+from se_math_ops.visualization.common import BASE_CSS, embed, with_theme
 
 PAGE_FIELDS = (
     "schema",
@@ -156,7 +156,7 @@ def write_pages(explore_dir: Path, summary: dict) -> list[Path]:
     explore_dir.mkdir(parents=True, exist_ok=True)
     html = explore_dir / "inventory.html"
     md = explore_dir / "index.md"
-    html.write_text(render_html(summary), encoding="utf-8", newline="\n")
+    html.write_text(with_theme(render_html(summary)), encoding="utf-8", newline="\n")
     md.write_text(render_markdown(summary), encoding="utf-8", newline="\n")
     return [md, html]
 

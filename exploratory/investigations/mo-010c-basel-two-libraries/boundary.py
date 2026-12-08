@@ -36,7 +36,7 @@ from pathlib import Path
 import sys
 from typing import Any
 
-from se_math_ops.visualization.common import BASE_CSS, embed
+from se_math_ops.visualization.common import BASE_CSS, embed, with_theme
 
 sys.path.insert(0, str(Path(__file__).parent))
 import family as fm  # noqa: E402
@@ -236,7 +236,9 @@ def main(argv: list[str]) -> None:
     }
     html = TEMPLATE.replace("/*CSS*/", BASE_CSS + views.EXTRA_CSS + EXTRA_CSS)
     html = html.replace("/*DATA*/", embed(page))
-    (out_dir / "boundary.html").write_text(html, encoding="utf-8", newline="\n")
+    (out_dir / "boundary.html").write_text(
+        with_theme(html), encoding="utf-8", newline="\n"
+    )
     for t in theorems:
         if t["number"] in (14, 26, 67):
             for lib in ("setmm", "mathlib"):

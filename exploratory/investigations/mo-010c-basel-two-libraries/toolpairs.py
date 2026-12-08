@@ -29,7 +29,7 @@ from pathlib import Path
 import sys
 from typing import Any
 
-from se_math_ops.visualization.common import BASE_CSS, embed
+from se_math_ops.visualization.common import BASE_CSS, embed, with_theme
 
 sys.path.insert(0, str(Path(__file__).parent))
 import two_libraries as tl  # noqa: E402
@@ -130,7 +130,9 @@ def main(argv: list[str]) -> None:
     html = TEMPLATE.replace("/*CSS*/", BASE_CSS + views.EXTRA_CSS + EXTRA_CSS).replace(
         "/*DATA*/", embed(page)
     )
-    (out_dir / "toolpairs.html").write_text(html, encoding="utf-8", newline="\n")
+    (out_dir / "toolpairs.html").write_text(
+        with_theme(html), encoding="utf-8", newline="\n"
+    )
     for r in rows:
         print(
             f"#{r['proof']}/#{r['tool']}",
