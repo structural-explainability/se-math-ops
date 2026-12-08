@@ -27,26 +27,26 @@ flowchart LR
 
 ## What Every Submission Preserves
 
-| Element | Why |
-| --- | --- |
-| Contributor attribution (people, models, tools) | Credit and disclosure |
-| Investigation id and brief version | What was asked |
-| Conditions (context supplied, primed or unprimed, tools) | What the investigator could know |
-| Corpus ids, versions and SHA-256 | What evidence was used |
-| Original output, verbatim | The record itself |
-| Claims, each typed and pointing to evidence | Separates observation from interpretation |
-| Declarations (rights; complete disclosure) | Set by the human contributor only |
+| Element                                                  | Why                                       |
+| -------------------------------------------------------- | ----------------------------------------- |
+| Contributor attribution (people, models, tools)          | Credit and disclosure                     |
+| Investigation id and brief version                       | What was asked                            |
+| Conditions (context supplied, primed or unprimed, tools) | What the investigator could know          |
+| Corpus ids, versions and SHA-256                         | What evidence was used                    |
+| Original output, verbatim                                | The record itself                         |
+| Claims, each typed and pointing to evidence              | Separates observation from interpretation |
+| Declarations (rights; complete disclosure)               | Set by the human contributor only         |
 
 ## Verification Status
 
 Set by reviews, never by the submitter.
 
-| Status | Meaning |
-| --- | --- |
-| `unreviewed` | Received; no review yet. |
-| `reviewed` | At least one human review recorded. |
-| `checked` | A named machine check passed (e.g. a Metamath verifier). |
-| `disputed` | Reviews disagree or a counterexample is recorded. |
+| Status       | Meaning                                                  |
+| ------------ | -------------------------------------------------------- |
+| `unreviewed` | Received; no review yet.                                 |
+| `reviewed`   | At least one human review recorded.                      |
+| `checked`    | A named machine check passed (e.g. a Metamath verifier). |
+| `disputed`   | Reviews disagree or a counterexample is recorded.        |
 
 AI reviews are recorded as opinions.
 They never change verification status on their own.

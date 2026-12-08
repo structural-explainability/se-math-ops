@@ -1,0 +1,38 @@
+{
+  "wall_seconds": 3.962650699999358,
+  "cpu_seconds": 3.953125,
+  "files": {
+    "exploratory/investigations/mo-009a-recurring-constructions/runs/snapshot-v2/evidence.json": {
+      "bytes": 2066639,
+      "sha256": "9352a5c586d4521b74eb8ecd93ccc0503914eb3b59ccc9a6ddaeb85c2f9ac1c8"
+    },
+    "exploratory/investigations/mo-009a-recurring-constructions/runs/snapshot-v2/observatory.html": {
+      "bytes": 1314806,
+      "sha256": "63d37998b567f3be65176185d2754b229ec708675b102c162f5ea2ad6bdcb130"
+    },
+    "exploratory/investigations/mo-009b-compositional-compatibility/runs/snapshot-v2/evidence.json": {
+      "bytes": 5198377,
+      "sha256": "186f1fdb6780d854fca451fb30747977582bf4136d0005fa545066c21ae5d5cd"
+    },
+    "exploratory/investigations/mo-009b-compositional-compatibility/runs/snapshot-v2/observatory.html": {
+      "bytes": 2599636,
+      "sha256": "8236a13b46046e3909a40315ebe8779c248e594a082046b304d59a115b292c66"
+    },
+    "exploratory/investigations/mo-009c-identity-under-transformation/runs/snapshot-v2/evidence.json": {
+      "bytes": 34946,
+      "sha256": "9841f5951883634ecf89d9e7820735ab469bc95bb51713921f42f6e292c4bf0b"
+    },
+    "exploratory/investigations/mo-009c-identity-under-transformation/runs/snapshot-v2/observatory.html": {
+      "bytes": 38669,
+      "sha256": "682de7ea5d52a414bba7a532ffea7701e88ef78087b85ce217e06b291ec7bfce"
+    }
+  },
+  "memory": "Not measured; one normalized record map, selected postings, no all-pairs closure.",
+  "family_count": 171,
+  "pair_counts": {
+    "absent": 80,
+    "rare": 418,
+    "absent_without_shared_usage_section": 0,
+    "absent_section_expected_below_one": 18
+  }
+}

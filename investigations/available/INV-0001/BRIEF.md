@@ -28,13 +28,13 @@ the pinned corpus, verify it, and reproduce the published inventory.
 
 ## Expected
 
-| Item | Published value |
-| --- | --- |
-| set.mm SHA-256 | `fd6d00168ded9a389b3945f55c697783fdf5d2694735578efa22997df0ce9ea3` |
-| Labeled statements | 122,001 |
-| Provable theorems | 48,591 |
-| Proof references checked | 1,576,573 |
-| Structural errors | 0 |
+| Item                     | Published value                                                    |
+| ------------------------ | ------------------------------------------------------------------ |
+| set.mm SHA-256           | `fd6d00168ded9a389b3945f55c697783fdf5d2694735578efa22997df0ce9ea3` |
+| Labeled statements       | 122,001                                                            |
+| Provable theorems        | 48,591                                                             |
+| Proof references checked | 1,576,573                                                          |
+| Structural errors        | 0                                                                  |
 
 ## Report
 

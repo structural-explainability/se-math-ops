@@ -13,14 +13,20 @@ import time
 
 from se_math_ops import __version__
 from se_math_ops.acquisition import acquire as acq
+from se_math_ops.acquisition import pins as pinlist
 from se_math_ops.acquisition.registry import Corpus, RegistryError, load_registry
+from se_math_ops.exploration import lean_inventory
 from se_math_ops.exploration.inventory import build_inventory, write_inventory
+from se_math_ops.normalization.lean import LeanScanError
 from se_math_ops.normalization.metamath import MetamathSyntaxError, parse
 from se_math_ops.paths import Layout, RootNotFoundError, find_root
+from se_math_ops.verification import lean_evidence
 from se_math_ops.verification.metamath import validate
-from se_math_ops.visualization.metamath_page import write_pages
+from se_math_ops.visualization import mathlib_page, metamath_page
 
 METAMATH_CORPUS = "metamath-set-mm"
+MATHLIB_CORPUS = "mathlib"
+PLAN_LIST_LIMIT = 25
 
 # Capability status shown by `se-math-ops status`. Keep in sync with
 # docs/en/status.md. "implemented" means code and tests exist.
@@ -49,9 +55,45 @@ CAPABILITIES: tuple[tuple[str, str, str], ...] = (
         "configs/verifiers.toml",
     ),
     (
-        "Additional corpora (NaturalProofs, Mathlib, ...)",
+        "Archive acquisition with per-file pins (Mathlib)",
+        "implemented",
+        "corpus pin / corpus acquire",
+    ),
+    ("Lean 4 source scanning (not elaboration)", "implemented", "mathlib inventory"),
+    (
+        "Lean structural validation and import graph",
+        "implemented",
+        "mathlib inventory",
+    ),
+    (
+        "Source-local attribution extraction (Mathlib headers, citations)",
+        "implemented",
+        "mathlib inventory",
+    ),
+    (
+        "Corpus inventory observatory view (Mathlib)",
+        "implemented",
+        "observatory build",
+    ),
+    (
+        "Additional corpora (NaturalProofs, LeanDojo, Mizar, AFP)",
         "planned",
         "configs/corpora.toml",
+    ),
+    (
+        "Mathlib verification, tiers A and B (run 2026-12-07)",
+        "implemented",
+        "lean/Invoke-MathlibVerification.ps1",
+    ),
+    (
+        "Mathlib verification tiers C and D; dependency extraction (prepared)",
+        "planned",
+        "lean/",
+    ),
+    (
+        "Reading and checking Lean verification evidence",
+        "implemented",
+        "mathlib evidence",
     ),
     ("Candidate mechanism extraction", "planned", "src/se_math_ops/extraction"),
     (
@@ -106,20 +148,47 @@ def cmd_corpus_plan(args: argparse.Namespace) -> int:
     version = corpus.version(args.version)
     planned = acq.plan(layout, corpus, version)
     pending = 0
+    states: dict[str, int] = {}
     for item in planned:
         state = (
             "verified"
             if item.verified
             else ("present-unverified" if item.present else "missing")
         )
+        states[state] = states.get(state, 0) + 1
         size = f"{item.spec.bytes:,}" if item.spec.bytes is not None else "unknown"
-        print(f"{state:<19} {size:>14} bytes  {item.destination}")
+        if len(planned) <= PLAN_LIST_LIMIT or args.files:
+            print(f"{state:<19} {size:>14} bytes  {item.destination}")
         if not item.verified:
             pending += item.spec.bytes or 0
-    print(
-        f"Would download {pending:,} bytes from {corpus.upstream} at {version.revision}."
-    )
+    if len(planned) > PLAN_LIST_LIMIT and not args.files:
+        summary = ", ".join(f"{n:,} {s}" for s, n in sorted(states.items()))
+        print(f"{len(planned):,} pinned files: {summary} (use --files to list).")
+    if version.archive is not None and pending:
+        print(
+            f"Would download one archive from {version.archive.url} and extract "
+            f"{pending:,} bytes of pinned files."
+        )
+    else:
+        print(
+            f"Would download {pending:,} bytes from {corpus.upstream} at {version.revision}."
+        )
     print(f"License: {corpus.license} ({corpus.redistribution}).")
+    return 0
+
+
+def cmd_corpus_pin(args: argparse.Namespace) -> int:
+    """Create or confirm the pin list of an archive version (one API request)."""
+    layout = _layout(args)
+    corpus = _corpus(layout, args.corpus)
+    version = corpus.version(args.version)
+    path, pins, written = pinlist.write(layout.root, corpus.id, version)
+    roles: dict[str, int] = {}
+    for pin in pins:
+        roles[pin.role] = roles.get(pin.role, 0) + 1
+    total = sum(pin.bytes for pin in pins)
+    state = "written" if written else "confirmed, unchanged"
+    print(f"{path} ({state}): {len(pins):,} files, {total:,} bytes; {roles}")
     return 0
 
 
@@ -203,21 +272,128 @@ def cmd_metamath_inventory(args: argparse.Namespace) -> int:
     return 0 if report.ok else 1
 
 
+def _archive_source_identity(layout: Layout, corpus: Corpus, version_id: str) -> dict:
+    manifest = acq.read_manifest(layout.manifest_path(corpus.id, version_id))
+    raw = layout.raw_dir(corpus.id, version_id)
+    toolchain = raw / "lean-toolchain"
+    return {
+        "corpus_id": corpus.id,
+        "corpus_title": corpus.title,
+        "version_id": version_id,
+        "upstream": corpus.upstream,
+        "revision": manifest["revision"],
+        "revision_date": manifest["revision_date"],
+        "license": manifest["license"],
+        "retrieved_at": manifest["retrieved_at"],
+        "files": manifest["files"],
+        "bytes": manifest["bytes"],
+        "pins_sha256": manifest["pins"]["sha256"],
+        "checksums_sha256": manifest["checksums"]["sha256"],
+        "lean_toolchain": toolchain.read_text(encoding="utf-8").strip()
+        if toolchain.is_file()
+        else "",
+    }
+
+
+def cmd_mathlib_inventory(args: argparse.Namespace) -> int:
+    """Scan, validate and inventory the acquired Mathlib snapshot."""
+    layout = _layout(args)
+    corpus = _corpus(layout, MATHLIB_CORPUS)
+    version = corpus.version(args.version)
+    start = time.perf_counter()
+    problems = acq.verify(layout, corpus, version)
+    if problems:
+        for problem in problems[:20]:
+            print(f"PROBLEM {problem}", file=sys.stderr)
+        print("Acquire and verify the corpus first.", file=sys.stderr)
+        return 1
+    verified = time.perf_counter()
+    source = _archive_source_identity(layout, corpus, version.id)
+    paths = [
+        f.path
+        for f in acq.expected_files(layout, version)
+        if f.role == "source" and f.path.endswith(".lean")
+    ]
+    summary, modules, declarations, report = lean_inventory.build_inventory(
+        layout.raw_dir(corpus.id, version.id), paths, source
+    )
+    out = layout.derived_dir(corpus.id, version.id)
+    written = lean_inventory.write_inventory(out, summary, modules, declarations)
+    done = time.perf_counter()
+    c = summary["counts"]
+    print(f"Verified {source['files']:,} files in {verified - start:.1f}s.")
+    print(
+        f"Scanned {c['modules']:,} modules, {c['declarations']:,} declarations, "
+        f"{c['internal_import_edges']:,} import edges."
+    )
+    print(f"Kinds: {json.dumps(c['by_kind'])}")
+    print(
+        f"Structural validation: {'passed' if report.ok else 'FAILED'} "
+        f"({len(report.errors)} errors, {len(report.warnings)} warnings)"
+    )
+    for warning in report.warnings:
+        print(f"  warning: {warning[:240]}")
+    for error in report.errors:
+        print(f"  error: {error[:240]}")
+    for path_written in written:
+        print(f"wrote {path_written}")
+    print(f"Total {done - start:.1f}s.")
+    return 0 if report.ok else 1
+
+
+PAGE_WRITERS = {
+    METAMATH_CORPUS: (metamath_page.write_pages, "se-math-ops metamath inventory"),
+    MATHLIB_CORPUS: (mathlib_page.write_pages, "se-math-ops mathlib inventory"),
+}
+
+
+def cmd_mathlib_evidence(args: argparse.Namespace) -> int:
+    """Summarize and check a recorded Lean verification run (runs no Lean)."""
+    layout = _layout(args)
+    corpus = _corpus(layout, MATHLIB_CORPUS)
+    version = corpus.version(args.version)
+    root = layout.derived_dir(corpus.id, version.id) / "verification"
+    if args.run:
+        run_dir = root / args.run
+    else:
+        runs = lean_evidence.find_runs(root)
+        if not runs:
+            print(f"No verification evidence in {root}.")
+            print("See docs/en/verification.md; the runner needs authorization.")
+            return 1
+        run_dir = runs[-1]
+    summary = lean_evidence.summarize(lean_evidence.load(run_dir), run_dir)
+    for line in summary.lines:
+        print(line)
+    for problem in summary.problems:
+        print(f"PROBLEM {problem}", file=sys.stderr)
+    return 0 if summary.ok else 1
+
+
 def cmd_observatory_build(args: argparse.Namespace) -> int:
     """Generate observatory pages from derived inventory data."""
     layout = _layout(args)
-    corpus = _corpus(layout, METAMATH_CORPUS)
-    version = corpus.version(args.version)
-    inventory = layout.derived_dir(corpus.id, version.id) / "inventory.json"
-    if not inventory.is_file():
-        print(
-            f"Missing {inventory}. Run: se-math-ops metamath inventory", file=sys.stderr
-        )
-        return 1
-    summary = json.loads(inventory.read_text(encoding="utf-8"))
-    for path in write_pages(layout.explore_dir(corpus.id), summary):
-        print(f"wrote {path} ({path.stat().st_size:,} bytes)")
-    return 0
+    registered = {c.id for c in load_registry(layout.registry).corpora}
+    selected = (
+        [args.corpus] if args.corpus else [c for c in PAGE_WRITERS if c in registered]
+    )
+    built = 0
+    for corpus_id in selected:
+        if corpus_id not in PAGE_WRITERS:
+            print(f"No observatory view for '{corpus_id}'.", file=sys.stderr)
+            return 1
+        write, command = PAGE_WRITERS[corpus_id]
+        corpus = _corpus(layout, corpus_id)
+        version = corpus.version(args.version if args.corpus else None)
+        inventory = layout.derived_dir(corpus.id, version.id) / "inventory.json"
+        if not inventory.is_file():
+            print(f"skip {corpus_id}: missing {inventory}. Run: {command}")
+            continue
+        summary = json.loads(inventory.read_text(encoding="utf-8"))
+        for path in write(layout.explore_dir(corpus.id), summary):
+            print(f"wrote {path} ({path.stat().st_size:,} bytes)")
+        built += 1
+    return 0 if built else 1
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -277,7 +453,19 @@ def build_parser() -> argparse.ArgumentParser:
                 default=acq.DEFAULT_MAX_BYTES,
                 help=f"Download budget in bytes (default {acq.DEFAULT_MAX_BYTES:,}).",
             )
+        if name == "plan":
+            p.add_argument(
+                "--files", action="store_true", help="List every expected file."
+            )
         p.set_defaults(func=func)
+
+    pin = corpus_sub.add_parser(
+        "pin",
+        help="Create or confirm the pin list of an archive version (one GitHub API request).",
+    )
+    pin.add_argument("corpus", help="Corpus id from configs/corpora.toml.")
+    pin.add_argument("--corpus-version", dest="version")
+    pin.set_defaults(func=cmd_corpus_pin)
 
     metamath = sub.add_parser("metamath", help="Metamath corpus operations.")
     mm_sub = metamath.add_subparsers(dest="metamath_command", required=True)
@@ -292,8 +480,29 @@ def build_parser() -> argparse.ArgumentParser:
     build = obs_sub.add_parser(
         "build", help="Generate documentation views from derived data."
     )
-    build.add_argument("--corpus-version", dest="version")
+    build.add_argument(
+        "--corpus", help="Build one corpus view (default: every view with data)."
+    )
+    build.add_argument(
+        "--corpus-version", dest="version", help="Version id (requires --corpus)."
+    )
     build.set_defaults(func=cmd_observatory_build)
+
+    mathlib = sub.add_parser("mathlib", help="Mathlib (Lean 4) corpus operations.")
+    ml_sub = mathlib.add_subparsers(dest="mathlib_command", required=True)
+    ml_inv = ml_sub.add_parser(
+        "inventory",
+        help="Scan, validate and inventory the Mathlib snapshot (local, no network).",
+    )
+    ml_inv.add_argument("--corpus-version", dest="version")
+    ml_inv.set_defaults(func=cmd_mathlib_inventory)
+    ml_ev = ml_sub.add_parser(
+        "evidence",
+        help="Summarize and check recorded Lean verification evidence (runs no Lean).",
+    )
+    ml_ev.add_argument("--corpus-version", dest="version")
+    ml_ev.add_argument("--run", help="Run id (default: the latest run).")
+    ml_ev.set_defaults(func=cmd_mathlib_evidence)
     return parser
 
 
@@ -307,7 +516,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         RegistryError,
         RootNotFoundError,
         acq.AcquisitionError,
+        pinlist.PinsError,
         MetamathSyntaxError,
+        LeanScanError,
+        lean_evidence.EvidenceError,
     ) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2

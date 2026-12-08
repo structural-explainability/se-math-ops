@@ -11,6 +11,71 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+### Added
+
+- Mathlib (Lean 4) corpus pinned to revision `6ab08a03` (2026-12-07),
+  including `Archive/` and `Counterexamples/`: 8,885 files, Apache-2.0.
+- Archive acquisition: one upstream archive, a tracked pin list of every
+  expected file (size, Git blob id), per-file verification and a
+  `sha256sum`-compatible checksum file; `corpus pin` command.
+- Lean 4 source scanner (modules, imports, scopes, declarations),
+  header attribution, bibliography citations, theorem lists,
+  import graph metrics and structural validation; `mathlib inventory`.
+- Interactive Mathlib inventory page: library explorer, area import
+  heatmap, modules many others depend on, import depth and longest
+  chain, attribution timeline, well-known theorems, cited works.
+- Shared page styling for observatory views.
+- Mathlib verification procedure: tiers A (artifact check), B (kernel
+  replay), C (source rebuild) and D (independent kernel), selected
+  independently; tiers A and B run (`20261207T214500Z`); PowerShell runners with
+  plan mode, preflight against the pin list, disk estimates, resumable
+  steps, chained amendments and checksummed evidence (`lean/`); Lean
+  axiom audit of every declaration, confirmed by `Lean.collectAxioms` on
+  flagged declarations and a sample; declaration reference extraction
+  (prepared); `mathlib evidence` reads and checks the evidence without
+  running Lean.
+- Decisions D-011 to D-016.
+
+- Independently executable Metamath structural-analysis CLI for reference
+  frequencies, dependency-count distributions, co-occurrence, rare pairs,
+  repeated dependency sets, section crossings and bounded graph traversal.
+- Self-contained structural observatory with statement search, filters,
+  direct and transitive neighborhoods, reverse references, analytical views,
+  source evidence and preserved attribution.
+- MO-009 exploratory research record, reproducible analytical outputs,
+  input/artifact hashes, resource measurements and automated analysis/UI-script
+  tests; existing acquisition and normalization interfaces remain unchanged.
+- MO-009D positive controls: results set.mm documents about its own axioms
+  (construction-justified, redundant and former axioms) are checked against
+  the structural records, with contributor credit and verbatim quotes;
+  `recoveries.md` frames the MO-009 follow-ups as recoveries of documented
+  results, not discoveries.
+
+### Changed
+
+- `observatory build` builds every view with data; `--corpus` selects one.
+- `corpus plan` summarizes versions with many files (`--files` lists all).
+
+### Research Status
+
+- Mathlib acquired, verified and inventoried from source text.
+  Tier B replayed `Mathlib`, `Archive` and `Counterexamples` through
+  Lean's kernel; all passed. The axiom audit covered 608,072
+  declarations: no `sorryAx`, no axioms declared in Mathlib, and outside
+  `propext`, `Classical.choice` and `Quot.sound` only `lcProof`, in 42
+  definitions (no theorems).
+
+- MO-009 analyzes 48,595 Metamath proofs and 1,576,573 recorded reference-table
+  edges. Findings distinguish structural observations from mathematical
+  interpretations; normalized data does not recover executed reference
+  sequences or occurrence counts. No proof verification or mechanism-equivalence
+  claim. Browser rendering validation remains outstanding.
+
+- MO-009D recovers all 24 documented construction pairs, 14 of 22 documented
+  redundancy derivations and the dependence of the three former axioms
+  (Schmidt, Fenton). Misses: derivations from `$d`-weakened forms (no `$d`
+  conditions in the records) and former-axiom status (one snapshot).
+
 ---
 
 ## [0.1.0] - 2026-12-07
@@ -132,12 +197,41 @@ uv run python -m pytest
 uv run python -m zensical build
 ```
 
-Verify the acquired corpus and regenerate analytical artifacts.
+Verify the acquired corpora and regenerate analytical artifacts.
 
 ```shell
 uv run se-math-ops corpus verify metamath-set-mm
+uv run se-math-ops corpus verify mathlib
 uv run se-math-ops metamath inventory
+uv run se-math-ops mathlib inventory
 uv run se-math-ops observatory build
+```
+
+Confirm that recorded investigations reproduce.
+MO-009 recomputes in memory and exits 1 on any difference.
+MO-009D writes to an ignored folder, then compares with the recorded evidence.
+
+```shell
+uv run python exploratory/investigations/mo-009-structural-analysis/reproduce.py
+uv run python exploratory/investigations/mo-009d-documented-results/controls.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/checks/mo-009d
+uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-009d/evidence.json', 'exploratory/investigations/mo-009d-documented-results/runs/snapshot-v1/evidence.json', shallow=False))"
+```
+
+Lean verification of Mathlib (Windows PowerShell or PowerShell 7).
+Needed only after a change to the Mathlib snapshot or to `lean/`.
+Tiers A and B took about 45 minutes in run `20261207T214500Z`.
+The first command prints the plan; `-Execute` runs it.
+See [docs/en/verification.md](docs/en/verification.md).
+
+```pwsh
+.\lean\Invoke-MathlibVerification.ps1 -Workspace C:\lean\mathlib-6ab08a03
+.\lean\Invoke-MathlibVerification.ps1 -Workspace C:\lean\mathlib-6ab08a03 -Execute
+```
+
+Check the latest recorded Lean evidence (runs no Lean), then lint and build.
+
+```shell
+uv run se-math-ops mathlib evidence
 
 npx markdownlint-cli2 --fix
 

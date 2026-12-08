@@ -1,0 +1,90 @@
+"""Compact standalone evidence comparisons for the three MO-009 follow-ups."""
+
+import json
+
+
+def render_html(data: dict, mode: int) -> str:
+    """Safely embed selected evidence, without the complete corpus graph."""
+    payload = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace(
+        '<', '\\u003c'
+    )
+    return TEMPLATE.replace('/*MODE*/', str(mode)).replace('/*DATA*/', payload)
+
+
+TEMPLATE = r'''<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Math Ops · Mechanism studies</title>
+<style>
+:root{--ink:#173447;--blue:#126b93;--muted:#536b78;--line:#c8d9e0;--warm:#b85e22}*{box-sizing:border-box}
+body{margin:0;background:#f3f7f8;color:var(--ink);font:15px system-ui,sans-serif}header{padding:24px 4vw;background:#173447;color:white}h1{margin:5px 0;font-size:29px}h2{font-size:21px}h3{font-size:17px}main{padding:20px 3vw;max-width:1600px;margin:auto}
+section,article{background:white;border:1px solid var(--line);border-radius:9px;padding:18px;margin-bottom:18px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.muted{color:var(--muted);font-size:13px}.notice{border-left:4px solid var(--warm);padding-left:12px}
+button,input,select{padding:8px;font:inherit;border:1px solid #9eb6c2;border-radius:5px;background:white;color:var(--ink);max-width:100%}button{cursor:pointer;margin:2px}button:hover{background:#e5f1f6}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d88e3c}
+label{display:inline-block;margin:5px 10px 5px 0}a{color:var(--blue)}header a{color:#c3e8f7}.scroll{max-height:400px;overflow:auto}table{width:100%;border-collapse:collapse}td,th{padding:8px;text-align:left;border-bottom:1px solid #dce6eb;vertical-align:top}th{font-size:12px;text-transform:uppercase}.math{white-space:pre-wrap;overflow-wrap:anywhere;font-family:ui-monospace,monospace;background:#edf4f7;padding:12px;border-radius:4px}pre{white-space:pre-wrap;overflow-wrap:anywhere}.metric{display:inline-block;background:#e4f1f6;padding:8px 12px;margin:4px;border-radius:5px}.selected{background:#fff0d9}.bits{font-size:17px}.bits label{padding:10px;background:#eef4f7;border-radius:6px}svg{width:100%;height:210px}.card h2{overflow-wrap:anywhere}.identity{font-size:13px;overflow-wrap:anywhere}@media(max-width:850px){.grid{grid-template-columns:1fr}main{padding:10px}td{padding:5px}}
+</style>
+<header><div>Mathematical Observatory · Follow-up investigations</div><h1 id="title"></h1><p id="subtitle"></p><nav id="nav"></nav><p id="identity" class="identity"></p></header>
+<main><section><div id="summary"></div><p class="notice">Exploratory evidence, not a mechanism taxonomy. Recorded reference sets do not encode execution order, substitutions or multiplicity. Source-side conditions matter. No Metamath proof verifier was run.</p><details><summary>Snapshot, methods and limits</summary><pre id="provenance"></pre></details></section>
+<section id="special"><h2 id="specialTitle"></h2><div id="specialControls"></div><p id="specialText"></p><div id="specialBody"></div></section>
+<section><h2 id="listTitle"></h2><label>Search <input id="query" placeholder="label, expression, section or comment"></label><label id="statusLabel">Pair support <select id="status"><option value="all">All 498</option><option value="absent">Absent</option><option value="rare">One or two</option></select></label><p id="matchCount" class="muted"></p><div id="list" class="scroll"></div></section>
+<section><h2>Selected comparison</h2><p id="selection"></p><div id="members"></div><div id="detail"></div><p id="criterion" class="notice"></p></section>
+<div class="grid"><article id="left" class="card"></article><article id="right" class="card"></article></div>
+<section><h2>Interpretations and competing explanations</h2><div id="interpretation"></div><p class="muted">The adjacent investigation README records methods, source attribution, negative results and open questions. The views preserve source commentary; commentary is evidence of what the source says, not independent historical confirmation.</p></section></main>
+<script>
+'use strict';
+const MODE=/*MODE*/,D=/*DATA*/,cards=D.cards;
+const el=id=>document.getElementById(id),txt=(id,value)=>el(id).textContent=value;
+function node(tag,text){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n}
+function button(text,fn){const b=node('button',text);b.onclick=fn;return b}
+function link(label,line){const a=node('a',label);a.href=`https://github.com/metamath/set.mm/blob/${encodeURIComponent(D.source.revision)}/set.mm#L${line}`;a.target='_blank';a.rel='noopener';return a}
+function table(host,headers,rows){host.replaceChildren();const t=node('table'),h=node('tr');for(const s of headers)h.append(node('th',s));t.append(h);for(const cells of rows){const r=node('tr');for(const v of cells){const c=node('td');if(v instanceof Node)c.append(v);else c.textContent=String(v);r.append(c)}t.append(r)}host.append(t)}
+function evidence(side,label){const c=cards[label],host=el(side);host.replaceChildren();if(!c){host.append(node('p','Card outside this selected evidence set.'));return}
+host.append(node('h2',label),node('p',`${c.kind} · ${c.section.join(' / ')}`));const math=node('div',c.typecode+' '+c.math);math.className='math';host.append(math,node('h3','Essential hypotheses'));
+if(!c.hypotheses.length)host.append(node('p','No recorded essential hypotheses.'));
+for(const h of c.hypotheses){const p=node('div',h.typecode+' '+h.math);p.className='math';host.append(link(h.label,h.line),p)}
+const warning=node('p',c.side_conditions);warning.className='notice muted';host.append(warning,link('Pinned source evidence',c.line),node('h3','Source commentary'),node('p',c.comment),node('h3','Attribution'));
+host.append(node('pre',JSON.stringify({credits:c.credits,bibliography_tags:c.bibliography_tags,comment_cross_references:c.cross_references},null,2)));
+const details=node('details'),summary=node('summary',`${c.references.length} recorded references`);details.append(summary);for(const r of c.references)details.append(cards[r.label]?button(r.label,()=>evidence(side,r.label)):link(r.label,r.line),' ');host.append(details)}
+function compare(a,b){evidence('left',a);evidence('right',b);if(cards[a]&&cards[b])txt('criterion',`Formula text: ${cards[a].math===cards[b].math&&cards[a].typecode===cards[b].typecode?'same':'different'}. Ordered essential-hypothesis text: ${JSON.stringify(cards[a].hypotheses.map(h=>[h.typecode,h.math]))===JSON.stringify(cards[b].hypotheses.map(h=>[h.typecode,h.math]))?'same':'different'}. These are explicit text criteria, not a judgment of mathematical equivalence.`)}
+const names=['Recurring constructions','Compositional compatibility','Identity under transformation'];txt('title',names[MODE]);txt('identity',`${D.source.corpus_id} · ${D.source.revision} · ${D.source.license}`);
+const folders=['mo-009a-recurring-constructions','mo-009b-compositional-compatibility','mo-009c-identity-under-transformation'];
+for(let i=0;i<3;i++){const a=node('a',names[i]);a.href=`../../../${folders[i]}/runs/${D.run}/observatory.html`;el('nav').append(a,' · ')}
+txt('provenance',JSON.stringify({source:D.source,input_sha256:D.input_sha256,baseline_sha256:D.baseline_sha256,manifest:D.manifest,semantics:D.semantics,limits:D.limits,code_sha256:D.code_sha256},null,2));
+function metric(text){const n=node('span',text);n.className='metric';el('summary').append(n)}
+function paragraph(text){el('interpretation').append(node('p',text))}
+function selectFamily(f){txt('selection',`${f.id}: ${f.members.length} proofs · ${f.references.length} shared references · ${f.distinct_literal_interfaces} literal interfaces · ${f.distinct_renamed_interfaces} interfaces after typed first-occurrence renaming`);el('members').replaceChildren();for(const label of f.members)el('members').append(button(`Left: ${label}`,()=>evidence('left',label)),button(`Right: ${label}`,()=>evidence('right',label)));el('detail').replaceChildren(node('p',`Shared reference set: ${f.references.join(', ')}`),node('p',`Source sections: ${f.sections.join(' / ')}`));compare(f.members[0],f.members[1])}
+function selectPair(p){txt('selection',`${p.labels.join(' + ')} · ${p.status} · ${p.support} joint proof tables`);el('members').replaceChildren();for(const x of p.examples)el('members').append(button(`Inspect witness ${x}`,()=>evidence('right',x)));el('detail').replaceChildren(node('p',`${p.marginals[0]} and ${p.marginals[1]} marginal uses; ${p.shared_usage_sections} shared usage sections. Expectations below are descriptive baselines, not p-values or proof obligations.`));
+const bars=node('div');table(bars,['Model','Expected / observed count'],[['Observed',p.support],['Independent global marginals',p.global_expected.toFixed(3)],['Within deepest sections',p.section_expected.toFixed(3)],['Within reference-count bands',p.width_expected.toFixed(3)]]);el('detail').append(bars);compare(...p.labels)}
+function selectIdentity(p){txt('selection',p.labels.join(' versus '));el('members').replaceChildren();el('detail').replaceChildren();table(el('detail'),['Declared criterion','Result'],[['Formula tokens',p.same_formula_tokens?'same':'different'],['Essential hypotheses',p.same_essential_hypothesis_formulas?'same':'different'],['Statement kind',p.same_keyword?'same':'different'],['Recorded reference set',p.same_recorded_reference_set?'same':'different']]);compare(...p.labels)}
+function renderList(){const q=el('query').value.toLowerCase();let items=MODE===0?D.families:MODE===1?D.pairs:D.comparisons;
+items=items.filter(x=>{const ls=x.members||x.labels;return !q||[x.id||'',...ls,...ls.map(l=>cards[l]?cards[l].math+' '+cards[l].comment+' '+cards[l].section.join(' '):'')].join(' ').toLowerCase().includes(q)});
+if(MODE===1){const s=el('status').value;items=items.filter(p=>s==='all'||(s==='absent'?p.support===0:p.support>0))}
+txt('matchCount',`${items.length} matching ${MODE===0?'families':MODE===1?'pairs':'comparisons'}; full selected inventory, no top-N truncation.`);
+if(MODE===0)table(el('list'),['Family','Members','References','Renamed interfaces','First members'],items.map(f=>[button(f.id,()=>selectFamily(f)),f.members.length,f.references.length,f.distinct_renamed_interfaces,f.members.slice(0,4).join(', ')]));
+else if(MODE===1)table(el('list'),['Pair','Support','Global expected','Section expected'],items.map(p=>[button(p.labels.join(' + '),()=>selectPair(p)),p.support,p.global_expected.toFixed(2),p.section_expected.toFixed(2)]));
+else table(el('list'),['Compare','Formula tokens','Reference set'],items.map(p=>[button(p.labels.join(' / '),()=>selectIdentity(p)),p.same_formula_tokens?'same':'different',p.same_recorded_reference_set?'same':'different']))}
+el('query').oninput=renderList;el('status').onchange=renderList;
+if(MODE===0){el('statusLabel').hidden=true;txt('subtitle','What changes, what persists, and what exact-reference grouping misses');metric(`${D.families.length} families`);metric(`${D.member_count} member proofs`);metric(`${D.one_renamed_interface_families} families have one renamed formula interface`);txt('listTitle','All 171 exact-reference families');txt('specialTitle','Four choices, sixteen cases');
+txt('specialText','Choose the four binary cases. The 14 mixed truth-matching cases share one reference set. The two uniform cases implement the same candidate construction with a smaller reference set. Generalized equivalence and XOR panels expose different proof organizations.');
+const panel=node('select');panel.id='panel';for(const prefix of ['mdandyv','mdandyvr','mdandyvrx']){const o=node('option',prefix);o.value=prefix;panel.append(o)}el('specialControls').append(node('label','Construction '),panel);const bits=[];
+for(const name of ['ch','th','ta','et']){const lab=node('label',`${name}: choice 1 `),input=node('input');input.type='checkbox';bits.push(input);lab.append(input);el('specialControls').append(lab)}
+function updateCase(){const i=bits.reduce((n,b,k)=>n+(b.checked?2**k:0),0),prefix=panel.value||'mdandyv',entry=D.panels[prefix].find(x=>x.index===i);el('specialBody').replaceChildren();if(!entry)return;const p=node('p',`${entry.label}: ${entry.reference_count} references · ${entry.boolean_check.satisfying_hypotheses}/${entry.boolean_check.valuations} valuations satisfy the hypotheses · ${entry.boolean_check.counterexamples.length} counterexamples.`);el('specialBody').append(p,button('Compare with complementary case',()=>compare(entry.label,prefix+(15-i))));compare(entry.label,prefix+(15-i))}
+panel.onchange=updateCase;for(const b of bits)b.onchange=updateCase;updateCase();
+paragraph('Observation: mdandyv0…15 cover the complete four-bit cube. Mixed cases require both same-false and same-true matching lemmas; uniform cases require only one. Reference-set identity splits a mathematically coherent candidate family.');
+paragraph('Competing abstractions: matching against truth representatives; transporting equivalence through a finite tuple; and assembling four independent results by conjunction. Generalized equivalence and XOR variants support investigating these alternatives without choosing a unique mechanism.');
+paragraph('Bounded Boolean checks test the displayed inference schemas, not the compressed Metamath proofs. Typed renaming omits variable-disjointness and is a screening tool, not capture-safe alpha-equivalence.');
+}else if(MODE===1){txt('subtitle','Absence is an observation; compatibility needs an interface and a context');metric(`${D.counts.absent} absent pairs`);metric(`${D.counts.rare} infrequent pairs`);metric(`${D.counts.absent_section_expected_below_one} absent pairs have section expectation < 1`);txt('listTitle','Every absent and infrequent pair');txt('specialTitle','Context and side conditions');
+txt('specialText','Compare an inference with its conditional variant. Each result preserves the same fixed corpus and exact reference-table meaning; a changed frequency does not establish interchangeability.');
+for(const p of D.comparisons)el('specialControls').append(button(`${p.labels.join(' + ')} (${p.support})`,()=>selectPair(p)));
+el('specialBody').append(node('h3','A composition that absence does not rule out'),node('p','mpcom and mptru never share a proof table in this snapshot. At the displayed propositional interface, set ps := T. in mpcom, then use mptru to remove the T. antecedent. The resulting schema has no Boolean counterexample.'),node('pre',JSON.stringify(D.composition_probe,null,2)),node('h3','A failed unrestricted transformation'),node('p','Dropping x-not-free-in-Gamma from conditional universal-quantifier transport fails on a two-element domain. This refutes the unrestricted rule, not any corpus theorem.'),node('pre',JSON.stringify(D.quantifier_countermodel,null,2)));
+paragraph('All 498 pairs retain their observational status: unobserved or observed infrequently. None is automatically classified as mathematically impossible. Same-proof co-occurrence does not prove that one rule consumes the other’s output.');
+paragraph('Section- and width-conditioned expectations are separate descriptive sensitivity checks. They are not causal explanations, significance tests or mutually exclusive classifications. Related variants can support a contextual explanation in one case and fail to support it in another.');selectPair(D.pairs[0]);
+}else{el('statusLabel').hidden=true;txt('subtitle','The same formula can occupy different proof and foundational interfaces');txt('listTitle','Compare explicit identity criteria');txt('specialTitle','Proof reference versus commentary justification');
+txt('specialText','mulcom → ax-mulcom is a recorded proof-reference edge. ax-mulcom ⇢ axmulcom is a source-commentary justification link. They are different evidence relations and are never merged into one dependency graph.');
+for(const [label,s] of Object.entries(D.summaries)){metric(`${label}: ${s.direct} direct / ${s.reachable_count} reachable`);el('specialControls').append(button(label,()=>compare(label,label==='addcom'?'mulcom':'axmulcom')))}
+const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 900 170');svg.setAttribute('role','img');svg.setAttribute('aria-label','mulcom references ax-mulcom; a separately dashed commentary link points to axmulcom');
+for(const [x,label] of [[130,'mulcom'],[450,'ax-mulcom'],[770,'axmulcom']]){const t=document.createElementNS(ns,'text');t.setAttribute('x',x);t.setAttribute('y',75);t.setAttribute('text-anchor','middle');t.textContent=label;svg.append(t)}
+for(const [x1,x2,dashed,label] of [[200,370,false,'proof reference →'],[540,690,true,'commentary ⇢']]){const l=document.createElementNS(ns,'line');for(const [k,v] of Object.entries({x1,y1:70,x2,y2:70,stroke:'#126b93','stroke-width':2}))l.setAttribute(k,v);if(dashed)l.setAttribute('stroke-dasharray','7 5');svg.append(l);const t=document.createElementNS(ns,'text');t.setAttribute('x',(x1+x2)/2);t.setAttribute('y',112);t.setAttribute('text-anchor','middle');t.textContent=label;svg.append(t)}el('specialBody').append(svg);
+paragraph('Observation: mulcom, ax-mulcom and axmulcom have identical formula tokens and no essential hypotheses, but different statement kinds, recorded references and source roles. axmulcom has a substantial construction-dependent derivation; the current source asks downstream proofs to use mulcom.');
+paragraph('Observation: addcom’s recorded closure reaches ax-mulcom. The short current mulcom interface is not evidence that multiplication commutativity lacks a foundational justification. Definitions encoded as assertion axioms must not be counted as independent foundational postulates.');
+paragraph('Historical limitation: the current addcom comment reports a former axiom status, but a before/after formula-and-context comparison requires earlier source evidence. Proposition identity across that historical change remains unestablished, not refuted.');selectIdentity(D.comparisons[0]);}
+renderList();
+</script></html>'''

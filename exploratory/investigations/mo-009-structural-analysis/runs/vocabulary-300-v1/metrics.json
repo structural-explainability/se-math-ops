@@ -1,0 +1,9 @@
+{
+  "wall_seconds": 5.478442699999505,
+  "cpu_seconds": 5.359375,
+  "output_bytes": {
+    "analysis.json": 425044,
+    "observatory.html": 41766687
+  },
+  "memory": "Peak resident memory not instrumented; no all-pairs closure or unbounded subgraph enumeration."
+}

@@ -4,9 +4,10 @@
 > of mathematical knowledge.
 
 Math Ops is an open research instrument.
-It acquires public mathematical corpora, exposes their structure,
-and supports human and AI investigators in proposing,
-comparing and evaluating candidate mathematical mechanisms.
+It acquires public mathematical corpora at pinned versions,
+checks Mathlib with Lean's own tooling, exposes the structure
+of each corpus with contributor attribution preserved,
+and supports human and AI investigators in examining them.
 
 The guiding questions concern what stays the same
 when mathematics is transformed, decomposed and recombined,
@@ -14,26 +15,31 @@ and what does not.
 
 ## Start Here
 
-| If you want to | Go to |
-| --- | --- |
-| See actual data | [Metamath Inventory](explore/metamath/index.md) |
-| Understand the questions | [Research Questions](research-questions.md) |
+| If you want to                           | Go to                                                   |
+| ---------------------------------------- | ------------------------------------------------------- |
+| See actual data                          | [Metamath Inventory](explore/metamath/index.md)         |
+| Understand the questions                 | [Research Questions](research-questions.md)             |
 | Run an investigation with your own agent | [Available Investigations](investigations/available.md) |
-| Contribute | [Contribute](contribute.md) |
-| Know what works today | [Status](status.md) |
+| Contribute                               | [Contribute](contribute.md)                             |
+| Know what works today                    | [Status](status.md)                                     |
 
 ## Three Kinds of Statement
 
 This site distinguishes, everywhere:
 
-| Label | Meaning |
-| --- | --- |
-| **Proposed** | A design, question or method not yet implemented or tested. |
-| **Implemented** | Code exists, has automated tests, and runs on acquired data. |
+| Label                | Meaning                                                       |
+| -------------------- | ------------------------------------------------------------- |
+| **Proposed**         | A design, question or method not yet implemented or tested.   |
+| **Implemented**      | Code exists, has automated tests, and runs on acquired data.  |
 | **Verified finding** | A claim supported by preserved evidence under a stated check. |
 
-There are currently **no verified findings**.
-The instrument is being built.
+The instrument is in use on two corpora, Metamath set.mm and Mathlib.
+Results so far, each with preserved evidence:
+
+- The pinned Mathlib snapshot replays through Lean's kernel
+  ([Lean Verification](verification.md), tier B).
+- Structural records recover results set.mm documents about its own
+  axioms, credited to their contributors (MO-009D).
 
 ## Principles
 

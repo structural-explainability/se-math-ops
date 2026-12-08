@@ -54,8 +54,14 @@ def test_repository_registry_loads():
         for f in version.files
     )
     planned = [c for c in registry.corpora if c.status == "planned"]
-    assert {c.id for c in planned} >= {"naturalproofs", "mathlib"}
+    assert {c.id for c in planned} >= {"naturalproofs"}
     assert all(not c.versions for c in planned)
+    mathlib = registry.get("mathlib")
+    version = mathlib.version()
+    assert mathlib.status == "implemented"
+    assert version.archive is not None and version.pins is not None
+    assert version.revision in version.archive.url
+    assert not version.files
 
 
 def test_version_lookup():

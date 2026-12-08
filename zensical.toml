@@ -31,6 +31,7 @@ nav = [
     { "Observatory" = [
         { "Overview" = "en/observatory.md" },
         { "Metamath Inventory" = "en/explore/metamath/index.md" },
+        { "Mathlib Inventory" = "en/explore/mathlib/index.md" },
     ] },
     { "Investigations" = [
         { "Overview" = "en/investigations.md" },
@@ -41,6 +42,7 @@ nav = [
     { "Instrument" = [
         { "Architecture" = "en/architecture.md" },
         { "Corpora" = "en/corpus.md" },
+        { "Lean Verification" = "en/verification.md" },
         { "Status" = "en/status.md" },
         { "Roadmap" = "en/roadmap.md" },
     ] },

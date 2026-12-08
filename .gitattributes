@@ -226,3 +226,7 @@ freezes/**          -text
 registrations/**    -text
 results/**          -text
 interpretations/**  -text
+
+# WHY: Acquisition manifests record SHA-256 digests of pin lists and
+# checksum files beside them, so these must stay byte-stable as well.
+corpus/manifests/** -text

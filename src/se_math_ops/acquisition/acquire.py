@@ -8,23 +8,38 @@ blob id, which gives an integrity check independent of this tool.
 An acquisition manifest is written once per corpus version and records the
 first successful retrieval. Later runs verify against it rather than
 replacing it.
+
+Versions with many files (for example a Lean library) are acquired from a
+single upstream archive. Only files named in the version's tracked pin
+list are extracted, each is verified against its pinned size and Git blob
+id, and the SHA-256 of every file is recorded once in a ``sha256sum``
+compatible checksum file beside the manifest.
 """
 
 from collections.abc import Callable, Iterator
 from dataclasses import dataclass
 from datetime import UTC, datetime
 import hashlib
-from pathlib import Path
+from pathlib import Path, PurePosixPath
+import tarfile
 import tomllib
+from typing import IO
 import urllib.request
 
 from se_math_ops import __version__
+from se_math_ops.acquisition import pins as pinlist
 from se_math_ops.acquisition.registry import Corpus, CorpusFile, CorpusVersion
 from se_math_ops.paths import Layout
 
 CHUNK = 1 << 20
 DEFAULT_MAX_BYTES = 500_000_000
 MANIFEST_SCHEMA = "se-math-ops/acquisition-manifest/0.1.0"
+ARCHIVE_MANIFEST_SCHEMA = "se-math-ops/acquisition-manifest/0.2.0"
+ARCHIVE_NOTE = (
+    "Archive bytes are recorded as observed; hosting services may regenerate "
+    "archives. Integrity rests on the pinned size and Git blob id of every "
+    "extracted file and on the checksum file."
+)
 
 Fetcher = Callable[[str], Iterator[bytes]]
 
@@ -94,11 +109,18 @@ def http_fetcher(url: str) -> Iterator[bytes]:
             yield chunk
 
 
+def expected_files(layout: Layout, version: CorpusVersion) -> tuple[CorpusFile, ...]:
+    """Return every file a version is expected to provide."""
+    if version.archive is None:
+        return version.files
+    return pinlist.as_files(pinlist.load(layout.root, version), version.archive.url)
+
+
 def plan(layout: Layout, corpus: Corpus, version: CorpusVersion) -> list[PlannedFile]:
     """Describe what acquisition would do, without network access."""
     destination_dir = layout.raw_dir(corpus.id, version.id)
     planned: list[PlannedFile] = []
-    for spec in version.files:
+    for spec in expected_files(layout, version):
         destination = destination_dir / spec.path
         present = destination.is_file()
         verified = present and not _matches_spec(digest_file(destination), spec)
@@ -120,6 +142,116 @@ def _download(spec: CorpusFile, destination: Path, fetcher: Fetcher) -> FileDige
         raise AcquisitionError(msg)
     partial.replace(destination)
     return digest
+
+
+def _write_verified(
+    stream: IO[bytes], spec: CorpusFile, destination: Path
+) -> FileDigest:
+    """Copy a stream to ``destination`` while hashing; keep it only if it verifies."""
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    partial = destination.with_name(destination.name + ".part")
+    data = stream.read()
+    size = len(data)
+    blob = hashlib.sha1(f"blob {size}\0".encode("ascii"), usedforsecurity=False)
+    blob.update(data)
+    digest = FileDigest(
+        bytes=size,
+        sha256=hashlib.sha256(data).hexdigest(),
+        git_blob_sha1=blob.hexdigest(),
+    )
+    problems = _matches_spec(digest, spec)
+    if problems:
+        msg = f"{spec.path}: extracted bytes rejected: {'; '.join(problems)}"
+        raise AcquisitionError(msg)
+    partial.write_bytes(data)
+    partial.replace(destination)
+    return digest
+
+
+@dataclass(frozen=True)
+class ArchiveObservation:
+    """What was observed about a downloaded archive."""
+
+    bytes: int
+    sha256: str
+
+
+def _download_archive(
+    url: str, destination: Path, fetcher: Fetcher, max_bytes: int
+) -> ArchiveObservation:
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    sha256 = hashlib.sha256()
+    size = 0
+    with destination.open("wb") as handle:
+        for chunk in fetcher(url):
+            size += len(chunk)
+            if size > max_bytes:
+                handle.close()
+                destination.unlink()
+                msg = f"Archive download exceeded budget of {max_bytes:,} bytes."
+                raise AcquisitionError(msg)
+            sha256.update(chunk)
+            handle.write(chunk)
+    return ArchiveObservation(bytes=size, sha256=sha256.hexdigest())
+
+
+def _extract(
+    archive: Path,
+    strip: int,
+    wanted: dict[str, CorpusFile],
+    destination_dir: Path,
+) -> dict[str, FileDigest]:
+    digests: dict[str, FileDigest] = {}
+    with tarfile.open(archive, mode="r:gz") as tar:
+        for member in tar:
+            parts = PurePosixPath(member.name).parts
+            if len(parts) <= strip:
+                continue
+            relative = "/".join(parts[strip:])
+            spec = wanted.get(relative)
+            if spec is None:
+                continue
+            if not member.isfile():
+                msg = f"{relative}: archive member is not a regular file."
+                raise AcquisitionError(msg)
+            stream = tar.extractfile(member)
+            if stream is None:
+                msg = f"{relative}: archive member could not be read."
+                raise AcquisitionError(msg)
+            with stream:
+                digests[relative] = _write_verified(
+                    stream, spec, destination_dir / relative
+                )
+    missing = sorted(set(wanted) - set(digests))
+    if missing:
+        shown = ", ".join(missing[:5])
+        msg = f"{len(missing)} pinned files not found in archive (e.g. {shown})."
+        raise AcquisitionError(msg)
+    return digests
+
+
+def checksums_path(layout: Layout, corpus_id: str, version_id: str) -> Path:
+    """Return the tracked ``sha256sum``-format checksum file of a version."""
+    return layout.manifest_path(corpus_id, version_id).with_name(f"{version_id}.sha256")
+
+
+def render_checksums(digests: dict[str, FileDigest]) -> str:
+    """Render per-file SHA-256 digests in ``sha256sum`` format, sorted by path."""
+    return "".join(f"{digests[path].sha256}  {path}\n" for path in sorted(digests))
+
+
+def parse_checksums(text: str) -> dict[str, str]:
+    """Parse ``sha256sum``-format text into a path-to-digest mapping."""
+    recorded: dict[str, str] = {}
+    for line in text.splitlines():
+        digest, _, path = line.partition("  ")
+        if path:
+            recorded[path] = digest
+    return recorded
+
+
+def _sha256_text(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
 def _toml_string(value: str) -> str:
@@ -166,6 +298,66 @@ def render_manifest(
     return "\n".join(lines) + "\n"
 
 
+def render_archive_manifest(
+    corpus: Corpus,
+    version: CorpusVersion,
+    *,
+    observation: ArchiveObservation | None,
+    pins_text: str,
+    checksums_text: str,
+    checksums_relative: str,
+    files: int,
+    total_bytes: int,
+    retrieved_at: str,
+) -> str:
+    """Render the acquisition manifest of an archive-based version."""
+    if version.archive is None or version.pins is None:
+        msg = f"Version '{version.id}' is not archive-based."
+        raise AcquisitionError(msg)
+    lines = [
+        "# Acquisition manifest (generated by se-math-ops; do not edit).",
+        "# Records the first verified retrieval of this corpus version.",
+        "",
+        f"schema = {_toml_string(ARCHIVE_MANIFEST_SCHEMA)}",
+        f"corpus_id = {_toml_string(corpus.id)}",
+        f"corpus_title = {_toml_string(corpus.title)}",
+        f"version_id = {_toml_string(version.id)}",
+        f"upstream = {_toml_string(corpus.upstream)}",
+        f"revision = {_toml_string(version.revision)}",
+        f"revision_date = {_toml_string(version.revision_date)}",
+        f"license = {_toml_string(corpus.license)}",
+        f"license_evidence = {_toml_string(corpus.license_evidence)}",
+        f"redistribution = {_toml_string(corpus.redistribution)}",
+        f"retrieved_at = {_toml_string(retrieved_at)}",
+        f"tool = {_toml_string('se-math-ops ' + __version__)}",
+        f"files = {files}",
+        f"bytes = {total_bytes}",
+        "",
+        "[archive]",
+        f"url = {_toml_string(version.archive.url)}",
+        f"format = {_toml_string(version.archive.format)}",
+        f"strip_components = {version.archive.strip_components}",
+    ]
+    if observation is not None:
+        lines += [
+            f"observed_bytes = {observation.bytes}",
+            f"observed_sha256 = {_toml_string(observation.sha256)}",
+        ]
+    lines += [
+        f"note = {_toml_string(ARCHIVE_NOTE)}",
+        "",
+        "[pins]",
+        f"path = {_toml_string(version.pins.path)}",
+        f"sha256 = {_toml_string(_sha256_text(pins_text))}",
+        "",
+        "[checksums]",
+        f"path = {_toml_string(checksums_relative)}",
+        'format = "sha256sum"',
+        f"sha256 = {_toml_string(_sha256_text(checksums_text))}",
+    ]
+    return "\n".join(lines) + "\n"
+
+
 def read_manifest(path: Path) -> dict:
     """Read an acquisition manifest."""
     with path.open("rb") as handle:
@@ -197,6 +389,10 @@ def acquire(
     Raises:
         AcquisitionError: On budget, integrity or manifest disagreement.
     """
+    if version.archive is not None:
+        return _acquire_archive(
+            layout, corpus, version, fetcher=fetcher, max_bytes=max_bytes, now=now
+        )
     log: list[str] = []
     planned = plan(layout, corpus, version)
     needed = [p for p in planned if not p.verified]
@@ -248,6 +444,95 @@ def acquire(
     return log, manifest_path
 
 
+def _acquire_archive(
+    layout: Layout,
+    corpus: Corpus,
+    version: CorpusVersion,
+    *,
+    fetcher: Fetcher,
+    max_bytes: int,
+    now: Callable[[], datetime],
+) -> tuple[list[str], Path]:
+    if version.archive is None or version.pins is None:
+        msg = f"Version '{version.id}' is not archive-based."
+        raise AcquisitionError(msg)
+    log: list[str] = []
+    planned = plan(layout, corpus, version)
+    needed = {p.spec.path: p.spec for p in planned if not p.verified}
+    destination_dir = layout.raw_dir(corpus.id, version.id)
+    digests: dict[str, FileDigest] = {
+        p.spec.path: digest_file(p.destination) for p in planned if p.verified
+    }
+    log.append(f"present  {len(digests):,} of {len(planned):,} pinned files (verified)")
+    observation: ArchiveObservation | None = None
+    if needed:
+        archive_path = destination_dir.parent / f"{version.id}.archive.part"
+        log.append(f"download {version.archive.url} (budget {max_bytes:,} bytes)")
+        observation = _download_archive(
+            version.archive.url, archive_path, fetcher, max_bytes
+        )
+        log.append(
+            f"archive  {observation.bytes:,} bytes, sha256 {observation.sha256[:16]}…"
+        )
+        try:
+            digests |= _extract(
+                archive_path, version.archive.strip_components, needed, destination_dir
+            )
+        finally:
+            archive_path.unlink(missing_ok=True)
+        log.append(f"extract  {len(needed):,} files (each verified against its pin)")
+
+    checksums_text = render_checksums(digests)
+    checksums = checksums_path(layout, corpus.id, version.id)
+    manifest_path = layout.manifest_path(corpus.id, version.id)
+    if manifest_path.is_file():
+        recorded = checksums.read_text(encoding="utf-8") if checksums.is_file() else ""
+        if recorded != checksums_text:
+            msg = (
+                f"Local bytes disagree with recorded checksums {checksums}. "
+                "The manifest is not overwritten; investigate before proceeding."
+            )
+            raise AcquisitionError(msg)
+        log.append(f"manifest {manifest_path} (confirmed, unchanged)")
+        return log, manifest_path
+    pins_text = (layout.root / version.pins.path).read_text(encoding="utf-8")
+    manifest_path.parent.mkdir(parents=True, exist_ok=True)
+    checksums.write_text(checksums_text, encoding="utf-8", newline="\n")
+    manifest_path.write_text(
+        render_archive_manifest(
+            corpus,
+            version,
+            observation=observation,
+            pins_text=pins_text,
+            checksums_text=checksums_text,
+            checksums_relative=checksums.relative_to(layout.root).as_posix(),
+            files=len(digests),
+            total_bytes=sum(d.bytes for d in digests.values()),
+            retrieved_at=now().strftime("%Y-%m-%dT%H:%M:%SZ"),
+        ),
+        encoding="utf-8",
+        newline="\n",
+    )
+    log.append(f"checksums {checksums} (written)")
+    log.append(f"manifest {manifest_path} (written)")
+    return log, manifest_path
+
+
+def recorded_sha256(
+    layout: Layout, corpus: Corpus, version: CorpusVersion
+) -> dict[str, str] | None:
+    """Return the SHA-256 digests recorded at first acquisition, if any."""
+    manifest_path = layout.manifest_path(corpus.id, version.id)
+    if not manifest_path.is_file():
+        return None
+    if version.archive is None:
+        return {f["path"]: f["sha256"] for f in read_manifest(manifest_path)["file"]}
+    checksums = checksums_path(layout, corpus.id, version.id)
+    if not checksums.is_file():
+        return None
+    return parse_checksums(checksums.read_text(encoding="utf-8"))
+
+
 def verify(layout: Layout, corpus: Corpus, version: CorpusVersion) -> list[str]:
     """Verify local bytes against the registry and the recorded manifest.
 
@@ -255,15 +540,13 @@ def verify(layout: Layout, corpus: Corpus, version: CorpusVersion) -> list[str]:
         A list of problems; empty when everything verifies.
     """
     problems: list[str] = []
-    manifest_path = layout.manifest_path(corpus.id, version.id)
-    recorded: dict[str, str] = {}
-    if manifest_path.is_file():
-        recorded = {
-            f["path"]: f["sha256"] for f in read_manifest(manifest_path)["file"]
-        }
-    else:
-        problems.append(f"missing manifest {manifest_path}")
-    for spec in version.files:
+    recorded = recorded_sha256(layout, corpus, version)
+    if recorded is None:
+        problems.append(
+            f"missing manifest {layout.manifest_path(corpus.id, version.id)}"
+        )
+        recorded = {}
+    for spec in expected_files(layout, version):
         path = layout.raw_dir(corpus.id, version.id) / spec.path
         if not path.is_file():
             problems.append(f"missing {path}")

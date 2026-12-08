@@ -4,11 +4,11 @@ Status: **Proposed**, except where marked Implemented.
 
 ## Exploration Precedes Experimentation
 
-| Stage | Where | Commitments |
-| --- | --- | --- |
-| Exploration | `exploratory/` | Open, revisable working records. |
-| Independent investigations | `investigations/` | Fixed brief; immutable submissions; reviews by addition. |
-| Formal experiments | `freezes/`, `registrations/`, `results/`, `interpretations/` | Prospective registration; immutable records. |
+| Stage                      | Where                                                        | Commitments                                              |
+| -------------------------- | ------------------------------------------------------------ | -------------------------------------------------------- |
+| Exploration                | `exploratory/`                                               | Open, revisable working records.                         |
+| Independent investigations | `investigations/`                                            | Fixed brief; immutable submissions; reviews by addition. |
+| Formal experiments         | `freezes/`, `registrations/`, `results/`, `interpretations/` | Prospective registration; immutable records.             |
 
 Formal records follow the SE
 [Scientific Record Preservation contract](https://github.com/structural-explainability/se-math-ops/blob/main/contracts/RECORD_PRESERVATION.md).
@@ -35,11 +35,11 @@ An extraction never silently becomes an interpretation.
 Attribution must survive decomposition and recomposition.
 Three relations are kept distinct:
 
-| Relation | Question | Example evidence |
-| --- | --- | --- |
-| Source | Where was this encountered? | Corpus, revision, label, line. |
+| Relation   | Question                                              | Example evidence                               |
+| ---------- | ----------------------------------------------------- | ---------------------------------------------- |
+| Source     | Where was this encountered?                           | Corpus, revision, label, line.                 |
 | Antecedent | Where was a corresponding idea previously documented? | Bibliography tag such as `[WhiteheadRussell]`. |
-| Derivation | Which contributions were actually used? | Proof references; investigator transcripts. |
+| Derivation | Which contributions were actually used?               | Proof references; investigator transcripts.    |
 
 Structural similarity does not establish derivation.
 Formal correctness does not establish scholarly provenance.

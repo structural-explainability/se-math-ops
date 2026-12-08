@@ -1,0 +1,86 @@
+{
+  "exploratory/investigations/mo-009-structural-analysis/BRIEF.md": {
+    "sha256": "2f3821ff08900b869686dfce08c96d851f41c92fffda20e7eb51f3e26e068cbf",
+    "bytes": 5076
+  },
+  "exploratory/investigations/mo-009-structural-analysis/execution.md": {
+    "sha256": "e57bb7992f8ba7b8db267ecf30c2950f20db929591541cd2f70b3e5d1da55342",
+    "bytes": 9703
+  },
+  "exploratory/investigations/mo-009-structural-analysis/findings.md": {
+    "sha256": "66ec7faebd3a4827118c9c5c40e90c12c05d7d966d29d9089ad18fbfba8a7cfc",
+    "bytes": 9485
+  },
+  "exploratory/investigations/mo-009-structural-analysis/follow-up.md": {
+    "sha256": "2f19c0d4c87205592b5df764e0da0b29757aeda245743d2c952769e443fffac8",
+    "bytes": 3063
+  },
+  "exploratory/investigations/mo-009-structural-analysis/methods.md": {
+    "sha256": "23b25db87753025291848a779392ccf4205246db451d647d9cdbf4cacf56c3fa",
+    "bytes": 5647
+  },
+  "exploratory/investigations/mo-009-structural-analysis/README.md": {
+    "sha256": "579bc4badb2d9c67b5d720cd9154a9bc7a37cacb20d362362a3022d770784d05",
+    "bytes": 3513
+  },
+  "exploratory/investigations/mo-009-structural-analysis/reproduce.py": {
+    "sha256": "6607e6048a3e56ae6d6c26c56dd795297b495c6e13e5d3bf607569c39a20c81b",
+    "bytes": 4143
+  },
+  "exploratory/investigations/mo-009-structural-analysis/reproduction-check.json": {
+    "sha256": "b2d8965994535eb7eeb5a5d5dcdaf6956d03984a8a436f383c6ee7636211c89a",
+    "bytes": 433
+  },
+  "exploratory/investigations/mo-009-structural-analysis/runs/baseline-v1/analysis.json": {
+    "sha256": "2615fffda0f144b97d41ddccc17694e9b17887661d357737f783128d9994a08c",
+    "bytes": 396015
+  },
+  "exploratory/investigations/mo-009-structural-analysis/runs/baseline-v1/metrics.json": {
+    "sha256": "658d95abe902223c66f8a479accd8b90156fe60a7d0486af657665b1192c4f70",
+    "bytes": 273
+  },
+  "exploratory/investigations/mo-009-structural-analysis/runs/baseline-v1/observatory.html": {
+    "sha256": "0cde9a0e609cc95ba24db12bda357e27980f29f26fc86d87be1772809e77c901",
+    "bytes": 41749672
+  },
+  "exploratory/investigations/mo-009-structural-analysis/runs/final-v2/analysis.json": {
+    "sha256": "0b316e9efd431271022b34adfd9ababa7e6af73e05b738e1580838ad33a7ebe3",
+    "bytes": 425130
+  },
+  "exploratory/investigations/mo-009-structural-analysis/runs/final-v2/metrics.json": {
+    "sha256": "f5a909195515094ae4ecb1348c706792576e4196bfb3b28d0bd2ca09c8c31dac",
+    "bytes": 269
+  },
+  "exploratory/investigations/mo-009-structural-analysis/runs/final-v2/observatory.html": {
+    "sha256": "0b2f3e0d0d4a8cb0bdfbce6d7cd5604cab0d39d41abd9cd31e8b59667f8a6628",
+    "bytes": 41766759
+  },
+  "exploratory/investigations/mo-009-structural-analysis/runs/vocabulary-300-v1/analysis.json": {
+    "sha256": "e6ac50cf0e07dcf3255b7ffe19ec748cbed3c43ba809ecc32253d1e98ec111fb",
+    "bytes": 425044
+  },
+  "exploratory/investigations/mo-009-structural-analysis/runs/vocabulary-300-v1/metrics.json": {
+    "sha256": "ac1ff3415a499e19f3aa0241614c8f237ebe3285116a55876fbc30f6582c92c3",
+    "bytes": 273
+  },
+  "exploratory/investigations/mo-009-structural-analysis/runs/vocabulary-300-v1/observatory.html": {
+    "sha256": "a399993bcc54c25f6a99242e516aa3a25cfb7f6553727f11995bdf11f2efe134",
+    "bytes": 41766687
+  },
+  "src/se_math_ops/exploration/structural.py": {
+    "sha256": "bdacadb1dffa9679af5fe73de167a85ff65aa23f2b70a215c0cfee8f06fe0f26",
+    "bytes": 11958
+  },
+  "src/se_math_ops/visualization/structural_page.py": {
+    "sha256": "8c34a703f20215c61ca10d5ea4f6a79b76eea0ec2ec7bbcf2363d7bc1f4d0779",
+    "bytes": 14997
+  },
+  "tests/structural_page_smoke.cjs": {
+    "sha256": "5be141f7d74bc9e492206070c8e5d039fbb8c18adb3786a06887fb8abed7ea09",
+    "bytes": 3055
+  },
+  "tests/unit/test_structural.py": {
+    "sha256": "ebe6a0d1e782ce0adabb920ce1f94769b93d13d34b73be7562f7d5fc153cf596",
+    "bytes": 5352
+  }
+}

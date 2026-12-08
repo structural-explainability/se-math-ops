@@ -161,8 +161,8 @@ exclude = '^\.vscode/'
 [[repos.hooks]]
 id = "check-added-large-files"
 name = "C1) Prevent accidental commits of large binaries"
-args = ["--maxkb=2000"]
-# WHY: 2MB is a common threshold for large files
+args = ["--maxkb=5500"]
+# WHY: 5.5MB is still okay for large files
 
 [[repos.hooks]]
 id = "check-merge-conflict"

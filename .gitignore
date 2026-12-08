@@ -28,7 +28,13 @@ bin/
 # WHY: Exploratory run outputs may be large; record them deliberately.
 /exploratory/runs/*/output/
 
-#
+# WHY: MO-009 HTML snapshots embed the corpus and can be regenerated.
+# Keep research notes, analytical JSON, metrics and hashes trackable.
+/exploratory/investigations/mo-009-structural-analysis/runs/*/observatory.html
+
+# WHY: Local note
+NOTE.md
+
 # ============================================================
 # === How .gitignore patterns work ===
 # ============================================================

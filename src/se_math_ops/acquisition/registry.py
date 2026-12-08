@@ -5,7 +5,8 @@ from pathlib import Path
 import tomllib
 
 KNOWN_STATUSES = frozenset({"implemented", "planned"})
-KNOWN_ROLES = frozenset({"source", "license", "documentation"})
+KNOWN_ROLES = frozenset({"source", "license", "documentation", "metadata"})
+KNOWN_ARCHIVE_FORMATS = frozenset({"tar.gz"})
 
 
 class RegistryError(ValueError):
@@ -24,8 +25,43 @@ class CorpusFile:
 
 
 @dataclass(frozen=True)
+class PinRule:
+    """Selects upstream paths for a pinned archive version and assigns a role."""
+
+    pattern: str
+    role: str
+
+
+@dataclass(frozen=True)
+class CorpusArchive:
+    """A single upstream archive from which pinned files are extracted.
+
+    The archive bytes are not assumed to be stable (hosting services may
+    regenerate archives). Integrity rests on the pinned per-file sizes and
+    Git blob ids, which are checked for every extracted file.
+    """
+
+    url: str
+    format: str
+    strip_components: int = 1
+
+
+@dataclass(frozen=True)
+class CorpusPins:
+    """A tracked list of expected files (path, role, size, Git blob id)."""
+
+    path: str
+    source: str
+    rules: tuple[PinRule, ...]
+
+
+@dataclass(frozen=True)
 class CorpusVersion:
-    """A pinned upstream revision of a corpus."""
+    """A pinned upstream revision of a corpus.
+
+    A version declares either individual ``files`` or an ``archive`` together
+    with ``pins``, a tracked file listing every expected member.
+    """
 
     id: str
     revision: str
@@ -34,12 +70,14 @@ class CorpusVersion:
     branch: str = ""
     selected_on: str = ""
     selection_reason: str = ""
+    archive: CorpusArchive | None = None
+    pins: CorpusPins | None = None
 
     @property
     def total_bytes(self) -> int | None:
         """Return the expected total size, or None if any size is unknown."""
         sizes = [f.bytes for f in self.files]
-        if any(size is None for size in sizes):
+        if not sizes or any(size is None for size in sizes):
             return None
         return sum(size for size in sizes if size is not None)
 
@@ -128,9 +166,65 @@ def _parse_file(table: dict, where: str) -> CorpusFile:
     )
 
 
+def _parse_archive(table: dict, where: str) -> CorpusArchive:
+    archive_format = _require(table, "format", where)
+    if archive_format not in KNOWN_ARCHIVE_FORMATS:
+        msg = f"{where}: unknown archive format '{archive_format}'."
+        raise RegistryError(msg)
+    url = _require(table, "url", where)
+    if not url.startswith("https://"):
+        msg = f"{where}: archive url must use https."
+        raise RegistryError(msg)
+    strip = table.get("strip_components", 1)
+    if not isinstance(strip, int) or strip < 0:
+        msg = f"{where}: 'strip_components' must be a non-negative integer."
+        raise RegistryError(msg)
+    return CorpusArchive(url=url, format=archive_format, strip_components=strip)
+
+
+def _parse_pins(table: dict, where: str) -> CorpusPins:
+    rules: list[PinRule] = []
+    for index, rule in enumerate(table.get("include", [])):
+        rule_where = f"{where} include {index}"
+        role = _require(rule, "role", rule_where)
+        if role not in KNOWN_ROLES:
+            msg = f"{rule_where}: unknown role '{role}'."
+            raise RegistryError(msg)
+        rules.append(PinRule(pattern=_require(rule, "pattern", rule_where), role=role))
+    if not rules:
+        msg = f"{where}: pins need at least one include rule."
+        raise RegistryError(msg)
+    return CorpusPins(
+        path=_require(table, "path", where),
+        source=_require(table, "source", where),
+        rules=tuple(rules),
+    )
+
+
 def _parse_version(table: dict, where: str) -> CorpusVersion:
     version_id = _require(table, "id", where)
     files_table = table.get("file", [])
+    archive_table = table.get("archive")
+    pins_table = table.get("pins")
+    vwhere = f"{where} version '{version_id}'"
+    if archive_table is not None or pins_table is not None:
+        if files_table:
+            msg = f"{vwhere}: declare either files or archive with pins, not both."
+            raise RegistryError(msg)
+        if archive_table is None or pins_table is None:
+            msg = f"{vwhere}: an archive requires pins, and pins require an archive."
+            raise RegistryError(msg)
+        return CorpusVersion(
+            id=version_id,
+            revision=_require(table, "revision", where),
+            files=(),
+            revision_date=table.get("revision_date", ""),
+            branch=table.get("branch", ""),
+            selected_on=table.get("selected_on", ""),
+            selection_reason=table.get("selection_reason", ""),
+            archive=_parse_archive(archive_table, f"{vwhere} archive"),
+            pins=_parse_pins(pins_table, f"{vwhere} pins"),
+        )
     if not files_table:
         msg = f"{where} version '{version_id}': no files declared."
         raise RegistryError(msg)

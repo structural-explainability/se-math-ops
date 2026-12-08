@@ -2,9 +2,12 @@
 
 ## Of the Instrument Today
 
-- One corpus (Metamath set.mm) is acquired.
-  Every current view reflects one formal library, its notation,
+- Two corpora are acquired: Metamath set.mm and Mathlib (Lean 4).
+  Every current view reflects one formal library at a time, its notation,
   its contributors and its editorial conventions.
+- The Mathlib inventory reads Lean as source text. Mathlib itself is
+  checked by tiers A and B of the [Lean Verification](verification.md)
+  procedure, which run Lean's own tooling and kernel.
 - The Metamath parser checks structure, not proofs.
   A database can pass every check here and contain an invalid proof.
   Proof checking is delegated to established verifiers (not yet integrated).
@@ -14,8 +17,6 @@
   Some credits use free-text roles, preserved as written.
 - Proof reference counts measure citation within proofs.
   They are not measures of importance, depth or originality.
-- No mechanism extraction, embedding, correspondence or composition
-  capability is implemented yet.
 
 ## Of the Approach
 

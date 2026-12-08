@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "analysis_text_identical": true,
+    "html_text_identical": true,
+    "raw_source_sha256_matches": true
+  },
+  "wall_seconds": 5.4251208000005136,
+  "cpu_seconds": 5.375,
+  "peak_working_set_bytes": 876122112,
+  "analysis_utf8_lf_sha256": "d534817aeca3f5d4c804307de7877edb7c98dfcaf0e681ea75bc7ab06aeab901",
+  "html_utf8_lf_sha256": "060b37ba7502db2efb0909bcea2ce023931d32286625f062fdc4322526cd1520"
+}

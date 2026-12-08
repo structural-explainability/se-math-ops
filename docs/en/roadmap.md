@@ -6,20 +6,35 @@ holds the backlog; this page summarizes it.
 
 ## Backlog
 
-| ID | Task | State |
-| --- | --- | --- |
-| MO-001 | Establish repository and reconcile SE conventions | Done, for review |
-| MO-002 | Review Melis and subsequent proof-planning scholarship | In progress (exploratory) |
-| MO-003 | Review mathematical knowledge graph implementations | Open |
-| MO-004 | Establish scholarly provenance requirements | Started: three-relation model; source-local extraction |
-| MO-005 | Acquire and inventory mathematical corpora | Metamath done; others open |
-| MO-006 | Implement corpus normalization and validation | Metamath structural done; proof checking open |
-| MO-007 | Build initial corpus observatory | Metamath inventory done |
-| MO-008 | Explore cancellation mechanisms | Open (exploratory) |
-| MO-009 | Investigate mechanism representations | Open |
-| MO-010 | Investigate structural correspondence | Open |
-| MO-011 | Investigate compatible recomposition | Open |
-| MO-012 | Establish formal experimental isolation and evaluation | Open |
-| MO-013 | Investigate historical cross-domain discoveries | Open |
+| ID     | Task                                                   | State                                                  |
+| ------ | ------------------------------------------------------ | ------------------------------------------------------ |
+| MO-001 | Establish repository and reconcile SE conventions      | Done, for review                                       |
+| MO-002 | Review Melis and subsequent proof-planning scholarship | In progress (exploratory)                              |
+| MO-003 | Review mathematical knowledge graph implementations    | Open                                                   |
+| MO-004 | Establish scholarly provenance requirements            | Started: three-relation model; source-local extraction |
+| MO-005 | Acquire and inventory mathematical corpora             | Metamath done; others open                             |
+| MO-006 | Implement corpus normalization and validation          | Metamath structural done; proof checking open          |
+| MO-007 | Build initial corpus observatory                       | Metamath inventory done                                |
+| MO-008 | Explore cancellation mechanisms                        | Open (exploratory)                                     |
+| MO-009 | Investigate mechanism representations                  | Open                                                   |
+| MO-010 | Investigate structural correspondence                  | Open                                                   |
+| MO-011 | Investigate compatible recomposition                   | Open                                                   |
+| MO-012 | Establish formal experimental isolation and evaluation | Open                                                   |
+| MO-013 | Investigate historical cross-domain discoveries        | Open                                                   |
+
+## Proposed Research Tasks
+
+Proposed 2026-12-07 after MO-009 and its follow-ups
+([recoveries of documented results](https://github.com/structural-explainability/se-math-ops/blob/main/exploratory/investigations/mo-009-structural-analysis/recoveries.md)).
+
+| ID  | Task                                                                  |
+| --- | --------------------------------------------------------------------- |
+| R-1 | Benchmark of results each library documents about itself, with credit |
+| R-2 | `$d` conditions and statement interfaces in the Metamath records      |
+| R-3 | Usage-weighted references for co-occurrence and family analyses       |
+| R-4 | Mathlib axiom audit and declaration dependency extraction             |
+| R-5 | The same theorem in set.mm and Mathlib, compared structurally         |
+| R-6 | An earlier set.mm revision: the `addcom` axiom-to-theorem change      |
+| R-7 | Revision series: identity and attribution under real transformations  |
 
 There are no completion deadlines.

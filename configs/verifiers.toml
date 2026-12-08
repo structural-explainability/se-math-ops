@@ -22,3 +22,35 @@ id = "metamath-exe"
 corpus = "metamath-set-mm"
 upstream = "https://github.com/metamath/metamath-exe"
 status = "proposed"
+
+[[verifier]]
+id = "lean-toolchain"
+corpus = "mathlib"
+upstream = "https://github.com/leanprover/lean4"
+status = "proposed"
+# NOTE: Pinned by the snapshot's lean-toolchain file (v4.37.0-rc2).
+# Procedure and tiers: docs/en/verification.md (decision D-016).
+# Runner: lean/Invoke-MathlibVerification.ps1 (plan mode by default).
+# Local only, no paid computation. Tiers A and B ran 2026-12-07
+# (run 20261207T214500Z); tiers C and D are prepared.
+tiers = ["A", "B", "C", "D"]
+default_tiers = ["A", "B"]
+
+[[verifier]]
+id = "leanchecker"
+corpus = "mathlib"
+upstream = "https://github.com/leanprover/lean4/blob/v4.37.0-rc2/src/LeanChecker.lean"
+status = "proposed"
+tier = "B"
+# NOTE: Ships with the toolchain. Mathlib CI runs `lake env leanchecker
+# --fresh Mathlib` daily. Run 20261207T214500Z replayed Mathlib, Archive
+# and Counterexamples; all passed.
+
+[[verifier]]
+id = "nanoda"
+corpus = "mathlib"
+upstream = "https://github.com/ammkrn/nanoda_lib"
+status = "proposed"
+tier = "D"
+# NOTE: Independent kernel in Rust, reading a lean4export file; built by a
+# person beforehand (cargo), as in Mathlib CI's daily check-nanoda job.

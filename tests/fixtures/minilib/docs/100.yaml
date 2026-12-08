@@ -1,0 +1,20 @@
+# Toy theorem list.
+
+1:
+  title  : Doubling Zero
+  decl   : Toy.Order.double_zero
+  authors: Ada Example
+2:
+  title  : A Famous Toy
+  decl   : Theorems100.toy_famous
+  authors: Brook Sample # trailing comment
+3:
+  title  : Formalized Elsewhere
+  authors: Someone
+  links  :
+    website : https://example.org/x#frag
+4:
+  title  : Several Declarations
+  decls  :
+    - Toy.Group.in_group
+    - Toy.Order.missing
