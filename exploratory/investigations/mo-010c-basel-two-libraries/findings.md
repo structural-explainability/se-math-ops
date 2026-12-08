@@ -707,6 +707,41 @@ reaches section 9 recovers through other forms are not drawn.
 
 The page embeds the evidence's hash and its input hashes in its footer.
 
+## 14. The proof's own part and its boundary, drawn
+
+`boundary.py` draws section 7 for any matched theorem, set.mm and Mathlib
+side by side (`runs/boundary-v1/boundary.html`, evidence
+`runs/boundary-v1/evidence.json`). The family is taken from `family-v1`.
+Every reference from the family to the rest of the library is recorded.
+A target is marked when the family's text names it, when it is a
+designated listed theorem, or, for Leibniz only, when section 4 pairs it
+with a stated step. That pairing is investigator reading and has its
+own mark. Every other target is counted under the source's own kind:
+set.mm statement kind, or Lean declaration kind. Mathlib's generated
+declarations, tactic modules and targets outside the extracted roots are
+counted apart.
+
+**Leibniz (#26).**
+
+| Boundary         | set.mm                                                                                  | Mathlib                                                                                 |
+| ---------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| Distinct targets | 287                                                                                     | 328                                                                                     |
+| Marked           | the four stated steps, each named in the text                                           | the four paired steps, none named; `Real.arctan` named                                  |
+| Other, by kind   | 223 theorems, 54 syntax axioms, 3 hypotheses, 2 axioms or definitions, 1 syntax theorem | 125 definitions, 79 theorems, 60 outside the roots, 47 tactic, 6 generated, 6 inductive |
+
+**Across the 69 theorems**, a set.mm boundary has a median of 158
+distinct targets (10 to 747), with a median of 23% syntax. A Mathlib
+boundary has a median of 190 (11 to 771), with a median of 37% tactic
+declarations or targets outside the extracted roots. The family's
+text names a boundary target in 13 set.mm proofs (21 targets) and 7
+Mathlib proofs (13).
+
+Reading: a stated step is one direct reference among a few hundred. The
+rest is what a formal proof needs at every line: arithmetic, order,
+syntax, automation. The references alone do not single out the stated
+steps; where they are picked out, the sources' own text does it
+(section 6).
+
 ## Summary
 
 | Question                                           | Result                                                           |
@@ -723,6 +758,7 @@ The page embeds the evidence's hash and its input hashes in its footer.
 | A listed tool used in both libraries               | 2 of 4 pairs, where both state the theorem in the same form      |
 | Listed reach, all 69 theorems                      | 252 set.mm, 219 Mathlib, 104 in both                             |
 | Closure in place before the theorem entered        | median 77% set.mm, 78% Mathlib (Basel: 70%, 90%)                 |
+| Size of a proof's boundary (distinct targets)      | median 158 set.mm, 190 Mathlib; Leibniz: 287 and 328             |
 
 The two libraries' own theorem lists give the correspondence that R-5
 needs. Reach through the other listed theorems shows each formalization's
@@ -776,8 +812,7 @@ compares, run twice, pass.
 - A restatement test for Mathlib (section 10) needs declaration types,
   which the dependency run does not record; a later Lean run could add
   them.
-- The other planned views (section 13): each proof's own part and boundary
-  (Leibniz first), witness paths as strips colored by library area, and
-  the four tool pairs side by side.
+- The other planned views: witness paths as strips colored by library
+  area, and the four tool pairs side by side.
 - Per-declaration credit in Mathlib (section 11) would need the
   repository's history, which the pinned snapshot does not include.

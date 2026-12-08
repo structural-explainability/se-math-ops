@@ -37,7 +37,9 @@ differ:
 - four pairs where one listed theorem is a tool for another, in both
   libraries;
 - two views: shoulders over time (credit dates across each closure) and
-  the reach matrix.
+  the reach matrix;
+- a view of each proof's own part and its boundary, both libraries side
+  by side.
 
 Scope:
 

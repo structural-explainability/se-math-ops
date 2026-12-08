@@ -74,7 +74,7 @@ Progress:
   transcendental (a shared step under different labels). It also records
   which steps the sources name, each proof's own part and boundary, other
   forms of the listed facts, whose work each closure stands on and
-  when it entered, and four tool pairs, with a page of two views.
+  when it entered, and four tool pairs, with pages that draw them.
 
 Guiding question for R-5 to R-7: when a theorem is formalized twice or
 revised, what in its structure persists, and what changes?

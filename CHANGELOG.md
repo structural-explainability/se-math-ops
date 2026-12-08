@@ -101,6 +101,10 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   time (share of each closure credited by date: set.mm contribution
   month, Mathlib module copyright year) and the reach matrix, each with a
   table view.
+- MO-010C boundary view (`boundary.py`): each proof's own part and every
+  reference out of it, both libraries side by side. Targets the text
+  names, listed theorems and (for #26) the section 4 pairing are marked;
+  the rest are counted by the source's own kind.
 - Investigation scripts hash their own code with LF line endings, so the
   recorded `code_sha256` is the same on every checkout. MO-009's
   `file-hashes.json` now uses the same rule (correction noted in its
@@ -108,6 +112,8 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ### Changed
 
+- The archive acquisition test builds its tarball with a fixed gzip
+  mtime, so it no longer fails when two builds fall in different seconds.
 - MO-010C's shared `Graph` assigns ids in sorted order, so witness paths
   and boundary lists no longer depend on Python's string hashing. Recorded
   results are unchanged; code and input hashes are updated.
@@ -392,6 +398,8 @@ uv run python exploratory/investigations/mo-010c-basel-two-libraries/pairs.py 95
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-pairs/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/pairs-v1/evidence.json', shallow=False))"
 uv run python exploratory/investigations/mo-010c-basel-two-libraries/views.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-views
 uv run python -c "import filecmp, sys; sys.exit(not all(filecmp.cmp(f'corpus/derived/checks/mo-010c-views/{n}', f'exploratory/investigations/mo-010c-basel-two-libraries/runs/views-v1/{n}', shallow=False) for n in ('evidence.json', 'views.html')))"
+uv run python exploratory/investigations/mo-010c-basel-two-libraries/boundary.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs corpus/derived/checks/mo-010c-boundary
+uv run python -c "import filecmp, sys; sys.exit(not all(filecmp.cmp(f'corpus/derived/checks/mo-010c-boundary/{n}', f'exploratory/investigations/mo-010c-basel-two-libraries/runs/boundary-v1/{n}', shallow=False) for n in ('evidence.json', 'boundary.html')))"
 ```
 
 Check the latest recorded Lean evidence (runs no Lean), then lint and build.

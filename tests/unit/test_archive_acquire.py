@@ -1,4 +1,5 @@
 from datetime import UTC, datetime
+import gzip
 import hashlib
 import io
 import tarfile
@@ -38,7 +39,12 @@ def tree(files=FILES):
 
 def tarball(files=FILES, prefix="repo-abc/") -> bytes:
     buffer = io.BytesIO()
-    with tarfile.open(fileobj=buffer, mode="w:gz") as tar:
+    # WHY: a fixed gzip mtime, so two calls give the same bytes even when
+    # they fall in different seconds.
+    with (
+        gzip.GzipFile(fileobj=buffer, mode="wb", mtime=0) as gz,
+        tarfile.open(fileobj=gz, mode="w") as tar,
+    ):
         tar.addfile(tarfile.TarInfo(prefix.rstrip("/")))
         for path, data in files.items():
             info = tarfile.TarInfo(prefix + path)

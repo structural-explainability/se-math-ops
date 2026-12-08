@@ -53,6 +53,6 @@ Progress:
   transcendental (a shared step under different labels). It also records
   which steps the sources name, each proof's own part and boundary, other
   forms of the listed facts, whose work each closure stands on and
-  when it entered, and four tool pairs, with a page of two views.
+  when it entered, and four tool pairs, with pages that draw them.
 
 There are no completion deadlines.
