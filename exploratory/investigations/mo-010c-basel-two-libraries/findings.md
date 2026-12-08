@@ -661,6 +661,52 @@ Reading: where the two lists name the same form of a theorem, the two
 proofs use the same tool. Where they name different forms, the tool
 differs too, and for Taylor the sources say why.
 
+## 13. Two views: shoulders over time, and reach
+
+`views.py` draws two charts in one self-contained page,
+`runs/views-v1/views.html`, from its own evidence
+(`runs/views-v1/evidence.json`). The page uses the observatory's
+shared style, with a table view for each chart.
+
+**Shoulders over time.** For each matched theorem the chart shows the
+share of its proof closure credited by each date. In set.mm each
+assertion counts at the month of its first `contributed` note. In Mathlib
+each declaration in the extracted roots counts at its module's copyright
+year. The two clocks differ. A set.mm date belongs to the statement
+itself. A Mathlib year belongs to the module and gives the year the
+header records, which can predate mathlib itself (begun in 2017). Neither
+date tells when the mathematics was found.
+
+| Before the theorem itself entered | set.mm                          | Mathlib                           |
+| --------------------------------- | ------------------------------- | --------------------------------- |
+| Basel (#14)                       | 69.7% (before `basel`, 2014-07) | 89.5% (before `ZetaValues`, 2022) |
+| Median of 69 (range)              | 77% (33–94%)                    | 78% (0–99.6%)                     |
+| Closure without a date            | none                            | none in the roots                 |
+
+Basel's set.mm closure begins with five statements dated 1992-09 and
+reaches 39% by mid-2005. In Mathlib, 16% of Basel's closure sits in modules
+dated before 2017.
+
+The five lowest set.mm shares belong to theorems entered between 1994
+and 2004, with #63 Cantor lowest at 33%. Theorems entered before 2005 have
+a median of 53% (7 theorems), and those entered from 2015 on 83% (31). A
+closure can hold statements dated after the theorem itself, because the
+records give each proof as it stands now, after its revisions.
+
+Reading: by the time a listed theorem entered either library, most of what
+its current proof stands on was already there.
+
+**Reach matrix.** Rows are the proofs and columns the listed theorems their
+closures reach, through designated declarations as in section 3: 148
+pairs in set.mm only, 115 in Mathlib only, 104 in both. Each cell is
+divided along its diagonal: set.mm marks the upper-left triangle and
+Mathlib the lower-right, so a full square means both and position
+carries the library as well as color. The two solid set.mm columns are
+Schröder–Bernstein (#25) and Cantor (#63), as in section 3. The three
+reaches section 9 recovers through other forms are not drawn.
+
+The page embeds the evidence's hash and its input hashes in its footer.
+
 ## Summary
 
 | Question                                           | Result                                                           |
@@ -676,6 +722,7 @@ differs too, and for Taylor the sources say why.
 | People credited across the 69 closures             | 78 in set.mm (45 in all); 247 Mathlib module authors (2 in all)  |
 | A listed tool used in both libraries               | 2 of 4 pairs, where both state the theorem in the same form      |
 | Listed reach, all 69 theorems                      | 252 set.mm, 219 Mathlib, 104 in both                             |
+| Closure in place before the theorem entered        | median 77% set.mm, 78% Mathlib (Basel: 70%, 90%)                 |
 
 The two libraries' own theorem lists give the correspondence that R-5
 needs. Reach through the other listed theorems shows each formalization's
@@ -729,5 +776,8 @@ compares, run twice, pass.
 - A restatement test for Mathlib (section 10) needs declaration types,
   which the dependency run does not record; a later Lean run could add
   them.
+- The other planned views (section 13): each proof's own part and boundary
+  (Leibniz first), witness paths as strips colored by library area, and
+  the four tool pairs side by side.
 - Per-declaration credit in Mathlib (section 11) would need the
   repository's history, which the pinned snapshot does not include.

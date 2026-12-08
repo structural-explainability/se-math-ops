@@ -35,7 +35,9 @@ differ:
   docstrings;
 - who is credited across each matched proof's closure;
 - four pairs where one listed theorem is a tool for another, in both
-  libraries.
+  libraries;
+- two views: shoulders over time (credit dates across each closure) and
+  the reach matrix.
 
 Scope:
 
