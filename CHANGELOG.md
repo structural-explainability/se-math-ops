@@ -166,7 +166,10 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   with Mathlib. In Mathlib, other forms are mostly derived from the listed
   declaration and add no reach. Across the 69 closures, 78 people are
   credited in set.mm (45 in every closure) and 247 Mathlib module authors
-  (2 in every closure).
+  (2 in every closure). In four pairs where one listed theorem is a tool
+  for another, both libraries use the tool when they state the theorem
+  in the same form (Heron, area of a circle) and not otherwise (Ptolemy,
+  Taylor).
 
 - MO-009A: the largest 14-proof family belongs to a 16-case construction;
   uniform endpoints and symmetry wrappers show where identical-reference

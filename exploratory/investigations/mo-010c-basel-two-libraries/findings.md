@@ -617,8 +617,49 @@ Reading: the two lists name different forms of Taylor's theorem, little-o
 in set.mm and explicit remainders in Mathlib. For the little-o form both
 libraries argue by induction on `n`, and they differ in the step: set.mm
 takes L'Hôpital's rule, as its comment says, and Mathlib a lemma from its
-mean value module. Its own comment also records a cost of the choice: the
-restriction to ` RR `, inherited from set.mm's L'Hôpital.
+mean value module. set.mm's comment also records a cost of its choice:
+the restriction to ` RR `, inherited from its proof of L'Hôpital's rule.
+
+### The area of a circle (#9) and the FTC (#15)
+
+| Library | Tool reached | Where                                                                                         |
+| ------- | ------------ | --------------------------------------------------------------------------------------------- |
+| set.mm  | yes          | `areacirc` uses `ftc2nc`, a choice-free restatement of `ftc2` (section 9)                     |
+| Mathlib | yes          | `area_disc` uses `integral_eq_sub_of_hasDerivAt_of_le`, one step above the listed declaration |
+
+- set.mm, `areacirc` (Brendan Leahy): "The area of a circle of radius
+  ` R ` is ` _pi x. R ^ 2 ` ." Its lemmas, all his, include
+  `areacirclem5`, "Finding the cross-section of a circle",
+  `areacirclem1`, "Antiderivative of cross-section of circle", and
+  `areacirclem3`, "Integrability of cross-section of circle".
+- Mathlib, `Theorems100.area_disc` (`Archive.Wiedijk100Theorems.AreaOfACircle`,
+  James Arthur, Benjamin Davidson, Andrew Souther). The module header
+  describes the route: represent the area as an integral, show that
+  `fun x => 2 * sqrt (r ^ 2 - x ^ 2)` is "equal to the derivative of
+  `fun x => r ^ 2 * arcsin (x / r) + x * sqrt (r ^ 2 - x ^ 2)`", "then
+  apply the second fundamental theorem of calculus with those facts". It
+  names the tool, `intervalIntegral.integral_eq_sub_of_hasDerivAt_of_le`,
+  "the second fundamental theorem of calculus". That declaration's own
+  docstring begins "Fundamental theorem of calculus-2", and it uses the
+  listed `integral_eq_sub_of_hasDeriv_right_of_le`.
+
+Both proofs integrate the cross-section of the circle, find an
+antiderivative and apply part two of the FTC. Each uses a form of it one
+step from the declaration its list names. The match therefore needs both
+section 9's other forms and a path, not the boundary of section 7 alone.
+
+### Across the four pairs
+
+| Pair                     | Same statement form               | Tool used in both              |
+| ------------------------ | --------------------------------- | ------------------------------ |
+| Ptolemy and chords       | no (sines; distances)             | no, Mathlib only               |
+| Heron and law of cosines | yes                               | yes                            |
+| Taylor and L'Hôpital     | no (little-o; explicit remainder) | no, set.mm only                |
+| Area of a circle and FTC | yes                               | yes, each through another form |
+
+Reading: where the two lists name the same form of a theorem, the two
+proofs use the same tool. Where they name different forms, the tool
+differs too, and for Taylor the sources say why.
 
 ## Summary
 
@@ -633,6 +674,7 @@ restriction to ` RR `, inherited from set.mm's L'Hôpital.
 | Listed theorems used at a proof's boundary         | 10 in set.mm, 5 in Mathlib (of 257 and 245 reached)              |
 | Listed facts reached only under other labels       | 3 in set.mm, one shared with Mathlib; none found in Mathlib      |
 | People credited across the 69 closures             | 78 in set.mm (45 in all); 247 Mathlib module authors (2 in all)  |
+| A listed tool used in both libraries               | 2 of 4 pairs, where both state the theorem in the same form      |
 | Listed reach, all 69 theorems                      | 252 set.mm, 219 Mathlib, 104 in both                             |
 
 The two libraries' own theorem lists give the correspondence that R-5
@@ -678,10 +720,12 @@ compares, run twice, pass.
 
 - The same focus and witness paths for other matched theorems whose
   sources name their steps.
-- The boundaries of matched pairs side by side: which stated steps each
-  library's proof calls directly, for theorems beyond Leibniz.
-- The 15 direct uses read against their sources, where the text says why
-  one theorem is used for another.
+- The remaining direct uses of section 7 read against their sources, as
+  section 12 does for four pairs; first those where only one library
+  uses the tool.
+- Whether "same statement form, same tool" (section 12) holds beyond
+  four pairs. That needs a record of each listed statement's form, read
+  from the sources.
 - A restatement test for Mathlib (section 10) needs declaration types,
   which the dependency run does not record; a later Lean run could add
   them.
