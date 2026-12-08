@@ -32,6 +32,7 @@ nav = [
         { "Overview" = "en/observatory.md" },
         { "Metamath Inventory" = "en/explore/metamath/index.md" },
         { "Mathlib Inventory" = "en/explore/mathlib/index.md" },
+        { "Basel in Two Libraries" = "en/explore/basel/index.md" },
     ] },
     { "Investigations" = [
         { "Overview" = "en/investigations.md" },

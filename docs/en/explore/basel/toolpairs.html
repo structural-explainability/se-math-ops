@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MO-010C tool pairs: one theorem as a tool for another</title>
+<style>.viz-root {
+  color-scheme: light;
+  --surface-1: #ffffff; --page: #f9f9f9;
+  --text-primary: #191919; --text-secondary: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10);
+  --series-1: #257de0; --series-2: #f47230; --wash: rgba(37,125,224,0.08);
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --surface-1: #191919; --page: #0b0b0b;
+    --text-primary: #efefef; --text-secondary: #9c9c9c;
+    --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+    --series-1: #338ced; --series-2: #e76624; --wash: rgba(51,140,237,0.12);
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --surface-1: #191919; --page: #0b0b0b;
+  --text-primary: #efefef; --text-secondary: #9c9c9c;
+  --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+  --series-1: #338ced; --series-2: #e76624; --wash: rgba(51,140,237,0.12);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.viz-root {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--page); color: var(--text-primary);
+  padding: 16px; line-height: 1.4; font-size: 14px;
+}
+h1 { font-size: 20px; margin: 0 0 4px; }
+h2 { font-size: 16px; margin: 0 0 4px; }
+.sub { color: var(--text-secondary); margin: 0 0 12px; }
+.card {
+  background: var(--surface-1); border: 1px solid var(--border);
+  border-radius: 8px; padding: 14px 16px; margin-bottom: 14px;
+}
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; }
+.tile .v { font-size: 22px; font-weight: 600; }
+.tile .k { color: var(--text-secondary); font-size: 12px; }
+.crumbs { margin: 6px 0 10px; color: var(--text-secondary); }
+.crumbs button { all: unset; cursor: pointer; color: var(--series-1); }
+.crumbs button:focus-visible, .row:focus-visible { outline: 2px solid var(--series-1); outline-offset: 2px; }
+.explorer { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px; }
+@media (max-width: 760px) { .explorer { grid-template-columns: 1fr; } }
+.row {
+  display: grid; grid-template-columns: minmax(0, 1fr) 70px; gap: 8px;
+  align-items: center; padding: 4px 6px; border-radius: 4px; cursor: pointer;
+}
+.row:hover { background: var(--wash); }
+.row .name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.row .bar { height: 6px; border-radius: 0 4px 4px 0; background: var(--series-1); margin-top: 3px; }
+.row .num { text-align: right; font-variant-numeric: tabular-nums; color: var(--text-secondary); }
+.row.leaf { cursor: default; }
+.side h3 { font-size: 13px; margin: 10px 0 4px; color: var(--text-secondary); font-weight: 600; }
+.side ol { margin: 0; padding-left: 20px; }
+a { color: var(--series-1); }
+.legend { display: flex; gap: 14px; color: var(--text-secondary); font-size: 12px; margin: 4px 0 6px; }
+.sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+svg text { fill: var(--text-secondary); font-size: 11px; font-family: inherit; }
+.tip {
+  position: fixed; pointer-events: none; background: var(--surface-1); color: var(--text-primary);
+  border: 1px solid var(--border); border-radius: 6px; padding: 6px 8px; font-size: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); display: none; z-index: 10; max-width: 280px;
+}
+.controls { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+select, input[type=search] {
+  font: inherit; padding: 4px 8px; border-radius: 6px; border: 1px solid var(--axis);
+  background: var(--surface-1); color: var(--text-primary);
+}
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+th { color: var(--text-secondary); font-weight: 600; }
+td.n { text-align: right; font-variant-numeric: tabular-nums; }
+.muted { color: var(--text-secondary); }
+.math { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--text-secondary); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
+details summary { cursor: pointer; color: var(--text-secondary); }
+
+.mult { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
+.panel { all: unset; display: block; cursor: pointer; border: 1px solid var(--border);
+  border-radius: 6px; padding: 4px 6px 2px; background: var(--surface-1); }
+.panel:hover { background: var(--wash); }
+.panel[aria-pressed="true"] { outline: 2px solid var(--text-secondary); }
+.panel:focus-visible { outline: 2px solid var(--series-1); outline-offset: 2px; }
+.panel .t { font-size: 11px; color: var(--text-secondary); white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis; }
+.cap { color: var(--text-secondary); font-size: 12px; margin: 6px 0 0; }
+.cap code { font-size: 11px; word-break: break-all; }
+svg .gridline { stroke: var(--grid); stroke-width: 1; }
+svg .axisline { stroke: var(--axis); stroke-width: 1; }
+svg .ref { stroke: var(--axis); stroke-width: 1; stroke-dasharray: 3 3; }
+svg .s1 { stroke: var(--series-1); }
+svg .s2 { stroke: var(--series-2); }
+svg .f1 { fill: var(--series-1); }
+svg .f2 { fill: var(--series-2); }
+svg .cross { stroke: var(--text-secondary); stroke-width: 1; }
+svg .diag { fill: var(--grid); }
+svg .hit { fill: transparent; }
+svg .ink { fill: var(--text-primary); }
+
+svg .dot1 { fill: var(--series-1); stroke: var(--surface-1); stroke-width: 2; }
+svg .dot2 { fill: var(--series-2); stroke: var(--surface-1); stroke-width: 2; }
+svg .ring1 { fill: var(--surface-1); stroke: var(--series-1); stroke-width: 2.5; }
+svg .ring2 { fill: var(--surface-1); stroke: var(--series-2); stroke-width: 2.5; }
+svg .band { fill: var(--wash); }
+.ring { display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+  border: 2px solid var(--text-secondary); vertical-align: -1px; margin-right: 4px; }
+.dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%;
+  vertical-align: -2px; margin-right: 4px; }
+td.route { font-family: ui-monospace, Consolas, monospace; font-size: 11px; word-break: break-all; }
+td.nw { white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="viz-root">
+<h1>MO-010C: one theorem as a tool for another</h1>
+<p class="sub">Four pairs from findings section 12. For each, how many references separate
+the proof's own part from the tool, in each library: 1 when the proof's own part uses
+the tool directly. A filled dot reaches the tool's designated declaration; a ring reaches
+another form of it (set.mm's other forms, section 9) first.</p>
+<div class="card">
+  <div class="legend" id="legend"></div>
+  <div id="chart" style="overflow-x:auto"></div>
+  <p class="cap">"Same statement form" is investigator reading (findings section 12): whether
+  the two libraries' lists name the same form of the proved theorem. It is not computed from
+  the records.</p>
+</div>
+<div class="card">
+  <h2>Table view</h2>
+  <div id="table"></div>
+</div>
+<p class="cap" id="prov"></p>
+<div class="tip" id="tip" role="tooltip"></div>
+</div>
+<script type="application/json" id="data">{"evidence_sha256":"bceca7c442a688433f4b710ee183158ff46186f3807c3b31077d0fe900a1a30d","inputs":{"snapshot-v1 evidence.json":"27b10d11cb8cf857518d35adcd745d2f7e5239f54acf6653da43cf29590b734a","family-v1 evidence.json":"767f1e66d5b014e3e064ecbe8f24a5a5864725c0bca2abc039cf71aa00da6b18","pairs-v1 evidence.json":"655011021386b7e20d2df8ee0f5850bb2d1fa9d30814381824e96f199f4811e2"},"pairs":[{"proof":95,"proof_title":"Ptolemy’s Theorem","tool":55,"tool_title":"Product of Segments of Chords","same_statement_form":"no (sines; distances)","setmm":{"proof_start":"ptolemy","steps":null,"route":[],"reached":null,"designated":null,"tool_declarations":["chordthm","chordthmALT"]},"mathlib":{"proof_start":"EuclideanGeometry.mul_dist_add_mul_dist_eq_mul_dist_of_cospherical","steps":1,"route":["EuclideanGeometry.mul_dist_add_mul_dist_eq_mul_dist_of_cospherical","EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi"],"reached":"EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi","designated":true,"tool_declarations":["EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi"]}},{"proof":57,"proof_title":"Heron’s Formula","tool":94,"tool_title":"The Law of Cosines","same_statement_form":"yes","setmm":{"proof_start":"heron","steps":1,"route":["heron","lawcos"],"reached":"lawcos","designated":true,"tool_declarations":["lawcos"]},"mathlib":{"proof_start":"Affine.Triangle.volume_eq_sqrt_mul_sub_mul_sub_mul_sub","steps":2,"route":["EuclideanGeometry.mul_sin_eq_sqrt_mul_sub_mul_sub_mul_sub","EuclideanGeometry.law_cos","EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle"],"reached":"EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle","designated":true,"tool_declarations":["EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle"]}},{"proof":35,"proof_title":"Taylor’s Theorem","tool":64,"tool_title":"L’Hopital’s Rule","same_statement_form":"no (little-o; explicit remainder)","setmm":{"proof_start":"taylth","steps":1,"route":["taylthlem2","lhop"],"reached":"lhop","designated":true,"tool_declarations":["lhop"]},"mathlib":{"proof_start":"taylor_mean_remainder_lagrange","steps":null,"route":[],"reached":null,"designated":null,"tool_declarations":["deriv.lhopital_zero_nhds"]}},{"proof":9,"proof_title":"The Area of a Circle","tool":15,"tool_title":"Fundamental Theorem of Integral Calculus","same_statement_form":"yes","setmm":{"proof_start":"areacirc","steps":1,"route":["areacirc","ftc2nc"],"reached":"ftc2nc","designated":false,"tool_declarations":["dvrelog2","ftc1","ftc2","ftc2ditg","ftc2nc"]},"mathlib":{"proof_start":"Theorems100.area_disc","steps":2,"route":["Theorems100.area_disc","intervalIntegral.integral_eq_sub_of_hasDerivAt_of_le","intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le"],"reached":"intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le","designated":true,"tool_declarations":["intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le","intervalIntegral.integral_hasStrictDerivAt_of_tendsto_ae_right"]}}]}</script>
+<script>
+const D = JSON.parse(document.getElementById("data").textContent);
+const NS = "http://www.w3.org/2000/svg";
+const tip = document.getElementById("tip");
+function el(tag, attrs = {}, ...kids) {
+  const e = tag.startsWith("svg:") ? document.createElementNS(NS, tag.slice(4)) : document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) { if (k === "text") e.textContent = v; else e.setAttribute(k, v); }
+  for (const c of kids) e.append(c);
+  return e;
+}
+function showTip(ev, html) {
+  tip.innerHTML = html; tip.style.display = "block";
+  const x = Math.min(ev.clientX + 12, window.innerWidth - tip.offsetWidth - 8);
+  tip.style.left = x + "px"; tip.style.top = (ev.clientY + 12) + "px";
+}
+function hideTip() { tip.style.display = "none"; }
+window.addEventListener("scroll", hideTip, { passive: true });
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const LIBS = [["setmm", "set.mm", 1], ["mathlib", "Mathlib", 2]];
+
+const legend = document.getElementById("legend");
+for (const [, name, k] of LIBS) legend.append(el("span", {}, el("span", { class: "dot", style: `background:var(--series-${k})` }), name));
+legend.append(el("span", {}, el("span", { class: "ring" }), "reaches another form first"));
+
+const P = D.pairs, LW = 290, RW = 230, ROW = 56, TOP = 34;
+const COLS = [[1, "1 (direct)"], [2, "2"], [null, "not reached"]];
+const CW = 96, W = LW + COLS.length * CW + RW, H = TOP + P.length * ROW + 6;
+const svg = el("svg:svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: "img",
+  "aria-label": "References from each proof's own part to its tool, set.mm and Mathlib" });
+const cx = s => LW + COLS.findIndex(c => c[0] === s) * CW + CW / 2;
+svg.append(el("svg:text", { x: LW + 1.5 * CW, y: 12, "text-anchor": "middle", text: "References from the proof's own part to the tool" }));
+COLS.forEach(([s, label], i) => {
+  svg.append(el("svg:text", { x: LW + i * CW + CW / 2, y: 28, "text-anchor": "middle", text: label }));
+  svg.append(el("svg:line", { x1: LW + i * CW + CW / 2, x2: LW + i * CW + CW / 2, y1: TOP, y2: H - 6, class: "gridline" }));
+});
+svg.append(el("svg:line", { x1: LW + 2 * CW, x2: LW + 2 * CW, y1: 18, y2: H - 6, class: "ref" }));
+svg.append(el("svg:text", { x: LW + COLS.length * CW + 12, y: 28, text: "Same statement form" }));
+P.forEach((p, i) => {
+  const y = TOP + i * ROW;
+  if (i % 2 === 0) svg.append(el("svg:rect", { x: 0, y, width: W, height: ROW, class: "band" }));
+  svg.append(el("svg:text", { x: 8, y: y + 22, class: "ink", text: `#${p.proof} ${p.proof_title}` }));
+  svg.append(el("svg:text", { x: 8, y: y + 40, text: `tool: #${p.tool} ${p.tool_title}` }));
+  svg.append(el("svg:text", { x: LW + COLS.length * CW + 12, y: y + 31, class: "ink", text: p.same_statement_form }));
+  LIBS.forEach(([lib, name, k], j) => {
+    const r = p[lib], yy = y + 20 + j * 16;
+    const ring = r.designated === false;
+    const c = el("svg:circle", { cx: cx(r.steps), cy: yy, r: ring ? 5 : 6, class: (ring ? "ring" : "dot") + k });
+    const route = r.route.length ? r.route.map(esc).join(" → ") : "the proof's closure does not reach it";
+    const what = r.steps === null ? "not reached" : `${r.steps} reference${r.steps > 1 ? "s" : ""}` + (ring ? `; reaches another form, <code>${esc(r.reached)}</code>` : "");
+    c.addEventListener("pointermove", ev => showTip(ev, `<b>${name}</b>: ${what}<div class="muted">from <code>${esc(r.proof_start)}</code></div><div class="math">${route}</div>`));
+    c.addEventListener("pointerleave", hideTip);
+    svg.append(c);
+  });
+});
+document.getElementById("chart").append(svg);
+
+const tbl = el("table", {}, el("tr", {}, ...["Pair", "Library", "References", "Tool declaration reached", "Route from the proof's own part", "Same statement form (reading)"].map(t => el("th", { text: t }))));
+for (const p of P) for (const [lib, name] of LIBS) {
+  const r = p[lib];
+  tbl.append(el("tr", {}, el("td", { class: "nw", text: `#${p.proof} / #${p.tool}` }), el("td", { class: "nw", text: name }),
+    el("td", { text: r.steps === null ? "not reached" : String(r.steps) }),
+    el("td", { class: "route", text: r.reached ? r.reached + (r.designated ? " (designated)" : " (another form)") : "" }),
+    el("td", { class: "route", text: r.route.join(" → ") }), el("td", { text: p.same_statement_form })));
+}
+document.getElementById("table").append(tbl);
+document.getElementById("prov").innerHTML = "Evidence: <code>runs/toolpairs-v1/evidence.json</code> sha256 <code>" + D.evidence_sha256 +
+  "</code>. Inputs: " + Object.entries(D.inputs).map(([k, v]) => `${esc(k)} <code>${v.slice(0, 12)}…</code>`).join(", ") +
+  ". set.mm is CC0; Mathlib is Apache-2.0.";
+</script>
+</body>
+</html>

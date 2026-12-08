@@ -5,15 +5,16 @@ Every mark should lead back to the evidence behind it.
 
 ## Views
 
-| View                                            | Purpose                                                                                                                            | Status                                       |
-| ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
-| [Metamath inventory](explore/metamath/index.md) | Sections, attribution timeline, citation within proofs, proof sizes, hypothesis counts                                             | **Implemented** (actual data)                |
-| [Mathlib inventory](explore/mathlib/index.md)   | Library directories, imports between areas, modules many others depend on, import depth, authors, cited works, well-known theorems | **Implemented** (actual data)                |
-| Dependency graph                                | Navigate proof references around a statement                                                                                       | Proposed (data exists in `statements.jsonl`) |
-| Provenance network                              | Contributors, antecedents and statements                                                                                           | Proposed                                     |
-| Semantic landscape                              | Embedding neighborhoods of statements and comments                                                                                 | Proposed                                     |
-| Structural landscape                            | Candidate mechanisms and their occurrences                                                                                         | Proposed                                     |
-| Composition network                             | Potentially compatible combinations                                                                                                | Proposed                                     |
+| View                                             | Purpose                                                                                                                            | Status                                       |
+| ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
+| [Metamath inventory](explore/metamath/index.md)  | Sections, attribution timeline, citation within proofs, proof sizes, hypothesis counts                                             | **Implemented** (actual data)                |
+| [Mathlib inventory](explore/mathlib/index.md)    | Library directories, imports between areas, modules many others depend on, import depth, authors, cited works, well-known theorems | **Implemented** (actual data)                |
+| [Basel in two libraries](explore/basel/index.md) | MO-010C: shoulders over time, reach, a proof's own part and boundary, witness paths, tool pairs, set.mm and Mathlib side by side   | **Implemented** (exploratory record)         |
+| Dependency graph                                 | Navigate proof references around a statement                                                                                       | Proposed (data exists in `statements.jsonl`) |
+| Provenance network                               | Contributors, antecedents and statements                                                                                           | Proposed                                     |
+| Semantic landscape                               | Embedding neighborhoods of statements and comments                                                                                 | Proposed                                     |
+| Structural landscape                             | Candidate mechanisms and their occurrences                                                                                         | Proposed                                     |
+| Composition network                              | Potentially compatible combinations                                                                                                | Proposed                                     |
 
 ## Design Rules
 

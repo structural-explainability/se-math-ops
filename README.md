@@ -12,19 +12,35 @@
 
 ## Purpose
 
-Math Ops investigates mathematical mechanisms, their decomposition,
-correspondence, composition, and reuse across domains.
+Math Ops explores how mathematical knowledge is organized:
+how results are built from one another, decomposed and reused,
+and how the same mathematics is formalized in different libraries.
 
-The project brings together mathematical knowledge, applied data analytics,
-artificial intelligence, knowledge graphs, and formal verification
-to develop open instruments for mathematical exploration and discovery.
+It acquires public corpora (Metamath set.mm and Mathlib) at pinned versions,
+records their structure with contributor attribution preserved,
+and draws it in interactive pages where every mark leads back to its evidence.
 
-We seek to illuminate the structures underlying mathematics and
-explore possibilities.
+## Explore
+
+Two libraries, one list of theorems: how set.mm and Mathlib prove the
+69 theorems both formalize from Freek Wiedijk's list of 100
+([all views](https://structural-explainability.github.io/se-math-ops/en/explore/basel/);
+exploratory record MO-010C).
+
+| Whose work each proof stands on, and when it entered                                                                                                                                                                                                                                                                                                                           | A proof's own part and every reference out of it                                                                                                                                                                                                                                                                                                                                                     |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <a href="https://structural-explainability.github.io/se-math-ops/en/explore/basel/views.html"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screens/mo-010c-views-dark.png"><img src="docs/assets/screens/mo-010c-views-light.png" alt="Share of Basel's proof closure credited by each date, set.mm and Mathlib" width="100%"></picture></a>      | <a href="https://structural-explainability.github.io/se-math-ops/en/explore/basel/boundary.html"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screens/mo-010c-boundary-dark.png"><img src="docs/assets/screens/mo-010c-boundary-light.png" alt="Leibniz's series: the proof's own part and its references, set.mm and Mathlib side by side" width="100%"></picture></a> |
+| **One route through each library, step by step**                                                                                                                                                                                                                                                                                                                               | **One theorem as a tool for another**                                                                                                                                                                                                                                                                                                                                                                |
+| <a href="https://structural-explainability.github.io/se-math-ops/en/explore/basel/strips.html"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screens/mo-010c-strips-dark.png"><img src="docs/assets/screens/mo-010c-strips-light.png" alt="Witness paths for Basel, one strip per path, cells colored by library area" width="100%"></picture></a> | <a href="https://structural-explainability.github.io/se-math-ops/en/explore/basel/toolpairs.html"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screens/mo-010c-toolpairs-dark.png"><img src="docs/assets/screens/mo-010c-toolpairs-light.png" alt="Four tool pairs: references from each proof's own part to its tool" width="100%"></picture></a>                      |
+
+Corpus inventories:
+[Metamath set.mm](https://structural-explainability.github.io/se-math-ops/en/explore/metamath/) ·
+[Mathlib](https://structural-explainability.github.io/se-math-ops/en/explore/mathlib/).
 
 ## Research Questions
 
-- What recurring mechanisms can be discovered within mathematical arguments and constructions?
+- Do recurring mechanisms appear within mathematical arguments and constructions,
+  and how can they be recognized?
 - How can mechanisms be characterized, decomposed, and compared
   across different representations and mathematical domains?
 - What properties, relationships, and guarantees survive transformation and recomposition?
@@ -34,53 +50,67 @@ explore possibilities.
 The investigation does not presume a canonical taxonomy, unique decomposition,
 or finite set of fundamental mathematical operations.
 
+See [Research Questions](https://structural-explainability.github.io/se-math-ops/en/research-questions/).
+
+In this work, a **mechanism** is a candidate abstraction proposed by an investigator
+([Glossary](https://structural-explainability.github.io/se-math-ops/en/glossary/)).
+
 ## Approach
 
-The project combines complementary activities:
+Currently, we:
 
-- Acquisition and exploration of mathematical corpora.
-- Discovery and characterization of candidate mathematical mechanisms.
-- Structural correspondence and cross-domain analysis.
-- Decomposition, composition, and systematic exploration.
-- Interactive visualization of mathematical relationships.
-- Mathematical evaluation and formal verification.
-- Preservation of evidence, attribution, and provenance.
+- Acquire public corpora at pinned, hashed versions and record their structure
+  ([Corpora](https://structural-explainability.github.io/se-math-ops/en/corpus/)).
+- Replay the pinned Mathlib through Lean's kernel
+  ([Lean Verification](https://structural-explainability.github.io/se-math-ops/en/verification/)).
+- Preserve contributor attribution in the derived records.
+- Draw interactive views in which every mark leads back to its evidence
+  ([Observatory](https://structural-explainability.github.io/se-math-ops/en/observatory/)).
+- Record exploratory investigations with their scripts and evidence
+  ([Exploratory Records](https://structural-explainability.github.io/se-math-ops/en/investigations/exploratory/)).
 
-Exploratory investigations inform prospectively registered experiments.
+Future work:
 
-Prior work provides the foundation for methodological and computational advancements.
+- Characterize candidate mechanisms and compare them across
+  representations and domains; explore decomposition and composition.
+- Prospectively registered experiments, informed by the exploratory work.
+  None is registered yet.
 
-## Mathematical Observatory
+What works today: [Status](https://structural-explainability.github.io/se-math-ops/en/status/).
+What comes next: [Roadmap](https://structural-explainability.github.io/se-math-ops/en/roadmap/).
+The scholarship this builds on: [Prior Work](https://structural-explainability.github.io/se-math-ops/en/prior-work/).
 
-The project aims to develop an interactive mathematical observatory supporting exploration of:
+## Observatory
 
-| View                  | Purpose                                                       |
-| --------------------- | ------------------------------------------------------------- |
-| Mathematical corpora  | Explore statements, proofs, constructions, and dependencies.  |
-| Semantic landscapes   | Identify unexpected conceptual relationships.                 |
-| Structural landscapes | Investigate recurring mechanisms and correspondences.         |
-| Composition networks  | Explore potentially compatible mathematical constructions.    |
-| Knowledge graphs      | Represent mathematical knowledge and its relationships.       |
-| Provenance networks   | Illuminate scholarly contributions and intellectual ancestry. |
+Views built from acquired data:
 
-These complementary representations support investigation of
-known mathematical structures and potentially unexplored relationships.
+| View                                                                                                                       | What it shows                                                   |
+| -------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| [Metamath set.mm inventory](https://structural-explainability.github.io/se-math-ops/en/explore/metamath/)                  | Sections, credit over time, citation within proofs, proof sizes |
+| [Mathlib inventory](https://structural-explainability.github.io/se-math-ops/en/explore/mathlib/)                           | Library areas, imports between them, authors, cited works       |
+| [Basel in two libraries](https://structural-explainability.github.io/se-math-ops/en/explore/basel/) (exploratory, MO-010C) | set.mm and Mathlib proofs of the same theorems, side by side    |
+
+Further views are proposed; each view's status is on the
+[Observatory](https://structural-explainability.github.io/se-math-ops/en/observatory/) page.
 
 ## Collaborative Research
 
 Contributions, unsuccessful investigations, competing interpretations, and
 verified findings are valuable and part of the record.
 
+Run an [available investigation](https://structural-explainability.github.io/se-math-ops/en/investigations/available/)
+with your own agent, or see [Contribute](https://structural-explainability.github.io/se-math-ops/en/contribute/).
+
 ## Scientific Principles
 
 - Understand prior scholarship before claiming originality.
 - Distinguish observations, interpretations, and verified findings.
 - Preserve original evidence and competing explanations.
+- Preserve attribution throughout transformation.
+- Do not equate structural similarity with historical derivation.
+- Do not equate investigator agreement with correctness.
 - Make methods, implementations, and results inspectable and reproducible.
 - Develop open, extensible instruments for reuse and improvement.
-- Preserve attribution throughout transformation.
-
-Goals include the development of methodologies, implementations, and supporting research instruments.
 
 ## Related Resources
 
@@ -91,9 +121,8 @@ Goals include the development of methodologies, implementations, and supporting 
 
 ## Status
 
-Active development.
-
-The project is developing its research instruments, methodologies, and collaborative infrastructure.
+Active development. What works today, with evidence:
+[Status](https://structural-explainability.github.io/se-math-ops/en/status/).
 
 ## Citation
 
@@ -110,10 +139,6 @@ their respective licenses and attribution requirements.
 
 See [AI_USE.md](AI_USE.md) for information about
 the use of artificial intelligence in this project.
-
----
-
-Now, more than ever, _we stand on the shoulders of giants._
 
 ---
 

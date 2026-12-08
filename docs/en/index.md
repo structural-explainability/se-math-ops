@@ -18,6 +18,7 @@ and what does not.
 | If you want to                           | Go to                                                   |
 | ---------------------------------------- | ------------------------------------------------------- |
 | See actual data                          | [Metamath Inventory](explore/metamath/index.md)         |
+| Compare two libraries' proofs            | [Basel in Two Libraries](explore/basel/index.md)        |
 | Understand the questions                 | [Research Questions](research-questions.md)             |
 | Run an investigation with your own agent | [Available Investigations](investigations/available.md) |
 | Contribute                               | [Contribute](contribute.md)                             |
@@ -42,6 +43,12 @@ Results so far, each with preserved evidence:
   axioms, credited to their contributors (MO-009D).
 - Mathlib's declaration references agree with all 4,761 deprecated
   aliases whose contributors named a replacement (MO-010A).
+
+Exploratory work, open and still being revised, draws the two libraries
+side by side: whose work each proof stands on and when it entered, which
+listed theorems each proof reaches, and where the proofs of the same
+theorem part ways ([Basel in Two Libraries](explore/basel/index.md),
+MO-010C).
 
 ## Principles
 
