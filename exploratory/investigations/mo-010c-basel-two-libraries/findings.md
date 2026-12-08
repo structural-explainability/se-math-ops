@@ -742,6 +742,40 @@ syntax, automation. The references alone do not single out the stated
 steps; where they are picked out, the sources' own text does it
 (section 6).
 
+## 15. Witness paths by library area, drawn
+
+`strips.py` draws section 5's witness paths for Basel and Leibniz
+(`runs/strips-v1/strips.html`, evidence `runs/strips-v1/evidence.json`).
+There is one strip per path and one cell per step. Each cell is colored
+by where the step sits in its library: for set.mm, the part of the
+database; for Mathlib, the module area. Section 6's record of which
+steps the source text names is shown as an outline. Each library's areas
+are its own and are not matched across libraries.
+
+| Witness paths              | Basel set.mm | Basel Mathlib | Leibniz set.mm | Leibniz Mathlib |
+| -------------------------- | -----------: | ------------: | -------------: | --------------: |
+| Paths                      |            7 |            11 |              6 |              12 |
+| Steps per path, median     |            7 |            13 |            7.5 |            10.5 |
+| Steps per path, range      |       6 – 11 |        6 – 22 |          6 – 9 |          5 – 25 |
+| Areas per path, range      |        1 – 3 |         2 – 6 |          2 – 4 |           1 – 4 |
+| Steps named by source text |      24 / 55 |       2 / 150 |         7 / 45 |         2 / 159 |
+
+Basel's set.mm paths start in "BASIC REAL AND COMPLEX FUNCTIONS"; five
+of the seven leave it, for "REAL AND COMPLEX NUMBERS", analysis or set
+theory. Most of their outlined cells are the first steps, through the
+`basel` lemma family. Basel's Mathlib paths start in `NumberTheory`
+(`ZetaValues`); ten of the eleven then pass through `Analysis` before
+other areas. In both Mathlib proofs the only outlined cell is
+`CommRing.orzechProperty` (`RingTheory`), named up from the
+`LinearAlgebra` step before it, on the two paths to #80 (section 6).
+
+Reading: the strips show, path by path, the gap section 6 counts. The
+set.mm text names many of the first steps down from Basel and a few from
+Leibniz. The Mathlib text names none of the argument's steps, and its
+witness paths are longer and cross more areas. Each strip is one
+shortest path among many, so it shows where a route can run, not the
+route the authors had in mind.
+
 ## Summary
 
 | Question                                           | Result                                                           |
@@ -759,6 +793,7 @@ steps; where they are picked out, the sources' own text does it
 | Listed reach, all 69 theorems                      | 252 set.mm, 219 Mathlib, 104 in both                             |
 | Closure in place before the theorem entered        | median 77% set.mm, 78% Mathlib (Basel: 70%, 90%)                 |
 | Size of a proof's boundary (distinct targets)      | median 158 set.mm, 190 Mathlib; Leibniz: 287 and 328             |
+| Witness path steps named by source text            | Basel 24/55 set.mm, 2/150 Mathlib; Leibniz 7/45, 2/159           |
 
 The two libraries' own theorem lists give the correspondence that R-5
 needs. Reach through the other listed theorems shows each formalization's
@@ -812,7 +847,6 @@ compares, run twice, pass.
 - A restatement test for Mathlib (section 10) needs declaration types,
   which the dependency run does not record; a later Lean run could add
   them.
-- The other planned views: witness paths as strips colored by library
-  area, and the four tool pairs side by side.
+- The other planned view: the four tool pairs side by side.
 - Per-declaration credit in Mathlib (section 11) would need the
   repository's history, which the pinned snapshot does not include.

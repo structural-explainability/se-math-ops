@@ -1,0 +1,3349 @@
+{
+ "schema": "se-math-ops/mo-010c-strips/0.1.0",
+ "semantics": "The witness paths of paths.py for Basel and Leibniz, each step with its library area (set.mm: part of the database; Mathlib: module area) and named.py's record of whether the source text names it. Areas are each library's own divisions, not matched across libraries.",
+ "input_sha256": {
+  "statements.jsonl": "f936dd392f2727829fe99b80db5afb32486c344869a2fa3c2fd8dc1c2c8b01f7",
+  "sections.json": "96bfaa10a77293a8c9238905ace672032cfb0f0a4485e15a2eb00f83b7d14fa1",
+  "modules.jsonl": "83edbc28ae6e6a2c3b0b40412074bcb1c88c1794721fd49f51985793457bbb43",
+  "snapshot-v1 evidence.json": "27b10d11cb8cf857518d35adcd745d2f7e5239f54acf6653da43cf29590b734a",
+  "paths-v1 evidence.json": "7ae700d326baf229276e763823de5f9f0f5b2a4025ad4f9b7b452ef76a3bd1bc",
+  "named-v1 evidence.json": "bfe39e042e996467878e240e690495af65bd0368d5a1c641d968742793bcf551"
+ },
+ "code_sha256": {
+  "strips.py": "4159f7a128afe8dead8cba0fcc5081beb0c6d1c69c03909e90a00b1cc7bdb036",
+  "views.py": "836e0928e90cd6e3db850456dfc6510737bd1ec5522fefa3d3d64e5d231a95de",
+  "two_libraries.py": "b93ee37887498236fd732d4919268935f98a0ea4b48c6d4b53f8a206252b4762"
+ },
+ "legend": {
+  "setmm": [
+   {
+    "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+    "cells": 55,
+    "slot": 1
+   },
+   {
+    "area": "REAL AND COMPLEX NUMBERS",
+    "cells": 26,
+    "slot": 2
+   },
+   {
+    "area": "ZF (ZERMELO-FRAENKEL) SET THEORY",
+    "cells": 10,
+    "slot": 3
+   },
+   {
+    "area": "BASIC REAL AND COMPLEX ANALYSIS",
+    "cells": 8,
+    "slot": 4
+   },
+   {
+    "area": "ELEMENTARY NUMBER THEORY",
+    "cells": 1,
+    "slot": 5
+   }
+  ],
+  "mathlib": [
+   {
+    "area": "Analysis",
+    "cells": 168,
+    "slot": 1
+   },
+   {
+    "area": "NumberTheory",
+    "cells": 56,
+    "slot": 2
+   },
+   {
+    "area": "MeasureTheory",
+    "cells": 27,
+    "slot": 3
+   },
+   {
+    "area": "SetTheory",
+    "cells": 24,
+    "slot": 4
+   },
+   {
+    "area": "RingTheory",
+    "cells": 12,
+    "slot": 5
+   },
+   {
+    "area": "LinearAlgebra",
+    "cells": 8,
+    "slot": 6
+   },
+   {
+    "area": "Data",
+    "cells": 4,
+    "slot": 7
+   },
+   {
+    "area": "other",
+    "cells": 10,
+    "slot": 0,
+    "members": [
+     "Logic",
+     "Algebra",
+     "Combinatorics",
+     "Topology"
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "14 setmm": {
+   "paths": 7,
+   "steps": [
+    7,
+    11,
+    7,
+    10,
+    6,
+    8,
+    6
+   ],
+   "areas_per_path": [
+    2,
+    3,
+    1,
+    2,
+    2,
+    1,
+    2
+   ],
+   "area_changes_per_path": [
+    1,
+    2,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "cells": 55,
+   "named_cells": 24,
+   "start_area": "BASIC REAL AND COMPLEX FUNCTIONS"
+  },
+  "14 mathlib": {
+   "paths": 11,
+   "steps": [
+    13,
+    15,
+    19,
+    13,
+    10,
+    22,
+    6,
+    18,
+    13,
+    6,
+    15
+   ],
+   "areas_per_path": [
+    4,
+    5,
+    6,
+    5,
+    3,
+    2,
+    3,
+    3,
+    2,
+    2,
+    3
+   ],
+   "area_changes_per_path": [
+    3,
+    4,
+    5,
+    4,
+    2,
+    1,
+    2,
+    2,
+    1,
+    1,
+    3
+   ],
+   "cells": 150,
+   "named_cells": 2,
+   "start_area": "NumberTheory"
+  },
+  "26 setmm": {
+   "paths": 6,
+   "steps": [
+    7,
+    8,
+    7,
+    6,
+    8,
+    9
+   ],
+   "areas_per_path": [
+    2,
+    3,
+    2,
+    2,
+    2,
+    4
+   ],
+   "area_changes_per_path": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    3
+   ],
+   "cells": 45,
+   "named_cells": 7,
+   "start_area": "BASIC REAL AND COMPLEX FUNCTIONS"
+  },
+  "26 mathlib": {
+   "paths": 12,
+   "steps": [
+    10,
+    23,
+    12,
+    16,
+    10,
+    9,
+    21,
+    25,
+    8,
+    11,
+    9,
+    5
+   ],
+   "areas_per_path": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "area_changes_per_path": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    1,
+    0,
+    2,
+    1,
+    1,
+    1,
+    0
+   ],
+   "cells": 159,
+   "named_cells": 2,
+   "start_area": "Analysis"
+  }
+ },
+ "theorems": [
+  {
+   "number": 14,
+   "title": "Euler’s Summation of 1 + (1/2)^2 + (1/3)^2 + ….",
+   "setmm": [
+    {
+     "target": "binom",
+     "number": 44,
+     "cells": [
+      {
+       "name": "basel",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": null
+      },
+      {
+       "name": "basellem9",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "up: ~ basel"
+      },
+      {
+       "name": "basellem8",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "down: ~ basellem8"
+      },
+      {
+       "name": "basellem5",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "down: ~ basellem5"
+      },
+      {
+       "name": "basellem4",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": null
+      },
+      {
+       "name": "basellem3",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "down: ~ basellem3"
+      },
+      {
+       "name": "binom",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary limits and convergence",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "canth2",
+     "number": 63,
+     "cells": [
+      {
+       "name": "basel",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": null
+      },
+      {
+       "name": "basellem9",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "up: ~ basel"
+      },
+      {
+       "name": "nnne0",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Integer sets",
+       "named": null
+      },
+      {
+       "name": "lttrd",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Derive the basic properties from the field axioms",
+       "named": null
+      },
+      {
+       "name": "lttr",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Derive the basic properties from the field axioms",
+       "named": null
+      },
+      {
+       "name": "axlttrn",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Derive the basic properties from the field axioms",
+       "named": "down: ~ axlttrn"
+      },
+      {
+       "name": "ltxrlt",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Derive the basic properties from the field axioms",
+       "named": null
+      },
+      {
+       "name": "mnfnre",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Derive the basic properties from the field axioms",
+       "named": null
+      },
+      {
+       "name": "2pwuninel",
+       "kind": "assertion-theorem",
+       "area": "ZF (ZERMELO-FRAENKEL) SET THEORY",
+       "detail": "ZF Set Theory - add the Axiom of Union",
+       "named": null
+      },
+      {
+       "name": "canth2g",
+       "kind": "assertion-theorem",
+       "area": "ZF (ZERMELO-FRAENKEL) SET THEORY",
+       "detail": "ZF Set Theory - add the Axiom of Union",
+       "named": null
+      },
+      {
+       "name": "canth2",
+       "kind": "assertion-theorem",
+       "area": "ZF (ZERMELO-FRAENKEL) SET THEORY",
+       "detail": "ZF Set Theory - add the Axiom of Union",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "facth",
+     "number": 89,
+     "cells": [
+      {
+       "name": "basel",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": null
+      },
+      {
+       "name": "basellem9",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "up: ~ basel"
+      },
+      {
+       "name": "basellem8",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "down: ~ basellem8"
+      },
+      {
+       "name": "basellem5",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "down: ~ basellem5"
+      },
+      {
+       "name": "vieta1",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Polynomials",
+       "named": "down: ~ vieta1"
+      },
+      {
+       "name": "vieta1lem2",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Polynomials",
+       "named": "up: ~ vieta1"
+      },
+      {
+       "name": "facth",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Polynomials",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "geoser",
+     "number": 66,
+     "cells": [
+      {
+       "name": "basel",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": null
+      },
+      {
+       "name": "basellem9",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "up: ~ basel"
+      },
+      {
+       "name": "basellem8",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "down: ~ basellem8"
+      },
+      {
+       "name": "tangtx",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "cos01bnd",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary trigonometry",
+       "named": null
+      },
+      {
+       "name": "ef01bndlem",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary trigonometry",
+       "named": "up: ~ cos01bnd"
+      },
+      {
+       "name": "eftlub",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary trigonometry",
+       "named": null
+      },
+      {
+       "name": "georeclim",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary limits and convergence",
+       "named": null
+      },
+      {
+       "name": "geolim",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary limits and convergence",
+       "named": null
+      },
+      {
+       "name": "geoser",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary limits and convergence",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "ivth",
+     "number": 79,
+     "cells": [
+      {
+       "name": "basel",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": null
+      },
+      {
+       "name": "basellem9",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "up: ~ basel"
+      },
+      {
+       "name": "pire",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "pilem3",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": "up: ~ pire"
+      },
+      {
+       "name": "ivth2",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX ANALYSIS",
+       "detail": "Continuity",
+       "named": null
+      },
+      {
+       "name": "ivth",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX ANALYSIS",
+       "detail": "Continuity",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "plyrem",
+     "number": 89,
+     "cells": [
+      {
+       "name": "basel",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": null
+      },
+      {
+       "name": "basellem9",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "up: ~ basel"
+      },
+      {
+       "name": "basellem8",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "down: ~ basellem8"
+      },
+      {
+       "name": "basellem5",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "down: ~ basellem5"
+      },
+      {
+       "name": "vieta1",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Polynomials",
+       "named": "down: ~ vieta1"
+      },
+      {
+       "name": "vieta1lem2",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Polynomials",
+       "named": "up: ~ vieta1"
+      },
+      {
+       "name": "facth",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Polynomials",
+       "named": null
+      },
+      {
+       "name": "plyrem",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Polynomials",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "sbth",
+     "number": 25,
+     "cells": [
+      {
+       "name": "basel",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": null
+      },
+      {
+       "name": "basellem9",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "up: ~ basel"
+      },
+      {
+       "name": "basellem8",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "down: ~ basellem8"
+      },
+      {
+       "name": "basellem5",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": "down: ~ basellem5"
+      },
+      {
+       "name": "basellem4",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic number theory",
+       "named": null
+      },
+      {
+       "name": "sbth",
+       "kind": "assertion-theorem",
+       "area": "ZF (ZERMELO-FRAENKEL) SET THEORY",
+       "detail": "ZF Set Theory - add the Axiom of Union",
+       "named": null
+      }
+     ]
+    }
+   ],
+   "mathlib": [
+    {
+     "target": "EuclideanDomain.instIsPrincipalIdealRing",
+     "number": 80,
+     "cells": [
+      {
+       "name": "hasSum_zeta_two",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_zeta_nat",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_cos",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_fourier",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "AddCircle.hasSum_fourier_series_apply_of_summable",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Fourier.AddCircle",
+       "named": null
+      },
+      {
+       "name": "AddCircle.hasSum_fourier_series_of_summable",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Fourier.AddCircle",
+       "named": null
+      },
+      {
+       "name": "Summable.norm",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+       "named": null
+      },
+      {
+       "name": "summable_norm_iff",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+       "named": null
+      },
+      {
+       "name": "commRing_strongRankCondition",
+       "kind": "theorem",
+       "area": "LinearAlgebra",
+       "detail": "Mathlib.LinearAlgebra.FreeModule.StrongRankCondition",
+       "named": null
+      },
+      {
+       "name": "CommRing.orzechProperty",
+       "kind": "theorem",
+       "area": "RingTheory",
+       "detail": "Mathlib.RingTheory.FiniteType",
+       "named": "up: `commRing_strongRankCondition`"
+      },
+      {
+       "name": "is_noetherian_subring_closure",
+       "kind": "theorem",
+       "area": "RingTheory",
+       "detail": "Mathlib.RingTheory.Adjoin.FG",
+       "named": null
+      },
+      {
+       "name": "EuclideanDomain.instIsPrincipalIdealRing",
+       "kind": "theorem",
+       "area": "RingTheory",
+       "detail": "Mathlib.RingTheory.PrincipalIdealDomain",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "Function.Embedding.schroeder_bernstein",
+     "number": 25,
+     "cells": [
+      {
+       "name": "hasSum_zeta_two",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_zeta_nat",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_cos",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_fourier",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "fourierCoeff_bernoulli_eq",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "AddCircle.fourierCoeff_liftIco_eq",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Fourier.AddCircle",
+       "named": null
+      },
+      {
+       "name": "Real.measureSpace",
+       "kind": "def",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Measure.Haar.OfBasis",
+       "named": null
+      },
+      {
+       "name": "measureSpaceOfInnerProductSpace",
+       "kind": "def",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Measure.Haar.OfBasis",
+       "named": null
+      },
+      {
+       "name": "Module.finrank",
+       "kind": "def",
+       "area": "LinearAlgebra",
+       "detail": "Mathlib.LinearAlgebra.Dimension.Finrank",
+       "named": null
+      },
+      {
+       "name": "Cardinal.toNat",
+       "kind": "def",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.ToNat",
+       "named": null
+      },
+      {
+       "name": "Cardinal.partialOrder",
+       "kind": "def",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.Order",
+       "named": null
+      },
+      {
+       "name": "Cardinal.partialOrder._proof_4",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.Order",
+       "named": null
+      },
+      {
+       "name": "Function.Embedding.antisymm",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.SchroederBernstein",
+       "named": null
+      },
+      {
+       "name": "Function.Embedding.schroeder_bernstein",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.SchroederBernstein",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "Function.cantor_surjective",
+     "number": 63,
+     "cells": [
+      {
+       "name": "hasSum_zeta_two",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_zeta_nat",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_cos",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_fourier",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "fourierCoeff_bernoulli_eq",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "AddCircle.fourierCoeff_liftIco_eq",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Fourier.AddCircle",
+       "named": null
+      },
+      {
+       "name": "Real.measureSpace",
+       "kind": "def",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Measure.Haar.OfBasis",
+       "named": null
+      },
+      {
+       "name": "measureSpaceOfInnerProductSpace",
+       "kind": "def",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Measure.Haar.OfBasis",
+       "named": null
+      },
+      {
+       "name": "Module.finrank",
+       "kind": "def",
+       "area": "LinearAlgebra",
+       "detail": "Mathlib.LinearAlgebra.Dimension.Finrank",
+       "named": null
+      },
+      {
+       "name": "Cardinal.toNat",
+       "kind": "def",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.ToNat",
+       "named": null
+      },
+      {
+       "name": "Cardinal.toENat",
+       "kind": "def",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.ENat",
+       "named": null
+      },
+      {
+       "name": "Cardinal.toENat._proof_2",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.ENat",
+       "named": null
+      },
+      {
+       "name": "Cardinal.one_le_iff_ne_zero",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.Basic",
+       "named": null
+      },
+      {
+       "name": "Cardinal.one_le_iff_pos",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.Basic",
+       "named": null
+      },
+      {
+       "name": "Cardinal.instNoMaxOrder",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.Order",
+       "named": null
+      },
+      {
+       "name": "Cardinal.cantor",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.Order",
+       "named": null
+      },
+      {
+       "name": "Function.cantor_injective",
+       "kind": "theorem",
+       "area": "Logic",
+       "detail": "Mathlib.Logic.Function.Basic",
+       "named": null
+      },
+      {
+       "name": "Function.cantor_surjective",
+       "kind": "theorem",
+       "area": "Logic",
+       "detail": "Mathlib.Logic.Function.Basic",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "Int.euclideanDomain",
+     "number": 80,
+     "cells": [
+      {
+       "name": "hasSum_zeta_two",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_zeta_nat",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_cos",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_fourier",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "AddCircle.hasSum_fourier_series_apply_of_summable",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Fourier.AddCircle",
+       "named": null
+      },
+      {
+       "name": "AddCircle.hasSum_fourier_series_of_summable",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Fourier.AddCircle",
+       "named": null
+      },
+      {
+       "name": "Summable.norm",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+       "named": null
+      },
+      {
+       "name": "summable_norm_iff",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+       "named": null
+      },
+      {
+       "name": "commRing_strongRankCondition",
+       "kind": "theorem",
+       "area": "LinearAlgebra",
+       "detail": "Mathlib.LinearAlgebra.FreeModule.StrongRankCondition",
+       "named": null
+      },
+      {
+       "name": "CommRing.orzechProperty",
+       "kind": "theorem",
+       "area": "RingTheory",
+       "detail": "Mathlib.RingTheory.FiniteType",
+       "named": "up: `commRing_strongRankCondition`"
+      },
+      {
+       "name": "is_noetherian_subring_closure",
+       "kind": "theorem",
+       "area": "RingTheory",
+       "detail": "Mathlib.RingTheory.Adjoin.FG",
+       "named": null
+      },
+      {
+       "name": "Int.euclideanDomain",
+       "kind": "def",
+       "area": "Algebra",
+       "detail": "Mathlib.Algebra.EuclideanDomain.Int",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "MeasureTheory.lintegral",
+     "number": 86,
+     "cells": [
+      {
+       "name": "hasSum_zeta_two",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_zeta_nat",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_cos",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_fourier",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "AddCircle.fourierCoeff",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Fourier.AddCircle",
+       "named": null
+      },
+      {
+       "name": "MeasureTheory.integral",
+       "kind": "def",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+       "named": null
+      },
+      {
+       "name": "MeasureTheory.Integrable",
+       "kind": "def",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Function.L1Space.Integrable",
+       "named": null
+      },
+      {
+       "name": "MeasureTheory.HasFiniteIntegral",
+       "kind": "def",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Function.L1Space.HasFiniteIntegral",
+       "named": null
+      },
+      {
+       "name": "MeasureTheory.lintegral",
+       "kind": "def",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Integral.Lebesgue.Basic",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "Real.geom_mean_le_arith_mean_weighted",
+     "number": 38,
+     "cells": [
+      {
+       "name": "hasSum_zeta_two",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_zeta_nat",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_cos",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_fourier",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "AddCircle.hasSum_fourier_series_apply_of_summable",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Fourier.AddCircle",
+       "named": null
+      },
+      {
+       "name": "AddCircle.hasSum_fourier_series_of_summable",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Fourier.AddCircle",
+       "named": null
+      },
+      {
+       "name": "AddCircle.hasSum_fourier_series_L2",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Fourier.AddCircle",
+       "named": null
+      },
+      {
+       "name": "lp",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Lp.lpSpace",
+       "named": null
+      },
+      {
+       "name": "Memℓp.add",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Lp.lpSpace",
+       "named": null
+      },
+      {
+       "name": "Real.rpow_sum_le_const_mul_sum_rpow_of_nonneg",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "Real.rpow_sum_le_const_mul_sum_rpow",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "NNReal.rpow_sum_le_const_mul_sum_rpow",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "NNReal.inner_le_Lp_mul_Lq",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "_private.Mathlib.Analysis.MeanInequalities.0.NNReal.inner_le_Lp_mul_Lp_of_norm_le_one",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "NNReal.young_inequality_real",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "NNReal.young_inequality",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "Real.young_inequality_of_nonneg",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "Real.geom_mean_le_arith_mean2_weighted",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "NNReal.geom_mean_le_arith_mean2_weighted",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "NNReal.geom_mean_le_arith_mean_weighted",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "Real.geom_mean_le_arith_mean_weighted",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "add_pow",
+     "number": 44,
+     "cells": [
+      {
+       "name": "hasSum_zeta_two",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "bernoulli_eq_bernoulli'_of_ne_one",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.Bernoulli",
+       "named": null
+      },
+      {
+       "name": "bernoulli'_eq_zero_of_odd",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.Bernoulli",
+       "named": null
+      },
+      {
+       "name": "PowerSeries.exp_mul_exp_neg_eq_one",
+       "kind": "theorem",
+       "area": "RingTheory",
+       "detail": "Mathlib.RingTheory.PowerSeries.Exp",
+       "named": null
+      },
+      {
+       "name": "PowerSeries.exp_mul_exp_eq_exp_add",
+       "kind": "theorem",
+       "area": "RingTheory",
+       "detail": "Mathlib.RingTheory.PowerSeries.Exp",
+       "named": null
+      },
+      {
+       "name": "add_pow",
+       "kind": "theorem",
+       "area": "Data",
+       "detail": "Mathlib.Data.Nat.Choose.Sum",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "intermediate_value_Icc",
+     "number": 79,
+     "cells": [
+      {
+       "name": "hasSum_zeta_two",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_zeta_nat",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_cos",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "AddCircle.fourier_coe_apply",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Fourier.AddCircle",
+       "named": null
+      },
+      {
+       "name": "AddCircle.scaled_exp_map_periodic",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+       "named": null
+      },
+      {
+       "name": "Circle.periodic_exp",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+       "named": null
+      },
+      {
+       "name": "Circle.exp_eq_exp",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+       "named": null
+      },
+      {
+       "name": "Complex.exp_eq_exp_iff_exists_int",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+       "named": null
+      },
+      {
+       "name": "_private.Mathlib.Analysis.SpecialFunctions.Complex.Log.0.Complex.exp_eq_exp_iff_exists_int._simp_1_2",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+       "named": null
+      },
+      {
+       "name": "Complex.exp_eq_one_iff",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+       "named": null
+      },
+      {
+       "name": "Complex.log",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+       "named": null
+      },
+      {
+       "name": "Complex.arg",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arg",
+       "named": null
+      },
+      {
+       "name": "Real.arcsin",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse",
+       "named": null
+      },
+      {
+       "name": "Real.sinOrderIso",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+       "named": null
+      },
+      {
+       "name": "Real.sinOrderIso._proof_1",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+       "named": null
+      },
+      {
+       "name": "Real.bijOn_sin",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+       "named": null
+      },
+      {
+       "name": "Real.surjOn_sin",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+       "named": null
+      },
+      {
+       "name": "intermediate_value_Icc",
+       "kind": "theorem",
+       "area": "Topology",
+       "detail": "Mathlib.Topology.Order.IntermediateValue",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "number": 15,
+     "cells": [
+      {
+       "name": "hasSum_zeta_two",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_zeta_nat",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_cos",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_fourier",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "fourierCoeff_bernoulli_eq",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "bernoulliFourierCoeff_eq",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "bernoulliFourierCoeff_zero",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "integral_bernoulliFun_eq_zero",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "integral_bernoulliFun",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "intervalIntegral.integral_eq_sub_of_hasDerivAt",
+       "kind": "theorem",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+       "named": null
+      },
+      {
+       "name": "intervalIntegral.integral_eq_sub_of_hasDeriv_right",
+       "kind": "theorem",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+       "named": null
+      },
+      {
+       "name": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+       "kind": "theorem",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "norm_add_le",
+     "number": 91,
+     "cells": [
+      {
+       "name": "hasSum_zeta_two",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_zeta_nat",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_cos",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "Complex.exp",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Complex.Exponential",
+       "named": null
+      },
+      {
+       "name": "Complex.isAbsoluteValueNorm",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Complex.Norm",
+       "named": null
+      },
+      {
+       "name": "norm_add_le",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Group.Basic",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "norm_inner_le_norm",
+     "number": 78,
+     "cells": [
+      {
+       "name": "hasSum_zeta_two",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_zeta_nat",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_cos",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_nat_pow_mul_fourier",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "hasSum_one_div_pow_mul_fourier_mul_bernoulliFun",
+       "kind": "theorem",
+       "area": "NumberTheory",
+       "detail": "Mathlib.NumberTheory.ZetaValues",
+       "named": null
+      },
+      {
+       "name": "AddCircle.hasSum_fourier_series_apply_of_summable",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Fourier.AddCircle",
+       "named": null
+      },
+      {
+       "name": "AddCircle.hasSum_fourier_series_of_summable",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Fourier.AddCircle",
+       "named": null
+      },
+      {
+       "name": "AddCircle.hasSum_fourier_series_L2",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Fourier.AddCircle",
+       "named": null
+      },
+      {
+       "name": "MeasureTheory.L2.innerProductSpace",
+       "kind": "def",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Function.L2Space",
+       "named": null
+      },
+      {
+       "name": "MeasureTheory.L2.innerProductSpace._private_3",
+       "kind": "def",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Function.L2Space",
+       "named": null
+      },
+      {
+       "name": "_private.Mathlib.MeasureTheory.Function.L2Space.0.MeasureTheory.L2.add_left'",
+       "kind": "theorem",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Function.L2Space",
+       "named": null
+      },
+      {
+       "name": "MeasureTheory.L2.integrable_inner",
+       "kind": "theorem",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Function.L2Space",
+       "named": null
+      },
+      {
+       "name": "MeasureTheory.L2.mem_L1_inner",
+       "kind": "theorem",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Function.L2Space",
+       "named": null
+      },
+      {
+       "name": "MeasureTheory.L2.eLpNorm_inner_lt_top",
+       "kind": "theorem",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Function.L2Space",
+       "named": null
+      },
+      {
+       "name": "norm_inner_le_norm",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.InnerProductSpace.Basic",
+       "named": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "title": "Leibniz’s Series for Pi",
+   "setmm": [
+    {
+     "target": "binom",
+     "number": 44,
+     "cells": [
+      {
+       "name": "leibpi",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "atan1",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "atantan",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "efsub",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary trigonometry",
+       "named": null
+      },
+      {
+       "name": "efadd",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary trigonometry",
+       "named": null
+      },
+      {
+       "name": "efaddlem",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary trigonometry",
+       "named": "up: ~ efadd"
+      },
+      {
+       "name": "binom",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary limits and convergence",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "canth2",
+     "number": 63,
+     "cells": [
+      {
+       "name": "leibpi",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "nnge1",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Integer sets",
+       "named": null
+      },
+      {
+       "name": "axltadd",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Derive the basic properties from the field axioms",
+       "named": null
+      },
+      {
+       "name": "ltxrlt",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Derive the basic properties from the field axioms",
+       "named": null
+      },
+      {
+       "name": "mnfnre",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Derive the basic properties from the field axioms",
+       "named": null
+      },
+      {
+       "name": "2pwuninel",
+       "kind": "assertion-theorem",
+       "area": "ZF (ZERMELO-FRAENKEL) SET THEORY",
+       "detail": "ZF Set Theory - add the Axiom of Union",
+       "named": null
+      },
+      {
+       "name": "canth2g",
+       "kind": "assertion-theorem",
+       "area": "ZF (ZERMELO-FRAENKEL) SET THEORY",
+       "detail": "ZF Set Theory - add the Axiom of Union",
+       "named": null
+      },
+      {
+       "name": "canth2",
+       "kind": "assertion-theorem",
+       "area": "ZF (ZERMELO-FRAENKEL) SET THEORY",
+       "detail": "ZF Set Theory - add the Axiom of Union",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "geoser",
+     "number": 66,
+     "cells": [
+      {
+       "name": "leibpi",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "atantayl2",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": "down: ~ atantayl2"
+      },
+      {
+       "name": "atantayl",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "logtayl",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "logtayllem",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": "up: ~ logtayl"
+      },
+      {
+       "name": "geolim",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary limits and convergence",
+       "named": null
+      },
+      {
+       "name": "geoser",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary limits and convergence",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "ivth",
+     "number": 79,
+     "cells": [
+      {
+       "name": "leibpi",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "atan1",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "pire",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "pilem3",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": "up: ~ pire"
+      },
+      {
+       "name": "ivth2",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX ANALYSIS",
+       "detail": "Continuity",
+       "named": null
+      },
+      {
+       "name": "ivth",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX ANALYSIS",
+       "detail": "Continuity",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "mvth",
+     "number": 75,
+     "cells": [
+      {
+       "name": "leibpi",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "atantayl2",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": "down: ~ atantayl2"
+      },
+      {
+       "name": "atantayl",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "logtayl",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "dv11cn",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX ANALYSIS",
+       "detail": "Derivatives",
+       "named": null
+      },
+      {
+       "name": "dvlipcn",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX ANALYSIS",
+       "detail": "Derivatives",
+       "named": null
+      },
+      {
+       "name": "dvlip",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX ANALYSIS",
+       "detail": "Derivatives",
+       "named": null
+      },
+      {
+       "name": "mvth",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX ANALYSIS",
+       "detail": "Derivatives",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "sbth",
+     "number": 25,
+     "cells": [
+      {
+       "name": "leibpi",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": null
+      },
+      {
+       "name": "leibpilem2",
+       "kind": "assertion-theorem",
+       "area": "BASIC REAL AND COMPLEX FUNCTIONS",
+       "detail": "Basic trigonometry",
+       "named": "down: ~ leibpilem2"
+      },
+      {
+       "name": "iserodd",
+       "kind": "assertion-theorem",
+       "area": "ELEMENTARY NUMBER THEORY",
+       "detail": "Elementary prime number theory",
+       "named": null
+      },
+      {
+       "name": "isercoll2",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary limits and convergence",
+       "named": null
+      },
+      {
+       "name": "isercoll",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary limits and convergence",
+       "named": "down: ~ isercoll"
+      },
+      {
+       "name": "hashen",
+       "kind": "assertion-theorem",
+       "area": "REAL AND COMPLEX NUMBERS",
+       "detail": "Elementary integer functions",
+       "named": null
+      },
+      {
+       "name": "carden2",
+       "kind": "assertion-theorem",
+       "area": "ZF (ZERMELO-FRAENKEL) SET THEORY",
+       "detail": "ZF Set Theory - add the Axiom of Infinity",
+       "named": null
+      },
+      {
+       "name": "sbthb",
+       "kind": "assertion-theorem",
+       "area": "ZF (ZERMELO-FRAENKEL) SET THEORY",
+       "detail": "ZF Set Theory - add the Axiom of Union",
+       "named": null
+      },
+      {
+       "name": "sbth",
+       "kind": "assertion-theorem",
+       "area": "ZF (ZERMELO-FRAENKEL) SET THEORY",
+       "detail": "ZF Set Theory - add the Axiom of Union",
+       "named": null
+      }
+     ]
+    }
+   ],
+   "mathlib": [
+    {
+     "target": "EuclideanDomain.instIsPrincipalIdealRing",
+     "number": 80,
+     "cells": [
+      {
+       "name": "Real.tendsto_sum_pi_div_four",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Real.Pi.Leibniz",
+       "named": null
+      },
+      {
+       "name": "Real.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_taylorSeries_log",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "Summable.norm",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+       "named": null
+      },
+      {
+       "name": "summable_norm_iff",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+       "named": null
+      },
+      {
+       "name": "commRing_strongRankCondition",
+       "kind": "theorem",
+       "area": "LinearAlgebra",
+       "detail": "Mathlib.LinearAlgebra.FreeModule.StrongRankCondition",
+       "named": null
+      },
+      {
+       "name": "CommRing.orzechProperty",
+       "kind": "theorem",
+       "area": "RingTheory",
+       "detail": "Mathlib.RingTheory.FiniteType",
+       "named": "up: `commRing_strongRankCondition`"
+      },
+      {
+       "name": "is_noetherian_subring_closure",
+       "kind": "theorem",
+       "area": "RingTheory",
+       "detail": "Mathlib.RingTheory.Adjoin.FG",
+       "named": null
+      },
+      {
+       "name": "EuclideanDomain.instIsPrincipalIdealRing",
+       "kind": "theorem",
+       "area": "RingTheory",
+       "detail": "Mathlib.RingTheory.PrincipalIdealDomain",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "Finset.card_powerset",
+     "number": 52,
+     "cells": [
+      {
+       "name": "Real.tendsto_sum_pi_div_four",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Real.Pi.Leibniz",
+       "named": null
+      },
+      {
+       "name": "Real.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_taylorSeries_log",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "Complex.norm_log_sub_logTaylor_le",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "Complex.hasDerivAt_log_sub_logTaylor",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "Complex.hasDerivAt_log",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv",
+       "named": null
+      },
+      {
+       "name": "Complex.hasStrictDerivAt_log",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv",
+       "named": null
+      },
+      {
+       "name": "Complex.hasStrictDerivAt_exp",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+       "named": null
+      },
+      {
+       "name": "ContDiff.contDiffAt",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Calculus.ContDiff.Defs",
+       "named": null
+      },
+      {
+       "name": "contDiff_iff_contDiffAt",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Calculus.ContDiff.Defs",
+       "named": null
+      },
+      {
+       "name": "_private.Mathlib.Analysis.Calculus.ContDiff.Defs.0.contDiff_iff_contDiffAt._simp_1_1",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Calculus.ContDiff.Defs",
+       "named": null
+      },
+      {
+       "name": "contDiffOn_univ",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Calculus.ContDiff.Defs",
+       "named": null
+      },
+      {
+       "name": "AnalyticOn.iteratedFDerivWithin",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Calculus.FDeriv.Analytic",
+       "named": null
+      },
+      {
+       "name": "AnalyticOnNhd.comp_analyticOn",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Analytic.Composition",
+       "named": null
+      },
+      {
+       "name": "AnalyticAt.comp_analyticWithinAt",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Analytic.Composition",
+       "named": null
+      },
+      {
+       "name": "AnalyticWithinAt.comp",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Analytic.Composition",
+       "named": null
+      },
+      {
+       "name": "HasFPowerSeriesWithinAt.comp",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Analytic.Composition",
+       "named": null
+      },
+      {
+       "name": "FormalMultilinearSeries.comp_summable_nnreal",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Analytic.Composition",
+       "named": null
+      },
+      {
+       "name": "composition_card",
+       "kind": "theorem",
+       "area": "Combinatorics",
+       "detail": "Mathlib.Combinatorics.Enumerative.Composition",
+       "named": null
+      },
+      {
+       "name": "compositionAsSet_card",
+       "kind": "theorem",
+       "area": "Combinatorics",
+       "detail": "Mathlib.Combinatorics.Enumerative.Composition",
+       "named": null
+      },
+      {
+       "name": "Fintype.card_finset",
+       "kind": "theorem",
+       "area": "Data",
+       "detail": "Mathlib.Data.Fintype.Powerset",
+       "named": null
+      },
+      {
+       "name": "Finset.card_powerset",
+       "kind": "theorem",
+       "area": "Data",
+       "detail": "Mathlib.Data.Finset.Powerset",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "Function.Embedding.schroeder_bernstein",
+     "number": 25,
+     "cells": [
+      {
+       "name": "Real.tendsto_sum_pi_div_four",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Real.Pi.Leibniz",
+       "named": null
+      },
+      {
+       "name": "Real.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_taylorSeries_log",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "Summable.norm",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+       "named": null
+      },
+      {
+       "name": "summable_norm_iff",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+       "named": null
+      },
+      {
+       "name": "Module.finrank",
+       "kind": "def",
+       "area": "LinearAlgebra",
+       "detail": "Mathlib.LinearAlgebra.Dimension.Finrank",
+       "named": null
+      },
+      {
+       "name": "Cardinal.toNat",
+       "kind": "def",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.ToNat",
+       "named": null
+      },
+      {
+       "name": "Cardinal.partialOrder",
+       "kind": "def",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.Order",
+       "named": null
+      },
+      {
+       "name": "Cardinal.partialOrder._proof_4",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.Order",
+       "named": null
+      },
+      {
+       "name": "Function.Embedding.antisymm",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.SchroederBernstein",
+       "named": null
+      },
+      {
+       "name": "Function.Embedding.schroeder_bernstein",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.SchroederBernstein",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "Function.cantor_surjective",
+     "number": 63,
+     "cells": [
+      {
+       "name": "Real.tendsto_sum_pi_div_four",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Real.Pi.Leibniz",
+       "named": null
+      },
+      {
+       "name": "Real.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_taylorSeries_log",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "Summable.norm",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+       "named": null
+      },
+      {
+       "name": "summable_norm_iff",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+       "named": null
+      },
+      {
+       "name": "Module.finrank",
+       "kind": "def",
+       "area": "LinearAlgebra",
+       "detail": "Mathlib.LinearAlgebra.Dimension.Finrank",
+       "named": null
+      },
+      {
+       "name": "Cardinal.toNat",
+       "kind": "def",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.ToNat",
+       "named": null
+      },
+      {
+       "name": "Cardinal.toENat",
+       "kind": "def",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.ENat",
+       "named": null
+      },
+      {
+       "name": "Cardinal.toENat._proof_2",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.ENat",
+       "named": null
+      },
+      {
+       "name": "Cardinal.one_le_iff_ne_zero",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.Basic",
+       "named": null
+      },
+      {
+       "name": "Cardinal.one_le_iff_pos",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.Basic",
+       "named": null
+      },
+      {
+       "name": "Cardinal.instNoMaxOrder",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.Order",
+       "named": null
+      },
+      {
+       "name": "Cardinal.cantor",
+       "kind": "theorem",
+       "area": "SetTheory",
+       "detail": "Mathlib.SetTheory.Cardinal.Order",
+       "named": null
+      },
+      {
+       "name": "Function.cantor_injective",
+       "kind": "theorem",
+       "area": "Logic",
+       "detail": "Mathlib.Logic.Function.Basic",
+       "named": null
+      },
+      {
+       "name": "Function.cantor_surjective",
+       "kind": "theorem",
+       "area": "Logic",
+       "detail": "Mathlib.Logic.Function.Basic",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "Int.euclideanDomain",
+     "number": 80,
+     "cells": [
+      {
+       "name": "Real.tendsto_sum_pi_div_four",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Real.Pi.Leibniz",
+       "named": null
+      },
+      {
+       "name": "Real.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_taylorSeries_log",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "Summable.norm",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+       "named": null
+      },
+      {
+       "name": "summable_norm_iff",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+       "named": null
+      },
+      {
+       "name": "commRing_strongRankCondition",
+       "kind": "theorem",
+       "area": "LinearAlgebra",
+       "detail": "Mathlib.LinearAlgebra.FreeModule.StrongRankCondition",
+       "named": null
+      },
+      {
+       "name": "CommRing.orzechProperty",
+       "kind": "theorem",
+       "area": "RingTheory",
+       "detail": "Mathlib.RingTheory.FiniteType",
+       "named": "up: `commRing_strongRankCondition`"
+      },
+      {
+       "name": "is_noetherian_subring_closure",
+       "kind": "theorem",
+       "area": "RingTheory",
+       "detail": "Mathlib.RingTheory.Adjoin.FG",
+       "named": null
+      },
+      {
+       "name": "Int.euclideanDomain",
+       "kind": "def",
+       "area": "Algebra",
+       "detail": "Mathlib.Algebra.EuclideanDomain.Int",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "MeasureTheory.lintegral",
+     "number": 86,
+     "cells": [
+      {
+       "name": "Real.tendsto_sum_pi_div_four",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Real.Pi.Leibniz",
+       "named": null
+      },
+      {
+       "name": "Real.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_taylorSeries_log",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "Complex.norm_log_sub_logTaylor_le",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "intervalIntegral.norm_integral_le_of_norm_le",
+       "kind": "theorem",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+       "named": null
+      },
+      {
+       "name": "MeasureTheory.norm_integral_le_of_norm_le",
+       "kind": "theorem",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+       "named": null
+      },
+      {
+       "name": "MeasureTheory.norm_integral_le_integral_norm",
+       "kind": "theorem",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+       "named": null
+      },
+      {
+       "name": "MeasureTheory.lintegral",
+       "kind": "def",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Integral.Lebesgue.Basic",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "NNReal.hasSum_geometric",
+     "number": 66,
+     "cells": [
+      {
+       "name": "Real.tendsto_sum_pi_div_four",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Real.Pi.Leibniz",
+       "named": null
+      },
+      {
+       "name": "Real.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_taylorSeries_log",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "Complex.norm_log_sub_logTaylor_le",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "Complex.hasDerivAt_log_sub_logTaylor",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "Complex.hasDerivAt_log",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv",
+       "named": null
+      },
+      {
+       "name": "Complex.hasStrictDerivAt_log",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv",
+       "named": null
+      },
+      {
+       "name": "Complex.hasStrictDerivAt_exp",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+       "named": null
+      },
+      {
+       "name": "ContDiff.contDiffAt",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Calculus.ContDiff.Defs",
+       "named": null
+      },
+      {
+       "name": "contDiff_iff_contDiffAt",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Calculus.ContDiff.Defs",
+       "named": null
+      },
+      {
+       "name": "_private.Mathlib.Analysis.Calculus.ContDiff.Defs.0.contDiff_iff_contDiffAt._simp_1_1",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Calculus.ContDiff.Defs",
+       "named": null
+      },
+      {
+       "name": "contDiffOn_univ",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Calculus.ContDiff.Defs",
+       "named": null
+      },
+      {
+       "name": "AnalyticOn.iteratedFDerivWithin",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Calculus.FDeriv.Analytic",
+       "named": null
+      },
+      {
+       "name": "AnalyticOnNhd.comp_analyticOn",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Analytic.Composition",
+       "named": null
+      },
+      {
+       "name": "AnalyticAt.comp_analyticWithinAt",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Analytic.Composition",
+       "named": null
+      },
+      {
+       "name": "AnalyticWithinAt.comp",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Analytic.Composition",
+       "named": null
+      },
+      {
+       "name": "HasFPowerSeriesWithinAt.comp",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Analytic.Composition",
+       "named": null
+      },
+      {
+       "name": "FormalMultilinearSeries.comp_summable_nnreal",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Analytic.Composition",
+       "named": null
+      },
+      {
+       "name": "NNReal.summable_geometric",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecificLimits.Basic",
+       "named": null
+      },
+      {
+       "name": "NNReal.hasSum_geometric",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecificLimits.Basic",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "Real.geom_mean_le_arith_mean_weighted",
+     "number": 38,
+     "cells": [
+      {
+       "name": "Real.tendsto_sum_pi_div_four",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Real.Pi.Leibniz",
+       "named": null
+      },
+      {
+       "name": "Real.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_taylorSeries_log",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "Complex.norm_log_sub_logTaylor_le",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "Real.measureSpace",
+       "kind": "def",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Measure.Haar.OfBasis",
+       "named": null
+      },
+      {
+       "name": "measureSpaceOfInnerProductSpace",
+       "kind": "def",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Measure.Haar.OfBasis",
+       "named": null
+      },
+      {
+       "name": "OrthonormalBasis.toBasis",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.InnerProductSpace.PiL2",
+       "named": null
+      },
+      {
+       "name": "PiLp.seminormedAddCommGroup",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Lp.PiLp",
+       "named": null
+      },
+      {
+       "name": "PiLp.instPseudoMetricSpace",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Lp.PiLp",
+       "named": null
+      },
+      {
+       "name": "PiLp.instPseudoMetricSpace._proof_1",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Lp.PiLp",
+       "named": null
+      },
+      {
+       "name": "PiLp.pseudoEmetricAux",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Lp.PiLp",
+       "named": null
+      },
+      {
+       "name": "PiLp.pseudoEmetricAux._proof_2",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Lp.PiLp",
+       "named": null
+      },
+      {
+       "name": "ENNReal.Lp_add_le",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "NNReal.Lp_add_le",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "NNReal.isGreatest_Lp",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "NNReal.inner_le_Lp_mul_Lq",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "_private.Mathlib.Analysis.MeanInequalities.0.NNReal.inner_le_Lp_mul_Lp_of_norm_le_one",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "NNReal.young_inequality_real",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "NNReal.young_inequality",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "Real.young_inequality_of_nonneg",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "Real.geom_mean_le_arith_mean2_weighted",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "NNReal.geom_mean_le_arith_mean2_weighted",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "NNReal.geom_mean_le_arith_mean_weighted",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      },
+      {
+       "name": "Real.geom_mean_le_arith_mean_weighted",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.MeanInequalities",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "add_pow",
+     "number": 44,
+     "cells": [
+      {
+       "name": "Real.tendsto_sum_pi_div_four",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Real.Pi.Leibniz",
+       "named": null
+      },
+      {
+       "name": "Real.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.ofReal_arctan._simp_1",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.ofReal_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.arctan_tan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.exp_sub",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Complex.Exponential",
+       "named": null
+      },
+      {
+       "name": "Complex.exp_add",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Complex.Exponential",
+       "named": null
+      },
+      {
+       "name": "add_pow",
+       "kind": "theorem",
+       "area": "Data",
+       "detail": "Mathlib.Data.Nat.Choose.Sum",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "intermediate_value_Icc",
+     "number": 79,
+     "cells": [
+      {
+       "name": "Real.tendsto_sum_pi_div_four",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Real.Pi.Leibniz",
+       "named": null
+      },
+      {
+       "name": "Real.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.arctan",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.log",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+       "named": null
+      },
+      {
+       "name": "Complex.arg",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arg",
+       "named": null
+      },
+      {
+       "name": "Real.arcsin",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse",
+       "named": null
+      },
+      {
+       "name": "Real.sinOrderIso",
+       "kind": "def",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+       "named": null
+      },
+      {
+       "name": "Real.sinOrderIso._proof_1",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+       "named": null
+      },
+      {
+       "name": "Real.bijOn_sin",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+       "named": null
+      },
+      {
+       "name": "Real.surjOn_sin",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+       "named": null
+      },
+      {
+       "name": "intermediate_value_Icc",
+       "kind": "theorem",
+       "area": "Topology",
+       "detail": "Mathlib.Topology.Order.IntermediateValue",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+     "number": 15,
+     "cells": [
+      {
+       "name": "Real.tendsto_sum_pi_div_four",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Real.Pi.Leibniz",
+       "named": null
+      },
+      {
+       "name": "Real.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_arctan",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+       "named": null
+      },
+      {
+       "name": "Complex.hasSum_taylorSeries_log",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "Complex.norm_log_sub_logTaylor_le",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+       "named": null
+      },
+      {
+       "name": "intervalIntegral.integral_unitInterval_deriv_eq_sub",
+       "kind": "theorem",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+       "named": null
+      },
+      {
+       "name": "intervalIntegral.integral_eq_sub_of_hasDerivAt",
+       "kind": "theorem",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+       "named": null
+      },
+      {
+       "name": "intervalIntegral.integral_eq_sub_of_hasDeriv_right",
+       "kind": "theorem",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+       "named": null
+      },
+      {
+       "name": "intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le",
+       "kind": "theorem",
+       "area": "MeasureTheory",
+       "detail": "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+       "named": null
+      }
+     ]
+    },
+    {
+     "target": "norm_add_le",
+     "number": 91,
+     "cells": [
+      {
+       "name": "Real.tendsto_sum_pi_div_four",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Real.Pi.Leibniz",
+       "named": null
+      },
+      {
+       "name": "Real.tendsto_tsum_powerSeries_nhdsWithin_lt",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Complex.AbelLimit",
+       "named": null
+      },
+      {
+       "name": "Complex.tendsto_tsum_powerSeries_nhdsWithin_lt",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Complex.AbelLimit",
+       "named": null
+      },
+      {
+       "name": "Complex.tendsto_tsum_powerSeries_nhdsWithin_stolzSet",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Complex.AbelLimit",
+       "named": null
+      },
+      {
+       "name": "norm_add_le",
+       "kind": "theorem",
+       "area": "Analysis",
+       "detail": "Mathlib.Analysis.Normed.Group.Basic",
+       "named": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

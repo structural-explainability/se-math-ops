@@ -39,7 +39,8 @@ differ:
 - two views: shoulders over time (credit dates across each closure) and
   the reach matrix;
 - a view of each proof's own part and its boundary, both libraries side
-  by side.
+  by side;
+- the Basel and Leibniz witness paths drawn as strips by library area.
 
 Scope:
 

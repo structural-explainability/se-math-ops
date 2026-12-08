@@ -105,6 +105,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   reference out of it, both libraries side by side. Targets the text
   names, listed theorems and (for #26) the section 4 pairing are marked;
   the rest are counted by the source's own kind.
+- MO-010C strips (`strips.py`): the Basel and Leibniz witness paths as
+  strips, one cell per step, colored by library area (set.mm part,
+  Mathlib module area), with steps named by the source text outlined.
 - Investigation scripts hash their own code with LF line endings, so the
   recorded `code_sha256` is the same on every checkout. MO-009's
   `file-hashes.json` now uses the same rule (correction noted in its
@@ -400,6 +403,8 @@ uv run python exploratory/investigations/mo-010c-basel-two-libraries/views.py co
 uv run python -c "import filecmp, sys; sys.exit(not all(filecmp.cmp(f'corpus/derived/checks/mo-010c-views/{n}', f'exploratory/investigations/mo-010c-basel-two-libraries/runs/views-v1/{n}', shallow=False) for n in ('evidence.json', 'views.html')))"
 uv run python exploratory/investigations/mo-010c-basel-two-libraries/boundary.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs corpus/derived/checks/mo-010c-boundary
 uv run python -c "import filecmp, sys; sys.exit(not all(filecmp.cmp(f'corpus/derived/checks/mo-010c-boundary/{n}', f'exploratory/investigations/mo-010c-basel-two-libraries/runs/boundary-v1/{n}', shallow=False) for n in ('evidence.json', 'boundary.html')))"
+uv run python exploratory/investigations/mo-010c-basel-two-libraries/strips.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 exploratory/investigations/mo-010c-basel-two-libraries/runs corpus/derived/checks/mo-010c-strips
+uv run python -c "import filecmp, sys; sys.exit(not all(filecmp.cmp(f'corpus/derived/checks/mo-010c-strips/{n}', f'exploratory/investigations/mo-010c-basel-two-libraries/runs/strips-v1/{n}', shallow=False) for n in ('evidence.json', 'strips.html')))"
 ```
 
 Check the latest recorded Lean evidence (runs no Lean), then lint and build.
