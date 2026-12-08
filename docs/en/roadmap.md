@@ -48,7 +48,10 @@ Progress:
 - R-4: done. Axiom audit in run `20261207T214500Z`; declaration
   references in run `20261208T002203Z`.
 - R-5: started. MO-010C matches 69 theorems through both libraries'
-  100-theorems lists and compares their routes: Basel (two proofs) and
-  Leibniz's series for π (one proof, formalized twice).
+  100-theorems lists and compares their routes: Basel (two proofs),
+  Leibniz's series for π (one proof, formalized twice) and e is
+  transcendental (a shared step under different labels). It also records
+  which steps the sources name, each proof's own part and boundary, other
+  forms of the listed facts, and whose work each closure stands on.
 
 There are no completion deadlines.
