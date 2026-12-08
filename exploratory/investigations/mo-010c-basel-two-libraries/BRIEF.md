@@ -32,7 +32,8 @@ differ:
 - for e is transcendental (#67), the steps each source names, as for #26;
 - other set.mm labels for the designated listed facts (restatements and
   relating citations), and the reach they add; the same search in Mathlib
-  docstrings.
+  docstrings;
+- who is credited across each matched proof's closure.
 
 Scope:
 

@@ -1,0 +1,10125 @@
+{
+ "schema": "se-math-ops/mo-010c-shoulders/0.1.0",
+ "semantics": "Credit across each matched proof's closure: set.mm contribution notes by role; Mathlib module header authors, one count per declaration per author of its module. Names as the sources write them. Counts of credited declarations, not of contribution.",
+ "input_sha256": {
+  "statements.jsonl": "f936dd392f2727829fe99b80db5afb32486c344869a2fa3c2fd8dc1c2c8b01f7",
+  "modules.jsonl": "83edbc28ae6e6a2c3b0b40412074bcb1c88c1794721fd49f51985793457bbb43",
+  "dependencies.jsonl": "1264f3e0bb82f2e851e1d8ccac04c67ada9dccf141e95490fde3a65ad7301a88",
+  "two_libraries evidence.json": "27b10d11cb8cf857518d35adcd745d2f7e5239f54acf6653da43cf29590b734a"
+ },
+ "code_sha256": {
+  "shoulders.py": "7ca161dbf5ae3b0da650442361e4406e101cd8ee7d00607fbeaf72629395827e",
+  "two_libraries.py": "b93ee37887498236fd732d4919268935f98a0ea4b48c6d4b53f8a206252b4762"
+ },
+ "summary": {
+  "theorems": 69,
+  "setmm_people_across_all": 78,
+  "mathlib_module_authors_across_all": 247,
+  "setmm_people_in_every_closure": [
+   "AV",
+   "Alan Sare",
+   "Andrew Salmon",
+   "Anthony Hart",
+   "BJ",
+   "BTernaryTau",
+   "David A. Wheeler",
+   "David Abernethy",
+   "David Harvey",
+   "David Moews",
+   "Eric Schmidt",
+   "FL",
+   "GG",
+   "Garrett Katz",
+   "Giovanni Mascellani",
+   "Glauco Siliprandi",
+   "JJ",
+   "Jeff Hankins",
+   "Jeff Madsen",
+   "Jim Kingdon",
+   "Jonathan Ben-Naim",
+   "Josh Purinton",
+   "Juha Arpiainen",
+   "KP",
+   "Kyle Wyonch",
+   "Mario Carneiro",
+   "Matthew House",
+   "Mel L. O'Cat",
+   "NM",
+   "Paul Chapman",
+   "Peter Mazsa",
+   "Raph Levien",
+   "Richard Penner",
+   "Rodolfo Medina",
+   "Rohan Ridenour",
+   "SN",
+   "Scott Fenton",
+   "Stefan Allan",
+   "Stefan O'Rear",
+   "Steven Nguyen",
+   "Thierry Arnoux",
+   "Umit Teoman Dogan",
+   "WL",
+   "Wolf Lammen",
+   "metakunt"
+  ],
+  "mathlib_authors_in_every_closure": [
+   "Leonardo de Moura",
+   "Mario Carneiro"
+  ],
+  "setmm_people_by_closures": [
+   [
+    "AV",
+    69
+   ],
+   [
+    "Alan Sare",
+    69
+   ],
+   [
+    "Andrew Salmon",
+    69
+   ],
+   [
+    "Anthony Hart",
+    69
+   ],
+   [
+    "BJ",
+    69
+   ],
+   [
+    "BTernaryTau",
+    69
+   ],
+   [
+    "David A. Wheeler",
+    69
+   ],
+   [
+    "David Abernethy",
+    69
+   ],
+   [
+    "David Harvey",
+    69
+   ],
+   [
+    "David Moews",
+    69
+   ]
+  ],
+  "mathlib_authors_by_closures": [
+   [
+    "Leonardo de Moura",
+    69
+   ],
+   [
+    "Mario Carneiro",
+    69
+   ],
+   [
+    "Floris van Doorn",
+    68
+   ],
+   [
+    "Jeremy Avigad",
+    68
+   ],
+   [
+    "Johannes Hölzl",
+    68
+   ],
+   [
+    "Simon Hudon",
+    66
+   ],
+   [
+    "Kenny Lau",
+    65
+   ],
+   [
+    "Yury Kudryashov",
+    65
+   ],
+   [
+    "Johan Commelin",
+    64
+   ],
+   [
+    "Yaël Dillies",
+    63
+   ]
+  ]
+ },
+ "theorems": [
+  {
+   "number": 1,
+   "title": "The Irrationality of the Square Root of 2",
+   "setmm": {
+    "start": "sqrt2irrlem",
+    "closure_assertions": 3852,
+    "labels_without_credit": 0,
+    "contributors": 43,
+    "people_in_any_role": 57,
+    "top_contributed": [
+     [
+      "NM",
+      2852
+     ],
+     [
+      "Mario Carneiro",
+      390
+     ],
+     [
+      "BJ",
+      100
+     ],
+     [
+      "Wolf Lammen",
+      55
+     ],
+     [
+      "Scott Fenton",
+      54
+     ],
+     [
+      "Glauco Siliprandi",
+      37
+     ],
+     [
+      "David A. Wheeler",
+      33
+     ],
+     [
+      "Jeff Hankins",
+      30
+     ],
+     [
+      "Alan Sare",
+      29
+     ],
+     [
+      "FL",
+      25
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      515
+     ],
+     [
+      "Mario Carneiro",
+      372
+     ],
+     [
+      "Andrew Salmon",
+      205
+     ],
+     [
+      "BJ",
+      155
+     ],
+     [
+      "GG",
+      73
+     ],
+     [
+      "SN",
+      64
+     ],
+     [
+      "Steven Nguyen",
+      38
+     ],
+     [
+      "BTernaryTau",
+      20
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ],
+     [
+      "Scott Fenton",
+      19
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "irrational_sqrt_two",
+    "closure_declarations": 7659,
+    "outside_extracted_roots": 1142,
+    "modules": 335,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 67,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      2961
+     ],
+     [
+      "Johannes Hölzl",
+      2424
+     ],
+     [
+      "Jeremy Avigad",
+      2132
+     ],
+     [
+      "Leonardo de Moura",
+      1700
+     ],
+     [
+      "Yury Kudryashov",
+      1010
+     ],
+     [
+      "Floris van Doorn",
+      720
+     ],
+     [
+      "Johan Commelin",
+      612
+     ],
+     [
+      "Simon Hudon",
+      576
+     ],
+     [
+      "Patrick Massot",
+      523
+     ],
+     [
+      "Yaël Dillies",
+      386
+     ]
+    ]
+   }
+  },
+  {
+   "number": 2,
+   "title": "Fundamental Theorem of Algebra",
+   "setmm": {
+    "start": "fta",
+    "closure_assertions": 7860,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 67,
+    "top_contributed": [
+     [
+      "NM",
+      4412
+     ],
+     [
+      "Mario Carneiro",
+      1748
+     ],
+     [
+      "FL",
+      169
+     ],
+     [
+      "Paul Chapman",
+      167
+     ],
+     [
+      "Stefan O'Rear",
+      162
+     ],
+     [
+      "BJ",
+      126
+     ],
+     [
+      "AV",
+      121
+     ],
+     [
+      "Jeff Hankins",
+      101
+     ],
+     [
+      "Glauco Siliprandi",
+      99
+     ],
+     [
+      "Jeff Madsen",
+      86
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1196
+     ],
+     [
+      "Wolf Lammen",
+      606
+     ],
+     [
+      "Andrew Salmon",
+      274
+     ],
+     [
+      "BJ",
+      192
+     ],
+     [
+      "AV",
+      145
+     ],
+     [
+      "GG",
+      139
+     ],
+     [
+      "SN",
+      94
+     ],
+     [
+      "BTernaryTau",
+      59
+     ],
+     [
+      "Steven Nguyen",
+      52
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Complex.exists_root",
+    "closure_declarations": 43009,
+    "outside_extracted_roots": 2511,
+    "modules": 1492,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 169,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      15413
+     ],
+     [
+      "Mario Carneiro",
+      14336
+     ],
+     [
+      "Yury Kudryashov",
+      9920
+     ],
+     [
+      "Jeremy Avigad",
+      6633
+     ],
+     [
+      "Sébastien Gouëzel",
+      5247
+     ],
+     [
+      "Leonardo de Moura",
+      4214
+     ],
+     [
+      "Patrick Massot",
+      3627
+     ],
+     [
+      "Floris van Doorn",
+      2930
+     ],
+     [
+      "Yaël Dillies",
+      2204
+     ],
+     [
+      "Chris Hughes",
+      2113
+     ]
+    ]
+   }
+  },
+  {
+   "number": 3,
+   "title": "The Denumerability of the Rational Numbers",
+   "setmm": {
+    "start": "qnnen",
+    "closure_assertions": 4152,
+    "labels_without_credit": 0,
+    "contributors": 41,
+    "people_in_any_role": 56,
+    "top_contributed": [
+     [
+      "NM",
+      3079
+     ],
+     [
+      "Mario Carneiro",
+      356
+     ],
+     [
+      "BJ",
+      108
+     ],
+     [
+      "Scott Fenton",
+      61
+     ],
+     [
+      "Wolf Lammen",
+      56
+     ],
+     [
+      "Glauco Siliprandi",
+      46
+     ],
+     [
+      "FL",
+      39
+     ],
+     [
+      "BTernaryTau",
+      35
+     ],
+     [
+      "Jeff Hankins",
+      35
+     ],
+     [
+      "Alan Sare",
+      30
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      530
+     ],
+     [
+      "Mario Carneiro",
+      371
+     ],
+     [
+      "Andrew Salmon",
+      238
+     ],
+     [
+      "BJ",
+      171
+     ],
+     [
+      "GG",
+      85
+     ],
+     [
+      "SN",
+      70
+     ],
+     [
+      "BTernaryTau",
+      55
+     ],
+     [
+      "Steven Nguyen",
+      37
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ],
+     [
+      "Scott Fenton",
+      19
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Rat.instDenumerable",
+    "closure_declarations": 1663,
+    "outside_extracted_roots": 712,
+    "modules": 89,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 27,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      568
+     ],
+     [
+      "Leonardo de Moura",
+      427
+     ],
+     [
+      "Jeremy Avigad",
+      311
+     ],
+     [
+      "Johannes Hölzl",
+      141
+     ],
+     [
+      "Floris van Doorn",
+      95
+     ],
+     [
+      "Simon Hudon",
+      85
+     ],
+     [
+      "Minchao Wu",
+      75
+     ],
+     [
+      "Yury Kudryashov",
+      68
+     ],
+     [
+      "Neil Strickland",
+      53
+     ],
+     [
+      "Chris Hughes",
+      23
+     ]
+    ]
+   }
+  },
+  {
+   "number": 4,
+   "title": "Pythagorean Theorem",
+   "setmm": {
+    "start": "cphpyth",
+    "closure_assertions": 4833,
+    "labels_without_credit": 0,
+    "contributors": 46,
+    "people_in_any_role": 60,
+    "top_contributed": [
+     [
+      "NM",
+      3278
+     ],
+     [
+      "Mario Carneiro",
+      669
+     ],
+     [
+      "BJ",
+      108
+     ],
+     [
+      "Stefan O'Rear",
+      71
+     ],
+     [
+      "FL",
+      65
+     ],
+     [
+      "AV",
+      64
+     ],
+     [
+      "Scott Fenton",
+      56
+     ],
+     [
+      "Wolf Lammen",
+      55
+     ],
+     [
+      "Glauco Siliprandi",
+      47
+     ],
+     [
+      "Jeff Hankins",
+      35
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      534
+     ],
+     [
+      "Mario Carneiro",
+      521
+     ],
+     [
+      "Andrew Salmon",
+      228
+     ],
+     [
+      "BJ",
+      166
+     ],
+     [
+      "GG",
+      101
+     ],
+     [
+      "SN",
+      77
+     ],
+     [
+      "AV",
+      69
+     ],
+     [
+      "BTernaryTau",
+      47
+     ],
+     [
+      "Steven Nguyen",
+      40
+     ],
+     [
+      "NM",
+      27
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_iff_angle_eq_pi_div_two",
+    "closure_declarations": 12762,
+    "outside_extracted_roots": 1508,
+    "modules": 536,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 93,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      4966
+     ],
+     [
+      "Johannes Hölzl",
+      4356
+     ],
+     [
+      "Jeremy Avigad",
+      3067
+     ],
+     [
+      "Leonardo de Moura",
+      2238
+     ],
+     [
+      "Yury Kudryashov",
+      1853
+     ],
+     [
+      "Patrick Massot",
+      1132
+     ],
+     [
+      "Floris van Doorn",
+      935
+     ],
+     [
+      "Johan Commelin",
+      844
+     ],
+     [
+      "Yaël Dillies",
+      739
+     ],
+     [
+      "Simon Hudon",
+      672
+     ]
+    ]
+   }
+  },
+  {
+   "number": 7,
+   "title": "Law of Quadratic Reciprocity",
+   "setmm": {
+    "start": "lgsquad",
+    "closure_assertions": 6851,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      4008
+     ],
+     [
+      "Mario Carneiro",
+      1322
+     ],
+     [
+      "Stefan O'Rear",
+      175
+     ],
+     [
+      "AV",
+      167
+     ],
+     [
+      "Paul Chapman",
+      146
+     ],
+     [
+      "BJ",
+      119
+     ],
+     [
+      "FL",
+      95
+     ],
+     [
+      "Glauco Siliprandi",
+      72
+     ],
+     [
+      "Scott Fenton",
+      72
+     ],
+     [
+      "Jeff Madsen",
+      65
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      867
+     ],
+     [
+      "Wolf Lammen",
+      586
+     ],
+     [
+      "Andrew Salmon",
+      264
+     ],
+     [
+      "AV",
+      209
+     ],
+     [
+      "BJ",
+      184
+     ],
+     [
+      "GG",
+      132
+     ],
+     [
+      "SN",
+      92
+     ],
+     [
+      "BTernaryTau",
+      71
+     ],
+     [
+      "Steven Nguyen",
+      45
+     ],
+     [
+      "NM",
+      37
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "legendreSym.quadratic_reciprocity",
+    "closure_declarations": 32088,
+    "outside_extracted_roots": 2499,
+    "modules": 1155,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 146,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      10739
+     ],
+     [
+      "Johannes Hölzl",
+      9909
+     ],
+     [
+      "Jeremy Avigad",
+      4840
+     ],
+     [
+      "Yury Kudryashov",
+      4743
+     ],
+     [
+      "Leonardo de Moura",
+      3774
+     ],
+     [
+      "Chris Hughes",
+      3062
+     ],
+     [
+      "Kenny Lau",
+      2762
+     ],
+     [
+      "Johan Commelin",
+      2423
+     ],
+     [
+      "Kim Morrison",
+      2398
+     ],
+     [
+      "Floris van Doorn",
+      2037
+     ]
+    ]
+   }
+  },
+  {
+   "number": 9,
+   "title": "The Area of a Circle",
+   "setmm": {
+    "start": "areacirc",
+    "closure_assertions": 8816,
+    "labels_without_credit": 0,
+    "contributors": 52,
+    "people_in_any_role": 67,
+    "top_contributed": [
+     [
+      "NM",
+      4693
+     ],
+     [
+      "Mario Carneiro",
+      2211
+     ],
+     [
+      "Paul Chapman",
+      188
+     ],
+     [
+      "FL",
+      182
+     ],
+     [
+      "Stefan O'Rear",
+      168
+     ],
+     [
+      "BJ",
+      130
+     ],
+     [
+      "AV",
+      128
+     ],
+     [
+      "Jeff Hankins",
+      112
+     ],
+     [
+      "Glauco Siliprandi",
+      104
+     ],
+     [
+      "Jeff Madsen",
+      101
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1356
+     ],
+     [
+      "Wolf Lammen",
+      620
+     ],
+     [
+      "Andrew Salmon",
+      294
+     ],
+     [
+      "BJ",
+      196
+     ],
+     [
+      "AV",
+      161
+     ],
+     [
+      "GG",
+      148
+     ],
+     [
+      "SN",
+      96
+     ],
+     [
+      "BTernaryTau",
+      64
+     ],
+     [
+      "Steven Nguyen",
+      52
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Theorems100.area_disc",
+    "closure_declarations": 38718,
+    "outside_extracted_roots": 2484,
+    "modules": 1376,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 157,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      14053
+     ],
+     [
+      "Mario Carneiro",
+      13067
+     ],
+     [
+      "Yury Kudryashov",
+      8406
+     ],
+     [
+      "Jeremy Avigad",
+      6146
+     ],
+     [
+      "Sébastien Gouëzel",
+      5255
+     ],
+     [
+      "Leonardo de Moura",
+      3843
+     ],
+     [
+      "Patrick Massot",
+      3177
+     ],
+     [
+      "Floris van Doorn",
+      2655
+     ],
+     [
+      "Yaël Dillies",
+      2119
+     ],
+     [
+      "Johan Commelin",
+      1717
+     ]
+    ]
+   }
+  },
+  {
+   "number": 10,
+   "title": "Euler’s Generalization of Fermat’s Little Theorem",
+   "setmm": {
+    "start": "eulerth",
+    "closure_assertions": 4680,
+    "labels_without_credit": 0,
+    "contributors": 43,
+    "people_in_any_role": 58,
+    "top_contributed": [
+     [
+      "NM",
+      3285
+     ],
+     [
+      "Mario Carneiro",
+      531
+     ],
+     [
+      "BJ",
+      104
+     ],
+     [
+      "Paul Chapman",
+      90
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "Scott Fenton",
+      54
+     ],
+     [
+      "Glauco Siliprandi",
+      51
+     ],
+     [
+      "FL",
+      43
+     ],
+     [
+      "Stefan O'Rear",
+      41
+     ],
+     [
+      "Alan Sare",
+      36
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      540
+     ],
+     [
+      "Mario Carneiro",
+      489
+     ],
+     [
+      "Andrew Salmon",
+      235
+     ],
+     [
+      "BJ",
+      167
+     ],
+     [
+      "GG",
+      93
+     ],
+     [
+      "SN",
+      73
+     ],
+     [
+      "BTernaryTau",
+      50
+     ],
+     [
+      "Steven Nguyen",
+      40
+     ],
+     [
+      "AV",
+      30
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Nat.ModEq.pow_totient",
+    "closure_declarations": 5422,
+    "outside_extracted_roots": 1105,
+    "modules": 266,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 60,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      2113
+     ],
+     [
+      "Leonardo de Moura",
+      1417
+     ],
+     [
+      "Jeremy Avigad",
+      1305
+     ],
+     [
+      "Johannes Hölzl",
+      1239
+     ],
+     [
+      "Yury Kudryashov",
+      703
+     ],
+     [
+      "Floris van Doorn",
+      512
+     ],
+     [
+      "Simon Hudon",
+      396
+     ],
+     [
+      "Johan Commelin",
+      270
+     ],
+     [
+      "Chris Hughes",
+      235
+     ],
+     [
+      "Kenny Lau",
+      223
+     ]
+    ]
+   }
+  },
+  {
+   "number": 11,
+   "title": "The Infinitude of Primes",
+   "setmm": {
+    "start": "infpn2",
+    "closure_assertions": 3482,
+    "labels_without_credit": 0,
+    "contributors": 41,
+    "people_in_any_role": 53,
+    "top_contributed": [
+     [
+      "NM",
+      2656
+     ],
+     [
+      "Mario Carneiro",
+      266
+     ],
+     [
+      "BJ",
+      98
+     ],
+     [
+      "Wolf Lammen",
+      54
+     ],
+     [
+      "Scott Fenton",
+      47
+     ],
+     [
+      "Glauco Siliprandi",
+      33
+     ],
+     [
+      "Alan Sare",
+      30
+     ],
+     [
+      "Jeff Hankins",
+      23
+     ],
+     [
+      "Jonathan Ben-Naim",
+      23
+     ],
+     [
+      "Peter Mazsa",
+      23
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      500
+     ],
+     [
+      "Mario Carneiro",
+      298
+     ],
+     [
+      "Andrew Salmon",
+      199
+     ],
+     [
+      "BJ",
+      158
+     ],
+     [
+      "GG",
+      69
+     ],
+     [
+      "SN",
+      64
+     ],
+     [
+      "Steven Nguyen",
+      36
+     ],
+     [
+      "BTernaryTau",
+      20
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ],
+     [
+      "Scott Fenton",
+      19
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Nat.exists_infinite_primes",
+    "closure_declarations": 688,
+    "outside_extracted_roots": 361,
+    "modules": 24,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 19,
+    "top_module_authors": [
+     [
+      "Leonardo de Moura",
+      226
+     ],
+     [
+      "Mario Carneiro",
+      199
+     ],
+     [
+      "Jeremy Avigad",
+      186
+     ],
+     [
+      "Simon Hudon",
+      99
+     ],
+     [
+      "Floris van Doorn",
+      59
+     ],
+     [
+      "Johan Commelin",
+      45
+     ],
+     [
+      "Jens Wagemaker",
+      37
+     ],
+     [
+      "Johannes Hölzl",
+      37
+     ],
+     [
+      "Chris Hughes",
+      31
+     ],
+     [
+      "Jon Eugster",
+      22
+     ]
+    ]
+   }
+  },
+  {
+   "number": 14,
+   "title": "Euler’s Summation of 1 + (1/2)^2 + (1/3)^2 + ….",
+   "setmm": {
+    "start": "basel",
+    "closure_assertions": 7826,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      4446
+     ],
+     [
+      "Mario Carneiro",
+      1717
+     ],
+     [
+      "FL",
+      161
+     ],
+     [
+      "Stefan O'Rear",
+      161
+     ],
+     [
+      "Paul Chapman",
+      151
+     ],
+     [
+      "BJ",
+      126
+     ],
+     [
+      "AV",
+      122
+     ],
+     [
+      "Glauco Siliprandi",
+      96
+     ],
+     [
+      "Jeff Hankins",
+      91
+     ],
+     [
+      "Scott Fenton",
+      84
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1175
+     ],
+     [
+      "Wolf Lammen",
+      608
+     ],
+     [
+      "Andrew Salmon",
+      278
+     ],
+     [
+      "BJ",
+      192
+     ],
+     [
+      "AV",
+      146
+     ],
+     [
+      "GG",
+      135
+     ],
+     [
+      "SN",
+      94
+     ],
+     [
+      "BTernaryTau",
+      63
+     ],
+     [
+      "Steven Nguyen",
+      52
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "hasSum_zeta_two",
+    "closure_declarations": 38518,
+    "outside_extracted_roots": 2364,
+    "modules": 1378,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 152,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      14306
+     ],
+     [
+      "Mario Carneiro",
+      13384
+     ],
+     [
+      "Yury Kudryashov",
+      8139
+     ],
+     [
+      "Jeremy Avigad",
+      5884
+     ],
+     [
+      "Sébastien Gouëzel",
+      3917
+     ],
+     [
+      "Leonardo de Moura",
+      3877
+     ],
+     [
+      "Patrick Massot",
+      3160
+     ],
+     [
+      "Floris van Doorn",
+      2565
+     ],
+     [
+      "Yaël Dillies",
+      2085
+     ],
+     [
+      "Johan Commelin",
+      1911
+     ]
+    ]
+   }
+  },
+  {
+   "number": 15,
+   "title": "Fundamental Theorem of Integral Calculus",
+   "setmm": {
+    "start": "ftc1",
+    "closure_assertions": 7690,
+    "labels_without_credit": 0,
+    "contributors": 49,
+    "people_in_any_role": 63,
+    "top_contributed": [
+     [
+      "NM",
+      4387
+     ],
+     [
+      "Mario Carneiro",
+      1780
+     ],
+     [
+      "FL",
+      153
+     ],
+     [
+      "Stefan O'Rear",
+      153
+     ],
+     [
+      "BJ",
+      130
+     ],
+     [
+      "AV",
+      125
+     ],
+     [
+      "Glauco Siliprandi",
+      94
+     ],
+     [
+      "Jeff Madsen",
+      84
+     ],
+     [
+      "Scott Fenton",
+      83
+     ],
+     [
+      "Paul Chapman",
+      76
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1088
+     ],
+     [
+      "Wolf Lammen",
+      609
+     ],
+     [
+      "Andrew Salmon",
+      287
+     ],
+     [
+      "BJ",
+      193
+     ],
+     [
+      "AV",
+      135
+     ],
+     [
+      "GG",
+      134
+     ],
+     [
+      "SN",
+      94
+     ],
+     [
+      "BTernaryTau",
+      63
+     ],
+     [
+      "Steven Nguyen",
+      45
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "intervalIntegral.integral_hasStrictDerivAt_of_tendsto_ae_right",
+    "closure_declarations": 31366,
+    "outside_extracted_roots": 2147,
+    "modules": 1179,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 133,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      12671
+     ],
+     [
+      "Mario Carneiro",
+      11998
+     ],
+     [
+      "Yury Kudryashov",
+      6389
+     ],
+     [
+      "Jeremy Avigad",
+      5343
+     ],
+     [
+      "Leonardo de Moura",
+      3577
+     ],
+     [
+      "Sébastien Gouëzel",
+      2604
+     ],
+     [
+      "Patrick Massot",
+      2523
+     ],
+     [
+      "Floris van Doorn",
+      2413
+     ],
+     [
+      "Yaël Dillies",
+      1826
+     ],
+     [
+      "Johan Commelin",
+      1533
+     ]
+    ]
+   }
+  },
+  {
+   "number": 17,
+   "title": "De Moivre’s Formula",
+   "setmm": {
+    "start": "demoivreALT",
+    "closure_assertions": 5427,
+    "labels_without_credit": 0,
+    "contributors": 45,
+    "people_in_any_role": 61,
+    "top_contributed": [
+     [
+      "NM",
+      3706
+     ],
+     [
+      "Mario Carneiro",
+      774
+     ],
+     [
+      "BJ",
+      113
+     ],
+     [
+      "Glauco Siliprandi",
+      68
+     ],
+     [
+      "Scott Fenton",
+      63
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "Paul Chapman",
+      53
+     ],
+     [
+      "AV",
+      48
+     ],
+     [
+      "Jeff Madsen",
+      48
+     ],
+     [
+      "David A. Wheeler",
+      47
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      707
+     ],
+     [
+      "Wolf Lammen",
+      568
+     ],
+     [
+      "Andrew Salmon",
+      252
+     ],
+     [
+      "BJ",
+      174
+     ],
+     [
+      "GG",
+      105
+     ],
+     [
+      "SN",
+      76
+     ],
+     [
+      "BTernaryTau",
+      54
+     ],
+     [
+      "Steven Nguyen",
+      42
+     ],
+     [
+      "AV",
+      39
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Complex.cos_add_sin_mul_I_pow",
+    "closure_declarations": 9053,
+    "outside_extracted_roots": 1358,
+    "modules": 394,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 74,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      3708
+     ],
+     [
+      "Johannes Hölzl",
+      2558
+     ],
+     [
+      "Jeremy Avigad",
+      2319
+     ],
+     [
+      "Leonardo de Moura",
+      1881
+     ],
+     [
+      "Yury Kudryashov",
+      1084
+     ],
+     [
+      "Floris van Doorn",
+      843
+     ],
+     [
+      "Simon Hudon",
+      632
+     ],
+     [
+      "Johan Commelin",
+      630
+     ],
+     [
+      "Patrick Massot",
+      584
+     ],
+     [
+      "Yaël Dillies",
+      545
+     ]
+    ]
+   }
+  },
+  {
+   "number": 18,
+   "title": "Liouville’s Theorem and the Construction of Transcendental Numbers",
+   "setmm": {
+    "start": "aaliou",
+    "closure_assertions": 7513,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 65,
+    "top_contributed": [
+     [
+      "NM",
+      4242
+     ],
+     [
+      "Mario Carneiro",
+      1660
+     ],
+     [
+      "Stefan O'Rear",
+      203
+     ],
+     [
+      "FL",
+      174
+     ],
+     [
+      "AV",
+      133
+     ],
+     [
+      "BJ",
+      125
+     ],
+     [
+      "Glauco Siliprandi",
+      98
+     ],
+     [
+      "Jeff Hankins",
+      98
+     ],
+     [
+      "Jeff Madsen",
+      82
+     ],
+     [
+      "Paul Chapman",
+      74
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1090
+     ],
+     [
+      "Wolf Lammen",
+      604
+     ],
+     [
+      "Andrew Salmon",
+      277
+     ],
+     [
+      "BJ",
+      190
+     ],
+     [
+      "GG",
+      145
+     ],
+     [
+      "AV",
+      141
+     ],
+     [
+      "SN",
+      90
+     ],
+     [
+      "BTernaryTau",
+      62
+     ],
+     [
+      "Steven Nguyen",
+      45
+     ],
+     [
+      "Thierry Arnoux",
+      44
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Liouville.transcendental",
+    "closure_declarations": 17019,
+    "outside_extracted_roots": 1546,
+    "modules": 710,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 92,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      6730
+     ],
+     [
+      "Mario Carneiro",
+      5865
+     ],
+     [
+      "Jeremy Avigad",
+      3907
+     ],
+     [
+      "Yury Kudryashov",
+      3365
+     ],
+     [
+      "Leonardo de Moura",
+      2572
+     ],
+     [
+      "Patrick Massot",
+      1802
+     ],
+     [
+      "Kim Morrison",
+      1098
+     ],
+     [
+      "Johan Commelin",
+      1067
+     ],
+     [
+      "Yaël Dillies",
+      1024
+     ],
+     [
+      "Floris van Doorn",
+      984
+     ]
+    ]
+   }
+  },
+  {
+   "number": 19,
+   "title": "Four Squares Theorem",
+   "setmm": {
+    "start": "4sq",
+    "closure_assertions": 4979,
+    "labels_without_credit": 0,
+    "contributors": 45,
+    "people_in_any_role": 59,
+    "top_contributed": [
+     [
+      "NM",
+      3409
+     ],
+     [
+      "Mario Carneiro",
+      605
+     ],
+     [
+      "Paul Chapman",
+      111
+     ],
+     [
+      "BJ",
+      108
+     ],
+     [
+      "Scott Fenton",
+      77
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "FL",
+      51
+     ],
+     [
+      "Glauco Siliprandi",
+      51
+     ],
+     [
+      "BTernaryTau",
+      44
+     ],
+     [
+      "David A. Wheeler",
+      41
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      546
+     ],
+     [
+      "Mario Carneiro",
+      527
+     ],
+     [
+      "Andrew Salmon",
+      239
+     ],
+     [
+      "BJ",
+      171
+     ],
+     [
+      "GG",
+      93
+     ],
+     [
+      "SN",
+      73
+     ],
+     [
+      "BTernaryTau",
+      66
+     ],
+     [
+      "AV",
+      42
+     ],
+     [
+      "Steven Nguyen",
+      42
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Nat.sum_four_squares",
+    "closure_declarations": 9515,
+    "outside_extracted_roots": 1629,
+    "modules": 421,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 76,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      3397
+     ],
+     [
+      "Johannes Hölzl",
+      2762
+     ],
+     [
+      "Leonardo de Moura",
+      2227
+     ],
+     [
+      "Jeremy Avigad",
+      2066
+     ],
+     [
+      "Yury Kudryashov",
+      1255
+     ],
+     [
+      "Kim Morrison",
+      870
+     ],
+     [
+      "Chris Hughes",
+      713
+     ],
+     [
+      "Floris van Doorn",
+      651
+     ],
+     [
+      "Johan Commelin",
+      588
+     ],
+     [
+      "Simon Hudon",
+      543
+     ]
+    ]
+   }
+  },
+  {
+   "number": 20,
+   "title": "All Primes (1 mod 4) Equal the Sum of Two Squares",
+   "setmm": {
+    "start": "2sq",
+    "closure_assertions": 7676,
+    "labels_without_credit": 0,
+    "contributors": 52,
+    "people_in_any_role": 67,
+    "top_contributed": [
+     [
+      "NM",
+      4093
+     ],
+     [
+      "Mario Carneiro",
+      1636
+     ],
+     [
+      "Stefan O'Rear",
+      483
+     ],
+     [
+      "AV",
+      196
+     ],
+     [
+      "Paul Chapman",
+      131
+     ],
+     [
+      "BJ",
+      119
+     ],
+     [
+      "FL",
+      99
+     ],
+     [
+      "Scott Fenton",
+      90
+     ],
+     [
+      "Glauco Siliprandi",
+      83
+     ],
+     [
+      "Jeff Madsen",
+      81
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      936
+     ],
+     [
+      "Wolf Lammen",
+      585
+     ],
+     [
+      "AV",
+      309
+     ],
+     [
+      "Andrew Salmon",
+      271
+     ],
+     [
+      "BJ",
+      188
+     ],
+     [
+      "SN",
+      129
+     ],
+     [
+      "GG",
+      122
+     ],
+     [
+      "BTernaryTau",
+      72
+     ],
+     [
+      "Steven Nguyen",
+      51
+     ],
+     [
+      "Thierry Arnoux",
+      50
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Nat.Prime.sq_add_sq",
+    "closure_declarations": 14349,
+    "outside_extracted_roots": 1950,
+    "modules": 596,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 87,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      5604
+     ],
+     [
+      "Johannes Hölzl",
+      3942
+     ],
+     [
+      "Leonardo de Moura",
+      2749
+     ],
+     [
+      "Jeremy Avigad",
+      2735
+     ],
+     [
+      "Yury Kudryashov",
+      1897
+     ],
+     [
+      "Chris Hughes",
+      1085
+     ],
+     [
+      "Kim Morrison",
+      1060
+     ],
+     [
+      "Floris van Doorn",
+      970
+     ],
+     [
+      "Johan Commelin",
+      871
+     ],
+     [
+      "Simon Hudon",
+      802
+     ]
+    ]
+   }
+  },
+  {
+   "number": 22,
+   "title": "The Non-Denumerability of the Continuum",
+   "setmm": {
+    "start": "ruc",
+    "closure_assertions": 3593,
+    "labels_without_credit": 0,
+    "contributors": 42,
+    "people_in_any_role": 55,
+    "top_contributed": [
+     [
+      "NM",
+      2713
+     ],
+     [
+      "Mario Carneiro",
+      295
+     ],
+     [
+      "BJ",
+      100
+     ],
+     [
+      "Wolf Lammen",
+      54
+     ],
+     [
+      "Scott Fenton",
+      51
+     ],
+     [
+      "Glauco Siliprandi",
+      34
+     ],
+     [
+      "Alan Sare",
+      30
+     ],
+     [
+      "AV",
+      24
+     ],
+     [
+      "Andrew Salmon",
+      24
+     ],
+     [
+      "Jonathan Ben-Naim",
+      23
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      504
+     ],
+     [
+      "Mario Carneiro",
+      313
+     ],
+     [
+      "Andrew Salmon",
+      204
+     ],
+     [
+      "BJ",
+      161
+     ],
+     [
+      "GG",
+      79
+     ],
+     [
+      "SN",
+      66
+     ],
+     [
+      "Steven Nguyen",
+      38
+     ],
+     [
+      "BTernaryTau",
+      20
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ],
+     [
+      "Scott Fenton",
+      19
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Cardinal.not_countable_real",
+    "closure_declarations": 12433,
+    "outside_extracted_roots": 1611,
+    "modules": 497,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 78,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      5332
+     ],
+     [
+      "Johannes Hölzl",
+      4298
+     ],
+     [
+      "Jeremy Avigad",
+      3079
+     ],
+     [
+      "Leonardo de Moura",
+      2353
+     ],
+     [
+      "Yury Kudryashov",
+      1676
+     ],
+     [
+      "Floris van Doorn",
+      1374
+     ],
+     [
+      "Patrick Massot",
+      871
+     ],
+     [
+      "Johan Commelin",
+      736
+     ],
+     [
+      "Simon Hudon",
+      628
+     ],
+     [
+      "Yaël Dillies",
+      582
+     ]
+    ]
+   }
+  },
+  {
+   "number": 23,
+   "title": "Formula for Pythagorean Triples",
+   "setmm": {
+    "start": "pythagtrip",
+    "closure_assertions": 4582,
+    "labels_without_credit": 0,
+    "contributors": 44,
+    "people_in_any_role": 58,
+    "top_contributed": [
+     [
+      "NM",
+      3198
+     ],
+     [
+      "Mario Carneiro",
+      482
+     ],
+     [
+      "BJ",
+      104
+     ],
+     [
+      "Scott Fenton",
+      104
+     ],
+     [
+      "Paul Chapman",
+      89
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "Glauco Siliprandi",
+      45
+     ],
+     [
+      "FL",
+      44
+     ],
+     [
+      "BTernaryTau",
+      40
+     ],
+     [
+      "David A. Wheeler",
+      39
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      545
+     ],
+     [
+      "Mario Carneiro",
+      466
+     ],
+     [
+      "Andrew Salmon",
+      227
+     ],
+     [
+      "BJ",
+      161
+     ],
+     [
+      "GG",
+      91
+     ],
+     [
+      "SN",
+      72
+     ],
+     [
+      "BTernaryTau",
+      56
+     ],
+     [
+      "Steven Nguyen",
+      42
+     ],
+     [
+      "AV",
+      30
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "PythagoreanTriple.classification",
+    "closure_declarations": 3595,
+    "outside_extracted_roots": 986,
+    "modules": 168,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 57,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      1324
+     ],
+     [
+      "Leonardo de Moura",
+      1176
+     ],
+     [
+      "Jeremy Avigad",
+      1065
+     ],
+     [
+      "Johannes Hölzl",
+      531
+     ],
+     [
+      "Simon Hudon",
+      444
+     ],
+     [
+      "Yury Kudryashov",
+      358
+     ],
+     [
+      "Floris van Doorn",
+      351
+     ],
+     [
+      "Neil Strickland",
+      287
+     ],
+     [
+      "Johan Commelin",
+      278
+     ],
+     [
+      "Yaël Dillies",
+      168
+     ]
+    ]
+   }
+  },
+  {
+   "number": 25,
+   "title": "Schroeder-Bernstein Theorem",
+   "setmm": {
+    "start": "sbth",
+    "closure_assertions": 1297,
+    "labels_without_credit": 0,
+    "contributors": 35,
+    "people_in_any_role": 46,
+    "top_contributed": [
+     [
+      "NM",
+      1076
+     ],
+     [
+      "BJ",
+      62
+     ],
+     [
+      "Wolf Lammen",
+      29
+     ],
+     [
+      "Mario Carneiro",
+      23
+     ],
+     [
+      "Peter Mazsa",
+      12
+     ],
+     [
+      "Alan Sare",
+      11
+     ],
+     [
+      "Glauco Siliprandi",
+      10
+     ],
+     [
+      "SN",
+      7
+     ],
+     [
+      "FL",
+      6
+     ],
+     [
+      "Jeff Hankins",
+      6
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      244
+     ],
+     [
+      "BJ",
+      69
+     ],
+     [
+      "Andrew Salmon",
+      65
+     ],
+     [
+      "Mario Carneiro",
+      28
+     ],
+     [
+      "SN",
+      21
+     ],
+     [
+      "Mel L. O'Cat",
+      17
+     ],
+     [
+      "GG",
+      15
+     ],
+     [
+      "Steven Nguyen",
+      15
+     ],
+     [
+      "Eric Schmidt",
+      9
+     ],
+     [
+      "BTernaryTau",
+      7
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Function.Embedding.schroeder_bernstein",
+    "closure_declarations": 815,
+    "outside_extracted_roots": 183,
+    "modules": 46,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 23,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      362
+     ],
+     [
+      "Leonardo de Moura",
+      133
+     ],
+     [
+      "Jeremy Avigad",
+      117
+     ],
+     [
+      "Yaël Dillies",
+      97
+     ],
+     [
+      "Mario Carneiro",
+      85
+     ],
+     [
+      "Yury Kudryashov",
+      78
+     ],
+     [
+      "Bryan Gin-ge Chen",
+      56
+     ],
+     [
+      "Minchao Wu",
+      25
+     ],
+     [
+      "Patrick Massot",
+      23
+     ],
+     [
+      "Floris van Doorn",
+      22
+     ]
+    ]
+   }
+  },
+  {
+   "number": 26,
+   "title": "Leibniz’s Series for Pi",
+   "setmm": {
+    "start": "leibpi",
+    "closure_assertions": 8248,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      4501
+     ],
+     [
+      "Mario Carneiro",
+      1914
+     ],
+     [
+      "Paul Chapman",
+      228
+     ],
+     [
+      "FL",
+      175
+     ],
+     [
+      "Stefan O'Rear",
+      167
+     ],
+     [
+      "AV",
+      132
+     ],
+     [
+      "BJ",
+      127
+     ],
+     [
+      "Jeff Hankins",
+      106
+     ],
+     [
+      "Glauco Siliprandi",
+      103
+     ],
+     [
+      "Jeff Madsen",
+      90
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1260
+     ],
+     [
+      "Wolf Lammen",
+      611
+     ],
+     [
+      "Andrew Salmon",
+      283
+     ],
+     [
+      "BJ",
+      191
+     ],
+     [
+      "AV",
+      154
+     ],
+     [
+      "GG",
+      143
+     ],
+     [
+      "SN",
+      94
+     ],
+     [
+      "BTernaryTau",
+      60
+     ],
+     [
+      "Steven Nguyen",
+      53
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Real.tendsto_sum_pi_div_four",
+    "closure_declarations": 38580,
+    "outside_extracted_roots": 2421,
+    "modules": 1390,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 158,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      14153
+     ],
+     [
+      "Mario Carneiro",
+      13125
+     ],
+     [
+      "Yury Kudryashov",
+      8390
+     ],
+     [
+      "Jeremy Avigad",
+      6157
+     ],
+     [
+      "Sébastien Gouëzel",
+      4693
+     ],
+     [
+      "Leonardo de Moura",
+      3870
+     ],
+     [
+      "Patrick Massot",
+      3323
+     ],
+     [
+      "Floris van Doorn",
+      2618
+     ],
+     [
+      "Yaël Dillies",
+      2169
+     ],
+     [
+      "Johan Commelin",
+      1690
+     ]
+    ]
+   }
+  },
+  {
+   "number": 27,
+   "title": "Sum of the Angles of a Triangle",
+   "setmm": {
+    "start": "ang180",
+    "closure_assertions": 7614,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      4378
+     ],
+     [
+      "Mario Carneiro",
+      1568
+     ],
+     [
+      "Paul Chapman",
+      165
+     ],
+     [
+      "Stefan O'Rear",
+      160
+     ],
+     [
+      "FL",
+      158
+     ],
+     [
+      "BJ",
+      126
+     ],
+     [
+      "AV",
+      122
+     ],
+     [
+      "Glauco Siliprandi",
+      95
+     ],
+     [
+      "Jeff Hankins",
+      90
+     ],
+     [
+      "Scott Fenton",
+      82
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1143
+     ],
+     [
+      "Wolf Lammen",
+      599
+     ],
+     [
+      "Andrew Salmon",
+      274
+     ],
+     [
+      "BJ",
+      191
+     ],
+     [
+      "AV",
+      143
+     ],
+     [
+      "GG",
+      135
+     ],
+     [
+      "SN",
+      94
+     ],
+     [
+      "BTernaryTau",
+      59
+     ],
+     [
+      "Steven Nguyen",
+      52
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "EuclideanGeometry.angle_add_angle_add_angle_eq_pi",
+    "closure_declarations": 14386,
+    "outside_extracted_roots": 1542,
+    "modules": 605,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 103,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      5401
+     ],
+     [
+      "Johannes Hölzl",
+      4862
+     ],
+     [
+      "Jeremy Avigad",
+      3305
+     ],
+     [
+      "Leonardo de Moura",
+      2333
+     ],
+     [
+      "Yury Kudryashov",
+      2171
+     ],
+     [
+      "Patrick Massot",
+      1385
+     ],
+     [
+      "Floris van Doorn",
+      1036
+     ],
+     [
+      "Johan Commelin",
+      952
+     ],
+     [
+      "Yaël Dillies",
+      869
+     ],
+     [
+      "Simon Hudon",
+      691
+     ]
+    ]
+   }
+  },
+  {
+   "number": 30,
+   "title": "The Ballot Problem",
+   "setmm": {
+    "start": "ballotth",
+    "closure_assertions": 4381,
+    "labels_without_credit": 0,
+    "contributors": 43,
+    "people_in_any_role": 57,
+    "top_contributed": [
+     [
+      "NM",
+      3122
+     ],
+     [
+      "Mario Carneiro",
+      401
+     ],
+     [
+      "BJ",
+      106
+     ],
+     [
+      "Thierry Arnoux",
+      78
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "Scott Fenton",
+      55
+     ],
+     [
+      "Glauco Siliprandi",
+      48
+     ],
+     [
+      "AV",
+      45
+     ],
+     [
+      "FL",
+      39
+     ],
+     [
+      "Jeff Madsen",
+      38
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      526
+     ],
+     [
+      "Mario Carneiro",
+      416
+     ],
+     [
+      "Andrew Salmon",
+      233
+     ],
+     [
+      "BJ",
+      172
+     ],
+     [
+      "GG",
+      86
+     ],
+     [
+      "SN",
+      70
+     ],
+     [
+      "BTernaryTau",
+      56
+     ],
+     [
+      "Steven Nguyen",
+      43
+     ],
+     [
+      "AV",
+      23
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Ballot.ballot_problem",
+    "closure_declarations": 13833,
+    "outside_extracted_roots": 1653,
+    "modules": 558,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 88,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      5704
+     ],
+     [
+      "Johannes Hölzl",
+      5270
+     ],
+     [
+      "Jeremy Avigad",
+      3243
+     ],
+     [
+      "Leonardo de Moura",
+      2545
+     ],
+     [
+      "Yury Kudryashov",
+      2023
+     ],
+     [
+      "Floris van Doorn",
+      1058
+     ],
+     [
+      "Patrick Massot",
+      891
+     ],
+     [
+      "Johan Commelin",
+      744
+     ],
+     [
+      "Yaël Dillies",
+      685
+     ],
+     [
+      "Simon Hudon",
+      672
+     ]
+    ]
+   }
+  },
+  {
+   "number": 34,
+   "title": "Divergence of the Harmonic Series",
+   "setmm": {
+    "start": "harmonic",
+    "closure_assertions": 5077,
+    "labels_without_credit": 0,
+    "contributors": 45,
+    "people_in_any_role": 58,
+    "top_contributed": [
+     [
+      "NM",
+      3520
+     ],
+     [
+      "Mario Carneiro",
+      664
+     ],
+     [
+      "BJ",
+      110
+     ],
+     [
+      "Scott Fenton",
+      62
+     ],
+     [
+      "Glauco Siliprandi",
+      61
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "FL",
+      48
+     ],
+     [
+      "Paul Chapman",
+      45
+     ],
+     [
+      "Jeff Madsen",
+      42
+     ],
+     [
+      "Alan Sare",
+      41
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      599
+     ],
+     [
+      "Wolf Lammen",
+      561
+     ],
+     [
+      "Andrew Salmon",
+      247
+     ],
+     [
+      "BJ",
+      174
+     ],
+     [
+      "GG",
+      101
+     ],
+     [
+      "SN",
+      73
+     ],
+     [
+      "BTernaryTau",
+      56
+     ],
+     [
+      "Steven Nguyen",
+      41
+     ],
+     [
+      "AV",
+      31
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Real.tendsto_sum_range_one_div_nat_succ_atTop",
+    "closure_declarations": 13888,
+    "outside_extracted_roots": 1556,
+    "modules": 581,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 95,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      5452
+     ],
+     [
+      "Johannes Hölzl",
+      4888
+     ],
+     [
+      "Jeremy Avigad",
+      3363
+     ],
+     [
+      "Leonardo de Moura",
+      2407
+     ],
+     [
+      "Yury Kudryashov",
+      2224
+     ],
+     [
+      "Patrick Massot",
+      1324
+     ],
+     [
+      "Floris van Doorn",
+      968
+     ],
+     [
+      "Johan Commelin",
+      862
+     ],
+     [
+      "Yaël Dillies",
+      833
+     ],
+     [
+      "Simon Hudon",
+      701
+     ]
+    ]
+   }
+  },
+  {
+   "number": 35,
+   "title": "Taylor’s Theorem",
+   "setmm": {
+    "start": "taylth",
+    "closure_assertions": 7612,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 65,
+    "top_contributed": [
+     [
+      "NM",
+      4225
+     ],
+     [
+      "Mario Carneiro",
+      1771
+     ],
+     [
+      "Stefan O'Rear",
+      190
+     ],
+     [
+      "FL",
+      180
+     ],
+     [
+      "AV",
+      146
+     ],
+     [
+      "BJ",
+      125
+     ],
+     [
+      "Glauco Siliprandi",
+      99
+     ],
+     [
+      "Jeff Hankins",
+      98
+     ],
+     [
+      "Jeff Madsen",
+      83
+     ],
+     [
+      "Scott Fenton",
+      74
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1088
+     ],
+     [
+      "Wolf Lammen",
+      602
+     ],
+     [
+      "Andrew Salmon",
+      274
+     ],
+     [
+      "BJ",
+      193
+     ],
+     [
+      "AV",
+      153
+     ],
+     [
+      "GG",
+      151
+     ],
+     [
+      "SN",
+      93
+     ],
+     [
+      "BTernaryTau",
+      59
+     ],
+     [
+      "Steven Nguyen",
+      46
+     ],
+     [
+      "Thierry Arnoux",
+      45
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "taylor_mean_remainder_lagrange",
+    "closure_declarations": 18051,
+    "outside_extracted_roots": 1590,
+    "modules": 733,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 95,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      6572
+     ],
+     [
+      "Mario Carneiro",
+      5996
+     ],
+     [
+      "Jeremy Avigad",
+      4078
+     ],
+     [
+      "Yury Kudryashov",
+      3670
+     ],
+     [
+      "Leonardo de Moura",
+      2541
+     ],
+     [
+      "Patrick Massot",
+      1866
+     ],
+     [
+      "Sébastien Gouëzel",
+      1464
+     ],
+     [
+      "Yaël Dillies",
+      1113
+     ],
+     [
+      "Floris van Doorn",
+      1039
+     ],
+     [
+      "Johan Commelin",
+      1035
+     ]
+    ]
+   }
+  },
+  {
+   "number": 37,
+   "title": "The Solution of a Cubic",
+   "setmm": {
+    "start": "cubic",
+    "closure_assertions": 7758,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      4399
+     ],
+     [
+      "Mario Carneiro",
+      1663
+     ],
+     [
+      "Paul Chapman",
+      175
+     ],
+     [
+      "FL",
+      160
+     ],
+     [
+      "Stefan O'Rear",
+      160
+     ],
+     [
+      "BJ",
+      126
+     ],
+     [
+      "AV",
+      125
+     ],
+     [
+      "Glauco Siliprandi",
+      95
+     ],
+     [
+      "Jeff Hankins",
+      92
+     ],
+     [
+      "Scott Fenton",
+      86
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1154
+     ],
+     [
+      "Wolf Lammen",
+      603
+     ],
+     [
+      "Andrew Salmon",
+      277
+     ],
+     [
+      "BJ",
+      191
+     ],
+     [
+      "AV",
+      150
+     ],
+     [
+      "GG",
+      135
+     ],
+     [
+      "SN",
+      93
+     ],
+     [
+      "BTernaryTau",
+      59
+     ],
+     [
+      "Steven Nguyen",
+      54
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Theorems100.cubic_eq_zero_iff",
+    "closure_declarations": 16110,
+    "outside_extracted_roots": 1721,
+    "modules": 670,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 104,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      5952
+     ],
+     [
+      "Johannes Hölzl",
+      5804
+     ],
+     [
+      "Jeremy Avigad",
+      3532
+     ],
+     [
+      "Leonardo de Moura",
+      2672
+     ],
+     [
+      "Yury Kudryashov",
+      2480
+     ],
+     [
+      "Patrick Massot",
+      1221
+     ],
+     [
+      "Chris Hughes",
+      1149
+     ],
+     [
+      "Johan Commelin",
+      1137
+     ],
+     [
+      "Kim Morrison",
+      1094
+     ],
+     [
+      "Floris van Doorn",
+      1021
+     ]
+    ]
+   }
+  },
+  {
+   "number": 38,
+   "title": "Arithmetic Mean/Geometric Mean",
+   "setmm": {
+    "start": "amgm",
+    "closure_assertions": 8128,
+    "labels_without_credit": 0,
+    "contributors": 52,
+    "people_in_any_role": 67,
+    "top_contributed": [
+     [
+      "NM",
+      4468
+     ],
+     [
+      "Mario Carneiro",
+      1824
+     ],
+     [
+      "Stefan O'Rear",
+      207
+     ],
+     [
+      "FL",
+      180
+     ],
+     [
+      "Paul Chapman",
+      171
+     ],
+     [
+      "AV",
+      152
+     ],
+     [
+      "BJ",
+      126
+     ],
+     [
+      "Jeff Hankins",
+      102
+     ],
+     [
+      "Glauco Siliprandi",
+      100
+     ],
+     [
+      "Jeff Madsen",
+      94
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1254
+     ],
+     [
+      "Wolf Lammen",
+      607
+     ],
+     [
+      "Andrew Salmon",
+      277
+     ],
+     [
+      "BJ",
+      192
+     ],
+     [
+      "AV",
+      175
+     ],
+     [
+      "GG",
+      148
+     ],
+     [
+      "SN",
+      98
+     ],
+     [
+      "BTernaryTau",
+      59
+     ],
+     [
+      "Steven Nguyen",
+      52
+     ],
+     [
+      "Thierry Arnoux",
+      48
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Real.geom_mean_le_arith_mean_weighted",
+    "closure_declarations": 12899,
+    "outside_extracted_roots": 1521,
+    "modules": 557,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 93,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      5129
+     ],
+     [
+      "Johannes Hölzl",
+      4418
+     ],
+     [
+      "Jeremy Avigad",
+      3141
+     ],
+     [
+      "Leonardo de Moura",
+      2287
+     ],
+     [
+      "Yury Kudryashov",
+      1941
+     ],
+     [
+      "Patrick Massot",
+      1206
+     ],
+     [
+      "Floris van Doorn",
+      950
+     ],
+     [
+      "Johan Commelin",
+      829
+     ],
+     [
+      "Yaël Dillies",
+      816
+     ],
+     [
+      "Simon Hudon",
+      722
+     ]
+    ]
+   }
+  },
+  {
+   "number": 39,
+   "title": "Solutions to Pell’s Equation",
+   "setmm": {
+    "start": "rmxycomplete",
+    "closure_assertions": 8254,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      4636
+     ],
+     [
+      "Mario Carneiro",
+      1679
+     ],
+     [
+      "Stefan O'Rear",
+      293
+     ],
+     [
+      "Paul Chapman",
+      220
+     ],
+     [
+      "FL",
+      163
+     ],
+     [
+      "BJ",
+      128
+     ],
+     [
+      "AV",
+      127
+     ],
+     [
+      "Scott Fenton",
+      106
+     ],
+     [
+      "Jeff Hankins",
+      100
+     ],
+     [
+      "Glauco Siliprandi",
+      97
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1243
+     ],
+     [
+      "Wolf Lammen",
+      622
+     ],
+     [
+      "Andrew Salmon",
+      290
+     ],
+     [
+      "BJ",
+      193
+     ],
+     [
+      "AV",
+      159
+     ],
+     [
+      "GG",
+      138
+     ],
+     [
+      "SN",
+      95
+     ],
+     [
+      "BTernaryTau",
+      64
+     ],
+     [
+      "Steven Nguyen",
+      52
+     ],
+     [
+      "Stefan O'Rear",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Pell.eq_pell",
+    "closure_declarations": 1671,
+    "outside_extracted_roots": 381,
+    "modules": 63,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 27,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      751
+     ],
+     [
+      "Leonardo de Moura",
+      663
+     ],
+     [
+      "Jeremy Avigad",
+      656
+     ],
+     [
+      "Simon Hudon",
+      264
+     ],
+     [
+      "Floris van Doorn",
+      261
+     ],
+     [
+      "Yury Kudryashov",
+      198
+     ],
+     [
+      "Neil Strickland",
+      193
+     ],
+     [
+      "Johannes Hölzl",
+      113
+     ],
+     [
+      "Damiano Testa",
+      104
+     ],
+     [
+      "Yuyang Zhao",
+      94
+     ]
+    ]
+   }
+  },
+  {
+   "number": 42,
+   "title": "Sum of the Reciprocals of the Triangular Numbers",
+   "setmm": {
+    "start": "trirecip",
+    "closure_assertions": 4877,
+    "labels_without_credit": 0,
+    "contributors": 44,
+    "people_in_any_role": 58,
+    "top_contributed": [
+     [
+      "NM",
+      3411
+     ],
+     [
+      "Mario Carneiro",
+      623
+     ],
+     [
+      "BJ",
+      108
+     ],
+     [
+      "Scott Fenton",
+      64
+     ],
+     [
+      "Glauco Siliprandi",
+      58
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "FL",
+      45
+     ],
+     [
+      "Alan Sare",
+      41
+     ],
+     [
+      "Jeff Hankins",
+      39
+     ],
+     [
+      "AV",
+      37
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      572
+     ],
+     [
+      "Wolf Lammen",
+      561
+     ],
+     [
+      "Andrew Salmon",
+      235
+     ],
+     [
+      "BJ",
+      171
+     ],
+     [
+      "GG",
+      101
+     ],
+     [
+      "SN",
+      75
+     ],
+     [
+      "BTernaryTau",
+      51
+     ],
+     [
+      "Steven Nguyen",
+      40
+     ],
+     [
+      "AV",
+      26
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Theorems100.inverse_triangle_sum",
+    "closure_declarations": 2194,
+    "outside_extracted_roots": 651,
+    "modules": 103,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 39,
+    "top_module_authors": [
+     [
+      "Leonardo de Moura",
+      812
+     ],
+     [
+      "Mario Carneiro",
+      811
+     ],
+     [
+      "Jeremy Avigad",
+      721
+     ],
+     [
+      "Simon Hudon",
+      344
+     ],
+     [
+      "Johannes Hölzl",
+      287
+     ],
+     [
+      "Floris van Doorn",
+      232
+     ],
+     [
+      "Yury Kudryashov",
+      218
+     ],
+     [
+      "Neil Strickland",
+      186
+     ],
+     [
+      "Johan Commelin",
+      185
+     ],
+     [
+      "Yaël Dillies",
+      98
+     ]
+    ]
+   }
+  },
+  {
+   "number": 44,
+   "title": "The Binomial Theorem",
+   "setmm": {
+    "start": "binom",
+    "closure_assertions": 4732,
+    "labels_without_credit": 0,
+    "contributors": 44,
+    "people_in_any_role": 59,
+    "top_contributed": [
+     [
+      "NM",
+      3327
+     ],
+     [
+      "Mario Carneiro",
+      589
+     ],
+     [
+      "BJ",
+      107
+     ],
+     [
+      "Scott Fenton",
+      58
+     ],
+     [
+      "Glauco Siliprandi",
+      56
+     ],
+     [
+      "Wolf Lammen",
+      55
+     ],
+     [
+      "FL",
+      44
+     ],
+     [
+      "Alan Sare",
+      38
+     ],
+     [
+      "Jeff Hankins",
+      38
+     ],
+     [
+      "BTernaryTau",
+      34
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      551
+     ],
+     [
+      "Mario Carneiro",
+      547
+     ],
+     [
+      "Andrew Salmon",
+      236
+     ],
+     [
+      "BJ",
+      171
+     ],
+     [
+      "GG",
+      93
+     ],
+     [
+      "SN",
+      72
+     ],
+     [
+      "BTernaryTau",
+      51
+     ],
+     [
+      "Steven Nguyen",
+      41
+     ],
+     [
+      "AV",
+      20
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "add_pow",
+    "closure_declarations": 686,
+    "outside_extracted_roots": 295,
+    "modules": 39,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 25,
+    "top_module_authors": [
+     [
+      "Leonardo de Moura",
+      245
+     ],
+     [
+      "Jeremy Avigad",
+      215
+     ],
+     [
+      "Mario Carneiro",
+      195
+     ],
+     [
+      "Yury Kudryashov",
+      115
+     ],
+     [
+      "Simon Hudon",
+      103
+     ],
+     [
+      "Floris van Doorn",
+      86
+     ],
+     [
+      "Neil Strickland",
+      83
+     ],
+     [
+      "Chris Hughes",
+      44
+     ],
+     [
+      "Johannes Hölzl",
+      43
+     ],
+     [
+      "Johan Commelin",
+      40
+     ]
+    ]
+   }
+  },
+  {
+   "number": 45,
+   "title": "The Partition Theorem",
+   "setmm": {
+    "start": "eulerpart",
+    "closure_assertions": 5708,
+    "labels_without_credit": 0,
+    "contributors": 49,
+    "people_in_any_role": 64,
+    "top_contributed": [
+     [
+      "NM",
+      3755
+     ],
+     [
+      "Mario Carneiro",
+      776
+     ],
+     [
+      "BJ",
+      119
+     ],
+     [
+      "Stefan O'Rear",
+      89
+     ],
+     [
+      "Thierry Arnoux",
+      83
+     ],
+     [
+      "AV",
+      74
+     ],
+     [
+      "Paul Chapman",
+      71
+     ],
+     [
+      "Glauco Siliprandi",
+      68
+     ],
+     [
+      "Scott Fenton",
+      68
+     ],
+     [
+      "FL",
+      63
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      666
+     ],
+     [
+      "Wolf Lammen",
+      581
+     ],
+     [
+      "Andrew Salmon",
+      260
+     ],
+     [
+      "BJ",
+      181
+     ],
+     [
+      "GG",
+      110
+     ],
+     [
+      "SN",
+      85
+     ],
+     [
+      "BTernaryTau",
+      64
+     ],
+     [
+      "AV",
+      55
+     ],
+     [
+      "Steven Nguyen",
+      43
+     ],
+     [
+      "NM",
+      26
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Nat.Partition.card_odds_eq_card_distincts",
+    "closure_declarations": 9831,
+    "outside_extracted_roots": 1581,
+    "modules": 428,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 72,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      3408
+     ],
+     [
+      "Johannes Hölzl",
+      3352
+     ],
+     [
+      "Jeremy Avigad",
+      2502
+     ],
+     [
+      "Leonardo de Moura",
+      1831
+     ],
+     [
+      "Yury Kudryashov",
+      1181
+     ],
+     [
+      "Patrick Massot",
+      675
+     ],
+     [
+      "Johan Commelin",
+      624
+     ],
+     [
+      "Floris van Doorn",
+      538
+     ],
+     [
+      "Yaël Dillies",
+      468
+     ],
+     [
+      "Kenny Lau",
+      458
+     ]
+    ]
+   }
+  },
+  {
+   "number": 46,
+   "title": "The Solution of the General Quartic Equation",
+   "setmm": {
+    "start": "quart",
+    "closure_assertions": 7728,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      4383
+     ],
+     [
+      "Mario Carneiro",
+      1672
+     ],
+     [
+      "Paul Chapman",
+      163
+     ],
+     [
+      "Stefan O'Rear",
+      160
+     ],
+     [
+      "FL",
+      159
+     ],
+     [
+      "BJ",
+      126
+     ],
+     [
+      "AV",
+      124
+     ],
+     [
+      "Glauco Siliprandi",
+      95
+     ],
+     [
+      "Jeff Hankins",
+      92
+     ],
+     [
+      "Scott Fenton",
+      86
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1144
+     ],
+     [
+      "Wolf Lammen",
+      601
+     ],
+     [
+      "Andrew Salmon",
+      275
+     ],
+     [
+      "BJ",
+      191
+     ],
+     [
+      "AV",
+      160
+     ],
+     [
+      "GG",
+      135
+     ],
+     [
+      "SN",
+      93
+     ],
+     [
+      "BTernaryTau",
+      59
+     ],
+     [
+      "Steven Nguyen",
+      54
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Theorems100.quartic_eq_zero_iff",
+    "closure_declarations": 1808,
+    "outside_extracted_roots": 479,
+    "modules": 64,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 37,
+    "top_module_authors": [
+     [
+      "Leonardo de Moura",
+      743
+     ],
+     [
+      "Mario Carneiro",
+      720
+     ],
+     [
+      "Jeremy Avigad",
+      651
+     ],
+     [
+      "Simon Hudon",
+      365
+     ],
+     [
+      "Floris van Doorn",
+      258
+     ],
+     [
+      "Yury Kudryashov",
+      236
+     ],
+     [
+      "Neil Strickland",
+      207
+     ],
+     [
+      "Johan Commelin",
+      188
+     ],
+     [
+      "Johannes Hölzl",
+      161
+     ],
+     [
+      "Robert Y. Lewis",
+      97
+     ]
+    ]
+   }
+  },
+  {
+   "number": 48,
+   "title": "Dirichlet’s Theorem",
+   "setmm": {
+    "start": "dirith",
+    "closure_assertions": 10685,
+    "labels_without_credit": 0,
+    "contributors": 52,
+    "people_in_any_role": 69,
+    "top_contributed": [
+     [
+      "NM",
+      5076
+     ],
+     [
+      "Mario Carneiro",
+      3206
+     ],
+     [
+      "Stefan O'Rear",
+      349
+     ],
+     [
+      "Paul Chapman",
+      313
+     ],
+     [
+      "AV",
+      220
+     ],
+     [
+      "FL",
+      197
+     ],
+     [
+      "BJ",
+      129
+     ],
+     [
+      "Jeff Hankins",
+      120
+     ],
+     [
+      "Scott Fenton",
+      118
+     ],
+     [
+      "Jeff Madsen",
+      113
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1674
+     ],
+     [
+      "Wolf Lammen",
+      636
+     ],
+     [
+      "AV",
+      347
+     ],
+     [
+      "Andrew Salmon",
+      304
+     ],
+     [
+      "BJ",
+      197
+     ],
+     [
+      "GG",
+      161
+     ],
+     [
+      "SN",
+      101
+     ],
+     [
+      "BTernaryTau",
+      77
+     ],
+     [
+      "Steven Nguyen",
+      55
+     ],
+     [
+      "Stefan O'Rear",
+      52
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Nat.infinite_setOfPred_prime_and_eq_mod",
+    "closure_declarations": 63012,
+    "outside_extracted_roots": 2956,
+    "modules": 2039,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 215,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      19257
+     ],
+     [
+      "Mario Carneiro",
+      17432
+     ],
+     [
+      "Yury Kudryashov",
+      13047
+     ],
+     [
+      "Jeremy Avigad",
+      7863
+     ],
+     [
+      "Sébastien Gouëzel",
+      7608
+     ],
+     [
+      "Kim Morrison",
+      5108
+     ],
+     [
+      "Leonardo de Moura",
+      4952
+     ],
+     [
+      "Patrick Massot",
+      4500
+     ],
+     [
+      "Floris van Doorn",
+      4019
+     ],
+     [
+      "Chris Hughes",
+      3209
+     ]
+    ]
+   }
+  },
+  {
+   "number": 49,
+   "title": "The Cayley-Hamilton Theorem",
+   "setmm": {
+    "start": "cayleyhamilton",
+    "closure_assertions": 6967,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      3717
+     ],
+     [
+      "Mario Carneiro",
+      1165
+     ],
+     [
+      "Stefan O'Rear",
+      532
+     ],
+     [
+      "AV",
+      424
+     ],
+     [
+      "BJ",
+      123
+     ],
+     [
+      "FL",
+      103
+     ],
+     [
+      "Glauco Siliprandi",
+      82
+     ],
+     [
+      "Jeff Madsen",
+      71
+     ],
+     [
+      "Scott Fenton",
+      66
+     ],
+     [
+      "Thierry Arnoux",
+      59
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      766
+     ],
+     [
+      "Wolf Lammen",
+      592
+     ],
+     [
+      "AV",
+      345
+     ],
+     [
+      "Andrew Salmon",
+      261
+     ],
+     [
+      "BJ",
+      184
+     ],
+     [
+      "GG",
+      122
+     ],
+     [
+      "SN",
+      118
+     ],
+     [
+      "BTernaryTau",
+      62
+     ],
+     [
+      "Thierry Arnoux",
+      47
+     ],
+     [
+      "Steven Nguyen",
+      42
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Matrix.aeval_self_charpoly",
+    "closure_declarations": 6779,
+    "outside_extracted_roots": 1058,
+    "modules": 315,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 62,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      2348
+     ],
+     [
+      "Johannes Hölzl",
+      1686
+     ],
+     [
+      "Jeremy Avigad",
+      1387
+     ],
+     [
+      "Leonardo de Moura",
+      1292
+     ],
+     [
+      "Yury Kudryashov",
+      1213
+     ],
+     [
+      "Kim Morrison",
+      770
+     ],
+     [
+      "Kenny Lau",
+      745
+     ],
+     [
+      "Johan Commelin",
+      663
+     ],
+     [
+      "Simon Hudon",
+      577
+     ],
+     [
+      "Chris Hughes",
+      508
+     ]
+    ]
+   }
+  },
+  {
+   "number": 51,
+   "title": "Wilson’s Lemma",
+   "setmm": {
+    "start": "wilth",
+    "closure_assertions": 5873,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      3713
+     ],
+     [
+      "Mario Carneiro",
+      853
+     ],
+     [
+      "Stefan O'Rear",
+      144
+     ],
+     [
+      "Paul Chapman",
+      134
+     ],
+     [
+      "BJ",
+      114
+     ],
+     [
+      "AV",
+      109
+     ],
+     [
+      "FL",
+      85
+     ],
+     [
+      "Glauco Siliprandi",
+      70
+     ],
+     [
+      "Scott Fenton",
+      67
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      644
+     ],
+     [
+      "Wolf Lammen",
+      566
+     ],
+     [
+      "Andrew Salmon",
+      263
+     ],
+     [
+      "BJ",
+      185
+     ],
+     [
+      "AV",
+      123
+     ],
+     [
+      "GG",
+      116
+     ],
+     [
+      "SN",
+      88
+     ],
+     [
+      "BTernaryTau",
+      70
+     ],
+     [
+      "Steven Nguyen",
+      43
+     ],
+     [
+      "NM",
+      29
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "ZMod.wilsons_lemma",
+    "closure_declarations": 3617,
+    "outside_extracted_roots": 1012,
+    "modules": 167,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 54,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      1306
+     ],
+     [
+      "Leonardo de Moura",
+      1141
+     ],
+     [
+      "Jeremy Avigad",
+      1005
+     ],
+     [
+      "Johannes Hölzl",
+      530
+     ],
+     [
+      "Floris van Doorn",
+      366
+     ],
+     [
+      "Yury Kudryashov",
+      357
+     ],
+     [
+      "Simon Hudon",
+      326
+     ],
+     [
+      "Neil Strickland",
+      268
+     ],
+     [
+      "Yaël Dillies",
+      218
+     ],
+     [
+      "Johan Commelin",
+      176
+     ]
+    ]
+   }
+  },
+  {
+   "number": 52,
+   "title": "The Number of Subsets of a Set",
+   "setmm": {
+    "start": "pw2en",
+    "closure_assertions": 1703,
+    "labels_without_credit": 0,
+    "contributors": 36,
+    "people_in_any_role": 48,
+    "top_contributed": [
+     [
+      "NM",
+      1315
+     ],
+     [
+      "Mario Carneiro",
+      108
+     ],
+     [
+      "BJ",
+      75
+     ],
+     [
+      "Wolf Lammen",
+      40
+     ],
+     [
+      "Peter Mazsa",
+      15
+     ],
+     [
+      "Glauco Siliprandi",
+      14
+     ],
+     [
+      "Alan Sare",
+      13
+     ],
+     [
+      "Andrew Salmon",
+      11
+     ],
+     [
+      "FL",
+      11
+     ],
+     [
+      "SN",
+      10
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      357
+     ],
+     [
+      "BJ",
+      102
+     ],
+     [
+      "Andrew Salmon",
+      82
+     ],
+     [
+      "Mario Carneiro",
+      79
+     ],
+     [
+      "SN",
+      44
+     ],
+     [
+      "GG",
+      38
+     ],
+     [
+      "Mel L. O'Cat",
+      18
+     ],
+     [
+      "Steven Nguyen",
+      17
+     ],
+     [
+      "Eric Schmidt",
+      11
+     ],
+     [
+      "NM",
+      7
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Finset.card_powerset",
+    "closure_declarations": 512,
+    "outside_extracted_roots": 346,
+    "modules": 19,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 10,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      152
+     ],
+     [
+      "Leonardo de Moura",
+      43
+     ],
+     [
+      "Jeremy Avigad",
+      34
+     ],
+     [
+      "Floris van Doorn",
+      14
+     ],
+     [
+      "Simon Hudon",
+      13
+     ],
+     [
+      "Parikshit Khanna",
+      11
+     ],
+     [
+      "Kenny Lau",
+      10
+     ],
+     [
+      "Johannes Hölzl",
+      5
+     ],
+     [
+      "Minchao Wu",
+      4
+     ],
+     [
+      "Haitao Zhang",
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "number": 54,
+   "title": "Königsberg Bridges Problem",
+   "setmm": {
+    "start": "konigsberg",
+    "closure_assertions": 5180,
+    "labels_without_credit": 0,
+    "contributors": 47,
+    "people_in_any_role": 60,
+    "top_contributed": [
+     [
+      "NM",
+      3396
+     ],
+     [
+      "Mario Carneiro",
+      625
+     ],
+     [
+      "AV",
+      172
+     ],
+     [
+      "BJ",
+      120
+     ],
+     [
+      "Paul Chapman",
+      79
+     ],
+     [
+      "Stefan O'Rear",
+      74
+     ],
+     [
+      "Alexander van der Vekens",
+      64
+     ],
+     [
+      "Scott Fenton",
+      63
+     ],
+     [
+      "Glauco Siliprandi",
+      61
+     ],
+     [
+      "Wolf Lammen",
+      58
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      561
+     ],
+     [
+      "Mario Carneiro",
+      538
+     ],
+     [
+      "Andrew Salmon",
+      250
+     ],
+     [
+      "BJ",
+      172
+     ],
+     [
+      "AV",
+      154
+     ],
+     [
+      "GG",
+      95
+     ],
+     [
+      "SN",
+      77
+     ],
+     [
+      "BTernaryTau",
+      63
+     ],
+     [
+      "Steven Nguyen",
+      44
+     ],
+     [
+      "JJ",
+      22
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Konigsberg.not_isEulerian",
+    "closure_declarations": 1578,
+    "outside_extracted_roots": 595,
+    "modules": 83,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 32,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      416
+     ],
+     [
+      "Leonardo de Moura",
+      350
+     ],
+     [
+      "Jeremy Avigad",
+      311
+     ],
+     [
+      "Kyle Miller",
+      221
+     ],
+     [
+      "Johannes Hölzl",
+      158
+     ],
+     [
+      "Floris van Doorn",
+      112
+     ],
+     [
+      "Yury Kudryashov",
+      90
+     ],
+     [
+      "Simon Hudon",
+      67
+     ],
+     [
+      "Aaron Anderson",
+      66
+     ],
+     [
+      "Alena Gusakov",
+      66
+     ]
+    ]
+   }
+  },
+  {
+   "number": 55,
+   "title": "Product of Segments of Chords",
+   "setmm": {
+    "start": "chordthm",
+    "closure_assertions": 7680,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      4381
+     ],
+     [
+      "Mario Carneiro",
+      1579
+     ],
+     [
+      "Paul Chapman",
+      169
+     ],
+     [
+      "Stefan O'Rear",
+      160
+     ],
+     [
+      "FL",
+      158
+     ],
+     [
+      "BJ",
+      126
+     ],
+     [
+      "AV",
+      122
+     ],
+     [
+      "Glauco Siliprandi",
+      95
+     ],
+     [
+      "Jeff Hankins",
+      91
+     ],
+     [
+      "David Moews",
+      90
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1143
+     ],
+     [
+      "Wolf Lammen",
+      600
+     ],
+     [
+      "Andrew Salmon",
+      275
+     ],
+     [
+      "BJ",
+      191
+     ],
+     [
+      "AV",
+      142
+     ],
+     [
+      "GG",
+      135
+     ],
+     [
+      "SN",
+      93
+     ],
+     [
+      "BTernaryTau",
+      59
+     ],
+     [
+      "Steven Nguyen",
+      52
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi",
+    "closure_declarations": 13509,
+    "outside_extracted_roots": 1513,
+    "modules": 575,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 94,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      5128
+     ],
+     [
+      "Johannes Hölzl",
+      4506
+     ],
+     [
+      "Jeremy Avigad",
+      3172
+     ],
+     [
+      "Leonardo de Moura",
+      2272
+     ],
+     [
+      "Yury Kudryashov",
+      1999
+     ],
+     [
+      "Patrick Massot",
+      1178
+     ],
+     [
+      "Floris van Doorn",
+      951
+     ],
+     [
+      "Johan Commelin",
+      868
+     ],
+     [
+      "Yaël Dillies",
+      788
+     ],
+     [
+      "Simon Hudon",
+      685
+     ]
+    ]
+   }
+  },
+  {
+   "number": 57,
+   "title": "Heron’s Formula",
+   "setmm": {
+    "start": "heron",
+    "closure_assertions": 7605,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      4371
+     ],
+     [
+      "Mario Carneiro",
+      1565
+     ],
+     [
+      "Paul Chapman",
+      161
+     ],
+     [
+      "Stefan O'Rear",
+      160
+     ],
+     [
+      "FL",
+      158
+     ],
+     [
+      "BJ",
+      126
+     ],
+     [
+      "AV",
+      122
+     ],
+     [
+      "Glauco Siliprandi",
+      95
+     ],
+     [
+      "Jeff Hankins",
+      90
+     ],
+     [
+      "Scott Fenton",
+      83
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1140
+     ],
+     [
+      "Wolf Lammen",
+      599
+     ],
+     [
+      "Andrew Salmon",
+      274
+     ],
+     [
+      "BJ",
+      191
+     ],
+     [
+      "AV",
+      142
+     ],
+     [
+      "GG",
+      135
+     ],
+     [
+      "SN",
+      93
+     ],
+     [
+      "BTernaryTau",
+      59
+     ],
+     [
+      "Steven Nguyen",
+      52
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Affine.Triangle.volume_eq_sqrt_mul_sub_mul_sub_mul_sub",
+    "closure_declarations": 43167,
+    "outside_extracted_roots": 2472,
+    "modules": 1519,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 169,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      15261
+     ],
+     [
+      "Mario Carneiro",
+      14411
+     ],
+     [
+      "Yury Kudryashov",
+      9188
+     ],
+     [
+      "Jeremy Avigad",
+      6488
+     ],
+     [
+      "Sébastien Gouëzel",
+      5344
+     ],
+     [
+      "Leonardo de Moura",
+      4157
+     ],
+     [
+      "Patrick Massot",
+      3529
+     ],
+     [
+      "Floris van Doorn",
+      2903
+     ],
+     [
+      "Yaël Dillies",
+      2435
+     ],
+     [
+      "Johan Commelin",
+      1957
+     ]
+    ]
+   }
+  },
+  {
+   "number": 58,
+   "title": "Formula for the Number of Combinations",
+   "setmm": {
+    "start": "hashbc",
+    "closure_assertions": 3996,
+    "labels_without_credit": 0,
+    "contributors": 42,
+    "people_in_any_role": 56,
+    "top_contributed": [
+     [
+      "NM",
+      2947
+     ],
+     [
+      "Mario Carneiro",
+      354
+     ],
+     [
+      "BJ",
+      105
+     ],
+     [
+      "Wolf Lammen",
+      54
+     ],
+     [
+      "Scott Fenton",
+      49
+     ],
+     [
+      "Glauco Siliprandi",
+      43
+     ],
+     [
+      "BTernaryTau",
+      36
+     ],
+     [
+      "FL",
+      34
+     ],
+     [
+      "Alan Sare",
+      30
+     ],
+     [
+      "Jeff Hankins",
+      30
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      514
+     ],
+     [
+      "Mario Carneiro",
+      384
+     ],
+     [
+      "Andrew Salmon",
+      223
+     ],
+     [
+      "BJ",
+      172
+     ],
+     [
+      "GG",
+      79
+     ],
+     [
+      "SN",
+      66
+     ],
+     [
+      "BTernaryTau",
+      55
+     ],
+     [
+      "Steven Nguyen",
+      39
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ],
+     [
+      "Scott Fenton",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Finset.card_powersetCard",
+    "closure_declarations": 537,
+    "outside_extracted_roots": 340,
+    "modules": 18,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 14,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      178
+     ],
+     [
+      "Leonardo de Moura",
+      27
+     ],
+     [
+      "Jeremy Avigad",
+      18
+     ],
+     [
+      "Floris van Doorn",
+      11
+     ],
+     [
+      "Parikshit Khanna",
+      11
+     ],
+     [
+      "Kenny Lau",
+      10
+     ],
+     [
+      "Antoine Chambert-Loir",
+      5
+     ],
+     [
+      "Bhavik Mehta",
+      5
+     ],
+     [
+      "Chris Hughes",
+      5
+     ],
+     [
+      "Johannes Hölzl",
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "number": 60,
+   "title": "Bezout’s Theorem",
+   "setmm": {
+    "start": "bezout",
+    "closure_assertions": 3963,
+    "labels_without_credit": 0,
+    "contributors": 43,
+    "people_in_any_role": 56,
+    "top_contributed": [
+     [
+      "NM",
+      2921
+     ],
+     [
+      "Mario Carneiro",
+      389
+     ],
+     [
+      "BJ",
+      100
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "Scott Fenton",
+      50
+     ],
+     [
+      "Paul Chapman",
+      40
+     ],
+     [
+      "Glauco Siliprandi",
+      37
+     ],
+     [
+      "Jeff Hankins",
+      33
+     ],
+     [
+      "Alan Sare",
+      32
+     ],
+     [
+      "David A. Wheeler",
+      27
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      524
+     ],
+     [
+      "Mario Carneiro",
+      383
+     ],
+     [
+      "Andrew Salmon",
+      204
+     ],
+     [
+      "BJ",
+      157
+     ],
+     [
+      "GG",
+      82
+     ],
+     [
+      "SN",
+      66
+     ],
+     [
+      "Steven Nguyen",
+      38
+     ],
+     [
+      "AV",
+      20
+     ],
+     [
+      "BTernaryTau",
+      20
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Nat.gcd_eq_gcd_ab",
+    "closure_declarations": 360,
+    "outside_extracted_roots": 156,
+    "modules": 11,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 8,
+    "top_module_authors": [
+     [
+      "Leonardo de Moura",
+      171
+     ],
+     [
+      "Mario Carneiro",
+      168
+     ],
+     [
+      "Jeremy Avigad",
+      165
+     ],
+     [
+      "Simon Hudon",
+      144
+     ],
+     [
+      "Guy Leroy",
+      17
+     ],
+     [
+      "Johannes Hölzl",
+      17
+     ],
+     [
+      "Sangwoo Jo (aka Jason)",
+      17
+     ],
+     [
+      "Floris van Doorn",
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "number": 61,
+   "title": "Theorem of Ceva",
+   "setmm": {
+    "start": "cevath",
+    "closure_assertions": 3255,
+    "labels_without_credit": 0,
+    "contributors": 42,
+    "people_in_any_role": 54,
+    "top_contributed": [
+     [
+      "NM",
+      2452
+     ],
+     [
+      "Mario Carneiro",
+      267
+     ],
+     [
+      "BJ",
+      97
+     ],
+     [
+      "Wolf Lammen",
+      54
+     ],
+     [
+      "Scott Fenton",
+      46
+     ],
+     [
+      "Glauco Siliprandi",
+      30
+     ],
+     [
+      "Alan Sare",
+      25
+     ],
+     [
+      "Andrew Salmon",
+      22
+     ],
+     [
+      "Jonathan Ben-Naim",
+      22
+     ],
+     [
+      "Jeff Hankins",
+      21
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      490
+     ],
+     [
+      "Mario Carneiro",
+      267
+     ],
+     [
+      "Andrew Salmon",
+      188
+     ],
+     [
+      "BJ",
+      149
+     ],
+     [
+      "GG",
+      68
+     ],
+     [
+      "SN",
+      58
+     ],
+     [
+      "Steven Nguyen",
+      31
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ],
+     [
+      "BTernaryTau",
+      19
+     ],
+     [
+      "Scott Fenton",
+      19
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Affine.Triangle.prod_dist_div_dist_eq_one_of_mem_line_of_mem_line",
+    "closure_declarations": 6454,
+    "outside_extracted_roots": 1148,
+    "modules": 274,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 55,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      2529
+     ],
+     [
+      "Leonardo de Moura",
+      1531
+     ],
+     [
+      "Jeremy Avigad",
+      1527
+     ],
+     [
+      "Johannes Hölzl",
+      1362
+     ],
+     [
+      "Yury Kudryashov",
+      710
+     ],
+     [
+      "Simon Hudon",
+      622
+     ],
+     [
+      "Floris van Doorn",
+      568
+     ],
+     [
+      "Johan Commelin",
+      546
+     ],
+     [
+      "Patrick Massot",
+      512
+     ],
+     [
+      "Chris Hughes",
+      350
+     ]
+    ]
+   }
+  },
+  {
+   "number": 63,
+   "title": "Cantor’s Theorem",
+   "setmm": {
+    "start": "canth2",
+    "closure_assertions": 1588,
+    "labels_without_credit": 0,
+    "contributors": 38,
+    "people_in_any_role": 49,
+    "top_contributed": [
+     [
+      "NM",
+      1225
+     ],
+     [
+      "Mario Carneiro",
+      99
+     ],
+     [
+      "BJ",
+      74
+     ],
+     [
+      "Wolf Lammen",
+      40
+     ],
+     [
+      "Peter Mazsa",
+      15
+     ],
+     [
+      "Alan Sare",
+      13
+     ],
+     [
+      "Andrew Salmon",
+      13
+     ],
+     [
+      "SN",
+      11
+     ],
+     [
+      "FL",
+      10
+     ],
+     [
+      "Glauco Siliprandi",
+      9
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      345
+     ],
+     [
+      "BJ",
+      101
+     ],
+     [
+      "Mario Carneiro",
+      77
+     ],
+     [
+      "Andrew Salmon",
+      76
+     ],
+     [
+      "SN",
+      44
+     ],
+     [
+      "GG",
+      40
+     ],
+     [
+      "Mel L. O'Cat",
+      19
+     ],
+     [
+      "Steven Nguyen",
+      19
+     ],
+     [
+      "BTernaryTau",
+      10
+     ],
+     [
+      "Eric Schmidt",
+      9
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Function.cantor_surjective",
+    "closure_declarations": 19,
+    "outside_extracted_roots": 13,
+    "modules": 2,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 3,
+    "top_module_authors": [
+     [
+      "Leonardo de Moura",
+      4
+     ],
+     [
+      "Johannes Hölzl",
+      2
+     ],
+     [
+      "Mario Carneiro",
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "number": 64,
+   "title": "L’Hopital’s Rule",
+   "setmm": {
+    "start": "lhop",
+    "closure_assertions": 6765,
+    "labels_without_credit": 0,
+    "contributors": 49,
+    "people_in_any_role": 63,
+    "top_contributed": [
+     [
+      "NM",
+      3955
+     ],
+     [
+      "Mario Carneiro",
+      1363
+     ],
+     [
+      "FL",
+      166
+     ],
+     [
+      "Stefan O'Rear",
+      155
+     ],
+     [
+      "BJ",
+      119
+     ],
+     [
+      "AV",
+      111
+     ],
+     [
+      "Glauco Siliprandi",
+      93
+     ],
+     [
+      "Jeff Hankins",
+      93
+     ],
+     [
+      "Jeff Madsen",
+      78
+     ],
+     [
+      "Scott Fenton",
+      69
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      911
+     ],
+     [
+      "Wolf Lammen",
+      581
+     ],
+     [
+      "Andrew Salmon",
+      269
+     ],
+     [
+      "BJ",
+      186
+     ],
+     [
+      "GG",
+      126
+     ],
+     [
+      "AV",
+      123
+     ],
+     [
+      "SN",
+      91
+     ],
+     [
+      "BTernaryTau",
+      56
+     ],
+     [
+      "Steven Nguyen",
+      45
+     ],
+     [
+      "Thierry Arnoux",
+      39
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "deriv.lhopital_zero_nhds",
+    "closure_declarations": 14092,
+    "outside_extracted_roots": 1280,
+    "modules": 590,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 87,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      5431
+     ],
+     [
+      "Mario Carneiro",
+      4915
+     ],
+     [
+      "Jeremy Avigad",
+      3527
+     ],
+     [
+      "Yury Kudryashov",
+      2779
+     ],
+     [
+      "Leonardo de Moura",
+      2230
+     ],
+     [
+      "Patrick Massot",
+      1808
+     ],
+     [
+      "Yaël Dillies",
+      976
+     ],
+     [
+      "Floris van Doorn",
+      910
+     ],
+     [
+      "Johan Commelin",
+      848
+     ],
+     [
+      "Sébastien Gouëzel",
+      796
+     ]
+    ]
+   }
+  },
+  {
+   "number": 65,
+   "title": "Isosceles Triangle Theorem",
+   "setmm": {
+    "start": "isosctr",
+    "closure_assertions": 7627,
+    "labels_without_credit": 0,
+    "contributors": 52,
+    "people_in_any_role": 67,
+    "top_contributed": [
+     [
+      "NM",
+      4376
+     ],
+     [
+      "Mario Carneiro",
+      1580
+     ],
+     [
+      "Paul Chapman",
+      166
+     ],
+     [
+      "Stefan O'Rear",
+      160
+     ],
+     [
+      "FL",
+      158
+     ],
+     [
+      "BJ",
+      126
+     ],
+     [
+      "AV",
+      121
+     ],
+     [
+      "Glauco Siliprandi",
+      95
+     ],
+     [
+      "Jeff Hankins",
+      90
+     ],
+     [
+      "Scott Fenton",
+      82
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1143
+     ],
+     [
+      "Wolf Lammen",
+      600
+     ],
+     [
+      "Andrew Salmon",
+      274
+     ],
+     [
+      "BJ",
+      191
+     ],
+     [
+      "AV",
+      142
+     ],
+     [
+      "GG",
+      135
+     ],
+     [
+      "SN",
+      93
+     ],
+     [
+      "BTernaryTau",
+      59
+     ],
+     [
+      "Steven Nguyen",
+      52
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "EuclideanGeometry.angle_eq_angle_of_dist_eq",
+    "closure_declarations": 12944,
+    "outside_extracted_roots": 1508,
+    "modules": 551,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 92,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      4987
+     ],
+     [
+      "Johannes Hölzl",
+      4388
+     ],
+     [
+      "Jeremy Avigad",
+      3086
+     ],
+     [
+      "Leonardo de Moura",
+      2244
+     ],
+     [
+      "Yury Kudryashov",
+      1904
+     ],
+     [
+      "Patrick Massot",
+      1150
+     ],
+     [
+      "Floris van Doorn",
+      935
+     ],
+     [
+      "Johan Commelin",
+      837
+     ],
+     [
+      "Yaël Dillies",
+      763
+     ],
+     [
+      "Simon Hudon",
+      668
+     ]
+    ]
+   }
+  },
+  {
+   "number": 66,
+   "title": "Sum of a Geometric Series",
+   "setmm": {
+    "start": "geoser",
+    "closure_assertions": 4666,
+    "labels_without_credit": 0,
+    "contributors": 44,
+    "people_in_any_role": 58,
+    "top_contributed": [
+     [
+      "NM",
+      3279
+     ],
+     [
+      "Mario Carneiro",
+      572
+     ],
+     [
+      "BJ",
+      107
+     ],
+     [
+      "Scott Fenton",
+      60
+     ],
+     [
+      "Glauco Siliprandi",
+      56
+     ],
+     [
+      "Wolf Lammen",
+      55
+     ],
+     [
+      "FL",
+      44
+     ],
+     [
+      "Alan Sare",
+      39
+     ],
+     [
+      "Jeff Hankins",
+      39
+     ],
+     [
+      "Stefan O'Rear",
+      36
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      551
+     ],
+     [
+      "Mario Carneiro",
+      530
+     ],
+     [
+      "Andrew Salmon",
+      233
+     ],
+     [
+      "BJ",
+      169
+     ],
+     [
+      "GG",
+      94
+     ],
+     [
+      "SN",
+      71
+     ],
+     [
+      "BTernaryTau",
+      51
+     ],
+     [
+      "Steven Nguyen",
+      39
+     ],
+     [
+      "AV",
+      20
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "geom_sum_Ico",
+    "closure_declarations": 1788,
+    "outside_extracted_roots": 581,
+    "modules": 93,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 31,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      690
+     ],
+     [
+      "Leonardo de Moura",
+      618
+     ],
+     [
+      "Jeremy Avigad",
+      518
+     ],
+     [
+      "Simon Hudon",
+      212
+     ],
+     [
+      "Floris van Doorn",
+      192
+     ],
+     [
+      "Johannes Hölzl",
+      176
+     ],
+     [
+      "Yury Kudryashov",
+      159
+     ],
+     [
+      "Neil Strickland",
+      128
+     ],
+     [
+      "Yaël Dillies",
+      93
+     ],
+     [
+      "Johan Commelin",
+      88
+     ]
+    ]
+   }
+  },
+  {
+   "number": 67,
+   "title": "e is Transcendental",
+   "setmm": {
+    "start": "etransc",
+    "closure_assertions": 9332,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 67,
+    "top_contributed": [
+     [
+      "NM",
+      4789
+     ],
+     [
+      "Mario Carneiro",
+      2363
+     ],
+     [
+      "Paul Chapman",
+      271
+     ],
+     [
+      "Glauco Siliprandi",
+      233
+     ],
+     [
+      "FL",
+      189
+     ],
+     [
+      "Stefan O'Rear",
+      177
+     ],
+     [
+      "Scott Fenton",
+      162
+     ],
+     [
+      "AV",
+      137
+     ],
+     [
+      "BJ",
+      130
+     ],
+     [
+      "Jeff Hankins",
+      112
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1417
+     ],
+     [
+      "Wolf Lammen",
+      627
+     ],
+     [
+      "Andrew Salmon",
+      298
+     ],
+     [
+      "BJ",
+      196
+     ],
+     [
+      "AV",
+      183
+     ],
+     [
+      "GG",
+      155
+     ],
+     [
+      "SN",
+      98
+     ],
+     [
+      "BTernaryTau",
+      71
+     ],
+     [
+      "Steven Nguyen",
+      52
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Complex.transcendental_e",
+    "closure_declarations": 49369,
+    "outside_extracted_roots": 2656,
+    "modules": 1672,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 186,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      17054
+     ],
+     [
+      "Mario Carneiro",
+      15609
+     ],
+     [
+      "Yury Kudryashov",
+      10967
+     ],
+     [
+      "Jeremy Avigad",
+      6948
+     ],
+     [
+      "Sébastien Gouëzel",
+      5258
+     ],
+     [
+      "Leonardo de Moura",
+      4440
+     ],
+     [
+      "Patrick Massot",
+      3728
+     ],
+     [
+      "Chris Hughes",
+      3104
+     ],
+     [
+      "Floris van Doorn",
+      3049
+     ],
+     [
+      "Johan Commelin",
+      2821
+     ]
+    ]
+   }
+  },
+  {
+   "number": 68,
+   "title": "Sum of an arithmetic series",
+   "setmm": {
+    "start": "arisum",
+    "closure_assertions": 4760,
+    "labels_without_credit": 0,
+    "contributors": 44,
+    "people_in_any_role": 59,
+    "top_contributed": [
+     [
+      "NM",
+      3328
+     ],
+     [
+      "Mario Carneiro",
+      595
+     ],
+     [
+      "BJ",
+      107
+     ],
+     [
+      "Scott Fenton",
+      60
+     ],
+     [
+      "Glauco Siliprandi",
+      58
+     ],
+     [
+      "Wolf Lammen",
+      55
+     ],
+     [
+      "FL",
+      46
+     ],
+     [
+      "Alan Sare",
+      39
+     ],
+     [
+      "Jeff Hankins",
+      39
+     ],
+     [
+      "David A. Wheeler",
+      37
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      551
+     ],
+     [
+      "Mario Carneiro",
+      546
+     ],
+     [
+      "Andrew Salmon",
+      236
+     ],
+     [
+      "BJ",
+      171
+     ],
+     [
+      "GG",
+      93
+     ],
+     [
+      "SN",
+      73
+     ],
+     [
+      "BTernaryTau",
+      51
+     ],
+     [
+      "Steven Nguyen",
+      41
+     ],
+     [
+      "AV",
+      20
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Finset.sum_range_id",
+    "closure_declarations": 1015,
+    "outside_extracted_roots": 397,
+    "modules": 70,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 29,
+    "top_module_authors": [
+     [
+      "Leonardo de Moura",
+      335
+     ],
+     [
+      "Mario Carneiro",
+      305
+     ],
+     [
+      "Jeremy Avigad",
+      284
+     ],
+     [
+      "Floris van Doorn",
+      99
+     ],
+     [
+      "Simon Hudon",
+      96
+     ],
+     [
+      "Johannes Hölzl",
+      83
+     ],
+     [
+      "Yaël Dillies",
+      57
+     ],
+     [
+      "Yury Kudryashov",
+      44
+     ],
+     [
+      "Damiano Testa",
+      40
+     ],
+     [
+      "Minchao Wu",
+      36
+     ]
+    ]
+   }
+  },
+  {
+   "number": 69,
+   "title": "Greatest Common Divisor Algorithm",
+   "setmm": {
+    "start": "eucalg",
+    "closure_assertions": 4084,
+    "labels_without_credit": 0,
+    "contributors": 43,
+    "people_in_any_role": 56,
+    "top_contributed": [
+     [
+      "NM",
+      2983
+     ],
+     [
+      "Mario Carneiro",
+      401
+     ],
+     [
+      "BJ",
+      100
+     ],
+     [
+      "Paul Chapman",
+      74
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "Scott Fenton",
+      52
+     ],
+     [
+      "Glauco Siliprandi",
+      38
+     ],
+     [
+      "Alan Sare",
+      33
+     ],
+     [
+      "Jeff Hankins",
+      29
+     ],
+     [
+      "AV",
+      28
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      525
+     ],
+     [
+      "Mario Carneiro",
+      411
+     ],
+     [
+      "Andrew Salmon",
+      210
+     ],
+     [
+      "BJ",
+      160
+     ],
+     [
+      "GG",
+      88
+     ],
+     [
+      "SN",
+      68
+     ],
+     [
+      "Steven Nguyen",
+      39
+     ],
+     [
+      "BTernaryTau",
+      20
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ],
+     [
+      "AV",
+      19
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "EuclideanDomain.gcd",
+    "closure_declarations": 105,
+    "outside_extracted_roots": 45,
+    "modules": 5,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 10,
+    "top_module_authors": [
+     [
+      "Jeremy Avigad",
+      43
+     ],
+     [
+      "Leonardo de Moura",
+      43
+     ],
+     [
+      "Floris van Doorn",
+      33
+     ],
+     [
+      "Neil Strickland",
+      33
+     ],
+     [
+      "Yury Kudryashov",
+      33
+     ],
+     [
+      "Mario Carneiro",
+      24
+     ],
+     [
+      "Louis Carlin",
+      12
+     ],
+     [
+      "Simon Hudon",
+      10
+     ],
+     [
+      "Johan Commelin",
+      3
+     ],
+     [
+      "Gabriel Ebner",
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "number": 70,
+   "title": "The Perfect Number Theorem",
+   "setmm": {
+    "start": "perfect",
+    "closure_assertions": 7917,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 67,
+    "top_contributed": [
+     [
+      "NM",
+      4431
+     ],
+     [
+      "Mario Carneiro",
+      1686
+     ],
+     [
+      "Paul Chapman",
+      258
+     ],
+     [
+      "Stefan O'Rear",
+      166
+     ],
+     [
+      "FL",
+      164
+     ],
+     [
+      "AV",
+      128
+     ],
+     [
+      "BJ",
+      126
+     ],
+     [
+      "Glauco Siliprandi",
+      97
+     ],
+     [
+      "Jeff Hankins",
+      91
+     ],
+     [
+      "Scott Fenton",
+      84
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1171
+     ],
+     [
+      "Wolf Lammen",
+      607
+     ],
+     [
+      "Andrew Salmon",
+      275
+     ],
+     [
+      "BJ",
+      192
+     ],
+     [
+      "AV",
+      154
+     ],
+     [
+      "GG",
+      140
+     ],
+     [
+      "SN",
+      93
+     ],
+     [
+      "BTernaryTau",
+      66
+     ],
+     [
+      "Steven Nguyen",
+      53
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Theorems100.Nat.eq_two_pow_mul_prime_mersenne_of_even_perfect",
+    "closure_declarations": 4003,
+    "outside_extracted_roots": 1069,
+    "modules": 218,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 55,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      1412
+     ],
+     [
+      "Leonardo de Moura",
+      1027
+     ],
+     [
+      "Jeremy Avigad",
+      952
+     ],
+     [
+      "Johannes Hölzl",
+      781
+     ],
+     [
+      "Yury Kudryashov",
+      410
+     ],
+     [
+      "Floris van Doorn",
+      290
+     ],
+     [
+      "Johan Commelin",
+      203
+     ],
+     [
+      "Simon Hudon",
+      196
+     ],
+     [
+      "Yaël Dillies",
+      196
+     ],
+     [
+      "Aaron Anderson",
+      175
+     ]
+    ]
+   }
+  },
+  {
+   "number": 71,
+   "title": "Order of a Subgroup",
+   "setmm": {
+    "start": "lagsubg",
+    "closure_assertions": 4922,
+    "labels_without_credit": 0,
+    "contributors": 45,
+    "people_in_any_role": 58,
+    "top_contributed": [
+     [
+      "NM",
+      3393
+     ],
+     [
+      "Mario Carneiro",
+      640
+     ],
+     [
+      "BJ",
+      111
+     ],
+     [
+      "FL",
+      60
+     ],
+     [
+      "Scott Fenton",
+      60
+     ],
+     [
+      "Glauco Siliprandi",
+      59
+     ],
+     [
+      "Wolf Lammen",
+      55
+     ],
+     [
+      "Stefan O'Rear",
+      45
+     ],
+     [
+      "AV",
+      41
+     ],
+     [
+      "Jeff Hankins",
+      40
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      581
+     ],
+     [
+      "Wolf Lammen",
+      552
+     ],
+     [
+      "Andrew Salmon",
+      238
+     ],
+     [
+      "BJ",
+      174
+     ],
+     [
+      "GG",
+      101
+     ],
+     [
+      "SN",
+      76
+     ],
+     [
+      "BTernaryTau",
+      53
+     ],
+     [
+      "AV",
+      41
+     ],
+     [
+      "Steven Nguyen",
+      40
+     ],
+     [
+      "NM",
+      21
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Subgroup.card_subgroup_dvd_card",
+    "closure_declarations": 3539,
+    "outside_extracted_roots": 693,
+    "modules": 185,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 47,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      1231
+     ],
+     [
+      "Johannes Hölzl",
+      1007
+     ],
+     [
+      "Leonardo de Moura",
+      939
+     ],
+     [
+      "Jeremy Avigad",
+      800
+     ],
+     [
+      "Yury Kudryashov",
+      455
+     ],
+     [
+      "Floris van Doorn",
+      328
+     ],
+     [
+      "Johan Commelin",
+      229
+     ],
+     [
+      "Simon Hudon",
+      220
+     ],
+     [
+      "Yaël Dillies",
+      181
+     ],
+     [
+      "Chris Hughes",
+      113
+     ]
+    ]
+   }
+  },
+  {
+   "number": 72,
+   "title": "Sylow’s Theorem",
+   "setmm": {
+    "start": "sylow1",
+    "closure_assertions": 5675,
+    "labels_without_credit": 0,
+    "contributors": 47,
+    "people_in_any_role": 61,
+    "top_contributed": [
+     [
+      "NM",
+      3741
+     ],
+     [
+      "Mario Carneiro",
+      836
+     ],
+     [
+      "BJ",
+      115
+     ],
+     [
+      "Paul Chapman",
+      107
+     ],
+     [
+      "FL",
+      76
+     ],
+     [
+      "Glauco Siliprandi",
+      70
+     ],
+     [
+      "Scott Fenton",
+      63
+     ],
+     [
+      "AV",
+      57
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "Stefan O'Rear",
+      56
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      704
+     ],
+     [
+      "Wolf Lammen",
+      566
+     ],
+     [
+      "Andrew Salmon",
+      252
+     ],
+     [
+      "BJ",
+      182
+     ],
+     [
+      "GG",
+      112
+     ],
+     [
+      "SN",
+      79
+     ],
+     [
+      "BTernaryTau",
+      67
+     ],
+     [
+      "AV",
+      66
+     ],
+     [
+      "Steven Nguyen",
+      42
+     ],
+     [
+      "NM",
+      23
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Sylow.exists_subgroup_card_pow_prime",
+    "closure_declarations": 9422,
+    "outside_extracted_roots": 1578,
+    "modules": 380,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 68,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      3139
+     ],
+     [
+      "Johannes Hölzl",
+      2129
+     ],
+     [
+      "Leonardo de Moura",
+      2104
+     ],
+     [
+      "Jeremy Avigad",
+      1908
+     ],
+     [
+      "Yury Kudryashov",
+      1196
+     ],
+     [
+      "Chris Hughes",
+      693
+     ],
+     [
+      "Floris van Doorn",
+      592
+     ],
+     [
+      "Simon Hudon",
+      554
+     ],
+     [
+      "Johan Commelin",
+      529
+     ],
+     [
+      "Kevin Buzzard",
+      424
+     ]
+    ]
+   }
+  },
+  {
+   "number": 73,
+   "title": "Ascending or Descending Sequences (Erdős–Szekeres Theorem)",
+   "setmm": {
+    "start": "erdsze",
+    "closure_assertions": 3974,
+    "labels_without_credit": 0,
+    "contributors": 42,
+    "people_in_any_role": 56,
+    "top_contributed": [
+     [
+      "NM",
+      2940
+     ],
+     [
+      "Mario Carneiro",
+      328
+     ],
+     [
+      "BJ",
+      105
+     ],
+     [
+      "Wolf Lammen",
+      55
+     ],
+     [
+      "Scott Fenton",
+      50
+     ],
+     [
+      "Glauco Siliprandi",
+      41
+     ],
+     [
+      "BTernaryTau",
+      36
+     ],
+     [
+      "FL",
+      35
+     ],
+     [
+      "Paul Chapman",
+      34
+     ],
+     [
+      "Jeff Madsen",
+      32
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      524
+     ],
+     [
+      "Mario Carneiro",
+      354
+     ],
+     [
+      "Andrew Salmon",
+      223
+     ],
+     [
+      "BJ",
+      168
+     ],
+     [
+      "GG",
+      84
+     ],
+     [
+      "SN",
+      68
+     ],
+     [
+      "BTernaryTau",
+      56
+     ],
+     [
+      "Steven Nguyen",
+      37
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ],
+     [
+      "Scott Fenton",
+      18
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Theorems100.erdos_szekeres",
+    "closure_declarations": 1831,
+    "outside_extracted_roots": 719,
+    "modules": 95,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 31,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      633
+     ],
+     [
+      "Leonardo de Moura",
+      385
+     ],
+     [
+      "Jeremy Avigad",
+      342
+     ],
+     [
+      "Johannes Hölzl",
+      232
+     ],
+     [
+      "Minchao Wu",
+      104
+     ],
+     [
+      "Simon Hudon",
+      96
+     ],
+     [
+      "Floris van Doorn",
+      59
+     ],
+     [
+      "Yury Kudryashov",
+      40
+     ],
+     [
+      "Yaël Dillies",
+      35
+     ],
+     [
+      "Rudy Peterson",
+      30
+     ]
+    ]
+   }
+  },
+  {
+   "number": 75,
+   "title": "The Mean Value Theorem",
+   "setmm": {
+    "start": "mvth",
+    "closure_assertions": 6706,
+    "labels_without_credit": 0,
+    "contributors": 49,
+    "people_in_any_role": 63,
+    "top_contributed": [
+     [
+      "NM",
+      3944
+     ],
+     [
+      "Mario Carneiro",
+      1328
+     ],
+     [
+      "FL",
+      165
+     ],
+     [
+      "Stefan O'Rear",
+      154
+     ],
+     [
+      "BJ",
+      119
+     ],
+     [
+      "AV",
+      111
+     ],
+     [
+      "Glauco Siliprandi",
+      93
+     ],
+     [
+      "Jeff Hankins",
+      93
+     ],
+     [
+      "Jeff Madsen",
+      76
+     ],
+     [
+      "Scott Fenton",
+      67
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      896
+     ],
+     [
+      "Wolf Lammen",
+      581
+     ],
+     [
+      "Andrew Salmon",
+      268
+     ],
+     [
+      "BJ",
+      186
+     ],
+     [
+      "GG",
+      125
+     ],
+     [
+      "AV",
+      123
+     ],
+     [
+      "SN",
+      90
+     ],
+     [
+      "BTernaryTau",
+      56
+     ],
+     [
+      "Steven Nguyen",
+      45
+     ],
+     [
+      "Thierry Arnoux",
+      39
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "exists_deriv_eq_slope",
+    "closure_declarations": 13507,
+    "outside_extracted_roots": 1255,
+    "modules": 573,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 84,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      5233
+     ],
+     [
+      "Mario Carneiro",
+      4758
+     ],
+     [
+      "Jeremy Avigad",
+      3404
+     ],
+     [
+      "Yury Kudryashov",
+      2584
+     ],
+     [
+      "Leonardo de Moura",
+      2166
+     ],
+     [
+      "Patrick Massot",
+      1724
+     ],
+     [
+      "Floris van Doorn",
+      888
+     ],
+     [
+      "Yaël Dillies",
+      888
+     ],
+     [
+      "Johan Commelin",
+      837
+     ],
+     [
+      "Sébastien Gouëzel",
+      779
+     ]
+    ]
+   }
+  },
+  {
+   "number": 77,
+   "title": "Sum of kth powers",
+   "setmm": {
+    "start": "fsumkthpow",
+    "closure_assertions": 4926,
+    "labels_without_credit": 0,
+    "contributors": 45,
+    "people_in_any_role": 60,
+    "top_contributed": [
+     [
+      "NM",
+      3386
+     ],
+     [
+      "Mario Carneiro",
+      610
+     ],
+     [
+      "Scott Fenton",
+      125
+     ],
+     [
+      "BJ",
+      109
+     ],
+     [
+      "Glauco Siliprandi",
+      59
+     ],
+     [
+      "Wolf Lammen",
+      56
+     ],
+     [
+      "FL",
+      46
+     ],
+     [
+      "David A. Wheeler",
+      41
+     ],
+     [
+      "Stefan O'Rear",
+      40
+     ],
+     [
+      "Alan Sare",
+      39
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      573
+     ],
+     [
+      "Wolf Lammen",
+      558
+     ],
+     [
+      "Andrew Salmon",
+      240
+     ],
+     [
+      "BJ",
+      178
+     ],
+     [
+      "GG",
+      95
+     ],
+     [
+      "SN",
+      72
+     ],
+     [
+      "BTernaryTau",
+      52
+     ],
+     [
+      "Steven Nguyen",
+      42
+     ],
+     [
+      "NM",
+      24
+     ],
+     [
+      "Scott Fenton",
+      24
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "sum_range_pow",
+    "closure_declarations": 10859,
+    "outside_extracted_roots": 1611,
+    "modules": 455,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 79,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      4192
+     ],
+     [
+      "Johannes Hölzl",
+      3383
+     ],
+     [
+      "Jeremy Avigad",
+      2698
+     ],
+     [
+      "Leonardo de Moura",
+      2154
+     ],
+     [
+      "Yury Kudryashov",
+      1374
+     ],
+     [
+      "Johan Commelin",
+      1005
+     ],
+     [
+      "Floris van Doorn",
+      854
+     ],
+     [
+      "Simon Hudon",
+      659
+     ],
+     [
+      "Patrick Massot",
+      626
+     ],
+     [
+      "Yaël Dillies",
+      519
+     ]
+    ]
+   }
+  },
+  {
+   "number": 78,
+   "title": "The Cauchy-Schwarz Inequality",
+   "setmm": {
+    "start": "ipcau",
+    "closure_assertions": 5401,
+    "labels_without_credit": 0,
+    "contributors": 46,
+    "people_in_any_role": 60,
+    "top_contributed": [
+     [
+      "NM",
+      3504
+     ],
+     [
+      "Mario Carneiro",
+      890
+     ],
+     [
+      "BJ",
+      110
+     ],
+     [
+      "AV",
+      91
+     ],
+     [
+      "Stefan O'Rear",
+      91
+     ],
+     [
+      "FL",
+      78
+     ],
+     [
+      "Scott Fenton",
+      58
+     ],
+     [
+      "Glauco Siliprandi",
+      57
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "Alan Sare",
+      38
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      601
+     ],
+     [
+      "Wolf Lammen",
+      558
+     ],
+     [
+      "Andrew Salmon",
+      237
+     ],
+     [
+      "BJ",
+      170
+     ],
+     [
+      "GG",
+      109
+     ],
+     [
+      "AV",
+      98
+     ],
+     [
+      "SN",
+      82
+     ],
+     [
+      "BTernaryTau",
+      47
+     ],
+     [
+      "Steven Nguyen",
+      43
+     ],
+     [
+      "NM",
+      29
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "inner_mul_inner_self_le",
+    "closure_declarations": 9851,
+    "outside_extracted_roots": 1195,
+    "modules": 424,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 74,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      3607
+     ],
+     [
+      "Johannes Hölzl",
+      3515
+     ],
+     [
+      "Jeremy Avigad",
+      2569
+     ],
+     [
+      "Leonardo de Moura",
+      1922
+     ],
+     [
+      "Yury Kudryashov",
+      1420
+     ],
+     [
+      "Patrick Massot",
+      841
+     ],
+     [
+      "Floris van Doorn",
+      776
+     ],
+     [
+      "Johan Commelin",
+      697
+     ],
+     [
+      "Simon Hudon",
+      606
+     ],
+     [
+      "Yaël Dillies",
+      563
+     ]
+    ]
+   }
+  },
+  {
+   "number": 79,
+   "title": "The Intermediate Value Theorem",
+   "setmm": {
+    "start": "ivth",
+    "closure_assertions": 3888,
+    "labels_without_credit": 0,
+    "contributors": 43,
+    "people_in_any_role": 56,
+    "top_contributed": [
+     [
+      "NM",
+      2888
+     ],
+     [
+      "Mario Carneiro",
+      379
+     ],
+     [
+      "BJ",
+      100
+     ],
+     [
+      "Wolf Lammen",
+      54
+     ],
+     [
+      "Scott Fenton",
+      49
+     ],
+     [
+      "Glauco Siliprandi",
+      39
+     ],
+     [
+      "FL",
+      32
+     ],
+     [
+      "Alan Sare",
+      29
+     ],
+     [
+      "Jeff Hankins",
+      29
+     ],
+     [
+      "David A. Wheeler",
+      27
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      513
+     ],
+     [
+      "Mario Carneiro",
+      375
+     ],
+     [
+      "Andrew Salmon",
+      207
+     ],
+     [
+      "BJ",
+      159
+     ],
+     [
+      "GG",
+      80
+     ],
+     [
+      "SN",
+      64
+     ],
+     [
+      "Steven Nguyen",
+      39
+     ],
+     [
+      "BTernaryTau",
+      20
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ],
+     [
+      "Scott Fenton",
+      19
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "intermediate_value_Icc",
+    "closure_declarations": 2115,
+    "outside_extracted_roots": 419,
+    "modules": 94,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 32,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      1104
+     ],
+     [
+      "Jeremy Avigad",
+      599
+     ],
+     [
+      "Mario Carneiro",
+      493
+     ],
+     [
+      "Leonardo de Moura",
+      368
+     ],
+     [
+      "Yury Kudryashov",
+      278
+     ],
+     [
+      "Yaël Dillies",
+      145
+     ],
+     [
+      "Patrick Massot",
+      116
+     ],
+     [
+      "Sébastien Gouëzel",
+      59
+     ],
+     [
+      "Bryan Gin-ge Chen",
+      58
+     ],
+     [
+      "Simon Hudon",
+      40
+     ]
+    ]
+   }
+  },
+  {
+   "number": 80,
+   "title": "The Fundamental Theorem of Arithmetic",
+   "setmm": {
+    "start": "1arith2",
+    "closure_assertions": 4756,
+    "labels_without_credit": 0,
+    "contributors": 44,
+    "people_in_any_role": 59,
+    "top_contributed": [
+     [
+      "NM",
+      3318
+     ],
+     [
+      "Mario Carneiro",
+      548
+     ],
+     [
+      "BJ",
+      106
+     ],
+     [
+      "Paul Chapman",
+      93
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "Scott Fenton",
+      56
+     ],
+     [
+      "Glauco Siliprandi",
+      50
+     ],
+     [
+      "FL",
+      49
+     ],
+     [
+      "BTernaryTau",
+      41
+     ],
+     [
+      "AV",
+      38
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      550
+     ],
+     [
+      "Mario Carneiro",
+      474
+     ],
+     [
+      "Andrew Salmon",
+      230
+     ],
+     [
+      "BJ",
+      162
+     ],
+     [
+      "GG",
+      92
+     ],
+     [
+      "SN",
+      72
+     ],
+     [
+      "BTernaryTau",
+      58
+     ],
+     [
+      "Steven Nguyen",
+      43
+     ],
+     [
+      "AV",
+      30
+     ],
+     [
+      "NM",
+      21
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Nat.primeFactorsList_unique",
+    "closure_declarations": 972,
+    "outside_extracted_roots": 434,
+    "modules": 41,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 23,
+    "top_module_authors": [
+     [
+      "Leonardo de Moura",
+      355
+     ],
+     [
+      "Jeremy Avigad",
+      311
+     ],
+     [
+      "Mario Carneiro",
+      282
+     ],
+     [
+      "Floris van Doorn",
+      152
+     ],
+     [
+      "Simon Hudon",
+      110
+     ],
+     [
+      "Neil Strickland",
+      76
+     ],
+     [
+      "Yury Kudryashov",
+      76
+     ],
+     [
+      "Johannes Hölzl",
+      71
+     ],
+     [
+      "Johan Commelin",
+      68
+     ],
+     [
+      "Jens Wagemaker",
+      65
+     ]
+    ]
+   }
+  },
+  {
+   "number": 81,
+   "title": "Divergence of the Prime Reciprocal Series",
+   "setmm": {
+    "start": "prmrec",
+    "closure_assertions": 5557,
+    "labels_without_credit": 0,
+    "contributors": 47,
+    "people_in_any_role": 62,
+    "top_contributed": [
+     [
+      "NM",
+      3687
+     ],
+     [
+      "Mario Carneiro",
+      801
+     ],
+     [
+      "Paul Chapman",
+      120
+     ],
+     [
+      "BJ",
+      112
+     ],
+     [
+      "Glauco Siliprandi",
+      69
+     ],
+     [
+      "Scott Fenton",
+      65
+     ],
+     [
+      "FL",
+      60
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "Jeff Madsen",
+      52
+     ],
+     [
+      "Stefan O'Rear",
+      49
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      660
+     ],
+     [
+      "Wolf Lammen",
+      572
+     ],
+     [
+      "Andrew Salmon",
+      258
+     ],
+     [
+      "BJ",
+      176
+     ],
+     [
+      "GG",
+      104
+     ],
+     [
+      "SN",
+      74
+     ],
+     [
+      "BTernaryTau",
+      68
+     ],
+     [
+      "Steven Nguyen",
+      43
+     ],
+     [
+      "AV",
+      40
+     ],
+     [
+      "NM",
+      21
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Theorems100.Real.tendsto_sum_one_div_prime_atTop",
+    "closure_declarations": 11499,
+    "outside_extracted_roots": 1676,
+    "modules": 473,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 79,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      4564
+     ],
+     [
+      "Johannes Hölzl",
+      3843
+     ],
+     [
+      "Jeremy Avigad",
+      3056
+     ],
+     [
+      "Leonardo de Moura",
+      2333
+     ],
+     [
+      "Yury Kudryashov",
+      1628
+     ],
+     [
+      "Floris van Doorn",
+      908
+     ],
+     [
+      "Johan Commelin",
+      744
+     ],
+     [
+      "Patrick Massot",
+      688
+     ],
+     [
+      "Simon Hudon",
+      648
+     ],
+     [
+      "Yaël Dillies",
+      606
+     ]
+    ]
+   }
+  },
+  {
+   "number": 83,
+   "title": "The Friendship Theorem",
+   "setmm": {
+    "start": "friendship",
+    "closure_assertions": 6967,
+    "labels_without_credit": 0,
+    "contributors": 50,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      3870
+     ],
+     [
+      "Mario Carneiro",
+      881
+     ],
+     [
+      "Alexander van der Vekens",
+      585
+     ],
+     [
+      "AV",
+      411
+     ],
+     [
+      "Paul Chapman",
+      131
+     ],
+     [
+      "BJ",
+      127
+     ],
+     [
+      "Stefan O'Rear",
+      120
+     ],
+     [
+      "FL",
+      83
+     ],
+     [
+      "Glauco Siliprandi",
+      79
+     ],
+     [
+      "Scott Fenton",
+      74
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "AV",
+      796
+     ],
+     [
+      "Mario Carneiro",
+      706
+     ],
+     [
+      "Wolf Lammen",
+      623
+     ],
+     [
+      "Andrew Salmon",
+      270
+     ],
+     [
+      "BJ",
+      184
+     ],
+     [
+      "GG",
+      129
+     ],
+     [
+      "SN",
+      90
+     ],
+     [
+      "BTernaryTau",
+      70
+     ],
+     [
+      "Steven Nguyen",
+      45
+     ],
+     [
+      "JJ",
+      33
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Theorems100.friendship_theorem",
+    "closure_declarations": 12399,
+    "outside_extracted_roots": 1687,
+    "modules": 539,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 92,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      4492
+     ],
+     [
+      "Johannes Hölzl",
+      3532
+     ],
+     [
+      "Leonardo de Moura",
+      2406
+     ],
+     [
+      "Jeremy Avigad",
+      2380
+     ],
+     [
+      "Yury Kudryashov",
+      1913
+     ],
+     [
+      "Kim Morrison",
+      1071
+     ],
+     [
+      "Kenny Lau",
+      972
+     ],
+     [
+      "Johan Commelin",
+      934
+     ],
+     [
+      "Chris Hughes",
+      903
+     ],
+     [
+      "Simon Hudon",
+      785
+     ]
+    ]
+   }
+  },
+  {
+   "number": 85,
+   "title": "Divisibility by 3 Rule",
+   "setmm": {
+    "start": "3dvds",
+    "closure_assertions": 4772,
+    "labels_without_credit": 0,
+    "contributors": 44,
+    "people_in_any_role": 59,
+    "top_contributed": [
+     [
+      "NM",
+      3325
+     ],
+     [
+      "Mario Carneiro",
+      602
+     ],
+     [
+      "BJ",
+      107
+     ],
+     [
+      "Scott Fenton",
+      62
+     ],
+     [
+      "Glauco Siliprandi",
+      56
+     ],
+     [
+      "Wolf Lammen",
+      55
+     ],
+     [
+      "Paul Chapman",
+      46
+     ],
+     [
+      "FL",
+      44
+     ],
+     [
+      "Alan Sare",
+      40
+     ],
+     [
+      "David A. Wheeler",
+      40
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      551
+     ],
+     [
+      "Mario Carneiro",
+      540
+     ],
+     [
+      "Andrew Salmon",
+      236
+     ],
+     [
+      "BJ",
+      169
+     ],
+     [
+      "GG",
+      94
+     ],
+     [
+      "SN",
+      71
+     ],
+     [
+      "BTernaryTau",
+      51
+     ],
+     [
+      "Steven Nguyen",
+      47
+     ],
+     [
+      "AV",
+      25
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Nat.three_dvd_iff",
+    "closure_declarations": 690,
+    "outside_extracted_roots": 224,
+    "modules": 39,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 24,
+    "top_module_authors": [
+     [
+      "Leonardo de Moura",
+      306
+     ],
+     [
+      "Mario Carneiro",
+      279
+     ],
+     [
+      "Jeremy Avigad",
+      271
+     ],
+     [
+      "Simon Hudon",
+      118
+     ],
+     [
+      "Floris van Doorn",
+      100
+     ],
+     [
+      "Johannes Hölzl",
+      59
+     ],
+     [
+      "Yury Kudryashov",
+      54
+     ],
+     [
+      "Neil Strickland",
+      50
+     ],
+     [
+      "Damiano Testa",
+      43
+     ],
+     [
+      "Yuyang Zhao",
+      35
+     ]
+    ]
+   }
+  },
+  {
+   "number": 86,
+   "title": "Lebesgue Measure and Integration",
+   "setmm": {
+    "start": "itgcl",
+    "closure_assertions": 4757,
+    "labels_without_credit": 0,
+    "contributors": 44,
+    "people_in_any_role": 58,
+    "top_contributed": [
+     [
+      "NM",
+      3345
+     ],
+     [
+      "Mario Carneiro",
+      591
+     ],
+     [
+      "BJ",
+      108
+     ],
+     [
+      "Scott Fenton",
+      58
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "Glauco Siliprandi",
+      54
+     ],
+     [
+      "FL",
+      44
+     ],
+     [
+      "Alan Sare",
+      38
+     ],
+     [
+      "Jeff Hankins",
+      38
+     ],
+     [
+      "AV",
+      35
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      554
+     ],
+     [
+      "Mario Carneiro",
+      529
+     ],
+     [
+      "Andrew Salmon",
+      233
+     ],
+     [
+      "BJ",
+      169
+     ],
+     [
+      "GG",
+      99
+     ],
+     [
+      "SN",
+      73
+     ],
+     [
+      "BTernaryTau",
+      51
+     ],
+     [
+      "Steven Nguyen",
+      40
+     ],
+     [
+      "AV",
+      26
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "MeasureTheory.lintegral",
+    "closure_declarations": 11859,
+    "outside_extracted_roots": 1477,
+    "modules": 493,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 75,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      4954
+     ],
+     [
+      "Johannes Hölzl",
+      4344
+     ],
+     [
+      "Jeremy Avigad",
+      2991
+     ],
+     [
+      "Leonardo de Moura",
+      2325
+     ],
+     [
+      "Yury Kudryashov",
+      1754
+     ],
+     [
+      "Floris van Doorn",
+      1017
+     ],
+     [
+      "Patrick Massot",
+      855
+     ],
+     [
+      "Johan Commelin",
+      704
+     ],
+     [
+      "Simon Hudon",
+      641
+     ],
+     [
+      "Yaël Dillies",
+      550
+     ]
+    ]
+   }
+  },
+  {
+   "number": 88,
+   "title": "Derangements Formula",
+   "setmm": {
+    "start": "subfaclim",
+    "closure_assertions": 5708,
+    "labels_without_credit": 0,
+    "contributors": 47,
+    "people_in_any_role": 62,
+    "top_contributed": [
+     [
+      "NM",
+      3838
+     ],
+     [
+      "Mario Carneiro",
+      847
+     ],
+     [
+      "BJ",
+      116
+     ],
+     [
+      "Paul Chapman",
+      77
+     ],
+     [
+      "Glauco Siliprandi",
+      72
+     ],
+     [
+      "Scott Fenton",
+      64
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "FL",
+      53
+     ],
+     [
+      "AV",
+      52
+     ],
+     [
+      "David A. Wheeler",
+      51
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      770
+     ],
+     [
+      "Wolf Lammen",
+      576
+     ],
+     [
+      "Andrew Salmon",
+      261
+     ],
+     [
+      "BJ",
+      179
+     ],
+     [
+      "GG",
+      106
+     ],
+     [
+      "SN",
+      78
+     ],
+     [
+      "BTernaryTau",
+      61
+     ],
+     [
+      "AV",
+      47
+     ],
+     [
+      "Steven Nguyen",
+      44
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "card_derangements_eq_numDerangements",
+    "closure_declarations": 2460,
+    "outside_extracted_roots": 790,
+    "modules": 125,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 35,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      970
+     ],
+     [
+      "Leonardo de Moura",
+      732
+     ],
+     [
+      "Jeremy Avigad",
+      515
+     ],
+     [
+      "Johannes Hölzl",
+      291
+     ],
+     [
+      "Simon Hudon",
+      195
+     ],
+     [
+      "Yury Kudryashov",
+      156
+     ],
+     [
+      "Minchao Wu",
+      127
+     ],
+     [
+      "Floris van Doorn",
+      103
+     ],
+     [
+      "Callum Sutton",
+      44
+     ],
+     [
+      "Eric Wieser",
+      44
+     ]
+    ]
+   }
+  },
+  {
+   "number": 89,
+   "title": "The Factor and Remainder Theorems",
+   "setmm": {
+    "start": "plyrem",
+    "closure_assertions": 5249,
+    "labels_without_credit": 0,
+    "contributors": 44,
+    "people_in_any_role": 60,
+    "top_contributed": [
+     [
+      "NM",
+      3566
+     ],
+     [
+      "Mario Carneiro",
+      791
+     ],
+     [
+      "BJ",
+      115
+     ],
+     [
+      "Glauco Siliprandi",
+      63
+     ],
+     [
+      "Scott Fenton",
+      62
+     ],
+     [
+      "Wolf Lammen",
+      57
+     ],
+     [
+      "FL",
+      50
+     ],
+     [
+      "AV",
+      41
+     ],
+     [
+      "Alan Sare",
+      41
+     ],
+     [
+      "Jeff Madsen",
+      40
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      609
+     ],
+     [
+      "Wolf Lammen",
+      571
+     ],
+     [
+      "Andrew Salmon",
+      247
+     ],
+     [
+      "BJ",
+      173
+     ],
+     [
+      "GG",
+      105
+     ],
+     [
+      "SN",
+      77
+     ],
+     [
+      "BTernaryTau",
+      54
+     ],
+     [
+      "Steven Nguyen",
+      39
+     ],
+     [
+      "AV",
+      27
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Polynomial.dvd_iff_isRoot",
+    "closure_declarations": 4148,
+    "outside_extracted_roots": 881,
+    "modules": 217,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 52,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      1464
+     ],
+     [
+      "Johannes Hölzl",
+      1239
+     ],
+     [
+      "Leonardo de Moura",
+      1090
+     ],
+     [
+      "Jeremy Avigad",
+      1017
+     ],
+     [
+      "Yury Kudryashov",
+      595
+     ],
+     [
+      "Kim Morrison",
+      576
+     ],
+     [
+      "Chris Hughes",
+      327
+     ],
+     [
+      "Simon Hudon",
+      294
+     ],
+     [
+      "Floris van Doorn",
+      282
+     ],
+     [
+      "Johan Commelin",
+      255
+     ]
+    ]
+   }
+  },
+  {
+   "number": 90,
+   "title": "Stirling’s Formula",
+   "setmm": {
+    "start": "stirling",
+    "closure_assertions": 9127,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      4779
+     ],
+     [
+      "Mario Carneiro",
+      2394
+     ],
+     [
+      "Paul Chapman",
+      204
+     ],
+     [
+      "FL",
+      185
+     ],
+     [
+      "Stefan O'Rear",
+      171
+     ],
+     [
+      "Glauco Siliprandi",
+      160
+     ],
+     [
+      "AV",
+      133
+     ],
+     [
+      "BJ",
+      130
+     ],
+     [
+      "Jeff Hankins",
+      111
+     ],
+     [
+      "Scott Fenton",
+      107
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1420
+     ],
+     [
+      "Wolf Lammen",
+      627
+     ],
+     [
+      "Andrew Salmon",
+      297
+     ],
+     [
+      "BJ",
+      196
+     ],
+     [
+      "AV",
+      180
+     ],
+     [
+      "GG",
+      148
+     ],
+     [
+      "SN",
+      99
+     ],
+     [
+      "BTernaryTau",
+      65
+     ],
+     [
+      "Steven Nguyen",
+      52
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Stirling.tendsto_stirlingSeq_sqrt_pi",
+    "closure_declarations": 37241,
+    "outside_extracted_roots": 2402,
+    "modules": 1358,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 158,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      13911
+     ],
+     [
+      "Mario Carneiro",
+      12924
+     ],
+     [
+      "Yury Kudryashov",
+      8110
+     ],
+     [
+      "Jeremy Avigad",
+      6036
+     ],
+     [
+      "Sébastien Gouëzel",
+      4421
+     ],
+     [
+      "Leonardo de Moura",
+      3816
+     ],
+     [
+      "Patrick Massot",
+      3152
+     ],
+     [
+      "Floris van Doorn",
+      2593
+     ],
+     [
+      "Yaël Dillies",
+      2113
+     ],
+     [
+      "Johan Commelin",
+      1655
+     ]
+    ]
+   }
+  },
+  {
+   "number": 91,
+   "title": "The Triangle Inequality",
+   "setmm": {
+    "start": "abstrii",
+    "closure_assertions": 3720,
+    "labels_without_credit": 0,
+    "contributors": 43,
+    "people_in_any_role": 55,
+    "top_contributed": [
+     [
+      "NM",
+      2793
+     ],
+     [
+      "Mario Carneiro",
+      347
+     ],
+     [
+      "BJ",
+      100
+     ],
+     [
+      "Wolf Lammen",
+      54
+     ],
+     [
+      "Scott Fenton",
+      49
+     ],
+     [
+      "Glauco Siliprandi",
+      36
+     ],
+     [
+      "Alan Sare",
+      29
+     ],
+     [
+      "Jeff Hankins",
+      26
+     ],
+     [
+      "David A. Wheeler",
+      25
+     ],
+     [
+      "Andrew Salmon",
+      23
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      507
+     ],
+     [
+      "Mario Carneiro",
+      357
+     ],
+     [
+      "Andrew Salmon",
+      201
+     ],
+     [
+      "BJ",
+      155
+     ],
+     [
+      "GG",
+      71
+     ],
+     [
+      "SN",
+      62
+     ],
+     [
+      "Steven Nguyen",
+      37
+     ],
+     [
+      "BTernaryTau",
+      20
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ],
+     [
+      "Scott Fenton",
+      19
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "norm_add_le",
+    "closure_declarations": 2732,
+    "outside_extracted_roots": 581,
+    "modules": 118,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 35,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      1046
+     ],
+     [
+      "Leonardo de Moura",
+      927
+     ],
+     [
+      "Jeremy Avigad",
+      791
+     ],
+     [
+      "Simon Hudon",
+      441
+     ],
+     [
+      "Johannes Hölzl",
+      419
+     ],
+     [
+      "Floris van Doorn",
+      282
+     ],
+     [
+      "Yury Kudryashov",
+      256
+     ],
+     [
+      "Johan Commelin",
+      223
+     ],
+     [
+      "Neil Strickland",
+      218
+     ],
+     [
+      "Yaël Dillies",
+      146
+     ]
+    ]
+   }
+  },
+  {
+   "number": 93,
+   "title": "The Birthday Problem",
+   "setmm": {
+    "start": "birthday",
+    "closure_assertions": 8313,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 67,
+    "top_contributed": [
+     [
+      "NM",
+      4529
+     ],
+     [
+      "Mario Carneiro",
+      1938
+     ],
+     [
+      "Paul Chapman",
+      231
+     ],
+     [
+      "FL",
+      174
+     ],
+     [
+      "Stefan O'Rear",
+      168
+     ],
+     [
+      "AV",
+      136
+     ],
+     [
+      "BJ",
+      127
+     ],
+     [
+      "Glauco Siliprandi",
+      104
+     ],
+     [
+      "Jeff Hankins",
+      104
+     ],
+     [
+      "Jeff Madsen",
+      90
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1268
+     ],
+     [
+      "Wolf Lammen",
+      610
+     ],
+     [
+      "Andrew Salmon",
+      285
+     ],
+     [
+      "BJ",
+      191
+     ],
+     [
+      "AV",
+      183
+     ],
+     [
+      "GG",
+      143
+     ],
+     [
+      "SN",
+      96
+     ],
+     [
+      "BTernaryTau",
+      62
+     ],
+     [
+      "Steven Nguyen",
+      54
+     ],
+     [
+      "Thierry Arnoux",
+      42
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Theorems100.birthday",
+    "closure_declarations": 1946,
+    "outside_extracted_roots": 706,
+    "modules": 111,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 29,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      830
+     ],
+     [
+      "Leonardo de Moura",
+      433
+     ],
+     [
+      "Jeremy Avigad",
+      366
+     ],
+     [
+      "Johannes Hölzl",
+      279
+     ],
+     [
+      "Minchao Wu",
+      137
+     ],
+     [
+      "Simon Hudon",
+      134
+     ],
+     [
+      "Floris van Doorn",
+      47
+     ],
+     [
+      "Rudy Peterson",
+      40
+     ],
+     [
+      "Bryan Gin-ge Chen",
+      39
+     ],
+     [
+      "Yury Kudryashov",
+      38
+     ]
+    ]
+   }
+  },
+  {
+   "number": 94,
+   "title": "The Law of Cosines",
+   "setmm": {
+    "start": "lawcos",
+    "closure_assertions": 7587,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      4370
+     ],
+     [
+      "Mario Carneiro",
+      1559
+     ],
+     [
+      "Paul Chapman",
+      161
+     ],
+     [
+      "Stefan O'Rear",
+      160
+     ],
+     [
+      "FL",
+      158
+     ],
+     [
+      "BJ",
+      126
+     ],
+     [
+      "AV",
+      121
+     ],
+     [
+      "Glauco Siliprandi",
+      95
+     ],
+     [
+      "Jeff Hankins",
+      90
+     ],
+     [
+      "Scott Fenton",
+      82
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1139
+     ],
+     [
+      "Wolf Lammen",
+      599
+     ],
+     [
+      "Andrew Salmon",
+      274
+     ],
+     [
+      "BJ",
+      191
+     ],
+     [
+      "AV",
+      142
+     ],
+     [
+      "GG",
+      135
+     ],
+     [
+      "SN",
+      93
+     ],
+     [
+      "BTernaryTau",
+      59
+     ],
+     [
+      "Steven Nguyen",
+      52
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle",
+    "closure_declarations": 12940,
+    "outside_extracted_roots": 1509,
+    "modules": 550,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 92,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      4986
+     ],
+     [
+      "Johannes Hölzl",
+      4388
+     ],
+     [
+      "Jeremy Avigad",
+      3083
+     ],
+     [
+      "Leonardo de Moura",
+      2244
+     ],
+     [
+      "Yury Kudryashov",
+      1905
+     ],
+     [
+      "Patrick Massot",
+      1151
+     ],
+     [
+      "Floris van Doorn",
+      935
+     ],
+     [
+      "Johan Commelin",
+      838
+     ],
+     [
+      "Yaël Dillies",
+      761
+     ],
+     [
+      "Simon Hudon",
+      670
+     ]
+    ]
+   }
+  },
+  {
+   "number": 95,
+   "title": "Ptolemy’s Theorem",
+   "setmm": {
+    "start": "ptolemy",
+    "closure_assertions": 7413,
+    "labels_without_credit": 0,
+    "contributors": 50,
+    "people_in_any_role": 64,
+    "top_contributed": [
+     [
+      "NM",
+      4322
+     ],
+     [
+      "Mario Carneiro",
+      1507
+     ],
+     [
+      "Stefan O'Rear",
+      159
+     ],
+     [
+      "FL",
+      157
+     ],
+     [
+      "BJ",
+      126
+     ],
+     [
+      "Paul Chapman",
+      121
+     ],
+     [
+      "AV",
+      119
+     ],
+     [
+      "Glauco Siliprandi",
+      94
+     ],
+     [
+      "Jeff Hankins",
+      90
+     ],
+     [
+      "Scott Fenton",
+      80
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1099
+     ],
+     [
+      "Wolf Lammen",
+      599
+     ],
+     [
+      "Andrew Salmon",
+      274
+     ],
+     [
+      "BJ",
+      191
+     ],
+     [
+      "AV",
+      141
+     ],
+     [
+      "GG",
+      135
+     ],
+     [
+      "SN",
+      92
+     ],
+     [
+      "BTernaryTau",
+      59
+     ],
+     [
+      "Steven Nguyen",
+      52
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "EuclideanGeometry.mul_dist_add_mul_dist_eq_mul_dist_of_cospherical",
+    "closure_declarations": 13578,
+    "outside_extracted_roots": 1514,
+    "modules": 577,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 94,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      5139
+     ],
+     [
+      "Johannes Hölzl",
+      4510
+     ],
+     [
+      "Jeremy Avigad",
+      3179
+     ],
+     [
+      "Leonardo de Moura",
+      2276
+     ],
+     [
+      "Yury Kudryashov",
+      2000
+     ],
+     [
+      "Patrick Massot",
+      1178
+     ],
+     [
+      "Floris van Doorn",
+      951
+     ],
+     [
+      "Johan Commelin",
+      873
+     ],
+     [
+      "Yaël Dillies",
+      789
+     ],
+     [
+      "Simon Hudon",
+      686
+     ]
+    ]
+   }
+  },
+  {
+   "number": 96,
+   "title": "Principle of Inclusion/Exclusion",
+   "setmm": {
+    "start": "incexc",
+    "closure_assertions": 4759,
+    "labels_without_credit": 0,
+    "contributors": 45,
+    "people_in_any_role": 58,
+    "top_contributed": [
+     [
+      "NM",
+      3337
+     ],
+     [
+      "Mario Carneiro",
+      583
+     ],
+     [
+      "BJ",
+      110
+     ],
+     [
+      "Scott Fenton",
+      59
+     ],
+     [
+      "Glauco Siliprandi",
+      57
+     ],
+     [
+      "Wolf Lammen",
+      55
+     ],
+     [
+      "FL",
+      45
+     ],
+     [
+      "Alan Sare",
+      40
+     ],
+     [
+      "Jeff Hankins",
+      39
+     ],
+     [
+      "Paul Chapman",
+      37
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Wolf Lammen",
+      552
+     ],
+     [
+      "Mario Carneiro",
+      544
+     ],
+     [
+      "Andrew Salmon",
+      239
+     ],
+     [
+      "BJ",
+      173
+     ],
+     [
+      "GG",
+      94
+     ],
+     [
+      "SN",
+      71
+     ],
+     [
+      "BTernaryTau",
+      56
+     ],
+     [
+      "Steven Nguyen",
+      39
+     ],
+     [
+      "AV",
+      20
+     ],
+     [
+      "Mel L. O'Cat",
+      20
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Finset.inclusion_exclusion_sum_biUnion",
+    "closure_declarations": 3319,
+    "outside_extracted_roots": 889,
+    "modules": 151,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 39,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      1256
+     ],
+     [
+      "Jeremy Avigad",
+      817
+     ],
+     [
+      "Leonardo de Moura",
+      810
+     ],
+     [
+      "Johannes Hölzl",
+      655
+     ],
+     [
+      "Yury Kudryashov",
+      408
+     ],
+     [
+      "Simon Hudon",
+      321
+     ],
+     [
+      "Floris van Doorn",
+      224
+     ],
+     [
+      "Patrick Massot",
+      207
+     ],
+     [
+      "Chris Hughes",
+      188
+     ],
+     [
+      "Johan Commelin",
+      186
+     ]
+    ]
+   }
+  },
+  {
+   "number": 97,
+   "title": "Cramer’s Rule",
+   "setmm": {
+    "start": "cramer",
+    "closure_assertions": 6584,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 66,
+    "top_contributed": [
+     [
+      "NM",
+      3661
+     ],
+     [
+      "Mario Carneiro",
+      997
+     ],
+     [
+      "Stefan O'Rear",
+      478
+     ],
+     [
+      "AV",
+      354
+     ],
+     [
+      "BJ",
+      120
+     ],
+     [
+      "FL",
+      99
+     ],
+     [
+      "Glauco Siliprandi",
+      76
+     ],
+     [
+      "Scott Fenton",
+      67
+     ],
+     [
+      "Jeff Madsen",
+      64
+     ],
+     [
+      "Wolf Lammen",
+      56
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      703
+     ],
+     [
+      "Wolf Lammen",
+      588
+     ],
+     [
+      "AV",
+      271
+     ],
+     [
+      "Andrew Salmon",
+      257
+     ],
+     [
+      "BJ",
+      185
+     ],
+     [
+      "GG",
+      119
+     ],
+     [
+      "SN",
+      101
+     ],
+     [
+      "BTernaryTau",
+      66
+     ],
+     [
+      "Steven Nguyen",
+      42
+     ],
+     [
+      "Thierry Arnoux",
+      36
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Matrix.mulVec_cramer",
+    "closure_declarations": 4246,
+    "outside_extracted_roots": 958,
+    "modules": 205,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 54,
+    "top_module_authors": [
+     [
+      "Mario Carneiro",
+      1574
+     ],
+     [
+      "Leonardo de Moura",
+      1141
+     ],
+     [
+      "Jeremy Avigad",
+      1097
+     ],
+     [
+      "Johannes Hölzl",
+      686
+     ],
+     [
+      "Yury Kudryashov",
+      479
+     ],
+     [
+      "Simon Hudon",
+      450
+     ],
+     [
+      "Floris van Doorn",
+      321
+     ],
+     [
+      "Chris Hughes",
+      303
+     ],
+     [
+      "Neil Strickland",
+      215
+     ],
+     [
+      "Johan Commelin",
+      202
+     ]
+    ]
+   }
+  },
+  {
+   "number": 98,
+   "title": "Bertrand’s Postulate",
+   "setmm": {
+    "start": "bpos",
+    "closure_assertions": 8291,
+    "labels_without_credit": 0,
+    "contributors": 51,
+    "people_in_any_role": 68,
+    "top_contributed": [
+     [
+      "NM",
+      4551
+     ],
+     [
+      "Mario Carneiro",
+      1890
+     ],
+     [
+      "Paul Chapman",
+      267
+     ],
+     [
+      "FL",
+      166
+     ],
+     [
+      "Stefan O'Rear",
+      166
+     ],
+     [
+      "AV",
+      139
+     ],
+     [
+      "BJ",
+      127
+     ],
+     [
+      "Glauco Siliprandi",
+      97
+     ],
+     [
+      "Jeff Hankins",
+      93
+     ],
+     [
+      "Scott Fenton",
+      88
+     ]
+    ],
+    "top_other_roles": [
+     [
+      "Mario Carneiro",
+      1223
+     ],
+     [
+      "Wolf Lammen",
+      608
+     ],
+     [
+      "Andrew Salmon",
+      284
+     ],
+     [
+      "AV",
+      200
+     ],
+     [
+      "BJ",
+      192
+     ],
+     [
+      "GG",
+      139
+     ],
+     [
+      "SN",
+      93
+     ],
+     [
+      "BTernaryTau",
+      69
+     ],
+     [
+      "Steven Nguyen",
+      57
+     ],
+     [
+      "Thierry Arnoux",
+      41
+     ]
+    ]
+   },
+   "mathlib": {
+    "start": "Nat.bertrand",
+    "closure_declarations": 26824,
+    "outside_extracted_roots": 2363,
+    "modules": 1006,
+    "declarations_in_modules_without_authors": 0,
+    "module_authors": 127,
+    "top_module_authors": [
+     [
+      "Johannes Hölzl",
+      8857
+     ],
+     [
+      "Mario Carneiro",
+      8738
+     ],
+     [
+      "Yury Kudryashov",
+      5408
+     ],
+     [
+      "Jeremy Avigad",
+      5332
+     ],
+     [
+      "Sébastien Gouëzel",
+      3343
+     ],
+     [
+      "Leonardo de Moura",
+      3317
+     ],
+     [
+      "Patrick Massot",
+      2624
+     ],
+     [
+      "Yaël Dillies",
+      1641
+     ],
+     [
+      "Floris van Doorn",
+      1584
+     ],
+     [
+      "Johan Commelin",
+      1308
+     ]
+    ]
+   }
+  }
+ ]
+}

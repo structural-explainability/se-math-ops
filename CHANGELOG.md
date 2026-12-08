@@ -91,6 +91,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   designated listed fact, by restatement or relating citation, and the
   reach they add. `variants_mathlib.py` runs the citation test on Mathlib
   docstrings.
+- MO-010C shoulders (`shoulders.py`): who is credited across each matched
+  proof's closure, from set.mm contribution notes and Mathlib module
+  headers.
 - Investigation scripts hash their own code with LF line endings, so the
   recorded `code_sha256` is the same on every checkout. MO-009's
   `file-hashes.json` now uses the same rule (correction noted in its
@@ -158,7 +161,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   so listed landmarks miss the shared step. Other forms of the
   designated labels add three reaches, one of them (#9 to the FTC) shared
   with Mathlib. In Mathlib, other forms are mostly derived from the listed
-  declaration and add no reach.
+  declaration and add no reach. Across the 69 closures, 78 people are
+  credited in set.mm (45 in every closure) and 247 Mathlib module authors
+  (2 in every closure).
 
 - MO-009A: the largest 14-proof family belongs to a 16-case construction;
   uniform endpoints and symmetry wrappers show where identical-reference
@@ -369,6 +374,8 @@ uv run python exploratory/investigations/mo-010c-basel-two-libraries/variants.py
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-variants/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/variants-v1/evidence.json', shallow=False))"
 uv run python exploratory/investigations/mo-010c-basel-two-libraries/variants_mathlib.py corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-variants-mathlib
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-variants-mathlib/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/variants-mathlib-v1/evidence.json', shallow=False))"
+uv run python exploratory/investigations/mo-010c-basel-two-libraries/shoulders.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-shoulders
+uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-shoulders/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/shoulders-v1/evidence.json', shallow=False))"
 ```
 
 Check the latest recorded Lean evidence (runs no Lean), then lint and build.

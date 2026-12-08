@@ -483,6 +483,49 @@ alternate, choice-free and obsolete proofs among them). The Mathlib test
 is the weaker of the two, since it has no restatement check, so forms
 that state the fact differently without saying so are not found.
 
+## 11. Whose work each proof stands on
+
+Script `shoulders.py`, evidence `runs/shoulders-v1/evidence.json`.
+
+For each matched proof, the script counts who is credited across its
+closure, as each library records credit:
+
+- set.mm: the contribution notes of each axiom, definition and theorem,
+  with `contributed` kept apart from other roles (revised, proof
+  shortened, …). Syntax statements are left out, so Basel's closure counts
+  7,826 here, against the 8,082 statements of section 2.
+- Mathlib: the authors in each module header. A header names who wrote
+  the module, not each declaration, so a declaration counts once for each
+  author of its module.
+
+Names are kept as the sources write them; set.mm uses initials for some
+contributors (NM, AV, BJ, …). Counts are of credited declarations, not a
+measure of contribution.
+
+|                               | set.mm (any credited role) | Mathlib (module authors) |
+| ----------------------------- | -------------------------: | -----------------------: |
+| People across the 69 closures |                         78 |                      247 |
+| People in every closure       |                         45 |                        2 |
+| Per closure, median           |                         61 |                       72 |
+| Per closure, range            |                    46 – 69 |                  3 – 215 |
+
+- Basel: in set.mm every one of the 7,826 assertions carries credit;
+  NM contributed 4,446 of them and Mario Carneiro 1,717. In Mathlib the
+  closure's 38,518 declarations come from 1,378 modules by 152 authors;
+  the most frequent are Johannes Hölzl, Mario Carneiro and Yury
+  Kudryashov.
+- The smallest closures: in set.mm, Schröder–Bernstein (1,297 assertions,
+  46 people credited, 35 of them as contributors); in Mathlib, Cantor's
+  theorem (19 declarations, 3 module authors).
+- The two Mathlib authors in every closure are Leonardo de Moura and
+  Mario Carneiro. The name Mario Carneiro is also credited in every set.mm
+  closure (names are matched as written).
+
+Reading: every set.mm proof rests on a broad common base, with 45 of the
+78 people in all 69 closures, through the logic and set theory beneath
+its numbers (section 3). Mathlib closures vary far more in whose work
+they include, from 3 module authors to 215.
+
 ## Summary
 
 | Question                                           | Result                                                           |
@@ -495,6 +538,7 @@ that state the fact differently without saying so are not found.
 | Steps the sources name                             | the top of an argument; rarely below it                          |
 | Listed theorems used at a proof's boundary         | 10 in set.mm, 5 in Mathlib (of 257 and 245 reached)              |
 | Listed facts reached only under other labels       | 3 in set.mm, one shared with Mathlib; none found in Mathlib      |
+| People credited across the 69 closures             | 78 in set.mm (45 in all); 247 Mathlib module authors (2 in all)  |
 | Listed reach, all 69 theorems                      | 252 set.mm, 219 Mathlib, 104 in both                             |
 
 The two libraries' own theorem lists give the correspondence that R-5
@@ -519,6 +563,7 @@ by another.
   the same fact, as `prmunb` for #11, is not matched (section 8).
   Section 9 recovers three such reaches from records; forms without a
   restatement or a relating citation still need reading.
+- Mathlib credit is per module header, not per declaration (section 11).
 - A Mathlib module is a coarse family: it may hold general results not
   written for the theorem, as `ZetaValues` does. set.mm families rely on
   comment and label conventions.
