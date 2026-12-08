@@ -29,7 +29,9 @@ differ:
 - for each matched theorem, the part of the proof written for it (its
   lemma family or module) and the references by which that part leaves
   into the rest of the library;
-- for e is transcendental (#67), the steps each source names, as for #26.
+- for e is transcendental (#67), the steps each source names, as for #26;
+- other set.mm labels for the designated listed facts (restatements and
+  relating citations), and the reach they add.
 
 Scope:
 

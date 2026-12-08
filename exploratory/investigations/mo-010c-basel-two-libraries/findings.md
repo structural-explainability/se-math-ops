@@ -393,6 +393,59 @@ and listed landmarks see only the designated one. #67 also differs in
 scope, a direct proof for e in set.mm and a general theorem in Mathlib,
 as Basel differs in approach.
 
+## 9. Listed facts under other labels
+
+Script `variants.py`, evidence `runs/variants-v1/evidence.json`.
+
+Section 8 found a shared step that the landmarks missed, because set.mm
+used another label for the same fact. This section looks for other forms
+of the 77 designated set.mm labels in the records:
+
+- **restatement**: an assertion whose statement and hypotheses are the
+  designated label's once variables are renamed;
+- **cross-reference**: an assertion whose comment cites the designated
+  label in a sentence with a relating word ("version", "see",
+  "alternate", "special case", "generalize" and others). The sentence is
+  recorded; "Lemma for" sentences are left out.
+
+16 designated labels have other forms: 29 in all, 4 restatements and 25
+cross-references. Five lie below the designated label in its proof, 10
+above it, and 14 are independent. The cross-reference test is a filter on
+words, and its sentences need reading. Some relate a different result,
+such as `altgsumbc`: "For a proof using Pascal's rule ( ~ bcpascm1 )
+instead of the binomial theorem ( ~ binom ), see ~ altgsumbcALT". Neither
+test finds `prmunb`, whose comment cites no other label.
+
+**Reach through other forms.** Three list numbers are reached by a matched
+set.mm proof only through another form:
+
+| Proof               | Reaches                 | Through                              | Mathlib proof reaches it |
+| ------------------- | ----------------------- | ------------------------------------ | ------------------------ |
+| #9 Area of a circle | #15 FTC                 | `ftc2nc`, a restatement of `ftc2`    | yes                      |
+| #14 Basel           | #17 De Moivre's formula | `demoivre`                           | no                       |
+| #46 Quartic         | #37 Cubic               | `mcubic` and `dcubic`, special cases | no                       |
+
+The sources on each:
+
+- #9: `ftc2nc` is a "Choice-free proof of ~ ftc2" (Brendan Leahy), who
+  also contributed `areacirc`. With it, #15 joins the numbers both
+  libraries' proofs reach.
+- #14: set.mm designates `demoivreALT` for #17: "Alternate proof of
+  ~ demoivre . It is longer but does not use the exponential function. …
+  (New usage is discouraged.)" It is the only designated label marked so,
+  and no proof can reach it. Basel uses `demoivre` (NM), as `basellem3`
+  says: "Using the binomial theorem and de Moivre's formula".
+- #46: `quart` writes out "all roots using square and cube root functions
+  so that only direct substitutions remain", and uses `mcubic` ("Solutions
+  to a monic cubic equation, a special case of ~ cubic"). Mathlib's
+  `quartic_eq_zero_iff` (Jeoff Lee, Thomas Zhu) gives the roots "in terms
+  of a root `u` to a cubic resolvent", so it needs no cubic formula.
+
+Reading: the three additions have three causes: a second proof of the
+same statement, a designated label that is not meant for use, and a
+special case. In #46 the two libraries state the theorem differently, and
+the reach follows the statement.
+
 ## Summary
 
 | Question                                           | Result                                                           |
@@ -404,6 +457,7 @@ as Basel differs in approach.
 | Where Leibniz's routes part                        | below the log series: mean value theorem (set.mm), FTC (Mathlib) |
 | Steps the sources name                             | the top of an argument; rarely below it                          |
 | Listed theorems used at a proof's boundary         | 10 in set.mm, 5 in Mathlib (of 257 and 245 reached)              |
+| Listed facts reached only under other labels       | 3 in set.mm; one of them also reached in Mathlib                 |
 | Listed reach, all 69 theorems                      | 252 set.mm, 219 Mathlib, 104 in both                             |
 
 The two libraries' own theorem lists give the correspondence that R-5
@@ -426,6 +480,8 @@ by another.
   are counted in the closures but not compared.
 - Landmarks are the designated declarations. Another formalization of
   the same fact, as `prmunb` for #11, is not matched (section 8).
+  Section 9 recovers three such reaches from records; forms without a
+  restatement or a relating citation still need reading.
 - A Mathlib module is a coarse family: it may hold general results not
   written for the theorem, as `ZetaValues` does. set.mm families rely on
   comment and label conventions.

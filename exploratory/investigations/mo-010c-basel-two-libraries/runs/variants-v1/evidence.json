@@ -1,0 +1,877 @@
+{
+ "schema": "se-math-ops/mo-010c-variants/0.1.0",
+ "semantics": "Other forms of each designated set.mm label: exact restatements up to variable renaming, and assertions whose comment cites the label in a sentence with a relating word. Reach pairs added are list numbers a matched proof's closure reaches only through another form.",
+ "input_sha256": {
+  "statements.jsonl": "f936dd392f2727829fe99b80db5afb32486c344869a2fa3c2fd8dc1c2c8b01f7",
+  "two_libraries evidence.json": "27b10d11cb8cf857518d35adcd745d2f7e5239f54acf6653da43cf29590b734a"
+ },
+ "code_sha256": {
+  "variants.py": "690a4043628d4ca826461851364e3cc8af4827da39fddcbcfcb3120f2097f071",
+  "two_libraries.py": "b93ee37887498236fd732d4919268935f98a0ea4b48c6d4b53f8a206252b4762"
+ },
+ "summary": {
+  "designated_labels": 77,
+  "with_other_forms": 16,
+  "forms": 29,
+  "forms_by_how": {
+   "restatement": 4,
+   "cross-reference": 25
+  },
+  "forms_by_relation": {
+   "below": 5,
+   "above": 10,
+   "independent": 14
+  },
+  "reach_pairs_added": 3,
+  "added_pairs_also_reached_in_mathlib": 1
+ },
+ "forms": {
+  "bezout": [
+   {
+    "label": "lcmgcd",
+    "how": "cross-reference",
+    "sentences": [
+     "Multiple methods exist for proving this, and it is often proven either as a consequence of the fundamental theorem of arithmetic ~ 1arith or of B&eacute;zout's identity ~ bezout ; see e."
+    ],
+    "relation": "above",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Steve Rodriguez",
+      "date": "2020-01-20"
+     }
+    ]
+   }
+  ],
+  "binom": [
+   {
+    "label": "altgsumbc",
+    "how": "cross-reference",
+    "sentences": [
+     "For a proof using Pascal's rule ( ~ bcpascm1 ) instead of the binomial theorem ( ~ binom ), see ~ altgsumbcALT ."
+    ],
+    "relation": "above",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "AV",
+      "date": "2019-09-13"
+     }
+    ]
+   },
+   {
+    "label": "altgsumbcALT",
+    "how": "cross-reference",
+    "sentences": [
+     "Alternate proof of ~ altgsumbc , using Pascal's rule ( ~ bcpascm1 ) instead of the binomial theorem ( ~ binom )."
+    ],
+    "relation": "independent",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "AV",
+      "date": "2019-09-08"
+     }
+    ]
+   },
+   {
+    "label": "binom4",
+    "how": "cross-reference",
+    "sentences": [
+     "(You would think that by this point it would be faster to use ~ binom , but it turns out to be just as much work to put it into this form after clearing all the sums and calculating binomial coefficients."
+    ],
+    "relation": "independent",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2015-05-06"
+     }
+    ]
+   },
+   {
+    "label": "binomcxp",
+    "how": "cross-reference",
+    "sentences": [
+     "Generalize the binomial theorem ~ binom to positive real summand ` A ` , real summand ` B ` , and complex exponent ` C ` ."
+    ],
+    "relation": "above",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Steve Rodriguez",
+      "date": "2020-04-22"
+     }
+    ]
+   },
+   {
+    "label": "binomcxplemnn0",
+    "how": "cross-reference",
+    "sentences": [
+     "When ` C ` is a nonnegative integer, the binomial's finite sum value by the standard binomial theorem ~ binom equals this generalized infinite sum: the generalized binomial coefficient and exponentiation operators give exactly the same values in the standard index set ` ( 0 ."
+    ],
+    "relation": "above",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Steve Rodriguez",
+      "date": "2020-04-22"
+     }
+    ]
+   },
+   {
+    "label": "srgbinom",
+    "how": "cross-reference",
+    "sentences": [
+     "( B ^ ( N - k ) ) ` (generalization of ~ binom )."
+    ],
+    "relation": "independent",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "AV",
+      "date": "2019-08-24"
+     }
+    ]
+   }
+  ],
+  "canth2": [
+   {
+    "label": "canth",
+    "how": "cross-reference",
+    "sentences": [
+     "For the equinumerosity version, see ~ canth2 ."
+    ],
+    "relation": "below",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "NM",
+      "date": "1994-08-07"
+     },
+     {
+      "role": "proof shortened",
+      "name": "Mario Carneiro",
+      "date": "2016-06-07"
+     }
+    ]
+   },
+   {
+    "label": "canthnum",
+    "how": "cross-reference",
+    "sentences": [
+     "A stronger form of ~ canth2 ."
+    ],
+    "relation": "independent",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2015-05-19"
+     }
+    ]
+   },
+   {
+    "label": "canthwdom",
+    "how": "cross-reference",
+    "sentences": [
+     "Cantor's Theorem, stated using weak dominance (this is actually a stronger statement than ~ canth2 , equivalent to ~ canth )."
+    ],
+    "relation": "independent",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2015-05-15"
+     }
+    ]
+   },
+   {
+    "label": "canthwe",
+    "how": "cross-reference",
+    "sentences": [
+     "A stronger form of ~ canth2 ."
+    ],
+    "relation": "independent",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2015-05-31"
+     }
+    ]
+   }
+  ],
+  "cayleyhamilton": [
+   {
+    "label": "cayleyhamilton0",
+    "how": "cross-reference",
+    "sentences": [
+     "This version of ~ cayleyhamilton provides definitions not used in the theorem itself, but in its proof to make it clearer, more readable and shorter compared with a proof without them (see ~ cayleyhamiltonALT )! (Contributed by AV, 25-Nov-2019."
+    ],
+    "relation": "below",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "AV",
+      "date": "2019-11-25"
+     },
+     {
+      "role": "revised",
+      "name": "AV",
+      "date": "2019-12-15"
+     }
+    ]
+   },
+   {
+    "label": "cayleyhamilton1",
+    "how": "cross-reference",
+    "sentences": [
+     "In this variant of ~ cayleyhamilton , the meaning of \"inserted\" is made more transparent: If the characteristic polynomial is a polynomial with coefficients ` ( F `` n ) ` , then a matrix over a commutative ring \"inserted\" into its characteristic polynomial is the sum of these coefficients multiplied with the corresponding power of the matrix."
+    ],
+    "relation": "above",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "AV",
+      "date": "2019-11-25"
+     }
+    ]
+   },
+   {
+    "label": "cayleyhamiltonALT",
+    "how": "restatement",
+    "relation": "independent",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "AV",
+      "date": "2019-11-25"
+     }
+    ]
+   }
+  ],
+  "chordthm": [
+   {
+    "label": "chordthmALT",
+    "how": "restatement",
+    "relation": "independent",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Alan Sare",
+      "date": "2017-09-19"
+     }
+    ]
+   }
+  ],
+  "cubic": [
+   {
+    "label": "dcubic",
+    "how": "cross-reference",
+    "sentences": [
+     "Solutions to the depressed cubic, a special case of ~ cubic ."
+    ],
+    "relation": "below",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2015-04-26"
+     }
+    ]
+   },
+   {
+    "label": "mcubic",
+    "how": "cross-reference",
+    "sentences": [
+     "Solutions to a monic cubic equation, a special case of ~ cubic ."
+    ],
+    "relation": "below",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2015-04-24"
+     }
+    ]
+   }
+  ],
+  "demoivreALT": [
+   {
+    "label": "demoivre",
+    "how": "cross-reference",
+    "sentences": [
+     "See also ~ demoivreALT for an alternate longer proof not using the exponential function."
+    ],
+    "relation": "independent",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "NM",
+      "date": "2007-07-24"
+     }
+    ]
+   }
+  ],
+  "erdsze": [
+   {
+    "label": "erdsze2",
+    "how": "cross-reference",
+    "sentences": [
+     "Generalize the statement of the Erd&#337;s-Szekeres theorem ~ erdsze to \"sequences\" indexed by an arbitrary subset of ` RR ` , which can be infinite."
+    ],
+    "relation": "above",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2015-01-22"
+     }
+    ]
+   }
+  ],
+  "ftc2": [
+   {
+    "label": "dvrelog2",
+    "how": "cross-reference",
+    "sentences": [
+     "The derivative of the logarithm, ~ ftc2 version."
+    ],
+    "relation": "independent",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "metakunt",
+      "date": "2024-08-11"
+     }
+    ]
+   },
+   {
+    "label": "ftc2ditg",
+    "how": "cross-reference",
+    "sentences": [
+     "Directed integral analogue of ~ ftc2 ."
+    ],
+    "relation": "above",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2014-09-03"
+     }
+    ]
+   },
+   {
+    "label": "ftc2nc",
+    "how": "restatement",
+    "relation": "independent",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Brendan Leahy",
+      "date": "2018-06-19"
+     }
+    ]
+   }
+  ],
+  "infpn2": [
+   {
+    "label": "infpn",
+    "how": "cross-reference",
+    "sentences": [
+     "(See ~ infpn2 for the equinumerosity version."
+    ],
+    "relation": "below",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "NM",
+      "date": "2006-06-01"
+     }
+    ]
+   }
+  ],
+  "ipcau": [
+   {
+    "label": "sii",
+    "how": "cross-reference",
+    "sentences": [
+     "Obsolete version of ~ ipcau as of 22-Sep-2024."
+    ],
+    "relation": "independent",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "NM",
+      "date": "2008-01-12"
+     }
+    ]
+   }
+  ],
+  "ivth": [
+   {
+    "label": "ivthALT",
+    "how": "cross-reference",
+    "sentences": [
+     "An alternate proof of the Intermediate Value Theorem ~ ivth using topology."
+    ],
+    "relation": "independent",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Jeff Hankins",
+      "date": "2009-08-17"
+     },
+     {
+      "role": "revised",
+      "name": "Mario Carneiro",
+      "date": "2013-12-15"
+     }
+    ]
+   }
+  ],
+  "leibpi": [
+   {
+    "label": "leibpisum",
+    "how": "cross-reference",
+    "sentences": [
+     "This version of ~ leibpi looks nicer but does not assert that the series is convergent so is not as practically useful."
+    ],
+    "relation": "above",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2015-04-07"
+     }
+    ]
+   }
+  ],
+  "ruc": [
+   {
+    "label": "rucALT",
+    "how": "restatement",
+    "relation": "independent",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "NM",
+      "date": "2004-10-13"
+     },
+     {
+      "role": "revised",
+      "name": "Mario Carneiro",
+      "date": "2013-05-13"
+     }
+    ]
+   }
+  ],
+  "sylow2b": [
+   {
+    "label": "sylow2",
+    "how": "cross-reference",
+    "sentences": [
+     "See also ~ sylow2b for the \"hard\" part of the proof."
+    ],
+    "relation": "above",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "Mario Carneiro",
+      "date": "2015-01-18"
+     }
+    ]
+   }
+  ],
+  "wilth": [
+   {
+    "label": "wilthimp",
+    "how": "cross-reference",
+    "sentences": [
+     "The forward implication of Wilson's theorem ~ wilth (see ~ wilthlem3 ), expressed using the modulo operation: For any prime ` p ` we have ` ( p - 1 ) ! == - 1 ` (mod ` p ` ), see theorem 5."
+    ],
+    "relation": "above",
+    "credits": [
+     {
+      "role": "contributed",
+      "name": "AV",
+      "date": "2021-07-21"
+     }
+    ]
+   }
+  ]
+ },
+ "theorems": [
+  {
+   "number": 1,
+   "title": "The Irrationality of the Square Root of 2",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 2,
+   "title": "Fundamental Theorem of Algebra",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 3,
+   "title": "The Denumerability of the Rational Numbers",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 4,
+   "title": "Pythagorean Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 7,
+   "title": "Law of Quadratic Reciprocity",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 9,
+   "title": "The Area of a Circle",
+   "reached_only_through_other_forms": [
+    {
+     "number": 15,
+     "via": [
+      "ftc2nc"
+     ],
+     "mathlib_reaches": true
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Euler’s Generalization of Fermat’s Little Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 11,
+   "title": "The Infinitude of Primes",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 14,
+   "title": "Euler’s Summation of 1 + (1/2)^2 + (1/3)^2 + ….",
+   "reached_only_through_other_forms": [
+    {
+     "number": 17,
+     "via": [
+      "demoivre"
+     ],
+     "mathlib_reaches": false
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Fundamental Theorem of Integral Calculus",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 17,
+   "title": "De Moivre’s Formula",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 18,
+   "title": "Liouville’s Theorem and the Construction of Transcendental Numbers",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 19,
+   "title": "Four Squares Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 20,
+   "title": "All Primes (1 mod 4) Equal the Sum of Two Squares",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 22,
+   "title": "The Non-Denumerability of the Continuum",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 23,
+   "title": "Formula for Pythagorean Triples",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 25,
+   "title": "Schroeder-Bernstein Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 26,
+   "title": "Leibniz’s Series for Pi",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 27,
+   "title": "Sum of the Angles of a Triangle",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 30,
+   "title": "The Ballot Problem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 34,
+   "title": "Divergence of the Harmonic Series",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 35,
+   "title": "Taylor’s Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 37,
+   "title": "The Solution of a Cubic",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 38,
+   "title": "Arithmetic Mean/Geometric Mean",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 39,
+   "title": "Solutions to Pell’s Equation",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 42,
+   "title": "Sum of the Reciprocals of the Triangular Numbers",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 44,
+   "title": "The Binomial Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 45,
+   "title": "The Partition Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 46,
+   "title": "The Solution of the General Quartic Equation",
+   "reached_only_through_other_forms": [
+    {
+     "number": 37,
+     "via": [
+      "dcubic",
+      "mcubic"
+     ],
+     "mathlib_reaches": false
+    }
+   ]
+  },
+  {
+   "number": 48,
+   "title": "Dirichlet’s Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 49,
+   "title": "The Cayley-Hamilton Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 51,
+   "title": "Wilson’s Lemma",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 52,
+   "title": "The Number of Subsets of a Set",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 54,
+   "title": "Königsberg Bridges Problem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 55,
+   "title": "Product of Segments of Chords",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 57,
+   "title": "Heron’s Formula",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 58,
+   "title": "Formula for the Number of Combinations",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 60,
+   "title": "Bezout’s Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 61,
+   "title": "Theorem of Ceva",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 63,
+   "title": "Cantor’s Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 64,
+   "title": "L’Hopital’s Rule",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 65,
+   "title": "Isosceles Triangle Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 66,
+   "title": "Sum of a Geometric Series",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 67,
+   "title": "e is Transcendental",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 68,
+   "title": "Sum of an arithmetic series",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 69,
+   "title": "Greatest Common Divisor Algorithm",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 70,
+   "title": "The Perfect Number Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 71,
+   "title": "Order of a Subgroup",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 72,
+   "title": "Sylow’s Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 73,
+   "title": "Ascending or Descending Sequences (Erdős–Szekeres Theorem)",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 75,
+   "title": "The Mean Value Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 77,
+   "title": "Sum of kth powers",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 78,
+   "title": "The Cauchy-Schwarz Inequality",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 79,
+   "title": "The Intermediate Value Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 80,
+   "title": "The Fundamental Theorem of Arithmetic",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 81,
+   "title": "Divergence of the Prime Reciprocal Series",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 83,
+   "title": "The Friendship Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 85,
+   "title": "Divisibility by 3 Rule",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 86,
+   "title": "Lebesgue Measure and Integration",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 88,
+   "title": "Derangements Formula",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 89,
+   "title": "The Factor and Remainder Theorems",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 90,
+   "title": "Stirling’s Formula",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 91,
+   "title": "The Triangle Inequality",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 93,
+   "title": "The Birthday Problem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 94,
+   "title": "The Law of Cosines",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 95,
+   "title": "Ptolemy’s Theorem",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 96,
+   "title": "Principle of Inclusion/Exclusion",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 97,
+   "title": "Cramer’s Rule",
+   "reached_only_through_other_forms": []
+  },
+  {
+   "number": 98,
+   "title": "Bertrand’s Postulate",
+   "reached_only_through_other_forms": []
+  }
+ ]
+}

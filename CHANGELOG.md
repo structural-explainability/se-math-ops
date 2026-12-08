@@ -87,6 +87,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - MO-010C family (`family.py`): for each matched theorem, the part of the
   proof written for it (set.mm lemma family, Mathlib module) and its
   boundary, the references into the rest of the library.
+- MO-010C variants (`variants.py`): other set.mm labels for each
+  designated listed fact, by restatement or relating citation, and the
+  reach they add.
 - Investigation scripts hash their own code with LF line endings, so the
   recorded `code_sha256` is the same on every checkout. MO-009's
   `file-hashes.json` now uses the same rule (correction noted in its
@@ -151,7 +154,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   in both libraries; across the 69 theorems, 15 listed theorems are used
   directly at a proof's boundary. For e (#67), both proofs choose a large
   prime, set.mm through `prmunb` and Mathlib through its #11 declaration,
-  so listed landmarks miss the shared step.
+  so listed landmarks miss the shared step. Other forms of the
+  designated labels add three reaches, one of them (#9 to the FTC) shared
+  with Mathlib.
 
 - MO-009A: the largest 14-proof family belongs to a 16-case construction;
   uniform endpoints and symmetry wrappers show where identical-reference
@@ -358,6 +363,8 @@ uv run python exploratory/investigations/mo-010c-basel-two-libraries/named.py co
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-named/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/named-v1/evidence.json', shallow=False))"
 uv run python exploratory/investigations/mo-010c-basel-two-libraries/family.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-family
 uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-family/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/family-v1/evidence.json', shallow=False))"
+uv run python exploratory/investigations/mo-010c-basel-two-libraries/variants.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-variants
+uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-variants/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/variants-v1/evidence.json', shallow=False))"
 ```
 
 Check the latest recorded Lean evidence (runs no Lean), then lint and build.
