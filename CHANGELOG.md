@@ -472,11 +472,7 @@ And delete the associated GitHub Release if available.
 
 ## Links
 
-<!-- Activate release comparison links after the initial release. -->
-
-<!--
 [Unreleased]: https://github.com/structural-explainability/se-math-ops/compare/v0.1.0...HEAD
 [0.1.0]: https://github.com/structural-explainability/se-math-ops/releases/tag/v0.1.0
--->
 
 <!-- markdownlint-enable MD024 -->
