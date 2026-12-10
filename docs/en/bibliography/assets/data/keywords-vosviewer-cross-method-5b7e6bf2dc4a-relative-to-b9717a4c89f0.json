@@ -1,0 +1,112 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "method:ai-assisted-discovery",
+        "weights": {
+          "Documents": 6
+        }
+      },
+      {
+        "id": 2,
+        "label": "method:analogical-reasoning",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 3,
+        "label": "method:automated-discovery",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 4,
+        "label": "method:automated-theorem-proving",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 5,
+        "label": "method:formal-verification",
+        "weights": {
+          "Documents": 5
+        }
+      },
+      {
+        "id": 6,
+        "label": "method:proof-planning",
+        "weights": {
+          "Documents": 4
+        }
+      },
+      {
+        "id": 7,
+        "label": "method:visual-analytics",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 8,
+        "label": "relative-to:char-p",
+        "weights": {
+          "Documents": 6
+        }
+      },
+      {
+        "id": 9,
+        "label": "relative-to:curve-choice",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 10,
+        "label": "relative-to:dimension-choice",
+        "weights": {
+          "Documents": 7
+        }
+      },
+      {
+        "id": 11,
+        "label": "relative-to:duality-frame",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 12,
+        "label": "relative-to:f1-route-choice",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 13,
+        "label": "relative-to:frobenius-as-q-power",
+        "weights": {
+          "Documents": 5
+        }
+      },
+      {
+        "id": 14,
+        "label": "relative-to:perfectoid-test-field",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 15,
+        "label": "relative-to:state-class",
+        "weights": {
+          "Documents": 6
+        }
+      }
+    ],
+    "links": []
+  }
+}

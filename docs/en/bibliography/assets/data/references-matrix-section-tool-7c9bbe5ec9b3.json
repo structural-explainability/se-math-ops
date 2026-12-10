@@ -1,26 +1,26 @@
 {
   "provenance": {
     "source": "references-curated.bib",
-    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "sha256": "b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b",
     "commit": null
   },
   "row_dimension": "section",
   "column_dimension": "prefix:tool",
   "counts": {
-    "=== AI-Assisted Mathematics and Knowledge Reuse ===": {
+    "AI-Assisted Mathematics and Knowledge Reuse": {
       "tool:mathlib": 1
     },
-    "=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===": {
+    "Case Study: The Alpoge--Claude Riemann Hypothesis Development": {
       "tool:lean": 5
     },
-    "=== Comparing Formal Libraries and Their Dependencies ===": {
+    "Comparing Formal Libraries and Their Dependencies": {
       "tool:coq": 2,
       "tool:lean": 1,
       "tool:mathlib": 1,
       "tool:metamath": 1,
       "tool:mizar": 2
     },
-    "=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===": {
+    "Fine-Grained Scholarly Knowledge, Citation and Provenance": {
       "tool:cito": 1,
       "tool:doco": 1,
       "tool:micropublications": 1,
@@ -28,15 +28,15 @@
       "tool:orkg": 1,
       "tool:prov-o": 1
     },
-    "=== Formal Mathematics and Proof Infrastructure ===": {
+    "Formal Mathematics and Proof Infrastructure": {
       "tool:lean": 3,
       "tool:mathlib": 1,
       "tool:metamath": 1
     },
-    "=== Literature Exploration and Visualization ===": {
+    "Literature Exploration and Visualization": {
       "tool:survis": 1
     },
-    "=== Mathematical Knowledge Organization and Representation ===": {
+    "Mathematical Knowledge Organization and Representation": {
       "tool:mizar": 1,
       "tool:mmt": 1,
       "tool:omdoc": 1

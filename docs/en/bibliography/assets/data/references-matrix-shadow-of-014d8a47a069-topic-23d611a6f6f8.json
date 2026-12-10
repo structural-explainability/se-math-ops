@@ -1,0 +1,22 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b",
+    "commit": null
+  },
+  "row_dimension": "prefix:shadow-of",
+  "column_dimension": "prefix:topic",
+  "counts": {
+    "shadow-of:[proposed]absolute-arithmetic-geometry": {
+      "topic:absolute-geometry": 2,
+      "topic:function-fields": 1
+    },
+    "shadow-of:[proposed]frobenius-analog-over-z": {
+      "topic:function-fields": 2,
+      "topic:riemann-hypothesis": 2
+    },
+    "shadow-of:[proposed]unified-entanglement-geometry": {
+      "topic:emergent-geometry": 5
+    }
+  }
+}

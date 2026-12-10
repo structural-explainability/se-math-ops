@@ -12,13 +12,15 @@ Each keyword has the form `prefix:value`, in lowercase, with words joined by hyp
 Keywords are separated by commas.
 An entry may carry several keywords with the same prefix.
 
-| Prefix    | Describes                                  |
-| --------- | ------------------------------------------ |
-| `type:`   | The kind of resource, where worth noting   |
-| `domain:` | The area of mathematics                    |
-| `method:` | The approach used or studied               |
-| `topic:`  | The subject or question addressed          |
-| `tool:`   | A named system, library, model or ontology |
+| Prefix         | Describes                                                                                                                   |
+| -------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| `type:`        | The kind of resource, where worth noting                                                                                    |
+| `domain:`      | The area of mathematics                                                                                                     |
+| `method:`      | The approach used or studied                                                                                                |
+| `topic:`       | The subject or question addressed                                                                                           |
+| `tool:`        | A named system, library, model or ontology                                                                                  |
+| `relative-to:` | A base, parameter or restricted class a work's central claim depends on without eliminating                                 |
+| `shadow-of:`   | A hypothesized higher-level object a work may be a partial view of; always paired with a status tag, never asserted as fact |
 
 ## Type
 
@@ -34,14 +36,15 @@ An entry may carry several keywords with the same prefix.
 
 ## Domain
 
-| Keyword                     | Use                |
-| --------------------------- | ------------------ |
-| `domain:algebraic-geometry` | Algebraic geometry |
-| `domain:category-theory`    | Category theory    |
-| `domain:combinatorics`      | Combinatorics      |
-| `domain:complex-analysis`   | Complex analysis   |
-| `domain:geometry`           | Geometry           |
-| `domain:number-theory`      | Number theory      |
+| Keyword                       | Use                  |
+| ----------------------------- | -------------------- |
+| `domain:algebraic-geometry`   | Algebraic geometry   |
+| `domain:category-theory`      | Category theory      |
+| `domain:combinatorics`        | Combinatorics        |
+| `domain:complex-analysis`     | Complex analysis     |
+| `domain:geometry`             | Geometry             |
+| `domain:number-theory`        | Number theory        |
+| `domain:mathematical-physics` | Mathematical physics |
 
 ## Method
 
@@ -125,6 +128,13 @@ An entry may carry several keywords with the same prefix.
 | `topic:prime-distribution`     | Distribution of prime numbers        |
 | `topic:riemann-hypothesis`     | Riemann hypothesis and related forms |
 
+### Absolute Geometry and Emergent Structure
+
+| Keyword                   | Use                                                                                |
+| ------------------------- | ---------------------------------------------------------------------------------- |
+| `topic:absolute-geometry` | Geometry or arithmetic defined independent of a fixed base characteristic or field |
+| `topic:emergent-geometry` | Spacetime geometry arising from, or dual to, a lower-dimensional description       |
+
 ### Literature Exploration
 
 | Keyword                           | Use                             |
@@ -150,6 +160,30 @@ An entry may carry several keywords with the same prefix.
 | `tool:orkg`              | Open Research Knowledge Graph             |
 | `tool:prov-o`            | W3C provenance ontology                   |
 | `tool:survis`            | Visual literature collection browser      |
+
+## Relative To
+
+| Keyword                             | Use                                                                                          |
+| ----------------------------------- | -------------------------------------------------------------------------------------------- |
+| `relative-to:char-p`                | Depends on a fixed characteristic-p or finite field                                          |
+| `relative-to:curve-choice`          | Depends on a fixed choice of curve                                                           |
+| `relative-to:group-choice`          | Depends on a fixed choice of reductive group                                                 |
+| `relative-to:frobenius-as-q-power`  | Depends on the q-power Frobenius specific to a finite field                                  |
+| `relative-to:f1-route-choice`       | Depends on one proposal for the field with one element, among several inequivalent ones      |
+| `relative-to:perfectoid-test-field` | Depends on an auxiliary characteristic-p perfectoid field to probe a characteristic-0 object |
+| `relative-to:duality-frame`         | Depends on a specific physical duality or correspondence                                     |
+| `relative-to:state-class`           | Depends on a restricted class of physical states                                             |
+| `relative-to:dimension-choice`      | Depends on a fixed spacetime or ambient dimension                                            |
+| `relative-to:unpublished`           | The specific relativity has not been made public and cannot yet be verified                  |
+
+## Shadow Of
+
+| Keyword                                   | Use                                                                                                       |
+| ----------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `shadow-of:absolute-arithmetic-geometry`  | A hypothesized base-independent arithmetic geometry over Spec Z                                           |
+| `shadow-of:absolute-shtuka`               | The specific candidate object claimed to realize the above                                                |
+| `shadow-of:unified-entanglement-geometry` | A hypothesized single geometric object underlying all quantum entanglement, not only the holographic case |
+| `shadow-of:frobenius-analog-over-z`       | A hypothesized operator playing Frobenius's role directly over Z                                          |
 
 ## Adding Keywords
 

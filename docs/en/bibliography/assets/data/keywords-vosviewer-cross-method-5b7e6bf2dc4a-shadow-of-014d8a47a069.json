@@ -1,0 +1,77 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "method:ai-assisted-discovery",
+        "weights": {
+          "Documents": 6
+        }
+      },
+      {
+        "id": 2,
+        "label": "method:analogical-reasoning",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 3,
+        "label": "method:automated-discovery",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 4,
+        "label": "method:automated-theorem-proving",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 5,
+        "label": "method:formal-verification",
+        "weights": {
+          "Documents": 5
+        }
+      },
+      {
+        "id": 6,
+        "label": "method:proof-planning",
+        "weights": {
+          "Documents": 4
+        }
+      },
+      {
+        "id": 7,
+        "label": "method:visual-analytics",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 8,
+        "label": "shadow-of:[proposed]absolute-arithmetic-geometry",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 9,
+        "label": "shadow-of:[proposed]frobenius-analog-over-z",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 10,
+        "label": "shadow-of:[proposed]unified-entanglement-geometry",
+        "weights": {
+          "Documents": 5
+        }
+      }
+    ],
+    "links": []
+  }
+}

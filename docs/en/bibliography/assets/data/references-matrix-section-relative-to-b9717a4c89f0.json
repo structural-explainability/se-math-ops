@@ -1,0 +1,24 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b",
+    "commit": null
+  },
+  "row_dimension": "section",
+  "column_dimension": "prefix:relative-to",
+  "counts": {
+    "Case Study: Absolute Geometry and Hidden-Dimension Patterns": {
+      "relative-to:dimension-choice": 7,
+      "relative-to:duality-frame": 3,
+      "relative-to:f1-route-choice": 1,
+      "relative-to:perfectoid-test-field": 1,
+      "relative-to:state-class": 6
+    },
+    "Mathematical Foundations and Abstraction": {
+      "relative-to:char-p": 6,
+      "relative-to:curve-choice": 1,
+      "relative-to:f1-route-choice": 1,
+      "relative-to:frobenius-as-q-power": 5
+    }
+  }
+}

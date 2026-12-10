@@ -5,7 +5,7 @@
         "id": 1,
         "label": "domain:algebraic-geometry",
         "weights": {
-          "Documents": 2
+          "Documents": 9
         }
       },
       {
@@ -38,104 +38,111 @@
       },
       {
         "id": 6,
-        "label": "domain:number-theory",
+        "label": "domain:mathematical-physics",
         "weights": {
           "Documents": 10
         }
       },
       {
         "id": 7,
+        "label": "domain:number-theory",
+        "weights": {
+          "Documents": 17
+        }
+      },
+      {
+        "id": 8,
         "label": "tool:cito",
         "weights": {
           "Documents": 1
         }
       },
       {
-        "id": 8,
+        "id": 9,
         "label": "tool:coq",
         "weights": {
           "Documents": 2
         }
       },
       {
-        "id": 9,
+        "id": 10,
         "label": "tool:doco",
         "weights": {
           "Documents": 1
         }
       },
       {
-        "id": 10,
+        "id": 11,
         "label": "tool:lean",
         "weights": {
           "Documents": 9
         }
       },
       {
-        "id": 11,
+        "id": 12,
         "label": "tool:mathlib",
         "weights": {
           "Documents": 3
         }
       },
       {
-        "id": 12,
+        "id": 13,
         "label": "tool:metamath",
         "weights": {
           "Documents": 2
         }
       },
       {
-        "id": 13,
+        "id": 14,
         "label": "tool:micropublications",
         "weights": {
           "Documents": 1
         }
       },
       {
-        "id": 14,
+        "id": 15,
         "label": "tool:mizar",
         "weights": {
           "Documents": 3
         }
       },
       {
-        "id": 15,
+        "id": 16,
         "label": "tool:mmt",
         "weights": {
           "Documents": 1
         }
       },
       {
-        "id": 16,
+        "id": 17,
         "label": "tool:nanopublications",
         "weights": {
           "Documents": 2
         }
       },
       {
-        "id": 17,
+        "id": 18,
         "label": "tool:omdoc",
         "weights": {
           "Documents": 1
         }
       },
       {
-        "id": 18,
+        "id": 19,
         "label": "tool:orkg",
         "weights": {
           "Documents": 1
         }
       },
       {
-        "id": 19,
+        "id": 20,
         "label": "tool:prov-o",
         "weights": {
           "Documents": 1
         }
       },
       {
-        "id": 20,
+        "id": 21,
         "label": "tool:survis",
         "weights": {
           "Documents": 1
@@ -144,8 +151,8 @@
     ],
     "links": [
       {
-        "source_id": 6,
-        "target_id": 10,
+        "source_id": 7,
+        "target_id": 11,
         "strength": 3
       }
     ]

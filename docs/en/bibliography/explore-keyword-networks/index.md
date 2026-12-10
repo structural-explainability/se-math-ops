@@ -9,16 +9,29 @@ One network is generated for each prefix and for each pair of prefixes.
 | --- | --- |
 | [domain](../explore-keywords-vosviewer-prefix-domain-f2ff83860a4d/index.md) | Within prefix |
 | [method](../explore-keywords-vosviewer-prefix-method-5b7e6bf2dc4a/index.md) | Within prefix |
+| [relative-to](../explore-keywords-vosviewer-prefix-relative-to-b9717a4c89f0/index.md) | Within prefix |
+| [shadow-of](../explore-keywords-vosviewer-prefix-shadow-of-014d8a47a069/index.md) | Within prefix |
 | [tool](../explore-keywords-vosviewer-prefix-tool-7c9bbe5ec9b3/index.md) | Within prefix |
 | [topic](../explore-keywords-vosviewer-prefix-topic-23d611a6f6f8/index.md) | Within prefix |
 | [type](../explore-keywords-vosviewer-prefix-type-1303c06b0b01/index.md) | Within prefix |
 | [domain × method](../explore-keywords-vosviewer-cross-domain-f2ff83860a4d-method-5b7e6bf2dc4a/index.md) | Cross-prefix |
+| [domain × relative-to](../explore-keywords-vosviewer-cross-domain-f2ff83860a4d-relative-to-b9717a4c89f0/index.md) | Cross-prefix |
+| [domain × shadow-of](../explore-keywords-vosviewer-cross-domain-f2ff83860a4d-shadow-of-014d8a47a069/index.md) | Cross-prefix |
 | [domain × tool](../explore-keywords-vosviewer-cross-domain-f2ff83860a4d-tool-7c9bbe5ec9b3/index.md) | Cross-prefix |
 | [domain × topic](../explore-keywords-vosviewer-cross-domain-f2ff83860a4d-topic-23d611a6f6f8/index.md) | Cross-prefix |
 | [domain × type](../explore-keywords-vosviewer-cross-domain-f2ff83860a4d-type-1303c06b0b01/index.md) | Cross-prefix |
+| [method × relative-to](../explore-keywords-vosviewer-cross-method-5b7e6bf2dc4a-relative-to-b9717a4c89f0/index.md) | Cross-prefix |
+| [method × shadow-of](../explore-keywords-vosviewer-cross-method-5b7e6bf2dc4a-shadow-of-014d8a47a069/index.md) | Cross-prefix |
 | [method × tool](../explore-keywords-vosviewer-cross-method-5b7e6bf2dc4a-tool-7c9bbe5ec9b3/index.md) | Cross-prefix |
 | [method × topic](../explore-keywords-vosviewer-cross-method-5b7e6bf2dc4a-topic-23d611a6f6f8/index.md) | Cross-prefix |
 | [method × type](../explore-keywords-vosviewer-cross-method-5b7e6bf2dc4a-type-1303c06b0b01/index.md) | Cross-prefix |
+| [relative-to × shadow-of](../explore-keywords-vosviewer-cross-relative-to-b9717a4c89f0-shadow-of-014d8a47a069/index.md) | Cross-prefix |
+| [relative-to × tool](../explore-keywords-vosviewer-cross-relative-to-b9717a4c89f0-tool-7c9bbe5ec9b3/index.md) | Cross-prefix |
+| [relative-to × topic](../explore-keywords-vosviewer-cross-relative-to-b9717a4c89f0-topic-23d611a6f6f8/index.md) | Cross-prefix |
+| [relative-to × type](../explore-keywords-vosviewer-cross-relative-to-b9717a4c89f0-type-1303c06b0b01/index.md) | Cross-prefix |
+| [shadow-of × tool](../explore-keywords-vosviewer-cross-shadow-of-014d8a47a069-tool-7c9bbe5ec9b3/index.md) | Cross-prefix |
+| [shadow-of × topic](../explore-keywords-vosviewer-cross-shadow-of-014d8a47a069-topic-23d611a6f6f8/index.md) | Cross-prefix |
+| [shadow-of × type](../explore-keywords-vosviewer-cross-shadow-of-014d8a47a069-type-1303c06b0b01/index.md) | Cross-prefix |
 | [tool × topic](../explore-keywords-vosviewer-cross-tool-7c9bbe5ec9b3-topic-23d611a6f6f8/index.md) | Cross-prefix |
 | [tool × type](../explore-keywords-vosviewer-cross-tool-7c9bbe5ec9b3-type-1303c06b0b01/index.md) | Cross-prefix |
 | [topic × type](../explore-keywords-vosviewer-cross-topic-23d611a6f6f8-type-1303c06b0b01/index.md) | Cross-prefix |
@@ -26,4 +39,4 @@ One network is generated for each prefix and for each pair of prefixes.
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df`
+SHA-256: `b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b`

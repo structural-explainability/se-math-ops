@@ -29,8 +29,9 @@ Associations do not establish semantic equivalence or influence.
 
 | Label | Records |
 | --- | ---: |
-| domain:number-theory | 10 |
-| domain:algebraic-geometry | 2 |
+| domain:number-theory | 17 |
+| domain:mathematical-physics | 10 |
+| domain:algebraic-geometry | 9 |
 | domain:category-theory | 1 |
 | domain:combinatorics | 1 |
 | domain:complex-analysis | 1 |
@@ -59,6 +60,51 @@ Associations do not establish semantic equivalence or influence.
 | method:automated-discovery | 3 |
 | method:automated-theorem-proving | 2 |
 | method:visual-analytics | 1 |
+
+## Prefix: relative-to
+
+![Keywords: relative-to](../assets/images/references-dimensions-relative-to-b9717a4c89f0-bar.svg)
+
+<iframe
+  src="../assets/html/references-dimensions-relative-to-b9717a4c89f0.html"
+  title="Keywords: relative-to"
+  height="450"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](../assets/html/references-dimensions-relative-to-b9717a4c89f0.html)
+
+| Label | Records |
+| --- | ---: |
+| relative-to:dimension-choice | 7 |
+| relative-to:char-p | 6 |
+| relative-to:state-class | 6 |
+| relative-to:frobenius-as-q-power | 5 |
+| relative-to:duality-frame | 3 |
+| relative-to:f1-route-choice | 2 |
+| relative-to:curve-choice | 1 |
+| relative-to:perfectoid-test-field | 1 |
+
+## Prefix: shadow-of
+
+![Keywords: shadow-of](../assets/images/references-dimensions-shadow-of-014d8a47a069-bar.svg)
+
+<iframe
+  src="../assets/html/references-dimensions-shadow-of-014d8a47a069.html"
+  title="Keywords: shadow-of"
+  height="450"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](../assets/html/references-dimensions-shadow-of-014d8a47a069.html)
+
+| Label | Records |
+| --- | ---: |
+| shadow-of:\[proposed\]unified-entanglement-geometry | 5 |
+| shadow-of:\[proposed\]absolute-arithmetic-geometry | 3 |
+| shadow-of:\[proposed\]frobenius-analog-over-z | 2 |
 
 ## Prefix: tool
 
@@ -107,24 +153,26 @@ Associations do not establish semantic equivalence or influence.
 
 | Label | Records |
 | --- | ---: |
-| topic:riemann-hypothesis | 9 |
+| topic:emergent-geometry | 10 |
+| topic:riemann-hypothesis | 10 |
 | topic:decomposition | 8 |
 | topic:formal-mathematics | 7 |
+| topic:function-fields | 7 |
+| topic:historical-mathematics | 7 |
 | topic:scholarly-knowledge-representation | 7 |
 | topic:component-level-representation | 6 |
 | topic:mathematical-knowledge-management | 6 |
-| topic:historical-mathematics | 5 |
 | topic:component-level-citation | 4 |
 | topic:provenance | 4 |
 | topic:cross-domain-transfer | 3 |
 | topic:knowledge-graphs | 3 |
 | topic:mathematical-abstraction | 3 |
 | topic:recomposition | 3 |
+| topic:absolute-geometry | 2 |
 | topic:attribution | 2 |
 | topic:concept-formation | 2 |
 | topic:dependency-analysis | 2 |
 | topic:formal-library-comparison | 2 |
-| topic:function-fields | 2 |
 | topic:mathematical-practice | 2 |
 | topic:theory-formation | 2 |
 | topic:annotation | 1 |
@@ -195,6 +243,38 @@ Associations do not establish semantic equivalence or influence.
 
 [Complete JSON](../assets/data/references-matrix-domain-f2ff83860a4d-method-5b7e6bf2dc4a.json)
 
+### domain × relative-to
+
+<iframe
+  src="../assets/html/references-matrix-domain-f2ff83860a4d-relative-to-b9717a4c89f0.html"
+  title="domain × relative-to"
+  height="450"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](../assets/html/references-matrix-domain-f2ff83860a4d-relative-to-b9717a4c89f0.html)
+
+[Complete CSV](../assets/data/references-matrix-domain-f2ff83860a4d-relative-to-b9717a4c89f0.csv)
+
+[Complete JSON](../assets/data/references-matrix-domain-f2ff83860a4d-relative-to-b9717a4c89f0.json)
+
+### domain × shadow-of
+
+<iframe
+  src="../assets/html/references-matrix-domain-f2ff83860a4d-shadow-of-014d8a47a069.html"
+  title="domain × shadow-of"
+  height="450"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](../assets/html/references-matrix-domain-f2ff83860a4d-shadow-of-014d8a47a069.html)
+
+[Complete CSV](../assets/data/references-matrix-domain-f2ff83860a4d-shadow-of-014d8a47a069.csv)
+
+[Complete JSON](../assets/data/references-matrix-domain-f2ff83860a4d-shadow-of-014d8a47a069.json)
+
 ### domain × tool
 
 <iframe
@@ -243,6 +323,22 @@ Associations do not establish semantic equivalence or influence.
 
 [Complete JSON](../assets/data/references-matrix-domain-f2ff83860a4d-type-1303c06b0b01.json)
 
+### method × relative-to
+
+No observed associations.
+
+[Complete CSV](../assets/data/references-matrix-method-5b7e6bf2dc4a-relative-to-b9717a4c89f0.csv)
+
+[Complete JSON](../assets/data/references-matrix-method-5b7e6bf2dc4a-relative-to-b9717a4c89f0.json)
+
+### method × shadow-of
+
+No observed associations.
+
+[Complete CSV](../assets/data/references-matrix-method-5b7e6bf2dc4a-shadow-of-014d8a47a069.csv)
+
+[Complete JSON](../assets/data/references-matrix-method-5b7e6bf2dc4a-shadow-of-014d8a47a069.json)
+
 ### method × tool
 
 <iframe
@@ -290,6 +386,86 @@ Associations do not establish semantic equivalence or influence.
 [Complete CSV](../assets/data/references-matrix-method-5b7e6bf2dc4a-type-1303c06b0b01.csv)
 
 [Complete JSON](../assets/data/references-matrix-method-5b7e6bf2dc4a-type-1303c06b0b01.json)
+
+### relative-to × shadow-of
+
+<iframe
+  src="../assets/html/references-matrix-relative-to-b9717a4c89f0-shadow-of-014d8a47a069.html"
+  title="relative-to × shadow-of"
+  height="450"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](../assets/html/references-matrix-relative-to-b9717a4c89f0-shadow-of-014d8a47a069.html)
+
+[Complete CSV](../assets/data/references-matrix-relative-to-b9717a4c89f0-shadow-of-014d8a47a069.csv)
+
+[Complete JSON](../assets/data/references-matrix-relative-to-b9717a4c89f0-shadow-of-014d8a47a069.json)
+
+### relative-to × tool
+
+No observed associations.
+
+[Complete CSV](../assets/data/references-matrix-relative-to-b9717a4c89f0-tool-7c9bbe5ec9b3.csv)
+
+[Complete JSON](../assets/data/references-matrix-relative-to-b9717a4c89f0-tool-7c9bbe5ec9b3.json)
+
+### relative-to × topic
+
+<iframe
+  src="../assets/html/references-matrix-relative-to-b9717a4c89f0-topic-23d611a6f6f8.html"
+  title="relative-to × topic"
+  height="450"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](../assets/html/references-matrix-relative-to-b9717a4c89f0-topic-23d611a6f6f8.html)
+
+[Complete CSV](../assets/data/references-matrix-relative-to-b9717a4c89f0-topic-23d611a6f6f8.csv)
+
+[Complete JSON](../assets/data/references-matrix-relative-to-b9717a4c89f0-topic-23d611a6f6f8.json)
+
+### relative-to × type
+
+No observed associations.
+
+[Complete CSV](../assets/data/references-matrix-relative-to-b9717a4c89f0-type-1303c06b0b01.csv)
+
+[Complete JSON](../assets/data/references-matrix-relative-to-b9717a4c89f0-type-1303c06b0b01.json)
+
+### shadow-of × tool
+
+No observed associations.
+
+[Complete CSV](../assets/data/references-matrix-shadow-of-014d8a47a069-tool-7c9bbe5ec9b3.csv)
+
+[Complete JSON](../assets/data/references-matrix-shadow-of-014d8a47a069-tool-7c9bbe5ec9b3.json)
+
+### shadow-of × topic
+
+<iframe
+  src="../assets/html/references-matrix-shadow-of-014d8a47a069-topic-23d611a6f6f8.html"
+  title="shadow-of × topic"
+  height="450"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](../assets/html/references-matrix-shadow-of-014d8a47a069-topic-23d611a6f6f8.html)
+
+[Complete CSV](../assets/data/references-matrix-shadow-of-014d8a47a069-topic-23d611a6f6f8.csv)
+
+[Complete JSON](../assets/data/references-matrix-shadow-of-014d8a47a069-topic-23d611a6f6f8.json)
+
+### shadow-of × type
+
+No observed associations.
+
+[Complete CSV](../assets/data/references-matrix-shadow-of-014d8a47a069-type-1303c06b0b01.csv)
+
+[Complete JSON](../assets/data/references-matrix-shadow-of-014d8a47a069-type-1303c06b0b01.json)
 
 ### tool × topic
 
@@ -362,7 +538,7 @@ Associations do not establish semantic equivalence or influence.
 <iframe
   src="../assets/html/references-matrix-year-domain-f2ff83860a4d.html"
   title="Year × domain"
-  height="450"
+  height="770"
   loading="lazy"
   style="width: 100%; border: 0;"
 ></iframe>
@@ -405,6 +581,70 @@ Associations do not establish semantic equivalence or influence.
 
 [Complete JSON](../assets/data/references-matrix-year-method-5b7e6bf2dc4a.json)
 
+### Section × relative-to
+
+<iframe
+  src="../assets/html/references-matrix-section-relative-to-b9717a4c89f0.html"
+  title="Section × relative-to"
+  height="450"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](../assets/html/references-matrix-section-relative-to-b9717a4c89f0.html)
+
+[Complete CSV](../assets/data/references-matrix-section-relative-to-b9717a4c89f0.csv)
+
+[Complete JSON](../assets/data/references-matrix-section-relative-to-b9717a4c89f0.json)
+
+### Year × relative-to
+
+<iframe
+  src="../assets/html/references-matrix-year-relative-to-b9717a4c89f0.html"
+  title="Year × relative-to"
+  height="574"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](../assets/html/references-matrix-year-relative-to-b9717a4c89f0.html)
+
+[Complete CSV](../assets/data/references-matrix-year-relative-to-b9717a4c89f0.csv)
+
+[Complete JSON](../assets/data/references-matrix-year-relative-to-b9717a4c89f0.json)
+
+### Section × shadow-of
+
+<iframe
+  src="../assets/html/references-matrix-section-shadow-of-014d8a47a069.html"
+  title="Section × shadow-of"
+  height="450"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](../assets/html/references-matrix-section-shadow-of-014d8a47a069.html)
+
+[Complete CSV](../assets/data/references-matrix-section-shadow-of-014d8a47a069.csv)
+
+[Complete JSON](../assets/data/references-matrix-section-shadow-of-014d8a47a069.json)
+
+### Year × shadow-of
+
+<iframe
+  src="../assets/html/references-matrix-year-shadow-of-014d8a47a069.html"
+  title="Year × shadow-of"
+  height="490"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](../assets/html/references-matrix-year-shadow-of-014d8a47a069.html)
+
+[Complete CSV](../assets/data/references-matrix-year-shadow-of-014d8a47a069.csv)
+
+[Complete JSON](../assets/data/references-matrix-year-shadow-of-014d8a47a069.json)
+
 ### Section × tool
 
 <iframe
@@ -442,7 +682,7 @@ Associations do not establish semantic equivalence or influence.
 <iframe
   src="../assets/html/references-matrix-section-topic-23d611a6f6f8.html"
   title="Section × topic"
-  height="490"
+  height="518"
   loading="lazy"
   style="width: 100%; border: 0;"
 ></iframe>
@@ -504,4 +744,4 @@ Associations do not establish semantic equivalence or influence.
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df`
+SHA-256: `b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b`

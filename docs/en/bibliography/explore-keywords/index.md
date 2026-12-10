@@ -21,23 +21,34 @@ Keyword co-occurrence does not establish semantic equivalence.
 
 | Label | Records |
 | --- | ---: |
-| domain:number-theory | 10 |
+| domain:number-theory | 17 |
+| domain:mathematical-physics | 10 |
+| topic:emergent-geometry | 10 |
+| topic:riemann-hypothesis | 10 |
+| domain:algebraic-geometry | 9 |
 | tool:lean | 9 |
-| topic:riemann-hypothesis | 9 |
 | topic:decomposition | 8 |
+| relative-to:dimension-choice | 7 |
 | topic:formal-mathematics | 7 |
+| topic:function-fields | 7 |
+| topic:historical-mathematics | 7 |
 | topic:scholarly-knowledge-representation | 7 |
 | method:ai-assisted-discovery | 6 |
+| relative-to:char-p | 6 |
+| relative-to:state-class | 6 |
 | topic:component-level-representation | 6 |
 | topic:mathematical-knowledge-management | 6 |
 | method:formal-verification | 5 |
-| topic:historical-mathematics | 5 |
+| relative-to:frobenius-as-q-power | 5 |
+| shadow-of:\[proposed\]unified-entanglement-geometry | 5 |
 | method:proof-planning | 4 |
 | topic:component-level-citation | 4 |
 | topic:provenance | 4 |
 | type:survey | 4 |
 | method:analogical-reasoning | 3 |
 | method:automated-discovery | 3 |
+| relative-to:duality-frame | 3 |
+| shadow-of:\[proposed\]absolute-arithmetic-geometry | 3 |
 | tool:mathlib | 3 |
 | tool:mizar | 3 |
 | topic:cross-domain-transfer | 3 |
@@ -45,16 +56,17 @@ Keyword co-occurrence does not establish semantic equivalence.
 | topic:mathematical-abstraction | 3 |
 | topic:recomposition | 3 |
 | type:exposition | 3 |
-| domain:algebraic-geometry | 2 |
 | method:automated-theorem-proving | 2 |
+| relative-to:f1-route-choice | 2 |
+| shadow-of:\[proposed\]frobenius-analog-over-z | 2 |
 | tool:coq | 2 |
 | tool:metamath | 2 |
 | tool:nanopublications | 2 |
+| topic:absolute-geometry | 2 |
 | topic:attribution | 2 |
 | topic:concept-formation | 2 |
 | topic:dependency-analysis | 2 |
 | topic:formal-library-comparison | 2 |
-| topic:function-fields | 2 |
 | topic:mathematical-practice | 2 |
 | topic:theory-formation | 2 |
 | type:dataset-paper | 2 |
@@ -64,6 +76,8 @@ Keyword co-occurrence does not establish semantic equivalence.
 | domain:complex-analysis | 1 |
 | domain:geometry | 1 |
 | method:visual-analytics | 1 |
+| relative-to:curve-choice | 1 |
+| relative-to:perfectoid-test-field | 1 |
 | tool:cito | 1 |
 | tool:doco | 1 |
 | tool:micropublications | 1 |
@@ -104,4 +118,4 @@ Keyword co-occurrence does not establish semantic equivalence.
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df`
+SHA-256: `b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b`

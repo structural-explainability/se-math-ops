@@ -1,0 +1,126 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "shadow-of:[proposed]absolute-arithmetic-geometry",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 2,
+        "label": "shadow-of:[proposed]frobenius-analog-over-z",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 3,
+        "label": "shadow-of:[proposed]unified-entanglement-geometry",
+        "weights": {
+          "Documents": 5
+        }
+      },
+      {
+        "id": 4,
+        "label": "tool:cito",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 5,
+        "label": "tool:coq",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 6,
+        "label": "tool:doco",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 7,
+        "label": "tool:lean",
+        "weights": {
+          "Documents": 9
+        }
+      },
+      {
+        "id": 8,
+        "label": "tool:mathlib",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 9,
+        "label": "tool:metamath",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 10,
+        "label": "tool:micropublications",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 11,
+        "label": "tool:mizar",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 12,
+        "label": "tool:mmt",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 13,
+        "label": "tool:nanopublications",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 14,
+        "label": "tool:omdoc",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 15,
+        "label": "tool:orkg",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 16,
+        "label": "tool:prov-o",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 17,
+        "label": "tool:survis",
+        "weights": {
+          "Documents": 1
+        }
+      }
+    ],
+    "links": []
+  }
+}

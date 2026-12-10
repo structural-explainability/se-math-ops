@@ -5,7 +5,7 @@
         "id": 1,
         "label": "domain:algebraic-geometry",
         "weights": {
-          "Documents": 2
+          "Documents": 9
         }
       },
       {
@@ -38,55 +38,62 @@
       },
       {
         "id": 6,
-        "label": "domain:number-theory",
+        "label": "domain:mathematical-physics",
         "weights": {
           "Documents": 10
         }
       },
       {
         "id": 7,
+        "label": "domain:number-theory",
+        "weights": {
+          "Documents": 17
+        }
+      },
+      {
+        "id": 8,
         "label": "type:announcement",
         "weights": {
           "Documents": 1
         }
       },
       {
-        "id": 8,
+        "id": 9,
         "label": "type:dataset-paper",
         "weights": {
           "Documents": 2
         }
       },
       {
-        "id": 9,
+        "id": 10,
         "label": "type:exposition",
         "weights": {
           "Documents": 3
         }
       },
       {
-        "id": 10,
+        "id": 11,
         "label": "type:software",
         "weights": {
           "Documents": 1
         }
       },
       {
-        "id": 11,
+        "id": 12,
         "label": "type:standard",
         "weights": {
           "Documents": 2
         }
       },
       {
-        "id": 12,
+        "id": 13,
         "label": "type:survey",
         "weights": {
           "Documents": 4
         }
       },
       {
-        "id": 13,
+        "id": 14,
         "label": "type:web-resource",
         "weights": {
           "Documents": 1
@@ -95,13 +102,13 @@
     ],
     "links": [
       {
-        "source_id": 6,
-        "target_id": 7,
+        "source_id": 7,
+        "target_id": 8,
         "strength": 1
       },
       {
-        "source_id": 6,
-        "target_id": 9,
+        "source_id": 7,
+        "target_id": 10,
         "strength": 2
       }
     ]

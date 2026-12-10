@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b",
+    "commit": null
+  },
+  "row_dimension": "prefix:domain",
+  "column_dimension": "prefix:relative-to",
+  "counts": {
+    "domain:algebraic-geometry": {
+      "relative-to:char-p": 6,
+      "relative-to:curve-choice": 1,
+      "relative-to:f1-route-choice": 2,
+      "relative-to:frobenius-as-q-power": 5,
+      "relative-to:perfectoid-test-field": 1
+    },
+    "domain:mathematical-physics": {
+      "relative-to:dimension-choice": 7,
+      "relative-to:duality-frame": 3,
+      "relative-to:state-class": 6
+    },
+    "domain:number-theory": {
+      "relative-to:char-p": 6,
+      "relative-to:curve-choice": 1,
+      "relative-to:f1-route-choice": 2,
+      "relative-to:frobenius-as-q-power": 5,
+      "relative-to:perfectoid-test-field": 1
+    }
+  }
+}

@@ -7,7 +7,7 @@
 <iframe
   src="../assets/html/references-sections-bar.html"
   title="Research area distribution"
-  height="470"
+  height="502"
   loading="lazy"
   style="width: 100%; border: 0;"
 ></iframe>
@@ -26,21 +26,22 @@
 
 | Research area | Records |
 | --- | ---: |
-| [=== Mathematical Foundations and Abstraction ===](#section-d979c707019e3a48) | 6 |
-| [=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===](#section-c2f6989fc1b2ab61) | 5 |
-| [=== Automated Mathematical Discovery and Theory Formation ===](#section-8c145bb9cb2a9e5d) | 3 |
-| [=== Mathematical Knowledge Organization and Representation ===](#section-53c9b9fece7bb375) | 4 |
-| [=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===](#section-140ea2082bff393c) | 9 |
-| [=== Formal Mathematics and Proof Infrastructure ===](#section-686a180cd5bd0c3d) | 5 |
-| [=== Comparing Formal Libraries and Their Dependencies ===](#section-f2e7e4db96bf03c3) | 4 |
-| [=== AI-Assisted Mathematics and Knowledge Reuse ===](#section-8e4bb0184f160ecb) | 3 |
-| [=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===](#section-29b00c4447e2aaad) | 7 |
-| [=== Literature Exploration and Visualization ===](#section-9415a98967b2222b) | 1 |
-| **Total records** | **47** |
+| [Mathematical Foundations and Abstraction](#section-8ce92174c7871a27) | 13 |
+| [Mathematical Reasoning, Proof Planning, Analogy and Transfer](#section-467c807d2eef2d14) | 5 |
+| [Automated Mathematical Discovery and Theory Formation](#section-e4da236b3c56020a) | 3 |
+| [Mathematical Knowledge Organization and Representation](#section-b8e19ba96b283cfd) | 4 |
+| [Fine-Grained Scholarly Knowledge, Citation and Provenance](#section-eb0b045d8fc9cd35) | 9 |
+| [Formal Mathematics and Proof Infrastructure](#section-da6f55e6931bd95a) | 5 |
+| [Comparing Formal Libraries and Their Dependencies](#section-0d27fafde00d6035) | 4 |
+| [AI-Assisted Mathematics and Knowledge Reuse](#section-62f40c874a9eb9d2) | 3 |
+| [Case Study: The Alpoge--Claude Riemann Hypothesis Development](#section-f382822c768d6ee6) | 7 |
+| [Case Study: Absolute Geometry and Hidden-Dimension Patterns](#section-8902ad44f2e2bc6c) | 11 |
+| [Literature Exploration and Visualization](#section-db804172957cf74c) | 1 |
+| **Total records** | **65** |
 
-<a id="section-d979c707019e3a48"></a>
+<a id="section-8ce92174c7871a27"></a>
 
-## === Mathematical Foundations and Abstraction ===
+## Mathematical Foundations and Abstraction
 
 - Tchebichef, Pafnuty Lvovich (1852). [Mémoire sur les nombres premiers](<https://www.numdam.org/item/JMPA_1852_1_17__366_0/>). Historical starting point for arithmetic estimates of prime distribution.
 - Riemann, Bernhard (1859). [Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse](<https://www.claymath.org/collections/riemanns-1859-manuscript/>). Original paper introducing the Riemann hypothesis.
@@ -48,10 +49,17 @@
 - Behrend, F. A. (1946). [On Sets of Integers Which Contain No Three Terms in Arithmetical Progression](<https://pmc.ncbi.nlm.nih.gov/articles/PMC1078964/>). Geometric construction of progression-free sets; historical comparison for the RH case study.
 - Weil, André (1948). Sur les courbes algébriques et les variétés qui s'en déduisent. Historical foundation for the function-field analogues discussed in the RH case study.
 - Stepanov, S. A. (1969). [On the Number of Points of a Hyperelliptic Curve over a Finite Prime Field](<https://www.mathnet.ru/eng/im2197>). Historical source for Stepanov's method of bounding points on curves.
+- Deligne, Pierre (1974). [La Conjecture de Weil : I](<https://doi.org/10.1007/BF02684373>). Completes the Weil conjectures by bounding Frobenius eigenvalues on l-adic cohomology; generalizes the curve case already covered here by Weil's 1948 book.
+- Drinfeld, V. G. (1987). [Moduli Varieties of F-Sheaves](<https://doi.org/10.1007/BF01078024>). English translation title; Russian original (Funktsional. Anal. i Prilozhen. 21:2, 1987, 23–41) also rendered "Varieties of modules of F-sheaves." Introduces the moduli object later called "shtuka" (Russian for "thing"), a name this paper itself attributes to an earlier source rather than coining outright.
+- Lafforgue, Laurent (2002). [Chtoucas de Drinfeld et Correspondance de Langlands](<https://doi.org/10.1007/s002220100174>). Proves the Langlands correspondence for GL\_r over function fields by generalizing Drinfeld's rank-2 construction to arbitrary rank; earned the 2002 Fields Medal. Establishes shtukas as load-bearing, not speculative.
+- Laumon, Gérard (2002). [The work of Laurent Lafforgue](<https://arxiv.org/abs/math/0212417>).
+- Lafforgue, Vincent (2018). [Chtoucas pour les Groupes Réductifs et Paramétrisation de Langlands Globale](<https://doi.org/10.1090/jams/897>). Generalizes Drinfeld's and Lafforgue's shtuka construction from GL\_r to arbitrary reductive groups, proving the automorphic-to-Galois direction of global Langlands over function fields.
+- Lafforgue, Vincent (2017). [Introduction to chtoucas for reductive groups and to the global Langlands parameterization](<https://arxiv.org/abs/1404.6416>).
+- Borger, James (2009). [Λ-Rings and the Field with One Element](<https://arxiv.org/abs/0906.3146>). Proposes Lambda-ring structure via big Witt vectors as a route to geometry over the field with one element; one of several proposed, not obviously equivalent, routes.
 
-<a id="section-c2f6989fc1b2ab61"></a>
+<a id="section-467c807d2eef2d14"></a>
 
-## === Mathematical Reasoning, Proof Planning, Analogy and Transfer ===
+## Mathematical Reasoning, Proof Planning, Analogy and Transfer
 
 - Owen, Stephen Griffith (1988). [Finding and Using Analogies to Guide Mathematical Proof](<https://era.ed.ac.uk/items/bdc57374-d397-46fc-9efc-7fb64f358cb2>). Early framework for matching analogies, constructing plans and guiding theorem proving.
 - Bundy, Alan (1988). [The Use of Explicit Plans to Guide Inductive Proofs](<https://era.ed.ac.uk/items/4d3b7545-d8c0-427f-8c15-90516cbb4eb9>). Early explicit proof-plan approach.
@@ -59,26 +67,26 @@
 - Melis, Erica (1995). [A Model of Analogy-Driven Proof-Plan Construction](<https://ijcai.org/proceedings/1995/24>). Directly relevant to transferring mathematical proof methods between problems.
 - Melis, Erica; Siekmann, Jörg (1999). [Knowledge-Based Proof Planning](<https://siekmann.dfki.de/wp-content/uploads/2016/08/Knowledge-based-proof-planning.pdf>). Hierarchical methods, control knowledge and proof planning.
 
-<a id="section-8c145bb9cb2a9e5d"></a>
+<a id="section-e4da236b3c56020a"></a>
 
-## === Automated Mathematical Discovery and Theory Formation ===
+## Automated Mathematical Discovery and Theory Formation
 
 - Colton, Simon; Bundy, Alan; Walsh, Toby (1999). [Automatic Concept Formation in Pure Mathematics](<https://ijcai.org/proceedings/1999/112>). Relevant to constructing mathematical concepts from existing knowledge.
 - Colton, Simon (2002). [Automated Theory Formation in Pure Mathematics](<https://doi.org/10.1007/978-1-4471-0147-5>). Book-length treatment of automated mathematical theory formation.
 - Zhang, Jian; Tan, Si-Cheng (2026). [Automated Conjecturing and Theorem Finding: A Survey](<https://jcst.ict.ac.cn/article/doi/10.1007/s11390-026-6040-0>). Survey of approaches to conjecture generation and theorem finding.
 
-<a id="section-53c9b9fece7bb375"></a>
+<a id="section-b8e19ba96b283cfd"></a>
 
-## === Mathematical Knowledge Organization and Representation ===
+## Mathematical Knowledge Organization and Representation
 
 - Kohlhase, Michael (2006). [OMDoc – An Open Markup Format for Mathematical Documents \[Version 1.2\]](<https://doi.org/10.1007/11826095>). Mathematical document representation at object, statement and theory levels.
 - Rabe, Florian; Kohlhase, Michael (2013). [A Scalable Module System](<https://doi.org/10.1016/j.ic.2013.06.001>). Foundational MMT paper; previously referred to descriptively as a web-scalable module system for mathematical theories.
 - Carette, Jacques; Farmer, William M.; Kohlhase, Michael; Rabe, Florian (2021). [Big Math and the One-Brain Barrier: The Tetrapod Model of Mathematical Knowledge](<https://doi.org/10.1007/s00283-020-10006-0>). Addresses the coordination of large bodies of mathematical knowledge.
 - Tomaszuk, Dominik; Szeremeta, Łukasz; Korniłowicz, Artur (2023). [MMLKG: Knowledge Graph for Mathematical Definitions, Statements and Proofs](<https://www.nature.com/articles/s41597-023-02681-3>). Mathematical knowledge graph based on the Mizar Mathematical Library.
 
-<a id="section-140ea2082bff393c"></a>
+<a id="section-eb0b045d8fc9cd35"></a>
 
-## === Fine-Grained Scholarly Knowledge, Citation and Provenance ===
+## Fine-Grained Scholarly Knowledge, Citation and Provenance
 
 - Groth, Paul; Gibson, Andrew; Velterop, Jan (2010). [The Anatomy of a Nanopublication](<https://doi.org/10.3233/ISU-2010-0613>). Foundational model for individually attributable scientific assertions.
 - Shotton, David (2010). [CiTO, the Citation Typing Ontology](<https://pmc.ncbi.nlm.nih.gov/articles/PMC2903725/>). Vocabulary for the nature and purpose of citations.
@@ -90,9 +98,9 @@
 - Auer, Sören; Oelen, Allard; Haris, Muhammad; Stocker, Markus; D'Souza, Jennifer; Farfar, Kheir Eddine; Vogt, Lars; Prinz, Manuel; Wiens, Vitalis; Jaradeh, Mohamad Yaser (2020). [Improving Access to Scientific Literature with Knowledge Graphs](<https://doi.org/10.1515/bfp-2020-2042>). Relevant to structured comparison and reuse of scholarly contributions.
 - Ramírez Molina, Abel Andrés; Li, Shenglin; Gong, Jiaqi (2026). [Mapping Scholarly Knowledge: A Systematic Review of Knowledge Graphs for Academic Papers](<https://www.sciencedirect.com/science/article/pii/S0306457326002335>). Distinguishes inter-paper and intra-paper knowledge graphs. Complete issue and DOI metadata require follow-up.
 
-<a id="section-686a180cd5bd0c3d"></a>
+<a id="section-da6f55e6931bd95a"></a>
 
-## === Formal Mathematics and Proof Infrastructure ===
+## Formal Mathematics and Proof Infrastructure
 
 - de Moura, Leonardo; Kong, Soonho; Avigad, Jeremy; van Doorn, Floris; von Raumer, Jakob (2015). [The Lean Theorem Prover (System Description)](<https://www.microsoft.com/en-us/research/publication/the-lean-theorem-prover-system-description/>). Original Lean system paper.
 - The mathlib Community (2020). [The Lean Mathematical Library](<https://doi.org/10.1145/3372885.3373824>). Canonical paper describing the shared formal mathematical library.
@@ -100,26 +108,26 @@
 - Megill, Norman; Wheeler, David A. (2019). [Metamath: A Computer Language for Mathematical Proofs](<https://us.metamath.org/downloads/metamath.pdf>). Reference for the Metamath language and the set.mm database; public domain. Some citations give the subtitle as A Computer Language for Pure Mathematics.
 - Megill, Norman D.; Metamath Contributors (Year not recorded). Metamath Proof Explorer (set.mm).
 
-<a id="section-f2e7e4db96bf03c3"></a>
+<a id="section-0d27fafde00d6035"></a>
 
-## === Comparing Formal Libraries and Their Dependencies ===
+## Comparing Formal Libraries and Their Dependencies
 
 - Wiedijk, Freek (ed.) (2006). [The Seventeen Provers of the World](<https://doi.org/10.1007/11542384>). Seventeen proof systems, Metamath among them, presented side by side on a common example.
 - Wiedijk, Freek (Year not recorded). [Formalizing 100 Theorems](<https://www.cs.ru.nl/~freek/100/>). Tracks which of 100 well-known theorems each proof system has formalized. set.mm comments and Mathlib's docs/100.yaml number their formalizations by this list, which gives MO-010C its matched theorems.
 - Alama, Jesse; Mamane, Lionel; Urban, Josef (2012). [Dependencies in Formal Mathematics: Applications and Extraction for Coq and Mizar](<https://doi.org/10.1007/978-3-642-31374-5_1>). Extracting fine-grained dependencies from large formal libraries, and their uses.
 - Yang, Kaiyu; Swope, Aidan M.; Gu, Alex; Chalamala, Rahul; Song, Peiyang; Yu, Shixing; Godil, Saad; Prenger, Ryan; Anandkumar, Anima (2023). [LeanDojo: Theorem Proving with Retrieval-Augmented Language Models](<https://arxiv.org/abs/2306.15626>). Extracts theorems, proofs and the premises they use from Mathlib; a large-scale dependency extraction for Lean.
 
-<a id="section-8e4bb0184f160ecb"></a>
+<a id="section-62f40c874a9eb9d2"></a>
 
-## === AI-Assisted Mathematics and Knowledge Reuse ===
+## AI-Assisted Mathematics and Knowledge Reuse
 
 - Raiyan, Syed Rifat; Kabir, Mohsinul; Mahmud, Hasan; Hasan, Md Kamrul (2026). [Artificial Intelligence for Mathematical Reasoning: An Integrated Survey of Language Models, Neuro-symbolic Systems, and Verified Discovery](<https://arxiv.org/abs/2606.08728>). Author list as displayed in the retrieved arXiv record; check the chosen version before citing.
 - Brosse, Nicolas; Li, Jia; Lyu, Yuwei (2026). [Mathematics with AI: A Landscape in Five Layers](<https://human-ai-mathematics.github.io/landscape/survey.html>). Survey of the contemporary landscape of mathematical research tools and resources.
 - He, Yunkun; Jiang, Hankun; Jiang, Junliu; Zhang, Xiaoyang; Kirkley, Alec (2026). [Knowledge Compression and Reuse in AI and Human Contributions to Mathematics](<https://arxiv.org/abs/2612.04372>). Empirical comparison of mathematical knowledge compression and reuse.
 
-<a id="section-29b00c4447e2aaad"></a>
+<a id="section-f382822c768d6ee6"></a>
 
-## === Case Study: The Alpoge--Claude Riemann Hypothesis Development ===
+## Case Study: The Alpoge--Claude Riemann Hypothesis Development
 
 - Alpöge, Levent (2026). [Remark on the Riemann Hypothesis](<https://alpo.ge/remark.pdf>). Announcement of the Lean development; descriptive title for the short remark.
 - Rubinstein, Michael (2026). [The Alpöge–Claude Proof of the Riemann Hypothesis Explained for the Riemann Zeta Function](<https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper_v2.pdf>). Longer guide to the original development; explicitly retains unproved inputs.
@@ -129,13 +137,29 @@
 - Askianakis, Leonidas (2026). [Recombining Earlier Mathematics in an AI-Assisted Proof: The Alpöge–Claude Lean Proof of the Riemann Hypothesis](<https://arxiv.org/abs/2612.00887v1>). Seed inventory for Math Ops; consult Appendix B and the ancillary datasets for source-local operation identifiers.
 - Holtz, Olga (2026). [The Riemann Hypothesis for Humans](<https://arxiv.org/abs/2612.03144v1>). Human-readable reduction; does not derive the remaining arithmetic bound.
 
-<a id="section-9415a98967b2222b"></a>
+<a id="section-8902ad44f2e2bc6c"></a>
 
-## === Literature Exploration and Visualization ===
+## Case Study: Absolute Geometry and Hidden-Dimension Patterns
+
+- Connes, Alain; Consani, Caterina (2026). [On the Absolute Geometry of Spec\\,ℤ and the Fargues–Fontaine Curve](<https://arxiv.org/abs/2606.06604>). Constructs an absolute F1-arithmetic curve over Spec Z, probed through the Fargues-Fontaine curve over a characteristic-p perfectoid test field.
+- Bekenstein, Jacob D. (1973). [Black Holes and Entropy](<https://doi.org/10.1103/PhysRevD.7.2333>). Entropy proportional to horizon area, not volume; the area-scaling later motivating the holographic principle.
+- Hawking, S. W. (1975). [Particle Creation by Black Holes](<https://doi.org/10.1007/BF02345020>). Black-hole radiation and temperature; companion result establishing black-hole thermodynamics alongside Bekenstein.
+- 't Hooft, Gerard (1993). [Dimensional Reduction in Quantum Gravity](<https://arxiv.org/abs/gr-qc/9310026>). Argues from entropy and unitarity bounds that a 2D description suffices for a 3+1D quantum-gravitational world; the origin of the holographic principle.
+- Susskind, Leonard (1995). [The World as a Hologram](<https://doi.org/10.1063/1.531249>). Implements 't Hooft's dimensional-reduction proposal in a string-theoretic setting.
+- Maldacena, Juan M. (1998). [The Large N Limit of Superconformal Field Theories and Supergravity](<https://arxiv.org/abs/hep-th/9711200>). Proposes the AdS/CFT correspondence: large-N superconformal field theories dual to supergravity on anti-de Sitter space times a compact manifold. The duality frame later works are relative to.
+- Gubser, S. S.; Klebanov, I. R.; Polyakov, A. M. (1998). [Gauge Theory Correlators from Non-Critical String Theory](<https://arxiv.org/abs/hep-th/9802109>). Co-foundational AdS/CFT dictionary paper alongside Witten (1998); together these give the precise correspondence Maldacena (1997) conjectured.
+- Witten, Edward (1998). [Anti De Sitter Space and Holography](<https://arxiv.org/abs/hep-th/9802150>). Precise correspondence between CFT correlators and supergravity boundary behavior, elaborating Maldacena (1997).
+- Ryu, Shinsei; Takayanagi, Tadashi (2006). [Holographic Derivation of Entanglement Entropy from AdS/CFT](<https://doi.org/10.1103/PhysRevLett.96.181602>). Entanglement entropy equals the area of a bulk minimal surface. The direct technical bridge Van Raamsdonk (2010) and Maldacena-Susskind (2013) build on.
+- Maldacena, Juan; Susskind, Leonard (2013). [Cool Horizons for Entangled Black Holes](<https://doi.org/10.1002/prop.201300020>). Proposes ER = EPR: an Einstein-Rosen bridge between two black holes created by EPR-type entanglement between their microstates. Stated for maximally entangled states with a known gravity dual, not entanglement generally.
+- Van Raamsdonk, Mark (2010). [Building up Spacetime with Quantum Entanglement](<https://doi.org/10.1007/s10714-010-1034-0>). Argues bulk spacetime connectivity in AdS/CFT is built from boundary entanglement; reducing entanglement pinches off the dual wormhole. Relative to the holographic dictionary and vacuum-adjacent states.
+
+<a id="section-db804172957cf74c"></a>
+
+## Literature Exploration and Visualization
 
 - Beck, Fabian; Koch, Sebastian; Weiskopf, Daniel (2016). [Visual Analysis and Dissemination of Scientific Literature Collections with SurVis](<https://doi.org/10.1109/TVCG.2015.2467757>). Interactive visual exploration of curated literature collections using BibTeX.
 
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df`
+SHA-256: `b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b`

@@ -1,27 +1,32 @@
 {
   "provenance": {
     "source": "references-curated.bib",
-    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "sha256": "b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b",
     "commit": null
   },
   "row_dimension": "section",
   "column_dimension": "prefix:topic",
   "counts": {
-    "=== AI-Assisted Mathematics and Knowledge Reuse ===": {
+    "AI-Assisted Mathematics and Knowledge Reuse": {
       "topic:knowledge-compression": 1,
       "topic:knowledge-reuse": 1,
       "topic:mathematical-knowledge-management": 1,
       "topic:mathematical-reasoning": 1,
       "topic:research-infrastructure": 1
     },
-    "=== Automated Mathematical Discovery and Theory Formation ===": {
+    "Automated Mathematical Discovery and Theory Formation": {
       "topic:concept-formation": 2,
       "topic:conjecture-generation": 1,
       "topic:recomposition": 2,
       "topic:theory-exploration": 1,
       "topic:theory-formation": 2
     },
-    "=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===": {
+    "Case Study: Absolute Geometry and Hidden-Dimension Patterns": {
+      "topic:absolute-geometry": 1,
+      "topic:emergent-geometry": 10,
+      "topic:historical-mathematics": 2
+    },
+    "Case Study: The Alpoge--Claude Riemann Hypothesis Development": {
       "topic:component-level-representation": 1,
       "topic:decomposition": 5,
       "topic:historical-mathematics": 1,
@@ -30,13 +35,13 @@
       "topic:recomposition": 1,
       "topic:riemann-hypothesis": 7
     },
-    "=== Comparing Formal Libraries and Their Dependencies ===": {
+    "Comparing Formal Libraries and Their Dependencies": {
       "topic:dependency-analysis": 2,
       "topic:formal-library-comparison": 2,
       "topic:formal-mathematics": 3,
       "topic:premise-selection": 1
     },
-    "=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===": {
+    "Fine-Grained Scholarly Knowledge, Citation and Provenance": {
       "topic:annotation": 1,
       "topic:argumentation": 1,
       "topic:attribution": 2,
@@ -50,25 +55,26 @@
       "topic:scholarly-knowledge-representation": 7,
       "topic:versioning": 1
     },
-    "=== Formal Mathematics and Proof Infrastructure ===": {
+    "Formal Mathematics and Proof Infrastructure": {
       "topic:formal-mathematics": 4,
       "topic:mathematical-knowledge-management": 1
     },
-    "=== Literature Exploration and Visualization ===": {
+    "Literature Exploration and Visualization": {
       "topic:information-visualization": 1,
       "topic:literature-exploration": 1
     },
-    "=== Mathematical Foundations and Abstraction ===": {
+    "Mathematical Foundations and Abstraction": {
+      "topic:absolute-geometry": 1,
       "topic:composition": 1,
       "topic:cross-domain-transfer": 1,
-      "topic:function-fields": 2,
+      "topic:function-fields": 7,
       "topic:historical-mathematics": 4,
       "topic:mathematical-abstraction": 1,
       "topic:multiplicity": 1,
       "topic:prime-distribution": 1,
-      "topic:riemann-hypothesis": 2
+      "topic:riemann-hypothesis": 3
     },
-    "=== Mathematical Knowledge Organization and Representation ===": {
+    "Mathematical Knowledge Organization and Representation": {
       "topic:component-level-representation": 2,
       "topic:decomposition": 1,
       "topic:knowledge-graphs": 1,
@@ -78,7 +84,7 @@
       "topic:mathematical-practice": 1,
       "topic:modularity": 1
     },
-    "=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===": {
+    "Mathematical Reasoning, Proof Planning, Analogy and Transfer": {
       "topic:cross-domain-transfer": 2,
       "topic:decomposition": 2,
       "topic:induction": 1,

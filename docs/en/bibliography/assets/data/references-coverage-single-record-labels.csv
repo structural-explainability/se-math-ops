@@ -1,6 +1,8 @@
 label,count
 domain,4
 method,1
+relative-to,2
+shadow-of,0
 tool,8
 topic,25
 type,3

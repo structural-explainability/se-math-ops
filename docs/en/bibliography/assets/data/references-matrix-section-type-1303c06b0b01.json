@@ -1,32 +1,32 @@
 {
   "provenance": {
     "source": "references-curated.bib",
-    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "sha256": "b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b",
     "commit": null
   },
   "row_dimension": "section",
   "column_dimension": "prefix:type",
   "counts": {
-    "=== AI-Assisted Mathematics and Knowledge Reuse ===": {
+    "AI-Assisted Mathematics and Knowledge Reuse": {
       "type:survey": 2
     },
-    "=== Automated Mathematical Discovery and Theory Formation ===": {
+    "Automated Mathematical Discovery and Theory Formation": {
       "type:survey": 1
     },
-    "=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===": {
+    "Case Study: The Alpoge--Claude Riemann Hypothesis Development": {
       "type:announcement": 1,
       "type:exposition": 3,
       "type:software": 1
     },
-    "=== Comparing Formal Libraries and Their Dependencies ===": {
+    "Comparing Formal Libraries and Their Dependencies": {
       "type:dataset-paper": 1,
       "type:web-resource": 1
     },
-    "=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===": {
+    "Fine-Grained Scholarly Knowledge, Citation and Provenance": {
       "type:standard": 2,
       "type:survey": 1
     },
-    "=== Mathematical Knowledge Organization and Representation ===": {
+    "Mathematical Knowledge Organization and Representation": {
       "type:dataset-paper": 1
     }
   }

@@ -1,0 +1,37 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b",
+    "commit": null
+  },
+  "row_dimension": "prefix:relative-to",
+  "column_dimension": "prefix:topic",
+  "counts": {
+    "relative-to:char-p": {
+      "topic:function-fields": 6,
+      "topic:riemann-hypothesis": 2
+    },
+    "relative-to:curve-choice": {
+      "topic:function-fields": 1
+    },
+    "relative-to:dimension-choice": {
+      "topic:emergent-geometry": 7
+    },
+    "relative-to:duality-frame": {
+      "topic:emergent-geometry": 3
+    },
+    "relative-to:f1-route-choice": {
+      "topic:absolute-geometry": 2
+    },
+    "relative-to:frobenius-as-q-power": {
+      "topic:function-fields": 5,
+      "topic:riemann-hypothesis": 2
+    },
+    "relative-to:perfectoid-test-field": {
+      "topic:absolute-geometry": 1
+    },
+    "relative-to:state-class": {
+      "topic:emergent-geometry": 6
+    }
+  }
+}

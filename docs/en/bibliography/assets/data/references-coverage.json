@@ -1,13 +1,13 @@
 {
   "provenance": {
     "source": "references-curated.bib",
-    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "sha256": "b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b",
     "commit": null
   },
   "prefixes": {
     "domain": {
-      "labels": 6,
-      "records": 11,
+      "labels": 7,
+      "records": 28,
       "single_record_labels": 4,
       "single_record_label_list": [
         "domain:category-theory",
@@ -23,6 +23,21 @@
       "single_record_label_list": [
         "method:visual-analytics"
       ]
+    },
+    "relative-to": {
+      "labels": 8,
+      "records": 16,
+      "single_record_labels": 2,
+      "single_record_label_list": [
+        "relative-to:curve-choice",
+        "relative-to:perfectoid-test-field"
+      ]
+    },
+    "shadow-of": {
+      "labels": 3,
+      "records": 10,
+      "single_record_labels": 0,
+      "single_record_label_list": []
     },
     "tool": {
       "labels": 14,
@@ -40,8 +55,8 @@
       ]
     },
     "topic": {
-      "labels": 45,
-      "records": 46,
+      "labels": 47,
+      "records": 63,
       "single_record_labels": 25,
       "single_record_label_list": [
         "topic:annotation",
@@ -84,28 +99,52 @@
   },
   "prefix_pairs": {
     "domain × method": {
-      "possible_pairs": 42,
+      "possible_pairs": 49,
       "observed_pairs": 1,
-      "unobserved_pairs": 41,
-      "observed_share": 0.024
+      "unobserved_pairs": 48,
+      "observed_share": 0.02
+    },
+    "domain × relative-to": {
+      "possible_pairs": 56,
+      "observed_pairs": 13,
+      "unobserved_pairs": 43,
+      "observed_share": 0.232
+    },
+    "domain × shadow-of": {
+      "possible_pairs": 21,
+      "observed_pairs": 5,
+      "unobserved_pairs": 16,
+      "observed_share": 0.238
     },
     "domain × tool": {
-      "possible_pairs": 84,
+      "possible_pairs": 98,
       "observed_pairs": 1,
-      "unobserved_pairs": 83,
-      "observed_share": 0.012
+      "unobserved_pairs": 97,
+      "observed_share": 0.01
     },
     "domain × topic": {
-      "possible_pairs": 270,
-      "observed_pairs": 21,
-      "unobserved_pairs": 249,
-      "observed_share": 0.078
+      "possible_pairs": 329,
+      "observed_pairs": 25,
+      "unobserved_pairs": 304,
+      "observed_share": 0.076
     },
     "domain × type": {
-      "possible_pairs": 42,
+      "possible_pairs": 49,
       "observed_pairs": 2,
-      "unobserved_pairs": 40,
-      "observed_share": 0.048
+      "unobserved_pairs": 47,
+      "observed_share": 0.041
+    },
+    "method × relative-to": {
+      "possible_pairs": 56,
+      "observed_pairs": 0,
+      "unobserved_pairs": 56,
+      "observed_share": 0.0
+    },
+    "method × shadow-of": {
+      "possible_pairs": 21,
+      "observed_pairs": 0,
+      "unobserved_pairs": 21,
+      "observed_share": 0.0
     },
     "method × tool": {
       "possible_pairs": 98,
@@ -114,10 +153,10 @@
       "observed_share": 0.051
     },
     "method × topic": {
-      "possible_pairs": 315,
+      "possible_pairs": 329,
       "observed_pairs": 35,
-      "unobserved_pairs": 280,
-      "observed_share": 0.111
+      "unobserved_pairs": 294,
+      "observed_share": 0.106
     },
     "method × type": {
       "possible_pairs": 49,
@@ -125,11 +164,53 @@
       "unobserved_pairs": 43,
       "observed_share": 0.122
     },
+    "relative-to × shadow-of": {
+      "possible_pairs": 24,
+      "observed_pairs": 9,
+      "unobserved_pairs": 15,
+      "observed_share": 0.375
+    },
+    "relative-to × tool": {
+      "possible_pairs": 112,
+      "observed_pairs": 0,
+      "unobserved_pairs": 112,
+      "observed_share": 0.0
+    },
+    "relative-to × topic": {
+      "possible_pairs": 376,
+      "observed_pairs": 10,
+      "unobserved_pairs": 366,
+      "observed_share": 0.027
+    },
+    "relative-to × type": {
+      "possible_pairs": 56,
+      "observed_pairs": 0,
+      "unobserved_pairs": 56,
+      "observed_share": 0.0
+    },
+    "shadow-of × tool": {
+      "possible_pairs": 42,
+      "observed_pairs": 0,
+      "unobserved_pairs": 42,
+      "observed_share": 0.0
+    },
+    "shadow-of × topic": {
+      "possible_pairs": 141,
+      "observed_pairs": 5,
+      "unobserved_pairs": 136,
+      "observed_share": 0.035
+    },
+    "shadow-of × type": {
+      "possible_pairs": 21,
+      "observed_pairs": 0,
+      "unobserved_pairs": 21,
+      "observed_share": 0.0
+    },
     "tool × topic": {
-      "possible_pairs": 630,
+      "possible_pairs": 658,
       "observed_pairs": 53,
-      "unobserved_pairs": 577,
-      "observed_share": 0.084
+      "unobserved_pairs": 605,
+      "observed_share": 0.081
     },
     "tool × type": {
       "possible_pairs": 98,
@@ -138,89 +219,119 @@
       "observed_share": 0.071
     },
     "topic × type": {
-      "possible_pairs": 315,
+      "possible_pairs": 329,
       "observed_pairs": 26,
-      "unobserved_pairs": 289,
-      "observed_share": 0.083
+      "unobserved_pairs": 303,
+      "observed_share": 0.079
     }
   },
   "sections": {
-    "=== Mathematical Foundations and Abstraction ===": {
-      "records": 6,
+    "Mathematical Foundations and Abstraction": {
+      "records": 13,
       "domain": 6,
       "method": 0,
+      "relative-to": 4,
+      "shadow-of": 2,
       "tool": 0,
-      "topic": 8,
+      "topic": 9,
       "type": 0
     },
-    "=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===": {
+    "Mathematical Reasoning, Proof Planning, Analogy and Transfer": {
       "records": 5,
       "domain": 0,
       "method": 3,
+      "relative-to": 0,
+      "shadow-of": 0,
       "tool": 0,
       "topic": 7,
       "type": 0
     },
-    "=== Automated Mathematical Discovery and Theory Formation ===": {
+    "Automated Mathematical Discovery and Theory Formation": {
       "records": 3,
       "domain": 0,
       "method": 1,
+      "relative-to": 0,
+      "shadow-of": 0,
       "tool": 0,
       "topic": 5,
       "type": 1
     },
-    "=== Mathematical Knowledge Organization and Representation ===": {
+    "Mathematical Knowledge Organization and Representation": {
       "records": 4,
       "domain": 0,
       "method": 0,
+      "relative-to": 0,
+      "shadow-of": 0,
       "tool": 3,
       "topic": 8,
       "type": 1
     },
-    "=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===": {
+    "Fine-Grained Scholarly Knowledge, Citation and Provenance": {
       "records": 9,
       "domain": 0,
       "method": 0,
+      "relative-to": 0,
+      "shadow-of": 0,
       "tool": 6,
       "topic": 12,
       "type": 2
     },
-    "=== Formal Mathematics and Proof Infrastructure ===": {
+    "Formal Mathematics and Proof Infrastructure": {
       "records": 5,
       "domain": 0,
       "method": 1,
+      "relative-to": 0,
+      "shadow-of": 0,
       "tool": 3,
       "topic": 2,
       "type": 0
     },
-    "=== Comparing Formal Libraries and Their Dependencies ===": {
+    "Comparing Formal Libraries and Their Dependencies": {
       "records": 4,
       "domain": 0,
       "method": 1,
+      "relative-to": 0,
+      "shadow-of": 0,
       "tool": 5,
       "topic": 4,
       "type": 2
     },
-    "=== AI-Assisted Mathematics and Knowledge Reuse ===": {
+    "AI-Assisted Mathematics and Knowledge Reuse": {
       "records": 3,
       "domain": 0,
       "method": 2,
+      "relative-to": 0,
+      "shadow-of": 0,
       "tool": 1,
       "topic": 5,
       "type": 1
     },
-    "=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===": {
+    "Case Study: The Alpoge--Claude Riemann Hypothesis Development": {
       "records": 7,
       "domain": 1,
       "method": 2,
+      "relative-to": 0,
+      "shadow-of": 0,
       "tool": 1,
       "topic": 7,
       "type": 3
     },
-    "=== Literature Exploration and Visualization ===": {
+    "Case Study: Absolute Geometry and Hidden-Dimension Patterns": {
+      "records": 11,
+      "domain": 3,
+      "method": 0,
+      "relative-to": 5,
+      "shadow-of": 2,
+      "tool": 0,
+      "topic": 3,
+      "type": 0
+    },
+    "Literature Exploration and Visualization": {
       "records": 1,
       "domain": 0,
       "method": 1,
+      "relative-to": 0,
+      "shadow-of": 0,
       "tool": 1,
       "topic": 2,
       "type": 0
@@ -230,11 +341,15 @@
     "missing_doi": [
       "alpoge2026remark",
       "askianakis2026recombining",
+      "borger2009lambda",
       "brosse2026landscape",
       "chebyshev1852memoire",
       "colton1999concept",
+      "connesConsani2026absolute",
       "he2026compression",
       "holtz2026humans",
+      "lafforgue2017introductionchtoucasreductivegroups",
+      "laumon2002worklaurentlafforgue",
       "lebo2013provo",
       "megill2019metamath",
       "melis1994mathematicians",
@@ -249,6 +364,7 @@
       "rubinstein2026zeta",
       "sanderson2017annotation",
       "sernau2026grhlean",
+      "thooft1993dimensional",
       "weil1948courbes",
       "wiedijk100theorems",
       "yang2023leandojo"
@@ -262,9 +378,12 @@
       "weil1948courbes"
     ],
     "missing_annotation": [
+      "lafforgue2017introductionchtoucasreductivegroups",
+      "laumon2002worklaurentlafforgue",
       "metamath-set-mm"
     ],
     "missing_keywords": [
+      "lafforgue2017introductionchtoucasreductivegroups",
       "metamath-set-mm"
     ],
     "missing_year": [

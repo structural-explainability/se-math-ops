@@ -1,0 +1,14 @@
+row,column,records
+domain:algebraic-geometry,relative-to:char-p,6
+domain:algebraic-geometry,relative-to:curve-choice,1
+domain:algebraic-geometry,relative-to:f1-route-choice,2
+domain:algebraic-geometry,relative-to:frobenius-as-q-power,5
+domain:algebraic-geometry,relative-to:perfectoid-test-field,1
+domain:mathematical-physics,relative-to:dimension-choice,7
+domain:mathematical-physics,relative-to:duality-frame,3
+domain:mathematical-physics,relative-to:state-class,6
+domain:number-theory,relative-to:char-p,6
+domain:number-theory,relative-to:curve-choice,1
+domain:number-theory,relative-to:f1-route-choice,2
+domain:number-theory,relative-to:frobenius-as-q-power,5
+domain:number-theory,relative-to:perfectoid-test-field,1

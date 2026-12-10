@@ -1,0 +1,103 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "domain:algebraic-geometry",
+        "weights": {
+          "Documents": 9
+        }
+      },
+      {
+        "id": 2,
+        "label": "domain:category-theory",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 3,
+        "label": "domain:combinatorics",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 4,
+        "label": "domain:complex-analysis",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 5,
+        "label": "domain:geometry",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 6,
+        "label": "domain:mathematical-physics",
+        "weights": {
+          "Documents": 10
+        }
+      },
+      {
+        "id": 7,
+        "label": "domain:number-theory",
+        "weights": {
+          "Documents": 17
+        }
+      },
+      {
+        "id": 8,
+        "label": "shadow-of:[proposed]absolute-arithmetic-geometry",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 9,
+        "label": "shadow-of:[proposed]frobenius-analog-over-z",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 10,
+        "label": "shadow-of:[proposed]unified-entanglement-geometry",
+        "weights": {
+          "Documents": 5
+        }
+      }
+    ],
+    "links": [
+      {
+        "source_id": 1,
+        "target_id": 8,
+        "strength": 3
+      },
+      {
+        "source_id": 1,
+        "target_id": 9,
+        "strength": 2
+      },
+      {
+        "source_id": 6,
+        "target_id": 10,
+        "strength": 5
+      },
+      {
+        "source_id": 7,
+        "target_id": 8,
+        "strength": 3
+      },
+      {
+        "source_id": 7,
+        "target_id": 9,
+        "strength": 2
+      }
+    ]
+  }
+}

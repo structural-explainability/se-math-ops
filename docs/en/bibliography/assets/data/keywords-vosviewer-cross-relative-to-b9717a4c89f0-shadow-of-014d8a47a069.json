@@ -1,0 +1,130 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "relative-to:char-p",
+        "weights": {
+          "Documents": 6
+        }
+      },
+      {
+        "id": 2,
+        "label": "relative-to:curve-choice",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 3,
+        "label": "relative-to:dimension-choice",
+        "weights": {
+          "Documents": 7
+        }
+      },
+      {
+        "id": 4,
+        "label": "relative-to:duality-frame",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 5,
+        "label": "relative-to:f1-route-choice",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 6,
+        "label": "relative-to:frobenius-as-q-power",
+        "weights": {
+          "Documents": 5
+        }
+      },
+      {
+        "id": 7,
+        "label": "relative-to:perfectoid-test-field",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 8,
+        "label": "relative-to:state-class",
+        "weights": {
+          "Documents": 6
+        }
+      },
+      {
+        "id": 9,
+        "label": "shadow-of:[proposed]absolute-arithmetic-geometry",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 10,
+        "label": "shadow-of:[proposed]frobenius-analog-over-z",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 11,
+        "label": "shadow-of:[proposed]unified-entanglement-geometry",
+        "weights": {
+          "Documents": 5
+        }
+      }
+    ],
+    "links": [
+      {
+        "source_id": 1,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 10,
+        "strength": 2
+      },
+      {
+        "source_id": 2,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 11,
+        "strength": 4
+      },
+      {
+        "source_id": 6,
+        "target_id": 10,
+        "strength": 2
+      },
+      {
+        "source_id": 9,
+        "target_id": 5,
+        "strength": 2
+      },
+      {
+        "source_id": 9,
+        "target_id": 7,
+        "strength": 1
+      },
+      {
+        "source_id": 11,
+        "target_id": 4,
+        "strength": 3
+      },
+      {
+        "source_id": 11,
+        "target_id": 8,
+        "strength": 3
+      }
+    ]
+  }
+}

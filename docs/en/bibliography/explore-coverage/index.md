@@ -10,47 +10,63 @@ Unobserved pairs are absent from this collection; absence does not establish abs
 
 | Prefix | Labels | Records | Single-record labels |
 | --- | ---: | ---: | ---: |
-| domain | 6 | 11 | 4 |
+| domain | 7 | 28 | 4 |
 | method | 7 | 19 | 1 |
+| relative-to | 8 | 16 | 2 |
+| shadow-of | 3 | 10 | 0 |
 | tool | 14 | 24 | 8 |
-| topic | 45 | 46 | 25 |
+| topic | 47 | 63 | 25 |
 | type | 7 | 14 | 3 |
 
 ## Cross-prefix pairs
 
 | Prefix pair | Possible | Observed | Unobserved | Observed share |
 | --- | ---: | ---: | ---: | ---: |
-| domain × method | 42 | 1 | 41 | 2% |
-| domain × tool | 84 | 1 | 83 | 1% |
-| domain × topic | 270 | 21 | 249 | 8% |
-| domain × type | 42 | 2 | 40 | 5% |
+| domain × method | 49 | 1 | 48 | 2% |
+| domain × relative-to | 56 | 13 | 43 | 23% |
+| domain × shadow-of | 21 | 5 | 16 | 24% |
+| domain × tool | 98 | 1 | 97 | 1% |
+| domain × topic | 329 | 25 | 304 | 8% |
+| domain × type | 49 | 2 | 47 | 4% |
+| method × relative-to | 56 | 0 | 56 | 0% |
+| method × shadow-of | 21 | 0 | 21 | 0% |
 | method × tool | 98 | 5 | 93 | 5% |
-| method × topic | 315 | 35 | 280 | 11% |
+| method × topic | 329 | 35 | 294 | 11% |
 | method × type | 49 | 6 | 43 | 12% |
-| tool × topic | 630 | 53 | 577 | 8% |
+| relative-to × shadow-of | 24 | 9 | 15 | 38% |
+| relative-to × tool | 112 | 0 | 112 | 0% |
+| relative-to × topic | 376 | 10 | 366 | 3% |
+| relative-to × type | 56 | 0 | 56 | 0% |
+| shadow-of × tool | 42 | 0 | 42 | 0% |
+| shadow-of × topic | 141 | 5 | 136 | 4% |
+| shadow-of × type | 21 | 0 | 21 | 0% |
+| tool × topic | 658 | 53 | 605 | 8% |
 | tool × type | 98 | 7 | 91 | 7% |
-| topic × type | 315 | 26 | 289 | 8% |
+| topic × type | 329 | 26 | 303 | 8% |
 
 ## Distinct labels per section
 
-| Section | Records | domain | method | tool | topic | type |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| === Mathematical Foundations and Abstraction === | 6 | 6 | 0 | 0 | 8 | 0 |
-| === Mathematical Reasoning, Proof Planning, Analogy and Transfer === | 5 | 0 | 3 | 0 | 7 | 0 |
-| === Automated Mathematical Discovery and Theory Formation === | 3 | 0 | 1 | 0 | 5 | 1 |
-| === Mathematical Knowledge Organization and Representation === | 4 | 0 | 0 | 3 | 8 | 1 |
-| === Fine-Grained Scholarly Knowledge, Citation and Provenance === | 9 | 0 | 0 | 6 | 12 | 2 |
-| === Formal Mathematics and Proof Infrastructure === | 5 | 0 | 1 | 3 | 2 | 0 |
-| === Comparing Formal Libraries and Their Dependencies === | 4 | 0 | 1 | 5 | 4 | 2 |
-| === AI-Assisted Mathematics and Knowledge Reuse === | 3 | 0 | 2 | 1 | 5 | 1 |
-| === Case Study: The Alpoge--Claude Riemann Hypothesis Development === | 7 | 1 | 2 | 1 | 7 | 3 |
-| === Literature Exploration and Visualization === | 1 | 0 | 1 | 1 | 2 | 0 |
+| Section | Records | domain | method | relative-to | shadow-of | tool | topic | type |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Mathematical Foundations and Abstraction | 13 | 6 | 0 | 4 | 2 | 0 | 9 | 0 |
+| Mathematical Reasoning, Proof Planning, Analogy and Transfer | 5 | 0 | 3 | 0 | 0 | 0 | 7 | 0 |
+| Automated Mathematical Discovery and Theory Formation | 3 | 0 | 1 | 0 | 0 | 0 | 5 | 1 |
+| Mathematical Knowledge Organization and Representation | 4 | 0 | 0 | 0 | 0 | 3 | 8 | 1 |
+| Fine-Grained Scholarly Knowledge, Citation and Provenance | 9 | 0 | 0 | 0 | 0 | 6 | 12 | 2 |
+| Formal Mathematics and Proof Infrastructure | 5 | 0 | 1 | 0 | 0 | 3 | 2 | 0 |
+| Comparing Formal Libraries and Their Dependencies | 4 | 0 | 1 | 0 | 0 | 5 | 4 | 2 |
+| AI-Assisted Mathematics and Knowledge Reuse | 3 | 0 | 2 | 0 | 0 | 1 | 5 | 1 |
+| Case Study: The Alpoge--Claude Riemann Hypothesis Development | 7 | 1 | 2 | 0 | 0 | 1 | 7 | 3 |
+| Case Study: Absolute Geometry and Hidden-Dimension Patterns | 11 | 3 | 0 | 5 | 2 | 0 | 3 | 0 |
+| Literature Exploration and Visualization | 1 | 0 | 1 | 0 | 0 | 1 | 2 | 0 |
 
 ## Single-record labels
 
 **domain**: `domain:category-theory`, `domain:combinatorics`, `domain:complex-analysis`, `domain:geometry`
 
 **method**: `method:visual-analytics`
+
+**relative-to**: `relative-to:curve-choice`, `relative-to:perfectoid-test-field`
 
 **tool**: `tool:cito`, `tool:doco`, `tool:micropublications`, `tool:mmt`, `tool:omdoc`, `tool:orkg`, `tool:prov-o`, `tool:survis`
 
@@ -62,11 +78,11 @@ Unobserved pairs are absent from this collection; absence does not establish abs
 
 | Field | Records | Keys |
 | --- | ---: | --- |
-| Missing doi | 24 | `alpoge2026remark`, `askianakis2026recombining`, `brosse2026landscape`, `chebyshev1852memoire`, `colton1999concept`, `he2026compression`, `holtz2026humans`, `lebo2013provo`, `megill2019metamath`, `melis1994mathematicians`, `melis1995analogy`, `metamath-set-mm`, `owen1988analogies`, `raiyan2026reasoning`, `ramirezMolina2026mapping`, `rhroadmap2026`, `riemann1859primzahlen`, `rubinstein2026outline`, `rubinstein2026zeta`, `sanderson2017annotation`, `sernau2026grhlean`, `weil1948courbes`, `wiedijk100theorems`, `yang2023leandojo` |
+| Missing doi | 29 | `alpoge2026remark`, `askianakis2026recombining`, `borger2009lambda`, `brosse2026landscape`, `chebyshev1852memoire`, `colton1999concept`, `connesConsani2026absolute`, `he2026compression`, `holtz2026humans`, `lafforgue2017introductionchtoucasreductivegroups`, `laumon2002worklaurentlafforgue`, `lebo2013provo`, `megill2019metamath`, `melis1994mathematicians`, `melis1995analogy`, `metamath-set-mm`, `owen1988analogies`, `raiyan2026reasoning`, `ramirezMolina2026mapping`, `rhroadmap2026`, `riemann1859primzahlen`, `rubinstein2026outline`, `rubinstein2026zeta`, `sanderson2017annotation`, `sernau2026grhlean`, `thooft1993dimensional`, `weil1948courbes`, `wiedijk100theorems`, `yang2023leandojo` |
 | Missing url | 2 | `metamath-set-mm`, `weil1948courbes` |
 | Missing doi and url | 2 | `metamath-set-mm`, `weil1948courbes` |
-| Missing annotation | 1 | `metamath-set-mm` |
-| Missing keywords | 1 | `metamath-set-mm` |
+| Missing annotation | 3 | `lafforgue2017introductionchtoucasreductivegroups`, `laumon2002worklaurentlafforgue`, `metamath-set-mm` |
+| Missing keywords | 2 | `lafforgue2017introductionchtoucasreductivegroups`, `metamath-set-mm` |
 | Missing year | 2 | `metamath-set-mm`, `wiedijk100theorems` |
 
 [Complete JSON](../assets/data/references-coverage.json)
@@ -74,4 +90,4 @@ Unobserved pairs are absent from this collection; absence does not establish abs
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df`
+SHA-256: `b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b`

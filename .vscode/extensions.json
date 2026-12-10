@@ -52,7 +52,6 @@
     // ============================================================
     "editorconfig.editorconfig", // Respects .editorconfig settings (indentation, line endings)
     "github.vscode-github-actions", // Syntax highlighting for .github/workflows/*.yml
-    "Gruntfuggly.todo-tree", // Scan and organize TODO/FIXME comments in a sidebar tree
     // ============================================================
     // === PYTHON DEVELOPMENT ===
     // ============================================================

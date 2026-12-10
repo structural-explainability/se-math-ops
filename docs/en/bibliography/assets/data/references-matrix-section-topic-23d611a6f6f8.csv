@@ -1,61 +1,65 @@
 row,column,records
-=== AI-Assisted Mathematics and Knowledge Reuse ===,topic:knowledge-compression,1
-=== AI-Assisted Mathematics and Knowledge Reuse ===,topic:knowledge-reuse,1
-=== AI-Assisted Mathematics and Knowledge Reuse ===,topic:mathematical-knowledge-management,1
-=== AI-Assisted Mathematics and Knowledge Reuse ===,topic:mathematical-reasoning,1
-=== AI-Assisted Mathematics and Knowledge Reuse ===,topic:research-infrastructure,1
-=== Automated Mathematical Discovery and Theory Formation ===,topic:concept-formation,2
-=== Automated Mathematical Discovery and Theory Formation ===,topic:conjecture-generation,1
-=== Automated Mathematical Discovery and Theory Formation ===,topic:recomposition,2
-=== Automated Mathematical Discovery and Theory Formation ===,topic:theory-exploration,1
-=== Automated Mathematical Discovery and Theory Formation ===,topic:theory-formation,2
-=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===,topic:component-level-representation,1
-=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===,topic:decomposition,5
-=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===,topic:historical-mathematics,1
-=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===,topic:mathematical-exposition,1
-=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===,topic:proof-compression,1
-=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===,topic:recomposition,1
-=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===,topic:riemann-hypothesis,7
-=== Comparing Formal Libraries and Their Dependencies ===,topic:dependency-analysis,2
-=== Comparing Formal Libraries and Their Dependencies ===,topic:formal-library-comparison,2
-=== Comparing Formal Libraries and Their Dependencies ===,topic:formal-mathematics,3
-=== Comparing Formal Libraries and Their Dependencies ===,topic:premise-selection,1
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",topic:annotation,1
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",topic:argumentation,1
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",topic:attribution,2
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",topic:citation-relationships,1
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",topic:component-level-citation,4
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",topic:component-level-representation,3
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",topic:document-structure,1
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",topic:evidence,1
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",topic:knowledge-graphs,2
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",topic:provenance,4
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",topic:scholarly-knowledge-representation,7
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",topic:versioning,1
-=== Formal Mathematics and Proof Infrastructure ===,topic:formal-mathematics,4
-=== Formal Mathematics and Proof Infrastructure ===,topic:mathematical-knowledge-management,1
-=== Literature Exploration and Visualization ===,topic:information-visualization,1
-=== Literature Exploration and Visualization ===,topic:literature-exploration,1
-=== Mathematical Foundations and Abstraction ===,topic:composition,1
-=== Mathematical Foundations and Abstraction ===,topic:cross-domain-transfer,1
-=== Mathematical Foundations and Abstraction ===,topic:function-fields,2
-=== Mathematical Foundations and Abstraction ===,topic:historical-mathematics,4
-=== Mathematical Foundations and Abstraction ===,topic:mathematical-abstraction,1
-=== Mathematical Foundations and Abstraction ===,topic:multiplicity,1
-=== Mathematical Foundations and Abstraction ===,topic:prime-distribution,1
-=== Mathematical Foundations and Abstraction ===,topic:riemann-hypothesis,2
-=== Mathematical Knowledge Organization and Representation ===,topic:component-level-representation,2
-=== Mathematical Knowledge Organization and Representation ===,topic:decomposition,1
-=== Mathematical Knowledge Organization and Representation ===,topic:knowledge-graphs,1
-=== Mathematical Knowledge Organization and Representation ===,topic:knowledge-integration,1
-=== Mathematical Knowledge Organization and Representation ===,topic:mathematical-abstraction,1
-=== Mathematical Knowledge Organization and Representation ===,topic:mathematical-knowledge-management,4
-=== Mathematical Knowledge Organization and Representation ===,topic:mathematical-practice,1
-=== Mathematical Knowledge Organization and Representation ===,topic:modularity,1
-"=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",topic:cross-domain-transfer,2
-"=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",topic:decomposition,2
-"=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",topic:induction,1
-"=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",topic:knowledge-representation,1
-"=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",topic:mathematical-abstraction,1
-"=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",topic:mathematical-practice,1
-"=== Mathematical Reasoning, Proof Planning, Analogy and Transfer ===",topic:proof-strategies,1
+AI-Assisted Mathematics and Knowledge Reuse,topic:knowledge-compression,1
+AI-Assisted Mathematics and Knowledge Reuse,topic:knowledge-reuse,1
+AI-Assisted Mathematics and Knowledge Reuse,topic:mathematical-knowledge-management,1
+AI-Assisted Mathematics and Knowledge Reuse,topic:mathematical-reasoning,1
+AI-Assisted Mathematics and Knowledge Reuse,topic:research-infrastructure,1
+Automated Mathematical Discovery and Theory Formation,topic:concept-formation,2
+Automated Mathematical Discovery and Theory Formation,topic:conjecture-generation,1
+Automated Mathematical Discovery and Theory Formation,topic:recomposition,2
+Automated Mathematical Discovery and Theory Formation,topic:theory-exploration,1
+Automated Mathematical Discovery and Theory Formation,topic:theory-formation,2
+Case Study: Absolute Geometry and Hidden-Dimension Patterns,topic:absolute-geometry,1
+Case Study: Absolute Geometry and Hidden-Dimension Patterns,topic:emergent-geometry,10
+Case Study: Absolute Geometry and Hidden-Dimension Patterns,topic:historical-mathematics,2
+Case Study: The Alpoge--Claude Riemann Hypothesis Development,topic:component-level-representation,1
+Case Study: The Alpoge--Claude Riemann Hypothesis Development,topic:decomposition,5
+Case Study: The Alpoge--Claude Riemann Hypothesis Development,topic:historical-mathematics,1
+Case Study: The Alpoge--Claude Riemann Hypothesis Development,topic:mathematical-exposition,1
+Case Study: The Alpoge--Claude Riemann Hypothesis Development,topic:proof-compression,1
+Case Study: The Alpoge--Claude Riemann Hypothesis Development,topic:recomposition,1
+Case Study: The Alpoge--Claude Riemann Hypothesis Development,topic:riemann-hypothesis,7
+Comparing Formal Libraries and Their Dependencies,topic:dependency-analysis,2
+Comparing Formal Libraries and Their Dependencies,topic:formal-library-comparison,2
+Comparing Formal Libraries and Their Dependencies,topic:formal-mathematics,3
+Comparing Formal Libraries and Their Dependencies,topic:premise-selection,1
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",topic:annotation,1
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",topic:argumentation,1
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",topic:attribution,2
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",topic:citation-relationships,1
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",topic:component-level-citation,4
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",topic:component-level-representation,3
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",topic:document-structure,1
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",topic:evidence,1
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",topic:knowledge-graphs,2
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",topic:provenance,4
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",topic:scholarly-knowledge-representation,7
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",topic:versioning,1
+Formal Mathematics and Proof Infrastructure,topic:formal-mathematics,4
+Formal Mathematics and Proof Infrastructure,topic:mathematical-knowledge-management,1
+Literature Exploration and Visualization,topic:information-visualization,1
+Literature Exploration and Visualization,topic:literature-exploration,1
+Mathematical Foundations and Abstraction,topic:absolute-geometry,1
+Mathematical Foundations and Abstraction,topic:composition,1
+Mathematical Foundations and Abstraction,topic:cross-domain-transfer,1
+Mathematical Foundations and Abstraction,topic:function-fields,7
+Mathematical Foundations and Abstraction,topic:historical-mathematics,4
+Mathematical Foundations and Abstraction,topic:mathematical-abstraction,1
+Mathematical Foundations and Abstraction,topic:multiplicity,1
+Mathematical Foundations and Abstraction,topic:prime-distribution,1
+Mathematical Foundations and Abstraction,topic:riemann-hypothesis,3
+Mathematical Knowledge Organization and Representation,topic:component-level-representation,2
+Mathematical Knowledge Organization and Representation,topic:decomposition,1
+Mathematical Knowledge Organization and Representation,topic:knowledge-graphs,1
+Mathematical Knowledge Organization and Representation,topic:knowledge-integration,1
+Mathematical Knowledge Organization and Representation,topic:mathematical-abstraction,1
+Mathematical Knowledge Organization and Representation,topic:mathematical-knowledge-management,4
+Mathematical Knowledge Organization and Representation,topic:mathematical-practice,1
+Mathematical Knowledge Organization and Representation,topic:modularity,1
+"Mathematical Reasoning, Proof Planning, Analogy and Transfer",topic:cross-domain-transfer,2
+"Mathematical Reasoning, Proof Planning, Analogy and Transfer",topic:decomposition,2
+"Mathematical Reasoning, Proof Planning, Analogy and Transfer",topic:induction,1
+"Mathematical Reasoning, Proof Planning, Analogy and Transfer",topic:knowledge-representation,1
+"Mathematical Reasoning, Proof Planning, Analogy and Transfer",topic:mathematical-abstraction,1
+"Mathematical Reasoning, Proof Planning, Analogy and Transfer",topic:mathematical-practice,1
+"Mathematical Reasoning, Proof Planning, Analogy and Transfer",topic:proof-strategies,1

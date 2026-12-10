@@ -1,17 +1,18 @@
 {
   "provenance": {
     "source": "references-curated.bib",
-    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "sha256": "b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b",
     "commit": null
   },
   "row_dimension": "prefix:domain",
   "column_dimension": "prefix:topic",
   "counts": {
     "domain:algebraic-geometry": {
-      "topic:function-fields": 2,
+      "topic:absolute-geometry": 2,
+      "topic:function-fields": 7,
       "topic:historical-mathematics": 1,
       "topic:multiplicity": 1,
-      "topic:riemann-hypothesis": 1
+      "topic:riemann-hypothesis": 2
     },
     "domain:category-theory": {
       "topic:composition": 1,
@@ -29,16 +30,21 @@
       "topic:cross-domain-transfer": 1,
       "topic:historical-mathematics": 1
     },
+    "domain:mathematical-physics": {
+      "topic:emergent-geometry": 10,
+      "topic:historical-mathematics": 2
+    },
     "domain:number-theory": {
+      "topic:absolute-geometry": 2,
       "topic:cross-domain-transfer": 1,
       "topic:decomposition": 4,
-      "topic:function-fields": 2,
+      "topic:function-fields": 7,
       "topic:historical-mathematics": 5,
       "topic:mathematical-exposition": 1,
       "topic:multiplicity": 1,
       "topic:prime-distribution": 1,
       "topic:recomposition": 1,
-      "topic:riemann-hypothesis": 7
+      "topic:riemann-hypothesis": 8
     }
   }
 }

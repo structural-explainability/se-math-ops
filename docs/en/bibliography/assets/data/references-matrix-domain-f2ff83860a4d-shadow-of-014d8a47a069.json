@@ -1,0 +1,22 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b",
+    "commit": null
+  },
+  "row_dimension": "prefix:domain",
+  "column_dimension": "prefix:shadow-of",
+  "counts": {
+    "domain:algebraic-geometry": {
+      "shadow-of:[proposed]absolute-arithmetic-geometry": 3,
+      "shadow-of:[proposed]frobenius-analog-over-z": 2
+    },
+    "domain:mathematical-physics": {
+      "shadow-of:[proposed]unified-entanglement-geometry": 5
+    },
+    "domain:number-theory": {
+      "shadow-of:[proposed]absolute-arithmetic-geometry": 3,
+      "shadow-of:[proposed]frobenius-analog-over-z": 2
+    }
+  }
+}

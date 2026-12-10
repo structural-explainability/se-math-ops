@@ -1,7 +1,7 @@
 {
   "provenance": {
     "source": "references-curated.bib",
-    "sha256": "c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df",
+    "sha256": "b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b",
     "commit": null
   },
   "row_dimension": "year",
@@ -32,10 +32,28 @@
       "topic:historical-mathematics": 1,
       "topic:multiplicity": 1
     },
+    "1973": {
+      "topic:emergent-geometry": 1,
+      "topic:historical-mathematics": 1
+    },
+    "1974": {
+      "topic:function-fields": 1,
+      "topic:riemann-hypothesis": 1
+    },
+    "1975": {
+      "topic:emergent-geometry": 1,
+      "topic:historical-mathematics": 1
+    },
+    "1987": {
+      "topic:function-fields": 1
+    },
     "1988": {
       "topic:cross-domain-transfer": 1,
       "topic:decomposition": 1,
       "topic:induction": 1
+    },
+    "1993": {
+      "topic:emergent-geometry": 1
     },
     "1994": {
       "topic:mathematical-practice": 1,
@@ -43,7 +61,11 @@
     },
     "1995": {
       "topic:cross-domain-transfer": 1,
+      "topic:emergent-geometry": 1,
       "topic:mathematical-abstraction": 1
+    },
+    "1998": {
+      "topic:emergent-geometry": 3
     },
     "1999": {
       "topic:concept-formation": 1,
@@ -54,19 +76,25 @@
     },
     "2002": {
       "topic:concept-formation": 1,
+      "topic:function-fields": 2,
       "topic:recomposition": 1,
       "topic:theory-formation": 1
     },
     "2006": {
       "topic:component-level-representation": 1,
       "topic:decomposition": 1,
+      "topic:emergent-geometry": 1,
       "topic:formal-library-comparison": 1,
       "topic:formal-mathematics": 1,
       "topic:mathematical-knowledge-management": 1
     },
+    "2009": {
+      "topic:absolute-geometry": 1
+    },
     "2010": {
       "topic:citation-relationships": 1,
       "topic:component-level-citation": 1,
+      "topic:emergent-geometry": 1,
       "topic:provenance": 2,
       "topic:scholarly-knowledge-representation": 2
     },
@@ -76,6 +104,7 @@
     },
     "2013": {
       "topic:attribution": 1,
+      "topic:emergent-geometry": 1,
       "topic:mathematical-abstraction": 1,
       "topic:mathematical-knowledge-management": 1,
       "topic:modularity": 1,
@@ -102,6 +131,9 @@
       "topic:annotation": 1,
       "topic:component-level-citation": 1,
       "topic:provenance": 1
+    },
+    "2018": {
+      "topic:function-fields": 1
     },
     "2019": {
       "topic:attribution": 1,
@@ -130,6 +162,7 @@
       "topic:premise-selection": 1
     },
     "2026": {
+      "topic:absolute-geometry": 1,
       "topic:component-level-representation": 2,
       "topic:conjecture-generation": 1,
       "topic:decomposition": 5,

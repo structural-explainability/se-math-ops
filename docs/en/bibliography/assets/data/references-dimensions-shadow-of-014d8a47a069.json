@@ -1,0 +1,12 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b",
+    "commit": null
+  },
+  "counts": {
+    "shadow-of:[proposed]unified-entanglement-geometry": 5,
+    "shadow-of:[proposed]absolute-arithmetic-geometry": 3,
+    "shadow-of:[proposed]frobenius-analog-over-z": 2
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "shadow-of:[proposed]absolute-arithmetic-geometry",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 2,
+        "label": "shadow-of:[proposed]frobenius-analog-over-z",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 3,
+        "label": "shadow-of:[proposed]unified-entanglement-geometry",
+        "weights": {
+          "Documents": 5
+        }
+      }
+    ],
+    "links": []
+  }
+}

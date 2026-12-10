@@ -67,13 +67,14 @@
   annote   = {Geometric construction of progression-free sets; historical comparison for the RH case study.}
 }
 
+% Function-field analogues in algebraic geometry and number theory.
 @book{weil1948courbes,
   author    = {Weil, Andr{\'e}},
   title     = {Sur les courbes alg{\'e}briques et les vari{\'e}t{\'e}s qui s'en d{\'e}duisent},
   publisher = {Hermann},
   address   = {Paris},
   year      = {1948},
-  keywords  = {domain:algebraic-geometry, domain:number-theory, topic:function-fields, topic:riemann-hypothesis},
+  keywords  = {domain:algebraic-geometry, domain:number-theory, topic:function-fields, topic:riemann-hypothesis, relative-to:char-p, relative-to:frobenius-as-q-power, shadow-of:[proposed]frobenius-analog-over-z},
   annote    = {Historical foundation for the function-field analogues discussed in the RH case study.}
 }
 
@@ -89,6 +90,103 @@
   url      = {https://www.mathnet.ru/eng/im2197},
   keywords = {domain:number-theory, domain:algebraic-geometry, topic:multiplicity, topic:function-fields, topic:historical-mathematics},
   annote   = {Historical source for Stepanov's method of bounding points on curves.}
+}
+
+% French, need English translation
+@article{deligne1974conjecture,
+  author   = {Deligne, Pierre},
+  title    = {La Conjecture de {Weil} : {I}},
+  journal  = {Publications Math{\'e}matiques de l'IH{\'E}S},
+  year     = {1974},
+  volume   = {43},
+  pages    = {273--307},
+  doi      = {10.1007/BF02684373},
+  url      = {https://doi.org/10.1007/BF02684373},
+  note     = {English translation by Evgeny Goncharov, arXiv:1807.10810; also hosted at jmilne.org/math/Documents/DeligneWeilI.pdf},
+  keywords = {domain:algebraic-geometry, domain:number-theory, topic:riemann-hypothesis, topic:function-fields, relative-to:char-p, relative-to:frobenius-as-q-power, shadow-of:[proposed]frobenius-analog-over-z},
+  annote   = {Completes the Weil conjectures by bounding Frobenius eigenvalues on l-adic cohomology; generalizes the curve case already covered here by Weil's 1948 book.}
+}
+
+% Restricted access
+@article{drinfeld1987moduli,
+  author   = {Drinfeld, V. G.},
+  title    = {Moduli Varieties of {F}-Sheaves},
+  journal  = {Functional Analysis and Its Applications},
+  year     = {1987},
+  volume   = {21},
+  number   = {2},
+  pages    = {107--122},
+  doi      = {10.1007/BF01078024},
+  url      = {https://doi.org/10.1007/BF01078024},
+  keywords = {domain:algebraic-geometry, domain:number-theory, topic:function-fields, relative-to:char-p, relative-to:curve-choice, shadow-of:[proposed]absolute-arithmetic-geometry},
+  annote   = {English translation title; Russian original (Funktsional. Anal. i Prilozhen. 21:2, 1987, 23--41) also rendered "Varieties of modules of F-sheaves." Introduces the moduli object later called "shtuka" (Russian for "thing"), a name this paper itself attributes to an earlier source rather than coining outright.}
+}
+
+% Lafforgue's work on shtukas and the Langlands correspondence
+@article{lafforgueL2002chtoucas,
+  author   = {Lafforgue, Laurent},
+  title    = {Chtoucas de {Drinfeld} et Correspondance de {Langlands}},
+  journal  = {Inventiones Mathematicae},
+  year     = {2002},
+  volume   = {147},
+  pages    = {1--241},
+  doi      = {10.1007/s002220100174},
+  url      = {https://doi.org/10.1007/s002220100174},
+  note     = {No English translation of the paper itself located; for an English-language account of the theorem and proof strategy, see Laumon, "The Work of Laurent Lafforgue," Proc. ICM 2002, Vol. I, 91-97 (arXiv:math/0212417)},
+  keywords = {domain:algebraic-geometry, domain:number-theory, topic:function-fields, relative-to:char-p, relative-to:frobenius-as-q-power},
+  annote   = {Proves the Langlands correspondence for GL_r over function fields by generalizing Drinfeld's rank-2 construction to arbitrary rank; earned the 2002 Fields Medal. Establishes shtukas as load-bearing, not speculative.}
+}
+
+@misc{laumon2002worklaurentlafforgue,
+      title={The work of Laurent Lafforgue},
+      author={Gérard Laumon},
+      year={2002},
+      eprint={math/0212417},
+      archivePrefix={arXiv},
+      primaryClass={math.NT},
+      url={https://arxiv.org/abs/math/0212417},
+      note     = {English-language account of Laurent Lafforgue's work on the Langlands correspondence for function fields.},
+      keywords = {domain:algebraic-geometry, domain:number-theory, topic:function-fields, relative-to:char-p, relative-to:frobenius-as-q-power},
+}
+
+% shtuka construction (original French)
+@article{lafforgueV2018chtoucas,
+  author   = {Lafforgue, Vincent},
+  title    = {Chtoucas pour les Groupes R{\'e}ductifs et Param{\'e}trisation de {Langlands} Globale},
+  journal  = {Journal of the American Mathematical Society},
+  year     = {2018},
+  volume   = {31},
+  number   = {3},
+  pages    = {719--891},
+  doi      = {10.1090/jams/897},
+  url      = {https://doi.org/10.1090/jams/897},
+    note     = {English translation of the author's own introduction and proof outline: arXiv:1404.6416, "Introduction to Chtoucas for Reductive Groups and to the Global Langlands Parameterization" (the full paper remains French-only); also see the author's English-original survey, "Shtukas for Reductive Groups and Langlands Correspondence for Function Fields," Proc. ICM 2018, Vol. I, 635-668},
+  keywords = {domain:algebraic-geometry, domain:number-theory, topic:function-fields, relative-to:char-p, relative-to:frobenius-as-q-power},
+  annote   = {Generalizes Drinfeld's and Lafforgue's shtuka construction from GL_r to arbitrary reductive groups, proving the automorphic-to-Galois direction of global Langlands over function fields.}
+}
+
+% English translation of the introduction and proof outline for the original French shtuka construction paper
+@misc{lafforgue2017introductionchtoucasreductivegroups,
+      title={Introduction to chtoucas for reductive groups and to the global Langlands parameterization},
+      author={Vincent Lafforgue},
+      year={2017},
+      eprint={1404.6416},
+      archivePrefix={arXiv},
+      primaryClass={math.AG},
+      url={https://arxiv.org/abs/1404.6416},
+}
+
+% one proposed route (algebraic geometry over F1)
+@misc{borger2009lambda,
+  author        = {Borger, James},
+  title         = {$\Lambda$-Rings and the Field with One Element},
+  year          = {2009},
+  eprint        = {0906.3146},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/0906.3146},
+  note          = {arXiv preprint},
+  keywords      = {domain:algebraic-geometry, domain:number-theory, topic:absolute-geometry, relative-to:f1-route-choice, shadow-of:[proposed]absolute-arithmetic-geometry},
+  annote        = {Proposes Lambda-ring structure via big Witt vectors as a route to geometry over the field with one element; one of several proposed, not obviously equivalent, routes.}
 }
 
 % ============================================================
@@ -617,6 +715,194 @@
   note          = {arXiv preprint, version 1, 2 December 2026},
   keywords      = {domain:number-theory, topic:riemann-hypothesis, topic:decomposition, topic:mathematical-exposition},
   annote        = {Human-readable reduction; does not derive the remaining arithmetic bound.}
+}
+
+% ============================================================
+% === Case Study: Absolute Geometry and Hidden-Dimension Patterns ===
+% ============================================================
+
+% Sources, not endorsements of the underlying conjectures.
+% relative-to/shadow-of keywords are curator interpretation, not author claims.
+
+@misc{connesConsani2026absolute,
+  author        = {Connes, Alain and Consani, Caterina},
+  title         = {On the Absolute Geometry of {Spec}\,{$\mathbb{Z}$} and the Fargues--Fontaine Curve},
+  year          = {2026},
+  eprint        = {2606.06604},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2606.06604},
+  note          = {arXiv preprint},
+  keywords      = {domain:algebraic-geometry, domain:number-theory, topic:absolute-geometry, relative-to:f1-route-choice, relative-to:perfectoid-test-field, shadow-of:[proposed]absolute-arithmetic-geometry},
+  annote        = {Constructs an absolute F1-arithmetic curve over Spec Z, probed through the Fargues-Fontaine curve over a characteristic-p perfectoid test field.}
+}
+
+% misc{alpoge2026shtuka,
+%   author       = {Alp{\"o}ge, Levent},
+%   title        = {Statement on abc, Vojta, Effective Mordell and a Candidate Notion of Absolute Shtukas},
+%   year         = {2026},
+%   month        = dec,
+%   url          = {https://x.com/__alpoge__/status/2130080183470411888},
+%   howpublished = {Social-media announcement, 7 December 2026, linking a statements-only archive at alpo.ge},
+%   keywords     = {type:announcement, domain:number-theory, domain:algebraic-geometry, topic:absolute-geometry, topic:riemann-hypothesis, method:ai-assisted-discovery, tool:lean, relative-to:unpublished, shadow-of:[proposed]absolute-shtuka},
+%   annote       = {Descriptive title; no formal title given by the author. Statements only. Every theorem in the released Lean archive ends in a proof placeholder ("sorry").
+%                   Author explicitly frames the absolute shtuka as a candidate definition, not a theorem.
+%                   The linked archive (alpo.ge/statements_only.tar.gz) returned a server error when last checked.}
+% }
+
+% foundational to holographic principle
+@article{bekenstein1973blackholes,
+  author   = {Bekenstein, Jacob D.},
+  title    = {Black Holes and Entropy},
+  journal  = {Physical Review D},
+  year     = {1973},
+  volume   = {7},
+  number   = {8},
+  pages    = {2333--2346},
+  doi      = {10.1103/PhysRevD.7.2333},
+  url      = {https://doi.org/10.1103/PhysRevD.7.2333},
+  keywords = {domain:mathematical-physics, topic:historical-mathematics, topic:emergent-geometry},
+  annote   = {Entropy proportional to horizon area, not volume; the area-scaling later motivating the holographic principle.}
+}
+
+% foundational to black-hole thermodynamics and the holographic principle
+@article{hawking1975particle,
+  author   = {Hawking, S. W.},
+  title    = {Particle Creation by Black Holes},
+  journal  = {Communications in Mathematical Physics},
+  year     = {1975},
+  volume   = {43},
+  pages    = {199--220},
+  doi      = {10.1007/BF02345020},
+  url      = {https://doi.org/10.1007/BF02345020},
+  keywords = {domain:mathematical-physics, topic:historical-mathematics, topic:emergent-geometry},
+  annote   = {Black-hole radiation and temperature; companion result establishing black-hole thermodynamics alongside Bekenstein.}
+}
+
+% foundations of the holographic principle / emergent geometryand dimensional reduction
+@misc{thooft1993dimensional,
+  author       = {'t Hooft, Gerard},
+  title        = {Dimensional Reduction in Quantum Gravity},
+  year         = {1993},
+  eprint       = {gr-qc/9310026},
+  archiveprefix = {arXiv},
+  url          = {https://arxiv.org/abs/gr-qc/9310026},
+  note         = {arXiv preprint; essay dedicated to Abdus Salam},
+  keywords     = {domain:mathematical-physics, topic:emergent-geometry, relative-to:dimension-choice, shadow-of:[proposed]unified-entanglement-geometry},
+  annote       = {Argues from entropy and unitarity bounds that a 2D description suffices for a 3+1D quantum-gravitational world; the origin of the holographic principle.}
+}
+
+% string-theoretic realization of the holographic principle / emergent geometry
+@article{susskind1995world,
+  author   = {Susskind, Leonard},
+  title    = {The World as a Hologram},
+  journal  = {Journal of Mathematical Physics},
+  year     = {1995},
+  volume   = {36},
+  pages    = {6377--6396},
+  doi      = {10.1063/1.531249},
+  eprint   = {hep-th/9409089},
+  archiveprefix = {arXiv},
+  url      = {https://doi.org/10.1063/1.531249},
+  keywords = {domain:mathematical-physics, topic:emergent-geometry, relative-to:dimension-choice, shadow-of:[proposed]unified-entanglement-geometry},
+  annote   = {Implements 't Hooft's dimensional-reduction proposal in a string-theoretic setting.}
+}
+
+% AdS/CFT correspondence and holographic duality
+@article{maldacena1997large,
+  author        = {Maldacena, Juan M.},
+  title         = {The Large N Limit of Superconformal Field Theories and Supergravity},
+  journal       = {Advances in Theoretical and Mathematical Physics},
+  year          = {1998},
+  volume        = {2},
+  pages         = {231--252},
+  doi           = {10.4310/ATMP.1998.v2.n2.a1},
+  eprint        = {hep-th/9711200},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/hep-th/9711200},
+  note          = {Submitted November 1997},
+  keywords      = {domain:mathematical-physics, topic:emergent-geometry, relative-to:dimension-choice, relative-to:state-class},
+  annote        = {Proposes the AdS/CFT correspondence: large-N superconformal field theories dual to supergravity on anti-de Sitter space times a compact manifold. The duality frame later works are relative to.}
+}
+
+% AdS/CFT dictionary and precise correspondence papers
+@article{gubserKlebanovPolyakov1998,
+  author   = {Gubser, S. S. and Klebanov, I. R. and Polyakov, A. M.},
+  title    = {Gauge Theory Correlators from Non-Critical String Theory},
+  journal  = {Physics Letters B},
+  year     = {1998},
+  volume   = {428},
+  pages    = {105--114},
+  doi      = {10.1016/S0370-2693(98)00377-3},
+  eprint   = {hep-th/9802109},
+  archiveprefix = {arXiv},
+  url      = {https://arxiv.org/abs/hep-th/9802109},
+  keywords = {domain:mathematical-physics, topic:emergent-geometry, relative-to:dimension-choice, relative-to:state-class},
+  annote   = {Co-foundational AdS/CFT dictionary paper alongside Witten (1998); together these give the precise correspondence Maldacena (1997) conjectured.}
+}
+
+% Holographic entanglement entropy and related developments
+@article{witten1998antidesitter,
+  author   = {Witten, Edward},
+  title    = {Anti De Sitter Space and Holography},
+  journal  = {Advances in Theoretical and Mathematical Physics},
+  year     = {1998},
+  volume   = {2},
+  pages    = {253--290},
+  doi      = {10.4310/ATMP.1998.v2.n2.a2},
+  eprint   = {hep-th/9802150},
+  archiveprefix = {arXiv},
+  url      = {https://arxiv.org/abs/hep-th/9802150},
+  keywords = {domain:mathematical-physics, topic:emergent-geometry, relative-to:dimension-choice, relative-to:state-class},
+  annote   = {Precise correspondence between CFT correlators and supergravity boundary behavior, elaborating Maldacena (1997).}
+}
+
+% Ryu-Takayanagi formula and its implications
+@article{ryuTakayanagi2006,
+  author   = {Ryu, Shinsei and Takayanagi, Tadashi},
+  title    = {Holographic Derivation of Entanglement Entropy from {AdS/CFT}},
+  journal  = {Physical Review Letters},
+  year     = {2006},
+  volume   = {96},
+  pages    = {181602},
+  doi      = {10.1103/PhysRevLett.96.181602},
+  eprint   = {hep-th/0603001},
+  archiveprefix = {arXiv},
+  url      = {https://doi.org/10.1103/PhysRevLett.96.181602},
+  keywords = {domain:mathematical-physics, topic:emergent-geometry, relative-to:duality-frame, relative-to:dimension-choice, relative-to:state-class, shadow-of:[proposed]unified-entanglement-geometry},
+  annote   = {Entanglement entropy equals the area of a bulk minimal surface. The direct technical bridge Van Raamsdonk (2010) and Maldacena-Susskind (2013) build on.}
+}
+
+% arxiv preprint accessible; DOI link provided for journal version. holographic entanglement context.
+@article{maldacenaSusskind2013,
+  author        = {Maldacena, Juan and Susskind, Leonard},
+  title         = {Cool Horizons for Entangled Black Holes},
+  journal       = {Fortschritte der Physik},
+  year          = {2013},
+  volume        = {61},
+  number        = {9},
+  pages         = {781--811},
+  doi           = {10.1002/prop.201300020},
+  eprint        = {1306.0533},
+  archiveprefix = {arXiv},
+  url           = {https://doi.org/10.1002/prop.201300020},
+  keywords      = {domain:mathematical-physics, topic:emergent-geometry, relative-to:duality-frame, relative-to:state-class, shadow-of:[proposed]unified-entanglement-geometry},
+  annote        = {Proposes ER = EPR: an Einstein-Rosen bridge between two black holes created by EPR-type entanglement between their microstates. Stated for maximally entangled states with a known gravity dual, not entanglement generally.}
+}
+
+% restricted access; arxiv preprint available. holographic entanglement context.
+@article{vanraamsdonk2010building,
+  author        = {Van Raamsdonk, Mark},
+  title         = {Building up Spacetime with Quantum Entanglement},
+  journal       = {General Relativity and Gravitation},
+  year          = {2010},
+  volume        = {42},
+  pages         = {2323--2329},
+  doi           = {10.1007/s10714-010-1034-0},
+  eprint        = {1005.3035},
+  archiveprefix = {arXiv},
+  url           = {https://doi.org/10.1007/s10714-010-1034-0},
+  keywords      = {domain:mathematical-physics, topic:emergent-geometry, relative-to:duality-frame, relative-to:dimension-choice, relative-to:state-class, shadow-of:[proposed]unified-entanglement-geometry},
+  annote        = {Argues bulk spacetime connectivity in AdS/CFT is built from boundary entanglement; reducing entanglement pinches off the dual wormhole. Relative to the holographic dictionary and vacuum-adjacent states.}
 }
 
 % ============================================================

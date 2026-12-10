@@ -1,6 +1,7 @@
 label,count
-domain:number-theory,10
-domain:algebraic-geometry,2
+domain:number-theory,17
+domain:mathematical-physics,10
+domain:algebraic-geometry,9
 domain:category-theory,1
 domain:combinatorics,1
 domain:complex-analysis,1

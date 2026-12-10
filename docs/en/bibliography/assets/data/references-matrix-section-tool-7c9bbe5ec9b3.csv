@@ -1,21 +1,21 @@
 row,column,records
-=== AI-Assisted Mathematics and Knowledge Reuse ===,tool:mathlib,1
-=== Case Study: The Alpoge--Claude Riemann Hypothesis Development ===,tool:lean,5
-=== Comparing Formal Libraries and Their Dependencies ===,tool:coq,2
-=== Comparing Formal Libraries and Their Dependencies ===,tool:lean,1
-=== Comparing Formal Libraries and Their Dependencies ===,tool:mathlib,1
-=== Comparing Formal Libraries and Their Dependencies ===,tool:metamath,1
-=== Comparing Formal Libraries and Their Dependencies ===,tool:mizar,2
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",tool:cito,1
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",tool:doco,1
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",tool:micropublications,1
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",tool:nanopublications,2
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",tool:orkg,1
-"=== Fine-Grained Scholarly Knowledge, Citation and Provenance ===",tool:prov-o,1
-=== Formal Mathematics and Proof Infrastructure ===,tool:lean,3
-=== Formal Mathematics and Proof Infrastructure ===,tool:mathlib,1
-=== Formal Mathematics and Proof Infrastructure ===,tool:metamath,1
-=== Literature Exploration and Visualization ===,tool:survis,1
-=== Mathematical Knowledge Organization and Representation ===,tool:mizar,1
-=== Mathematical Knowledge Organization and Representation ===,tool:mmt,1
-=== Mathematical Knowledge Organization and Representation ===,tool:omdoc,1
+AI-Assisted Mathematics and Knowledge Reuse,tool:mathlib,1
+Case Study: The Alpoge--Claude Riemann Hypothesis Development,tool:lean,5
+Comparing Formal Libraries and Their Dependencies,tool:coq,2
+Comparing Formal Libraries and Their Dependencies,tool:lean,1
+Comparing Formal Libraries and Their Dependencies,tool:mathlib,1
+Comparing Formal Libraries and Their Dependencies,tool:metamath,1
+Comparing Formal Libraries and Their Dependencies,tool:mizar,2
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",tool:cito,1
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",tool:doco,1
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",tool:micropublications,1
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",tool:nanopublications,2
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",tool:orkg,1
+"Fine-Grained Scholarly Knowledge, Citation and Provenance",tool:prov-o,1
+Formal Mathematics and Proof Infrastructure,tool:lean,3
+Formal Mathematics and Proof Infrastructure,tool:mathlib,1
+Formal Mathematics and Proof Infrastructure,tool:metamath,1
+Literature Exploration and Visualization,tool:survis,1
+Mathematical Knowledge Organization and Representation,tool:mizar,1
+Mathematical Knowledge Organization and Representation,tool:mmt,1
+Mathematical Knowledge Organization and Representation,tool:omdoc,1

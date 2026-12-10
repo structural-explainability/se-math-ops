@@ -26,9 +26,12 @@ Author labels do not establish personal identity.
 | Bundy, Alan | 2 |
 | Colton, Simon | 2 |
 | de Moura, Leonardo | 2 |
+| Lafforgue, Vincent | 2 |
 | Rabe, Florian | 2 |
 | Rubinstein, Michael | 2 |
 | Shotton, David | 2 |
+| Susskind, Leonard | 2 |
+| 't Hooft, Gerard | 1 |
 | Alama, Jesse | 1 |
 | Alpöge, Levent | 1 |
 | Anandkumar, Anima | 1 |
@@ -37,13 +40,19 @@ Author labels do not establish personal identity.
 | Avigad, Jeremy | 1 |
 | Beck, Fabian | 1 |
 | Behrend, F. A. | 1 |
+| Bekenstein, Jacob D. | 1 |
+| Borger, James | 1 |
 | Brosse, Nicolas | 1 |
 | Carette, Jacques | 1 |
 | Chalamala, Rahul | 1 |
 | Ciccarese, Paolo N. | 1 |
 | Clark, Tim | 1 |
+| Connes, Alain | 1 |
+| Consani, Caterina | 1 |
 | Constantin, Alexandru | 1 |
 | D'Souza, Jennifer | 1 |
+| Deligne, Pierre | 1 |
+| Drinfeld, V. G. | 1 |
 | Eilenberg, Samuel | 1 |
 | Fabris, Erika | 1 |
 | Farfar, Kheir Eddine | 1 |
@@ -54,8 +63,10 @@ Author labels do not establish personal identity.
 | Gong, Jiaqi | 1 |
 | Groth, Paul | 1 |
 | Gu, Alex | 1 |
+| Gubser, S. S. | 1 |
 | Haris, Muhammad | 1 |
 | Hasan, Md Kamrul | 1 |
+| Hawking, S. W. | 1 |
 | He, Yunkun | 1 |
 | Holtz, Olga | 1 |
 | Jaradeh, Mohamad Yaser | 1 |
@@ -63,15 +74,20 @@ Author labels do not establish personal identity.
 | Jiang, Junliu | 1 |
 | Kabir, Mohsinul | 1 |
 | Kirkley, Alec | 1 |
+| Klebanov, I. R. | 1 |
 | Koch, Sebastian | 1 |
 | Kong, Soonho | 1 |
 | Korniłowicz, Artur | 1 |
 | Kuhn, Tobias | 1 |
+| Lafforgue, Laurent | 1 |
+| Laumon, Gérard | 1 |
 | Li, Jia | 1 |
 | Li, Shenglin | 1 |
 | Lyu, Yuwei | 1 |
 | Mac Lane, Saunders | 1 |
 | Mahmud, Hasan | 1 |
+| Maldacena, Juan | 1 |
+| Maldacena, Juan M. | 1 |
 | Mamane, Lionel | 1 |
 | Megill, Norman | 1 |
 | Megill, Norman D. | 1 |
@@ -80,12 +96,14 @@ Author labels do not establish personal identity.
 | Owen, Stephen Griffith | 1 |
 | Peroni, Silvio | 1 |
 | Pettifer, Steve | 1 |
+| Polyakov, A. M. | 1 |
 | Prenger, Ryan | 1 |
 | Prinz, Manuel | 1 |
 | Raiyan, Syed Rifat | 1 |
 | Ramírez Molina, Abel Andrés | 1 |
 | RH Lean Roadmap Project | 1 |
 | Riemann, Bernhard | 1 |
+| Ryu, Shinsei | 1 |
 | Sernau, Luke | 1 |
 | Siekmann, Jörg | 1 |
 | Silvello, Gianmaria | 1 |
@@ -94,6 +112,7 @@ Author labels do not establish personal identity.
 | Stocker, Markus | 1 |
 | Swope, Aidan M. | 1 |
 | Szeremeta, Łukasz | 1 |
+| Takayanagi, Tadashi | 1 |
 | Tan, Si-Cheng | 1 |
 | Tchebichef, Pafnuty Lvovich | 1 |
 | The mathlib Community | 1 |
@@ -101,6 +120,7 @@ Author labels do not establish personal identity.
 | Ullrich, Sebastian | 1 |
 | Urban, Josef | 1 |
 | van Doorn, Floris | 1 |
+| Van Raamsdonk, Mark | 1 |
 | Velterop, Jan | 1 |
 | Vitali, Fabio | 1 |
 | Vogt, Lars | 1 |
@@ -111,6 +131,7 @@ Author labels do not establish personal identity.
 | Wheeler, David A. | 1 |
 | Wiedijk, Freek | 1 |
 | Wiens, Vitalis | 1 |
+| Witten, Edward | 1 |
 | Yang, Kaiyu | 1 |
 | Yu, Shixing | 1 |
 | Zhang, Jian | 1 |
@@ -119,4 +140,4 @@ Author labels do not establish personal identity.
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `c278793c2067f7e15d098698902029a498c8c6b233f282835450793d79a484df`
+SHA-256: `b3455f1c44373e9d9da7373f2f3244e7d407bde09ec5fd7d4aca046fb087a20b`
