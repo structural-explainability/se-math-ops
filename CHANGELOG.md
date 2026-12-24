@@ -11,6 +11,45 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+### Added
+
+- MO-010D (`origins.py`): whether a Mathlib theorem's reach begins in its
+  statement or its proof, for five formulations of the Pythagorean theorem
+  and their reach to the intermediate value theorem in both libraries. The
+  brief and predictions were written before the run.
+- MO-010E: which cross-library conclusions survive different readings of
+  theorem correspondence, for eight conclusions and 91 candidate
+  declarations. Includes the brief, two AI readers' classifications (one
+  independent), their comparison, a dated addendum on treatments, and the
+  analysis (`reach.py`) with a second computation (`recheck.py`).
+
+### Changed
+
+- Git and the repository hooks keep the bytes of independent readers' files
+  (`exploratory/investigations/*/reader-*/`), as they do for freezes and
+  results.
+- Release procedure: the recorded commands moved from this file to
+  `scripts/records.toml`, which `scripts/replay_records.py` reads. It now
+  covers MO-010D and MO-010E, clears earlier output before each run, and
+  accepts `--only` and `--jobs`.
+- Type checking finds the MO-010C and MO-010D scripts that later
+  investigations import.
+
+### Research Status
+
+- MO-010D: exploratory pilot. The angle form of the Pythagorean theorem in
+  Mathlib reaches the listed intermediate value theorem from both its
+  statement and its proof; the two inner product forms reach only other
+  forms of it, from the proof. In set.mm, `pythag` reaches it and `cphpyth`
+  does not. Statement reach cannot be measured from set.mm's records.
+- MO-010E: exploratory. Seven of eight conclusions are settled for both
+  readers under every treatment; e (#67) to the infinitude of primes (#11)
+  is not, through `prmunb` in set.mm. Only one of the 16 library outcomes
+  had an opportunity to change, and it did, so this is weak evidence that
+  readers' disagreements do not matter. Reader agreement, later
+  adjudication and settlement are reported separately. The second
+  computation does not cover varying rules, the bounds or I4.
+
 ---
 
 ## [0.2.0] - 2026-12-08
@@ -305,54 +344,41 @@ Follow these steps exactly when creating a new release.
 2. Update `CHANGELOG.md`: move from unreleased, add entry, update links
 3. Update `pyproject.toml`: update `[tool.hatch.version] fallback-version`
 
-### Task 2. Validate
+### Task 2. Set up and Validate
 
-Recommended. Update, validate,
-lint Markdown (requires additional tooling),
-update deps and check with zizmor.
+Recommended on Windows.
+Keep tools updated and check Markdown (requires extra tooling).
 
 ```shell
+git update-git-for-windows
 uv self update
-
-uvx cffconvert --validate
-
-uvx gha-tools@latest autoupdate --pin=all --write .github/workflows
-uvx zizmor@latest .github/ --fix
-# 1 informational or suppressed are still okay
+npx markdownlint-cli2 --fix
+# check complexity; no output is good C or below is good
+uvx radon cc src -s -a -n C
+uvx radon cc src -s -a
+uvx radon mi src -s
 ```
 
-Required. First if using PowerShell, or individual commands.
-
-```pwsh
-./sit.ps1
-```
-
-Alternatively:
+Required. Update GitHub Actions and
+pin all action references to specific vx.y.z SHAs.
+Then audit the resulting GitHub configuration
+for security findings.
+Informational/ignored and some suppressed are fine.
 
 ```shell
-uv python install
-uv lock --upgrade
-uv sync
-uv audit
+uvx gha-tools@latest autoupdate --pin=all -s specific --write .github/workflows
+uvx zizmor@latest .github/
+```
 
-# set up git hooks
-uvx prek install --force
-uvx prek update
+Validate and get situated for release.
+If Mac/linux, use `bash sit.sh`.
 
-# run git hooks
-git add .
-uvx prek run --all-files
+```shell
+uvx cffconvert --validate
+uvx --with packaging validate-pyproject pyproject.toml
+uvx se-manifest-schema validate-manifest --strict
 
-# repeat if changes were made
-git add .
-uvx prek run --all-files
-
-# run common chores
-uv run ruff format .
-uv run ruff check . --fix
-uv run ty check
-uv run python -m pytest
-uv run python -m zensical build
+./sit.ps1
 ```
 
 Verify the acquired corpora and regenerate analytical artifacts.
@@ -367,91 +393,21 @@ uvx --python 3.15 se-bibliography@latest build --input bibliography/references-c
 ```
 
 Confirm that recorded investigations reproduce.
-Format and fix before this step (`ruff format`, `ruff check --fix`, the
-prek hooks): a script edited after its run was recorded, formatting
-included, changes the run's `code_sha256`.
-One command runs every recorded command below, with UTF-8 output on every
-platform, and labels each failing compare `hash-only` (results unchanged:
-regenerate that run into its `runs/` folder and note it under Changed) or
-`changed` (read the difference before re-recording anything).
-It never starts a Lean run and never writes to a recorded run.
+The runs are listed in [scripts/records.toml](scripts/records.toml).
+`hash-only` means the results are unchanged: regenerate that run into its
+`runs/` folder and note it under Changed.
+`changed` means the results differ: read the difference before re-recording.
 
 ```shell
 uv run python scripts/replay_records.py
 ```
 
-The recorded commands, which it reads from this section:
-MO-009 recomputes in memory and exits 1 on any difference; the next command
-lists any file whose LF hash no longer matches `file-hashes.json`.
-MO-009D (snapshots v1 and v2) writes to an ignored folder, then compares with the recorded evidence.
-
-```shell
-uv run python exploratory/investigations/mo-009-structural-analysis/reproduce.py
-uv run python -c "import hashlib, json, pathlib, sys; m = json.load(open('exploratory/investigations/mo-009-structural-analysis/file-hashes.json')); bad = [p for p, e in m.items() if hashlib.sha256(pathlib.Path(p).read_bytes().replace(b'\r\n', b'\n')).hexdigest() != e['sha256']]; print(*bad, sep='\n'); sys.exit(bool(bad))"
-uv run python exploratory/investigations/mo-009d-documented-results/controls.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/checks/mo-009d
-uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-009d/evidence.json', 'exploratory/investigations/mo-009d-documented-results/runs/snapshot-v1/evidence.json', shallow=False))"
-uv run python exploratory/investigations/mo-009d-documented-results/controls_disjoint.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/checks/mo-009d-v2
-uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-009d-v2/evidence.json', 'exploratory/investigations/mo-009d-documented-results/runs/snapshot-v2/evidence.json', shallow=False))"
-```
-
-Lean verification of Mathlib (Windows PowerShell or PowerShell 7).
-Needed only after a change to the Mathlib snapshot or to `lean/`.
-Tiers A and B took about 45 minutes in run `20261207T214500Z`.
-The first command prints the plan; `-Execute` runs it.
-See [docs/en/verification.md](docs/en/verification.md).
-
-```pwsh
-$mathlibWorkspace = Read-Host 'Path to the existing Mathlib workspace'
-.\lean\Invoke-MathlibVerification.ps1 -Workspace $mathlibWorkspace
-.\lean\Invoke-MathlibVerification.ps1 -Workspace $mathlibWorkspace -Execute
-```
-
-Declaration references, in the workspace that verification checked.
-Extraction took under 3 minutes in run `20261208T002203Z`.
-
-```pwsh
-$mathlibWorkspace = Read-Host 'Path to the existing Mathlib workspace'
-.\lean\Invoke-MathlibDependencies.ps1 -Workspace $mathlibWorkspace -VerificationRunId 20261207T214500Z
-.\lean\Invoke-MathlibDependencies.ps1 -Workspace $mathlibWorkspace -VerificationRunId 20261207T214500Z -Execute
-```
-
-MO-010A and MO-010C read the references of run `20261208T002203Z`, write
-to an ignored folder, then compare with the recorded evidence and rows.
-
-```shell
-uv run python exploratory/investigations/mo-010a-mathlib-deprecations/deprecations.py corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/checks/mo-010a corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl
-uv run python -c "import filecmp, sys; d = 'exploratory/investigations/mo-010a-mathlib-deprecations/runs/snapshot-v1/'; sys.exit(not all(filecmp.cmp('corpus/derived/checks/mo-010a/' + n, d + n, shallow=False) for n in ('evidence.json', 'deprecations.jsonl')))"
-uv run python exploratory/investigations/mo-010a-mathlib-deprecations/replacements.py exploratory/investigations/mo-010a-mathlib-deprecations/runs/snapshot-v1/deprecations.jsonl corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/checks/mo-010a-replacements
-uv run python -c "import filecmp, sys; d = 'exploratory/investigations/mo-010a-mathlib-deprecations/runs/replacements-v1/'; sys.exit(not all(filecmp.cmp('corpus/derived/checks/mo-010a-replacements/' + n, d + n, shallow=False) for n in ('evidence.json', 'replacements.jsonl')))"
-uv run python exploratory/investigations/mo-010c-basel-two-libraries/two_libraries.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl corpus/derived/checks/mo-010c
-uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json', shallow=False))"
-uv run python exploratory/investigations/mo-010c-basel-two-libraries/focus.py 26 corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-focus-26
-uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-focus-26/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/focus-26-v1/evidence.json', shallow=False))"
-uv run python exploratory/investigations/mo-010c-basel-two-libraries/focus.py 67 corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-focus-67
-uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-focus-67/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/focus-67-v1/evidence.json', shallow=False))"
-uv run python exploratory/investigations/mo-010c-basel-two-libraries/paths.py 14,26 corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-paths
-uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-paths/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/paths-v1/evidence.json', shallow=False))"
-uv run python exploratory/investigations/mo-010c-basel-two-libraries/named.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json exploratory/investigations/mo-010c-basel-two-libraries/runs/paths-v1/evidence.json corpus/derived/checks/mo-010c-named
-uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-named/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/named-v1/evidence.json', shallow=False))"
-uv run python exploratory/investigations/mo-010c-basel-two-libraries/family.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-family
-uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-family/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/family-v1/evidence.json', shallow=False))"
-uv run python exploratory/investigations/mo-010c-basel-two-libraries/variants.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-variants
-uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-variants/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/variants-v1/evidence.json', shallow=False))"
-uv run python exploratory/investigations/mo-010c-basel-two-libraries/variants_mathlib.py corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-variants-mathlib
-uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-variants-mathlib/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/variants-mathlib-v1/evidence.json', shallow=False))"
-uv run python exploratory/investigations/mo-010c-basel-two-libraries/shoulders.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-shoulders
-uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-shoulders/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/shoulders-v1/evidence.json', shallow=False))"
-uv run python exploratory/investigations/mo-010c-basel-two-libraries/pairs.py 95:55,57:94,35:64,9:15 corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs corpus/derived/checks/mo-010c-pairs
-uv run python -c "import filecmp, sys; sys.exit(not filecmp.cmp('corpus/derived/checks/mo-010c-pairs/evidence.json', 'exploratory/investigations/mo-010c-basel-two-libraries/runs/pairs-v1/evidence.json', shallow=False))"
-uv run python exploratory/investigations/mo-010c-basel-two-libraries/views.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json corpus/derived/checks/mo-010c-views
-uv run python -c "import filecmp, sys; sys.exit(not all(filecmp.cmp(f'corpus/derived/checks/mo-010c-views/{n}', f'exploratory/investigations/mo-010c-basel-two-libraries/runs/views-v1/{n}', shallow=False) for n in ('evidence.json', 'views.html')))"
-uv run python exploratory/investigations/mo-010c-basel-two-libraries/boundary.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 corpus/raw/mathlib/2026-12-07-6ab08a03 corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl exploratory/investigations/mo-010c-basel-two-libraries/runs corpus/derived/checks/mo-010c-boundary
-uv run python -c "import filecmp, sys; sys.exit(not all(filecmp.cmp(f'corpus/derived/checks/mo-010c-boundary/{n}', f'exploratory/investigations/mo-010c-basel-two-libraries/runs/boundary-v1/{n}', shallow=False) for n in ('evidence.json', 'boundary.html')))"
-uv run python exploratory/investigations/mo-010c-basel-two-libraries/strips.py corpus/derived/metamath-set-mm/2026-12-07-22572c1d corpus/derived/mathlib/2026-12-07-6ab08a03 exploratory/investigations/mo-010c-basel-two-libraries/runs corpus/derived/checks/mo-010c-strips
-uv run python -c "import filecmp, sys; sys.exit(not all(filecmp.cmp(f'corpus/derived/checks/mo-010c-strips/{n}', f'exploratory/investigations/mo-010c-basel-two-libraries/runs/strips-v1/{n}', shallow=False) for n in ('evidence.json', 'strips.html')))"
-uv run python exploratory/investigations/mo-010c-basel-two-libraries/toolpairs.py exploratory/investigations/mo-010c-basel-two-libraries/runs corpus/derived/checks/mo-010c-toolpairs
-uv run python -c "import filecmp, sys; sys.exit(not all(filecmp.cmp(f'corpus/derived/checks/mo-010c-toolpairs/{n}', f'exploratory/investigations/mo-010c-basel-two-libraries/runs/toolpairs-v1/{n}', shallow=False) for n in ('evidence.json', 'toolpairs.html')))"
-```
+Only after a change to the Mathlib snapshot or to `lean/`:
+rerun the Lean verification (about 45 minutes) and the declaration
+references, as described in
+[docs/en/verification.md](docs/en/verification.md).
+Give `Invoke-MathlibDependencies.ps1` the ID of the verification run it
+follows, with `-VerificationRunId`.
 
 Check the latest recorded Lean evidence (runs no Lean), then lint and build.
 
@@ -471,13 +427,11 @@ Run `./sit.ps1` last so it stages every change, including release metadata.
 If its hooks change any file under `exploratory/`, run
 `uv run python scripts/replay_records.py` again before committing.
 
+Then final prep.
+
 ```pwsh
 ./sit.ps1
-```
 
-Final prep.
-
-```shell
 uv run python -c "import shutil; from pathlib import Path; shutil.rmtree(Path('dist'), ignore_errors=True)"
 
 uv build

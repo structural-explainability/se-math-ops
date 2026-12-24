@@ -3,6 +3,7 @@
 import importlib.util
 import json
 from pathlib import Path
+import sys
 
 import pytest
 
@@ -12,65 +13,70 @@ spec = importlib.util.spec_from_file_location(
 )
 assert spec and spec.loader
 replay = importlib.util.module_from_spec(spec)
+# WHY: dataclasses look the module up by name while the class is created.
+sys.modules["replay_records"] = replay
 spec.loader.exec_module(replay)
 
 
-def test_changelog_lists_recorded_commands_in_pairs() -> None:
-    """Every investigation run in the changelog is followed by a check."""
-    commands = replay.recorded_commands(ROOT / "CHANGELOG.md")
-    assert commands
-    runs = [c for c in commands if c.startswith("uv run python exploratory/")]
-    checks = [c for c in commands if c.startswith('uv run python -c "import')]
-    assert len(runs) == len(checks)
-
-
-def test_compared_pairs_reads_both_compare_forms() -> None:
-    """Single-file and per-name compares both yield evidence.json pairs."""
-    single = (
-        "uv run python -c \"import filecmp, sys; sys.exit(not filecmp.cmp("
-        "'corpus/derived/checks/x/evidence.json', "
-        "'exploratory/investigations/x/runs/v1/evidence.json', shallow=False))\""
-    )
-    per_name = (
-        "uv run python -c \"import filecmp, sys; sys.exit(not all(filecmp.cmp("
-        "f'corpus/derived/checks/y/{n}', "
-        "f'exploratory/investigations/y/runs/v1/{n}', shallow=False) "
-        "for n in ('evidence.json', 'y.html')))\""
-    )
-    for command in (single, per_name):
-        ((left, right),) = replay.compared_pairs(command)
-        assert left.name == "evidence.json" and right.name == "evidence.json"
-        assert left.parts[0] == "corpus" and right.parts[0] == "exploratory"
+def test_records_name_existing_scripts_and_recorded_files() -> None:
+    """Every listed run points at a script and at recorded files in the repo."""
+    runs, hash_lists = replay.load(replay.RECORDS)
+    assert len({r.name for r in runs}) == len(runs)
+    for run in runs:
+        assert (ROOT / run.script).is_file(), run.name
+        assert not any("{" in a for a in run.args), run.name
+        if run.recorded:
+            assert run.files[0] == "evidence.json", run.name
+            assert run.output.as_posix() in run.args, run.name
+            for name in run.files:
+                assert (ROOT / run.recorded / name).is_file(), run.name
+    assert hash_lists
+    assert all((ROOT / p).is_file() for p in hash_lists)
 
 
 @pytest.mark.parametrize(
     ("recorded", "status"),
     [
+        ({"code_sha256": {"a.py": "new"}, "result": 1}, "ok"),
         ({"code_sha256": {"a.py": "old"}, "result": 1}, "hash-only"),
         ({"code_sha256": {"a.py": "new"}, "result": 2}, "changed"),
     ],
 )
-def test_diagnose_separates_hash_drift_from_changed_results(
-    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, recorded: dict, status: str
+def test_compare_separates_hash_drift_from_changed_results(
+    tmp_path: Path, recorded: dict, status: str
 ) -> None:
     """Only hash fields differing is reported as hash-only."""
-    monkeypatch.chdir(tmp_path)
-    regen = tmp_path / "corpus/derived/checks/z"
-    rec = tmp_path / "exploratory/z/runs/v1"
-    regen.mkdir(parents=True)
-    rec.mkdir(parents=True)
-    (regen / "evidence.json").write_text(
+    new, old = tmp_path / "new", tmp_path / "old"
+    new.mkdir()
+    old.mkdir()
+    (new / "evidence.json").write_text(
         json.dumps({"code_sha256": {"a.py": "new"}, "result": 1}), encoding="utf-8"
     )
-    (rec / "evidence.json").write_text(json.dumps(recorded), encoding="utf-8")
-    command = (
-        "uv run python -c \"import filecmp, sys; sys.exit(not filecmp.cmp("
-        "'corpus/derived/checks/z/evidence.json', "
-        "'exploratory/z/runs/v1/evidence.json', shallow=False))\""
-    )
-    assert replay.diagnose(command) == status
+    (old / "evidence.json").write_text(json.dumps(recorded), encoding="utf-8")
+    assert replay.compare(new, old, ("evidence.json",)) == status
 
 
-def test_diagnose_unparsed_compare_is_not_hash_only() -> None:
-    """A compare the script cannot read is never excused as hash-only."""
-    assert replay.diagnose("uv run python -c \"import filecmp; ...\"") == "changed"
+def test_compare_never_excuses_other_differences(tmp_path: Path) -> None:
+    """A missing file, or rows that differ under equal evidence, is a change."""
+    new, old = tmp_path / "new", tmp_path / "old"
+    files = ("evidence.json", "rows.jsonl")
+    for folder in (new, old):
+        folder.mkdir()
+        (folder / "evidence.json").write_text("{}", encoding="utf-8")
+    assert replay.compare(new, old, files) == "changed"
+    (new / "rows.jsonl").write_text("1", encoding="utf-8")
+    (old / "rows.jsonl").write_text("2", encoding="utf-8")
+    assert replay.compare(new, old, files) == "changed"
+
+
+def test_replay_ignores_stale_output_and_reports_failure(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Output left by an earlier replay cannot make a failing script pass."""
+    monkeypatch.chdir(tmp_path)
+    Path("bad.py").write_text("raise SystemExit(1)", encoding="utf-8")
+    run = replay.Run("z", Path("bad.py"), (), Path("old"), ("evidence.json",))
+    run.output.mkdir(parents=True)
+    (run.output / "evidence.json").write_text("{}", encoding="utf-8")
+    assert replay.replay(run) == "failed"
+    assert not run.output.exists()

@@ -126,5 +126,9 @@ build.targets.sdist.include = [
 # WHY: Install all dependency groups defined by this repository by default.
 default-groups = "all"
 
-# === TOOL: PYTEST AND RUFF ===
-# WHY: Configured in .pytest.toml and .ruff.toml.
+[tool.ty.environment]
+# WHY: Include additional paths for type checking in the specified exploratory investigations.
+extra-paths = [
+  "exploratory/investigations/mo-010c-basel-two-libraries",
+  "exploratory/investigations/mo-010d-statement-or-proof",
+]

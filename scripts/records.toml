@@ -1,0 +1,276 @@
+# ============================================================
+# scripts/records.toml
+# ============================================================
+# WHAT: The recorded investigation runs that scripts/replay_records.py
+#       regenerates and compares.
+# WHY: Keeps the commands out of the release procedure in CHANGELOG.md.
+#
+# REQ: Add one [[run]] for each recorded run of an investigation.
+#
+# script:   the investigation script, under exploratory/investigations/
+# args:     its arguments; {out} is the ignored folder it writes to, and
+#           {investigations} and the names under [paths] are filled in
+# recorded: the recorded run to compare with; left out for a script that
+#           checks its own record and reports by exit code
+# files:    the files to compare (default: evidence.json only)
+
+# Lists of file hashes; every named file must still match.
+file_hashes = ["mo-009-structural-analysis/file-hashes.json"]
+
+[paths]
+setmm = "corpus/derived/metamath-set-mm/2026-12-07-22572c1d"
+mathlib = "corpus/derived/mathlib/2026-12-07-6ab08a03"
+mathlib_raw = "corpus/raw/mathlib/2026-12-07-6ab08a03"
+dependencies = "corpus/derived/mathlib/2026-12-07-6ab08a03/dependencies/20261208T002203Z/references/dependencies.jsonl"
+
+[[run]]
+name = "mo-009"
+script = "mo-009-structural-analysis/reproduce.py"
+
+[[run]]
+name = "mo-009d"
+script = "mo-009d-documented-results/controls.py"
+args = [
+  "{setmm}",
+  "{out}",
+]
+recorded = "mo-009d-documented-results/runs/snapshot-v1"
+
+[[run]]
+name = "mo-009d-v2"
+script = "mo-009d-documented-results/controls_disjoint.py"
+args = [
+  "{setmm}",
+  "{out}",
+]
+recorded = "mo-009d-documented-results/runs/snapshot-v2"
+
+[[run]]
+name = "mo-010a"
+script = "mo-010a-mathlib-deprecations/deprecations.py"
+args = [
+  "{mathlib}",
+  "{mathlib_raw}",
+  "{out}",
+  "{dependencies}",
+]
+recorded = "mo-010a-mathlib-deprecations/runs/snapshot-v1"
+files = ["evidence.json", "deprecations.jsonl"]
+
+[[run]]
+name = "mo-010a-replacements"
+script = "mo-010a-mathlib-deprecations/replacements.py"
+args = [
+  "{investigations}/mo-010a-mathlib-deprecations/runs/snapshot-v1/deprecations.jsonl",
+  "{dependencies}",
+  "{mathlib_raw}",
+  "{out}",
+]
+recorded = "mo-010a-mathlib-deprecations/runs/replacements-v1"
+files = ["evidence.json", "replacements.jsonl"]
+
+[[run]]
+name = "mo-010c"
+script = "mo-010c-basel-two-libraries/two_libraries.py"
+args = [
+  "{setmm}",
+  "{mathlib}",
+  "{mathlib_raw}",
+  "{dependencies}",
+  "{out}",
+]
+recorded = "mo-010c-basel-two-libraries/runs/snapshot-v1"
+
+[[run]]
+name = "mo-010c-focus-26"
+script = "mo-010c-basel-two-libraries/focus.py"
+args = [
+  "26",
+  "{setmm}",
+  "{mathlib}",
+  "{mathlib_raw}",
+  "{dependencies}",
+  "{investigations}/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json",
+  "{out}",
+]
+recorded = "mo-010c-basel-two-libraries/runs/focus-26-v1"
+
+[[run]]
+name = "mo-010c-focus-67"
+script = "mo-010c-basel-two-libraries/focus.py"
+args = [
+  "67",
+  "{setmm}",
+  "{mathlib}",
+  "{mathlib_raw}",
+  "{dependencies}",
+  "{investigations}/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json",
+  "{out}",
+]
+recorded = "mo-010c-basel-two-libraries/runs/focus-67-v1"
+
+[[run]]
+name = "mo-010c-paths"
+script = "mo-010c-basel-two-libraries/paths.py"
+args = [
+  "14,26",
+  "{setmm}",
+  "{dependencies}",
+  "{investigations}/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json",
+  "{out}",
+]
+recorded = "mo-010c-basel-two-libraries/runs/paths-v1"
+
+[[run]]
+name = "mo-010c-named"
+script = "mo-010c-basel-two-libraries/named.py"
+args = [
+  "{setmm}",
+  "{mathlib}",
+  "{mathlib_raw}",
+  "{dependencies}",
+  "{investigations}/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json",
+  "{investigations}/mo-010c-basel-two-libraries/runs/paths-v1/evidence.json",
+  "{out}",
+]
+recorded = "mo-010c-basel-two-libraries/runs/named-v1"
+
+[[run]]
+name = "mo-010c-family"
+script = "mo-010c-basel-two-libraries/family.py"
+args = [
+  "{setmm}",
+  "{mathlib}",
+  "{mathlib_raw}",
+  "{dependencies}",
+  "{investigations}/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json",
+  "{out}",
+]
+recorded = "mo-010c-basel-two-libraries/runs/family-v1"
+
+[[run]]
+name = "mo-010c-variants"
+script = "mo-010c-basel-two-libraries/variants.py"
+args = [
+  "{setmm}",
+  "{investigations}/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json",
+  "{out}",
+]
+recorded = "mo-010c-basel-two-libraries/runs/variants-v1"
+
+[[run]]
+name = "mo-010c-variants-mathlib"
+script = "mo-010c-basel-two-libraries/variants_mathlib.py"
+args = [
+  "{mathlib}",
+  "{mathlib_raw}",
+  "{dependencies}",
+  "{investigations}/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json",
+  "{out}",
+]
+recorded = "mo-010c-basel-two-libraries/runs/variants-mathlib-v1"
+
+[[run]]
+name = "mo-010c-shoulders"
+script = "mo-010c-basel-two-libraries/shoulders.py"
+args = [
+  "{setmm}",
+  "{mathlib}",
+  "{dependencies}",
+  "{investigations}/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json",
+  "{out}",
+]
+recorded = "mo-010c-basel-two-libraries/runs/shoulders-v1"
+
+[[run]]
+name = "mo-010c-pairs"
+script = "mo-010c-basel-two-libraries/pairs.py"
+args = [
+  "95:55,57:94,35:64,9:15",
+  "{setmm}",
+  "{mathlib}",
+  "{mathlib_raw}",
+  "{dependencies}",
+  "{investigations}/mo-010c-basel-two-libraries/runs",
+  "{out}",
+]
+recorded = "mo-010c-basel-two-libraries/runs/pairs-v1"
+
+[[run]]
+name = "mo-010c-views"
+script = "mo-010c-basel-two-libraries/views.py"
+args = [
+  "{setmm}",
+  "{mathlib}",
+  "{dependencies}",
+  "{investigations}/mo-010c-basel-two-libraries/runs/snapshot-v1/evidence.json",
+  "{out}",
+]
+recorded = "mo-010c-basel-two-libraries/runs/views-v1"
+files = ["evidence.json", "views.html"]
+
+[[run]]
+name = "mo-010c-boundary"
+script = "mo-010c-basel-two-libraries/boundary.py"
+args = [
+  "{setmm}",
+  "{mathlib}",
+  "{mathlib_raw}",
+  "{dependencies}",
+  "{investigations}/mo-010c-basel-two-libraries/runs",
+  "{out}",
+]
+recorded = "mo-010c-basel-two-libraries/runs/boundary-v1"
+files = ["evidence.json", "boundary.html"]
+
+[[run]]
+name = "mo-010c-strips"
+script = "mo-010c-basel-two-libraries/strips.py"
+args = [
+  "{setmm}",
+  "{mathlib}",
+  "{investigations}/mo-010c-basel-two-libraries/runs",
+  "{out}",
+]
+recorded = "mo-010c-basel-two-libraries/runs/strips-v1"
+files = ["evidence.json", "strips.html"]
+
+[[run]]
+name = "mo-010c-toolpairs"
+script = "mo-010c-basel-two-libraries/toolpairs.py"
+args = [
+  "{investigations}/mo-010c-basel-two-libraries/runs",
+  "{out}",
+]
+recorded = "mo-010c-basel-two-libraries/runs/toolpairs-v1"
+files = ["evidence.json", "toolpairs.html"]
+
+[[run]]
+name = "mo-010d"
+script = "mo-010d-statement-or-proof/origins.py"
+args = [
+  "{setmm}",
+  "{mathlib}",
+  "{dependencies}",
+  "{out}",
+]
+recorded = "mo-010d-statement-or-proof/runs/pilot-v1"
+
+[[run]]
+name = "mo-010e"
+script = "mo-010e-theorem-families/reach.py"
+args = [
+  "{setmm}",
+  "{dependencies}",
+  "{out}",
+]
+recorded = "mo-010e-theorem-families/runs/reach-v1"
+
+[[run]]
+name = "mo-010e-recheck"
+script = "mo-010e-theorem-families/recheck.py"
+args = [
+  "{setmm}/statements.jsonl",
+  "{dependencies}",
+  "{investigations}/mo-010e-theorem-families/runs/reach-v1/evidence.json",
+]

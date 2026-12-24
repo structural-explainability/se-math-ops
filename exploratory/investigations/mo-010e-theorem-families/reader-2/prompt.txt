@@ -1,0 +1,24 @@
+Read INSTRUCTIONS.md and independently complete the
+assessment it describes.
+
+Work exclusively within the current folder.
+
+Use only the supplied assessment materials.
+Do not access other directories, repositories,
+previous conversations, or external resources.
+
+Complete all 91 assessments in RESPONSES.csv.
+Record your reasoning, uncertainties, tools used,
+and any limitations as directed in INSTRUCTIONS.md
+and NOTES.md.
+
+Preserve INSTRUCTIONS.md and CANDIDATES.md unchanged.
+
+Do not install software, modify configuration files,
+or create additional directories.
+
+Verify that every candidate has been assessed exactly
+once and that the completed CSV follows the supplied
+schema.
+
+Report completion and any unresolved issues.

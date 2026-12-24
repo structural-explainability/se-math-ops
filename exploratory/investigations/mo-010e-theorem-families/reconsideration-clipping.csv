@@ -1,0 +1,13 @@
+id,declaration,original_changed_to_reference,reconsidered_changed_to_reference,changed_from_reference,original_level,reconsidered_level,basis,order_of_values,argument
+VM01,Continuous.surjective,no,yes,yes,none,I3,formal core,as given,"a is least and b greatest in [a, b], so the clipped function has both limits. Surjectivity returns every value strictly between f(a) and f(b) at a point where nothing was clipped; the endpoints have their own witnesses. The limits, this conclusion and continuity are proved in changed_objects.lean."
+VM02,Continuous.surjective',no,yes,yes,none,I3,reasoning,reversed,"As VM01 with the order of the clipped values reversed: the left end then has the greatest value and the right end the least, which are the two limits required."
+VM04,ContinuousOn.surjOn_of_tendsto,no,yes,yes,none,I3,reasoning,as given,"As VM01 with s = [a, b], which is nonempty and order-connected. The domain type is unchanged and only the range is replaced."
+VM05,ContinuousOn.surjOn_of_tendsto',no,yes,yes,none,I3,reasoning,reversed,As VM04 with the order of the clipped values reversed.
+VM11,intermediate_value_Ici,no,yes,yes,none,I3,reasoning,as given,"In [a, b] the ray from a is the whole space. The value at b is greatest, which is the limit required. The values from f(a) up are the whole range."
+VM12,intermediate_value_Ici',no,yes,yes,none,I3,reasoning,reversed,"The ray from a, with values reversed. The value at b is then least, which is the limit required. The values from f(a) down in the reversed order are the whole range."
+VM15,intermediate_value_Iic,no,yes,yes,none,I3,reasoning,as given,"The ray up to b is the whole of [a, b]. The value at a is least, which is the limit required. The values from f(b) down are the whole range."
+VM16,intermediate_value_Iic',no,yes,yes,none,I3,reasoning,reversed,"The ray up to b, with values reversed. The value at a is then greatest, which is the limit required. The values from f(b) up in the reversed order are the whole range."
+VM17,intermediate_value_Iio,no,yes,yes,none,I3,reasoning,as given,"As VM15 for values strictly below f(b), taken at points before b. The value f(b) is taken at b."
+VM18,intermediate_value_Iio',no,yes,yes,none,I3,reasoning,reversed,"As VM16 for values strictly below f(b) in the original order, taken at points before b. The value f(b) is taken at b."
+VM21,intermediate_value_Ioi,no,yes,yes,none,I3,reasoning,as given,"As VM11 for values strictly above f(a), taken at points after a. The value f(a) is taken at a."
+VM22,intermediate_value_Ioi',no,yes,yes,none,I3,reasoning,reversed,"As VM12 for values strictly above f(a) in the original order, taken at points after a. The value f(a) is taken at a."

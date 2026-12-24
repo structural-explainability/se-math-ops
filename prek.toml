@@ -1,7 +1,7 @@
 # ============================================================
 # prek.toml (CUSTOM)
 # ============================================================
-# Updated: 2026-11-07
+# Updated: 2026-12-23
 #
 # WHAT: A configuration file for automated Git hooks.
 #       Git tracks changes to project files and records them in commits.
@@ -78,6 +78,7 @@ exclude = '''(?x)^(
     registrations/|
     results/|
     interpretations/|
+    exploratory/investigations/[^/]+/reader-[^/]+/|
     .*\.egg-info/|
     .*\.log|
     \.coverage|

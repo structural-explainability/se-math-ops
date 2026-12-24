@@ -1,0 +1,92 @@
+id,declaration,same_to_reference,same_from_reference,changed_to_reference,changed_from_reference,object_change,note
+PS01,bpos,yes,no,not needed,no,none,carried over
+PS02,bpos1,no,no,no,no,none,carried over
+PS03,dirith,yes,no,not needed,no,none,carried over
+PS04,dirith2,yes,no,not needed,no,none,carried over
+PS05,infpn,yes,yes,not needed,not needed,none,carried over
+PS06,infpn2,,,,,,reference
+PS07,infpnlem1,no,no,no,no,none,carried over
+PS08,infpnlem2,yes,yes,not needed,not needed,none,carried over
+PS09,prmgaplem6,yes,yes,not needed,not needed,none,carried over
+PS10,prmgaplem7,yes,no,not needed,no,none,carried over
+PS11,prminf,yes,yes,not needed,not needed,none,carried over
+PS12,prminf2,yes,yes,not needed,not needed,none,carried over
+PS13,prmrec,yes,no,not needed,no,none,carried over
+PS14,prmunb,yes,yes,not needed,not needed,none,carried over
+PS15,prmunb2,yes,yes,not needed,not needed,none,carried over
+PM01,ArithmeticFunction.vonMangoldt.not_summable_residueClass_prime_div,yes,no,not needed,no,none,carried over
+PM02,Nat.exists_infinite_primes,,,,,,reference
+PM03,Nat.exists_infinite_pseudoprimes,no,no,no,no,none,carried over
+PM04,Nat.exists_prime_gt_modEq_one,yes,no,not needed,no,none,carried over
+PM05,Nat.exists_prime_lt_and_le_two_mul,yes,no,not needed,no,none,carried over
+PM06,Nat.exists_prime_lt_and_le_two_mul_eventually,yes,no,not needed,no,none,carried over
+PM07,Nat.exists_prime_lt_and_le_two_mul_succ,no,no,no,no,none,carried over
+PM08,Nat.forall_exists_prime_gt_and_eq_mod,yes,no,not needed,no,none,carried over
+PM09,Nat.forall_exists_prime_gt_and_modEq,yes,no,not needed,no,none,carried over
+PM10,Nat.forall_exists_prime_gt_and_zmodEq,yes,no,not needed,no,none,carried over
+PM11,Nat.infinite_setOfPred_prime,yes,yes,not needed,not needed,none,carried over
+PM12,Nat.infinite_setOfPred_prime_and_eq_mod,yes,no,not needed,no,none,carried over
+PM13,Nat.infinite_setOfPred_prime_and_modEq,yes,no,not needed,no,none,carried over
+PM14,Nat.infinite_setOfPred_prime_modEq_one,yes,no,not needed,no,none,carried over
+PM15,Nat.infinite_setOfPred_pseudoprimes,no,no,no,no,none,carried over
+PM16,Nat.not_bddAbove_setOfPred_prime,yes,yes,not needed,not needed,none,carried over
+PM17,Nat.Primes.infinite,yes,yes,not needed,not needed,none,carried over
+PM18,not_summable_one_div_on_primes,yes,no,not needed,no,none,carried over
+PM19,Theorems100.Real.tendsto_sum_one_div_prime_atTop,yes,no,not needed,no,none,carried over
+VS01,dvivth,no,no,no,no,none,carried over
+VS02,evthicc2,yes,no,not needed,no,none,carried over
+VS03,ivth,,,,,,reference
+VS04,ivth2,no,no,yes,yes,negation of the function,same link as before; now recorded as changed object only
+VS05,ivthALT,yes,yes,not needed,not needed,none,carried over
+VS06,ivthicc,no,no,yes,yes,restriction of the domain; negation,"REVISED REASON: the conclusion only places the value in the range of F on its whole domain, so even the direction to the reference needs F restricted to the interval; confidence medium"
+VS07,ivthle,yes,yes,not needed,not needed,none,carried over
+VS08,ivthle2,no,no,yes,yes,negation of the function,same link as before; now recorded as changed object only
+VS09,ivthlem1,no,no,no,no,none,carried over
+VS10,ivthlem2,no,no,no,no,none,carried over
+VS11,ivthlem3,yes,no,not needed,no,none,carried over
+VS12,signsply0,no,no,no,no,none,carried over
+VS13,volivth,no,no,no,no,none,carried over
+VM01,Continuous.surjective,no,no,no,yes,restriction to a subinterval; reversal,"the direction from the reference uses a bounded interval, so it is a changed-object link"
+VM02,Continuous.surjective',no,no,no,yes,restriction to a subinterval; reversal,"the direction from the reference uses a bounded interval, so it is a changed-object link"
+VM03,ContinuousOn.surjOn_Icc,yes,no,not needed,yes,restriction to a subinterval; reversal,taking the set to be the interval keeps the object; the converse uses the interval between the two points
+VM04,ContinuousOn.surjOn_of_tendsto,no,no,no,yes,restriction to a subinterval; reversal,"the direction from the reference uses a bounded interval, so it is a changed-object link"
+VM05,ContinuousOn.surjOn_of_tendsto',no,no,no,yes,restriction to a subinterval; reversal,"the direction from the reference uses a bounded interval, so it is a changed-object link"
+VM06,ContinuousOn.surjOn_uIcc,yes,no,not needed,yes,restriction to a subinterval; reversal,taking the set to be the interval keeps the object; the converse uses the interval between the two points
+VM07,exists_mem_Icc_isFixedPt_of_surjOn,no,no,no,no,none,carried over
+VM08,exists_mem_uIcc_isFixedPt_of_surjOn,no,no,no,no,none,carried over
+VM09,intermediate_value_Icc,,,,,,reference
+VM10,intermediate_value_Icc',no,no,yes,yes,reversal of the values' order,same link as before; now recorded as changed object only
+VM11,intermediate_value_Ici,no,no,no,yes,restriction to a subinterval; reversal,"the direction from the reference uses a bounded interval, so it is a changed-object link"
+VM12,intermediate_value_Ici',no,no,no,yes,restriction to a subinterval; reversal,"the direction from the reference uses a bounded interval, so it is a changed-object link"
+VM13,intermediate_value_Ico,yes,yes,not needed,not needed,none,carried over
+VM14,intermediate_value_Ico',no,no,yes,yes,reversal of the values' order,same link as before; now recorded as changed object only
+VM15,intermediate_value_Iic,no,no,no,yes,restriction to a subinterval; reversal,"the direction from the reference uses a bounded interval, so it is a changed-object link"
+VM16,intermediate_value_Iic',no,no,no,yes,restriction to a subinterval; reversal,"the direction from the reference uses a bounded interval, so it is a changed-object link"
+VM17,intermediate_value_Iio,no,no,no,yes,restriction to a subinterval; reversal,"the direction from the reference uses a bounded interval, so it is a changed-object link"
+VM18,intermediate_value_Iio',no,no,no,yes,restriction to a subinterval; reversal,"the direction from the reference uses a bounded interval, so it is a changed-object link"
+VM19,intermediate_value_Ioc,yes,yes,not needed,not needed,none,carried over
+VM20,intermediate_value_Ioc',no,no,yes,yes,reversal of the values' order,same link as before; now recorded as changed object only
+VM21,intermediate_value_Ioi,no,no,no,yes,restriction to a subinterval; reversal,"the direction from the reference uses a bounded interval, so it is a changed-object link"
+VM22,intermediate_value_Ioi',no,no,no,yes,restriction to a subinterval; reversal,"the direction from the reference uses a bounded interval, so it is a changed-object link"
+VM23,intermediate_value_Ioo,yes,yes,not needed,not needed,none,carried over
+VM24,intermediate_value_Ioo',no,no,yes,yes,reversal of the values' order,same link as before; now recorded as changed object only
+VM25,intermediate_value_uIcc,yes,no,not needed,yes,reversal of the values' order,contains the increasing case for the same function; the converse needs the reversed function too
+VM26,intermediate_value_univ,no,no,no,no,none,carried over
+VM27,intermediate_value_univ₂,no,no,no,no,none,carried over
+VM28,intermediate_value_univ₂_eventually₁,no,no,no,no,none,carried over
+VM29,intermediate_value_univ₂_eventually₂,no,no,no,no,none,carried over
+VM30,IsPreconnected.intermediate_value,no,no,no,no,none,carried over
+VM31,IsPreconnected.intermediate_value_Ici,no,no,no,no,none,carried over
+VM32,IsPreconnected.intermediate_value_Ico,no,no,no,no,none,carried over
+VM33,IsPreconnected.intermediate_value_Iic,no,no,no,no,none,carried over
+VM34,IsPreconnected.intermediate_value_Iii,no,no,no,no,none,carried over
+VM35,IsPreconnected.intermediate_value_Iio,no,no,no,no,none,carried over
+VM36,IsPreconnected.intermediate_value_Ioc,no,no,no,no,none,carried over
+VM37,IsPreconnected.intermediate_value_Ioi,no,no,no,no,none,carried over
+VM38,IsPreconnected.intermediate_value_Ioo,no,no,no,no,none,carried over
+VM39,IsPreconnected.intermediate_value₂,no,no,no,no,none,carried over
+VM40,IsPreconnected.intermediate_value₂_eventually₁,no,no,no,no,none,carried over
+VM41,IsPreconnected.intermediate_value₂_eventually₂,no,no,no,no,none,carried over
+VM42,mem_range_of_exists_le_of_exists_ge,no,no,no,no,none,carried over
+VM43,SimpleGraph.Walk.mem_darts_hasse_of_ge_of_le_of_le,no,no,no,no,none,carried over
+VM44,SimpleGraph.Walk.mem_support_hasse_of_ge_of_le,no,no,no,no,none,carried over

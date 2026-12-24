@@ -1,7 +1,7 @@
 # ============================================================
 # .gitattributes (CUSTOM-SE-MATH-OPS; adapted from SE pilot)
 # ============================================================
-# Updated: 2026-11-05
+# Updated: 2026-12-23
 #
 # REQ: Preserve critical research evidence bytes without Git line-ending
 # normalization.
@@ -230,3 +230,7 @@ interpretations/**  -text
 # WHY: Acquisition manifests record SHA-256 digests of pin lists and
 # checksum files beside them, so these must stay byte-stable as well.
 corpus/manifests/** -text
+
+# WHY: Independent readers' files are stored exactly as returned, and their
+# SHA-256 digests are recorded beside them, so these must stay byte-stable.
+exploratory/investigations/*/reader-*/** -text

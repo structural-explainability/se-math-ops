@@ -1,17 +1,23 @@
 # ============================================================
+# SHARED STANDARD: DO NOT EDIT WITHOUT EXPLICIT AUTHORIZATION
+# SOURCE: https://github.com/pup-pack/templates
+# ============================================================
 # .editorconfig (ALL-REPOS)
 # ============================================================
-# Updated: 2026-07-03
+# Updated: 2026-12-23
 #
-# REQ: All professional GitHub project repositories MUST include .editorconfig.
+# REQ: All professional GitHub project repositories SHOULD include .editorconfig.
 # WHY: Establish a cross-editor baseline so diffs stay clean and formatting
-# is consistent across editors and IDEs.
-# ALT: Repository may omit .editorconfig ONLY if formatting is enforced
-# equivalently by CI and formatter tooling.
-# CUSTOM: Adjust indent_size defaults only if organizational standards change;
-# keep stable across projects.
-# EditorConfig: https://editorconfig.org
+#      is consistent across editors and IDEs.
+# ALT: Repositories may omit this file when equivalent formatting standards
+#      are enforced through other established tools.
+# OBS: .editorconfig guides editors; .gitattributes guides Git. Keep both.
+# CUSTOM: Adjust shared formatting conventions only when project or
+#         organizational standards require different settings.
+# SEE: https://editorconfig.org/
+# ============================================================
 
+# WHY: Keep this project's formatting rules independent of parent directories.
 root = true
 
 
@@ -50,16 +56,23 @@ indent_style = space
 indent_size = 2
 indent_style = space
 
+[NOTICE]
+# WHY: NOTICE text should remain plain, stable, and editor-neutral.
+indent_size = 2
+indent_style = space
+
 
 # === Build systems ===
 
 [Makefile]
-# WHY: Makefiles require tabs.
+# WHY: Makefile recipe lines require real tab characters.
 indent_style = tab
+indent_size = tab
 
 [*.mk]
-# WHY: Makefile includes require tabs.
+# WHY: Makefile includes may contain recipes and should preserve real tabs.
 indent_style = tab
+indent_size = tab
 
 
 # === Markup and documentation ===
@@ -79,8 +92,8 @@ indent_style = space
 indent_size = 2
 indent_style = space
 
-[*.{bib,cls,sty,tex}]
-# WHY: LaTeX and BibTeX convention is 2 spaces.
+[*.{bib,cls,sty,tex,typ}]
+# WHY: LaTeX, BibTeX, and Typst source use a stable 2-space convention.
 indent_size = 2
 indent_style = space
 
@@ -120,8 +133,9 @@ indent_style = space
 
 # === Programming languages and scripts ===
 
-[*.bat]
-# WHY: Windows batch files commonly use tabs or editor defaults; keep simple.
+[*.{bat,cmd}]
+# WHY: Windows batch scripts use CRLF line endings.
+end_of_line = crlf
 indent_size = 2
 indent_style = space
 
@@ -140,8 +154,8 @@ indent_style = space
 indent_size = 4
 indent_style = space
 
-[*.{js,ts}]
-# WHY: JS/TS ecosystem commonly uses 2 spaces.
+[*.{cjs,js,jsx,mjs,ts,tsx}]
+# WHY: JavaScript and TypeScript ecosystems commonly use 2 spaces.
 indent_size = 2
 indent_style = space
 
