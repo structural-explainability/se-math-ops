@@ -10,7 +10,9 @@ type: software
 message: "If you use this work, please cite it using the metadata in this file (CITATION.cff)."
 
 title: "Structural Explainability: Mathematical Operations"
-version: "0.2.0"
+version: "0.3.0" # CUSTOM: Updated to match the current release version of the project
+date-released: "2026-12-23" # CUSTOM: Updated to match the current release date of the project
+
 
 authors:
   - family-names: Case

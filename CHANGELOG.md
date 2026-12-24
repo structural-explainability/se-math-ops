@@ -11,6 +11,10 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+---
+
+## [0.3.0] - 2026-12-23
+
 ### Added
 
 - MO-010D (`origins.py`): whether a Mathlib theorem's reach begins in its
@@ -22,9 +26,21 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   declarations. Includes the brief, two AI readers' classifications (one
   independent), their comparison, a dated addendum on treatments, and the
   analysis (`reach.py`) with a second computation (`recheck.py`).
+- Documentation page on related projects that visualize mathematical
+  knowledge, linked from the documentation home page.
+- Curated references added: 18 works on shtukas and the Langlands
+  correspondence, absolute geometry, and black hole entropy and holography,
+  with new keywords in `references-keywords.md`.
 
 ### Changed
 
+- Math Ops is described as an open research project, in the documentation,
+  the manifest summary and the command-line help.
+- `SE_MANIFEST.toml` uses manifest schema 0.7.0.
+- Bibliography views regenerated with the new references.
+- Shared repository files updated, including the GitHub workflows,
+  `sit.ps1` and `shape.ps1`; `sit.sh` and `shape.sh` added.
+- Dependencies updated in `uv.lock`.
 - Git and the repository hooks keep the bytes of independent readers' files
   (`exploratory/investigations/*/reader-*/`), as they do for freezes and
   results.
@@ -171,7 +187,7 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   (command in the release procedure). Previously a separate
   repository, `se-bibliography-math-ops`.
 - Curated references added: the Metamath book (Megill and Wheeler),
-  Wiedijk's *The Seventeen Provers of the World* and "Formalizing 100
+  Wiedijk's _The Seventeen Provers of the World_ and "Formalizing 100
   Theorems", dependency extraction for Coq and Mizar (Alama, Mamane and
   Urban), and LeanDojo (Yang et al.); new keywords listed in
   `references-keywords.md`.
@@ -464,7 +480,8 @@ And delete the associated GitHub Release if available.
 
 ## Links
 
-[Unreleased]: https://github.com/structural-explainability/se-math-ops/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/structural-explainability/se-math-ops/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/structural-explainability/se-math-ops/releases/tag/v0.3.0
 [0.2.0]: https://github.com/structural-explainability/se-math-ops/releases/tag/v0.2.0
 [0.1.0]: https://github.com/structural-explainability/se-math-ops/releases/tag/v0.1.0
 
